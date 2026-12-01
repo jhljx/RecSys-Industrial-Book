@@ -159,8 +159,12 @@
   "2026-11-29": {
    "count": 32,
    "uniques": 20
+  },
+  "2026-11-30": {
+   "count": 30,
+   "uniques": 18
   }
  },
- "total": 1162,
- "uniques_sum": 563
+ "total": 1192,
+ "uniques_sum": 581
 }
