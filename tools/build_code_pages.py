@@ -54,7 +54,11 @@ def search_metadata(path: Path, chapter: int, label: str, summary: str, root: Pa
     if not topic:
         topic = "源码结构、输入输出与关键实现"
     title = f"{path.stem} 源码讲解｜第 {chapter} 章{chapter_name} · 推荐系统工业实践"
+    if len(title) < 30:
+        title = title.replace("源码讲解", "教学源码与实现讲解")
     description = f"阅读第 {chapter} 章{chapter_name}的教学源码 {path.name}：{topic[:85]}。页面展示源码、结构入口与章节说明；书中论断请核对已发布 PDF。"
+    if len(description) < 90:
+        description += " 学习时先核对依赖、输入输出和运行成本，再检查示例的适用条件。"
     return title, description[:155]
 
 

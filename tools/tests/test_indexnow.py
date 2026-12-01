@@ -33,6 +33,13 @@ class IndexNowTests(unittest.TestCase):
                 indexnow.notify([indexnow.BASE + "knowledge-map/"], "new")
             request.assert_not_called()
 
+    def test_page_metadata_changes_include_directory_pages(self):
+        urls = [indexnow.BASE + "knowledge/", indexnow.BASE + "templates/", indexnow.BASE + "knowledge/concepts/two-tower.html", indexnow.BASE + "templates/two-tower-ann/", indexnow.BASE + "docs/local-preview.html", indexnow.BASE + "knowledge-map/code/1234abcd.html"]
+        xml = ("<urlset>" + "".join(f"<url><loc>{url}</loc></url>" for url in urls) + "</urlset>").encode()
+        with patch.object(indexnow, "git_bytes", return_value=xml), patch.object(indexnow.subprocess, "check_output", return_value=b"_data/page_meta.json\0"):
+            changed = indexnow.changed_urls("old", "new")
+        self.assertEqual(sorted(urls[:-1]), changed)
+
     def test_payload_includes_scoped_key_location(self):
         urls = [indexnow.BASE + "knowledge-map/"]
         class Response:

@@ -17,7 +17,7 @@ KEY = "9d4390e1830e48f0b4d52fb03d1a4b2c"
 KEY_LOCATION = BASE + KEY + ".txt"
 ENDPOINT = "https://www.bing.com/indexnow"
 # Only published, indexable URLs. Assets, authoring metadata, and sitemap are not pages.
-PUBLISHED = re.compile(r"(?:knowledge-map/(?:catalog|reader|code|agent)\.html|knowledge-map/code/[0-9a-f]+\.html|knowledge-map/|knowledge/(?:chapters|concepts)/[\w-]+\.html|knowledge/|learning-paths/[\w-]+\.html|templates/[^/]+/README\.html|docs/(?:agent-guide|discoverability)\.html|README\.en\.html|ch\d\d%20[^/]+/[^/]+\.pdf)")
+PUBLISHED = re.compile(r"(?:knowledge-map/(?:catalog|reader|code|agent)\.html|knowledge-map/code/[0-9a-f]+\.html|knowledge-map/|knowledge/(?:chapters|concepts)/[\w-]+\.html|knowledge/|learning-paths/[\w-]+\.html|templates/(?:[\w-]+/)?|(?:docs|cases)/[\w-]+\.html|README\.en\.html|ch\d\d%20[^/]+/[^/]+\.pdf)")
 
 
 def git_bytes(commit: str, path: str) -> bytes | None:
@@ -55,8 +55,8 @@ def changed_urls(before: str, after: str) -> list[str]:
             from urllib.parse import quote
             changed.add(BASE + quote(path, safe="/-._~"))
     # Generator/layout changes affect rendered pages even when the inputs are untouched.
-    if any(path in paths for path in ("tools/build_search_pages.py", "_layouts/default.html", "_data/concept_links.json")):
-        changed.update(url for url in current if url.endswith(".html") and "/knowledge-map/code/" not in url)
+    if any(path in paths for path in ("tools/build_search_pages.py", "_layouts/default.html", "_data/concept_links.json", "_data/page_meta.json")):
+        changed.update(url for url in current if (url.endswith(".html") or url.endswith("/")) and "/knowledge-map/code/" not in url)
     if "tools/build_code_pages.py" in paths:
         changed.update(url for url in current if "/knowledge-map/code/" in url)
     # Deletions are submitted too; unchanged sitemap entries are never mass-pushed.

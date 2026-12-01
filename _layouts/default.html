@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% assign seo = site.data.page_meta[page.path] %}
-  <title>{% if page.path contains 'README.en.md' %}Industrial Recommender Systems Book and Learning Toolkit{% else %}{{ seo.title | default: page.title | default: site.title | escape }}{% endif %}</title>
-  {% if page.path contains 'README.en.md' %}<meta name="description" content="Chinese-language industrial recommender systems book and local-first AI learning toolkit: retrieval, ranking, feature engineering, serving, and source-cited PDF chapters.">
+  <title>{{ seo.title | default: page.title | default: site.title | escape }}</title>
+  <meta name="description" content="{{ seo.description | default: page.description | default: site.data.concept_links[page.id].summary | default: site.description | strip_html | truncate: 155 | escape }}">
+  {% if page.path contains 'README.en.md' %}
   <link rel="canonical" href="{{ '/README.en.html' | absolute_url }}">
   <link rel="alternate" hreflang="zh-CN" href="{{ '/knowledge-map/' | absolute_url }}">
-  <link rel="alternate" hreflang="en" href="{{ '/README.en.html' | absolute_url }}">{% else %}<meta name="description" content="{{ seo.description | default: page.description | default: site.data.concept_links[page.id].summary | default: site.description | strip_html | truncate: 155 | escape }}">
+  <link rel="alternate" hreflang="en" href="{{ '/README.en.html' | absolute_url }}">{% else %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
   <link rel="stylesheet" href="{{ '/knowledge-map/style.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/knowledge-map/document.css' | relative_url }}">

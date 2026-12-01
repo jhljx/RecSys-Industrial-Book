@@ -13,7 +13,27 @@
 
 站外技术文章、课程主页或个人主页应按实际内容链接到相关概念卡或章节，而不是批量贴首页；保持准确、披露中文语言与 `[MOCK]` 限制，不购买链接、不制造虚假背书。这里提供可复用入口，**不自动在外部平台发布**。
 
-## 收录与监测（站点发布后由有权限的维护者执行）
+## 高质量外部引用的补充方式
+
+标题与描述可以在本站修复；高质量外链需要其他网站的真实引用。GitHub 仓库 About 的 Website 应链接到上面的项目总览。站内互链和 IndexNow 通知都不能代替站外引用。
+
+优先在自己维护的技术博客、个人学术主页或已公开的课程材料中，围绕实际讲授或讨论的主题补充相关章节与概念卡链接；有合作关系的课程或社区维护者可以在审阅材料后自行决定是否引用。每个入口应与文章主题相关，具体书中论断仍需附章节 PDF 和页码。发布及联系他人由维护者执行，本仓库不自动发送推广消息。
+
+可按实际使用情况改写以下引用文字：
+
+> 推荐系统全链路的进一步阅读可参考《推荐系统：工业架构与核心算法》的[公开章节与概念目录](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html)。书稿为中文；概念卡提供已发布 PDF 页码，教学代码帮助理解实现与适用条件。
+
+> 关于双塔召回的阅读入口，可查看[双塔召回概念卡](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/two-tower.html)，再沿卡片所引的第 10 章 PDF 页码核对原书论断；代码示例作为实践参考。
+
+补充引用后记录引用页面 URL、对应本站页面、引用主题与发布时间，再从站长工具的外链报告检查是否被发现。搜索服务重新抓取和评估后才可能更新建议，不将新增一条链接视为已满足高质量外链要求。
+
+## 元数据检查与报告核对
+
+运行 `python3 tools/build_search_pages.py` 和 `python3 tools/build_code_pages.py` 后，用 `python3 tools/check_seo.py` 检查公开文档、导航页与代码页是否具备独立标题和描述。当前检查采用标题至少 30 个字符、描述 80–155 个字符的维护阈值，用于捕捉过短或重复的元数据；这些阈值不是搜索引擎的排名承诺，也不能替代按页面内容审阅。
+
+站长工具的汇总 CSV 只给出类型与数量时，不能把汇总数量映射为确定的页面清单。应在工具中查看具体受影响 URL，并与正式部署后的 HTML 源码逐一核对。已经更新的页面仍可能显示上一次抓取的结果；部署后通过 URL Inspection 请求重新抓取，再观察下一轮报告。
+
+## 收录与监测步骤
 
 1. 仓库当前在 GitHub Pages 的项目路径 `/RecSys-Industrial-Book/` 下。生成器 `python3 tools/build_search_pages.py` 更新静态目录与 `sitemap.xml`；GitHub Pages 正式部署后访问 https://jhljx.github.io/RecSys-Industrial-Book/sitemap.xml ，核对 XML 和示例 URL 状态。
 2. 在 Google Search Console 验证 `https://jhljx.github.io/RecSys-Industrial-Book/` URL 前缀资源并提交上述完整 sitemap 地址；在 Bing Webmaster Tools 验证站点并提交同一 sitemap。`google24bd46984e7fcbf2.html` 是仓库中已有的验证文件，但不代表当前账号已完成验证；不主动操作账号。

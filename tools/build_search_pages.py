@@ -79,8 +79,8 @@ def render(root: Path = ROOT) -> str:
                           for ident, question in focus_topics if ident in focus)
     return f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>章节与概念静态索引 · 推荐系统：工业架构与核心算法</title>
-<meta name="description" content="按章节浏览《推荐系统：工业架构与核心算法》已发布 PDF、阅读地图、概念卡及教学代码目录。概念入口标明可核查的 PDF 页码，便于查找书中依据和继续阅读。">
+<title>章节与概念静态索引及 PDF 出处｜推荐系统工业架构与核心算法</title>
+<meta name="description" content="按章节浏览《推荐系统：工业架构与核心算法》已发布 PDF、阅读地图、概念卡及教学代码目录。概念入口标明可核查的 PDF 页码，覆盖召回、排序、特征和服务工程，便于查找书中依据、适用条件和后续学习主题。">
 <link rel="canonical" href="{BASE}knowledge-map/catalog.html">
 <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js" defer></script></head>
 <body><a class="skip" href="#main">跳到正文</a>
@@ -136,9 +136,11 @@ def concept_links(root: Path = ROOT) -> dict[str, dict]:
 
 def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
     """Use only independently written public Markdown for page-specific search snippets."""
-    concepts = {row["id"]: row for row in build(root)["concepts"]}
-    paths = [root / "README.md", *(
-        path for directory in ("cases", "docs", "knowledge", "learning-paths", "templates")
+    data = build(root)
+    concepts = {row["id"]: row for row in data["concepts"]}
+    chapters = {row["number"]: row for row in data["chapters"]}
+    paths = [*root.glob("*.md"), *(
+        path for directory in ("cases", "docs", "knowledge", "learning-paths", "templates", "evals")
         for path in (root / directory).rglob("*.md")
     )]
     paths.extend(root.glob("ch[0-9][0-9] */code/**/README.md"))
@@ -160,7 +162,16 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
             summary = concepts[ident]["summary"]
             chapter = concepts[ident]["chapter"]
             description = f"{title}：{summary} 阅读第 {chapter} 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
-            title = f"{title}｜第 {chapter} 章概念与 PDF 依据 · 推荐系统工业实践"
+            title = f"{title}｜第 {chapter} 章概念解析与 PDF 阅读依据 · 推荐系统工业实践"
+        elif re.fullmatch(r"knowledge/chapters/ch\d{2}\.md", relative):
+            number = int(path.stem[2:])
+            chapter = chapters[number]
+            topics = "、".join(row["section"] for row in chapter["sections"][:3])
+            questions = re.findall(r"(?m)^- (.+[？?])\s*$", body)
+            focus = "；".join(questions[:2]) if questions else topics
+            description = (f"第 {number} 章《{title}》阅读地图：{focus[:75]} "
+                           "按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。")
+            title = f"第 {number} 章{title}阅读地图与学习要点｜推荐系统工业架构与核心算法"
         else:
             paragraphs = re.split(r"\n\s*\n", body)
             prose = next((part.strip() for part in paragraphs
@@ -179,6 +190,13 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
             if relative == "README.md":
                 description = "《推荐系统：工业架构与核心算法》开源书稿与本地 AI 学习工作台。浏览已发布章节 PDF、概念知识地图、教学代码和课程，按 PDF 页码核对书中依据。"
             title = f"{title}｜推荐系统：工业架构与核心算法"
+            if len(title) < 30:
+                title = title.replace("｜推荐系统：工业架构与核心算法", "｜推荐系统工业架构与核心算法公开文档与学习实践指南")
+        if len(description) < 90:
+            description += " 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
+        if relative == "README.en.md":
+            title = "Industrial Recommender Systems Book and Learning Toolkit"
+            description = "Explore a Chinese-language recommender systems book with PDF chapters, retrieval and ranking examples, source-cited concept guides, and local learning tools."
         result[relative] = {"title": title, "description": description[:155]}
     return result
 
