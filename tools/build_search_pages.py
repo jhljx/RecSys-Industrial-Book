@@ -145,7 +145,7 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
     )]
     paths.extend(root.glob("ch[0-9][0-9] */code/**/README.md"))
     result = {}
-    for path in paths:
+    for path in sorted(set(paths)):
         if not path.is_file() or any(part.startswith(".") for part in path.relative_to(root).parts):
             continue
         source = path.read_text(encoding="utf-8")

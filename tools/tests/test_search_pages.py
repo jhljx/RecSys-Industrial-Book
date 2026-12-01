@@ -26,6 +26,7 @@ class Links(HTMLParser):
 class SearchPagesTest(unittest.TestCase):
     def test_document_metadata_is_distinct_and_uses_curated_concept_titles(self):
         generated = build_search_pages.document_metadata()
+        self.assertEqual(sorted(generated), list(generated))
         stored = json.loads((ROOT / "_data/page_meta.json").read_text(encoding="utf-8"))
         self.assertEqual(generated, stored)
         descriptions = [row["description"] for row in generated.values()]
