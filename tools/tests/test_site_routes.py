@@ -42,7 +42,7 @@ def destination(page, href, local):
         if target.is_dir():
             target = target / ("README.md" if relative in ("knowledge", "learning-paths", "docs", "templates")
                                or relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/")) else "index.html")
-        elif re.match(r"^(README\.en|(?:knowledge|learning-paths|docs|templates)/.*)\.html$", relative):
+        elif re.match(r"^(README\.en|(?:knowledge|learning-paths|docs|templates|locales/en)/.*)\.html$", relative):
             target = target.with_suffix(".md")
     else:
         if target.name == "README.md":

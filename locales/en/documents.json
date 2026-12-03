@@ -1,0 +1,1001 @@
+{
+  "version": 1,
+  "documents": {
+    "knowledge/chapters/ch00.md": {
+      "path": "locales/en/knowledge/chapters/ch00.md",
+      "source_sha256": "fcb33e86464158ab83bce8cd2a2b7bdbeed87b2b06f65d4c0615ee0add536313"
+    },
+    "knowledge/concepts/industrial-recsys-scope.md": {
+      "path": "locales/en/knowledge/concepts/industrial-recsys-scope.md",
+      "source_sha256": "a32e60d12cf80f40bec35342812a103fbd6d9d2b52f862b3c47724beec6044a0"
+    },
+    "knowledge/chapters/ch01.md": {
+      "path": "locales/en/knowledge/chapters/ch01.md",
+      "source_sha256": "789c5067b023b53454ca7efaeef622b1c6e1fb5888d3e45ca9d418a122d814f6"
+    },
+    "knowledge/concepts/feedback-loop.md": {
+      "path": "locales/en/knowledge/concepts/feedback-loop.md",
+      "source_sha256": "a4bf41e8cb992d8f9f51eb1e8945f6887d0fba60999585efce7e45df35cf2e59"
+    },
+    "knowledge/concepts/cold-start.md": {
+      "path": "locales/en/knowledge/concepts/cold-start.md",
+      "source_sha256": "55d0e792df68d8feb36c6599a554f57d20a33a0059c08f4dcd512b2f3a50a791"
+    },
+    "knowledge/chapters/ch03.md": {
+      "path": "locales/en/knowledge/chapters/ch03.md",
+      "source_sha256": "46a611e539b8892956fd14454ecdfaf27877e0b5979ae4040a75e5cab1402347"
+    },
+    "knowledge/concepts/ab-experiment.md": {
+      "path": "locales/en/knowledge/concepts/ab-experiment.md",
+      "source_sha256": "8a7e8d7dcc3a31b68983e5502f532242420773d843e1dc5ffa59c9ec8f1088a4"
+    },
+    "knowledge/concepts/ranking-evaluation-metrics.md": {
+      "path": "locales/en/knowledge/concepts/ranking-evaluation-metrics.md",
+      "source_sha256": "d96900b332f496e47c19480dc19cc8c03724cf704b4c0c9ebc5ce25fba2a17d7"
+    },
+    "knowledge/concepts/offline-online-evaluation.md": {
+      "path": "locales/en/knowledge/concepts/offline-online-evaluation.md",
+      "source_sha256": "1d65d90cfef4b020fa29873492cba140f327c7953202bc38a1152b6de13e78a9"
+    },
+    "knowledge/chapters/ch02.md": {
+      "path": "locales/en/knowledge/chapters/ch02.md",
+      "source_sha256": "d5312309441ab214458da557ae2037663cfe1a0e844f7915b87f0e9b95718452"
+    },
+    "knowledge/concepts/creator-side-recommendation.md": {
+      "path": "locales/en/knowledge/concepts/creator-side-recommendation.md",
+      "source_sha256": "348ec9692323ee2f8a4fd514e2c70bc19d12c9eae4a4af0a7b3cc5acf1493f98"
+    },
+    "knowledge/concepts/recsys-funnel.md": {
+      "path": "locales/en/knowledge/concepts/recsys-funnel.md",
+      "source_sha256": "c3a504322c70a6ce4c653966d1cce00bb7aadd88505fadd08e4286bbbd70336d"
+    },
+    "knowledge/concepts/hybrid-architecture.md": {
+      "path": "locales/en/knowledge/concepts/hybrid-architecture.md",
+      "source_sha256": "1b2cebb1d639fc24dd07ca7f75b48d867daf9d64b29378819516a9978160cba0"
+    },
+    "knowledge/concepts/recommendation-log-contract.md": {
+      "path": "locales/en/knowledge/concepts/recommendation-log-contract.md",
+      "source_sha256": "cda24a41546d7b2869ca279abd1580ae31d5f4fb2188f2f71976d472bf0641df"
+    },
+    "knowledge/concepts/offline-online-architecture.md": {
+      "path": "locales/en/knowledge/concepts/offline-online-architecture.md",
+      "source_sha256": "2bfd8511fcc62c0d783d2d81937e26dc7c2fed297cf3172d4db266875e6e6f54"
+    },
+    "knowledge/chapters/ch04.md": {
+      "path": "locales/en/knowledge/chapters/ch04.md",
+      "source_sha256": "dba9f41768820e52d11cd1e0334d0c9f13edcb7fb75f225832faf707ebdadbdc"
+    },
+    "knowledge/concepts/recall-route-selection.md": {
+      "path": "locales/en/knowledge/concepts/recall-route-selection.md",
+      "source_sha256": "16a5c6c956571c4ac7a76a5daca95a2278791895007ea4e200100ed3e7db5347"
+    },
+    "knowledge/concepts/multi-recall.md": {
+      "path": "locales/en/knowledge/concepts/multi-recall.md",
+      "source_sha256": "397a17c5966ded895ab469460e928dc201aed27c7d0a63d41d814e82a8b28323"
+    },
+    "knowledge/concepts/recall-concurrency-isolation.md": {
+      "path": "locales/en/knowledge/concepts/recall-concurrency-isolation.md",
+      "source_sha256": "08b32b56032a2988c7d12d225683f527ed720b7ca506d498567a9117fbfa9e3e"
+    },
+    "knowledge/concepts/filtering.md": {
+      "path": "locales/en/knowledge/concepts/filtering.md",
+      "source_sha256": "5d23d9cf3acd793154f3b0e8ebb5194e719d0e14bc84b16cff48dec2cab24ecf"
+    },
+    "knowledge/concepts/recall-fusion.md": {
+      "path": "locales/en/knowledge/concepts/recall-fusion.md",
+      "source_sha256": "8743cf05578c35c957d1533278ae16d9515bd69332c2d89ec1a0455a04fb96fd"
+    },
+    "knowledge/chapters/ch05.md": {
+      "path": "locales/en/knowledge/chapters/ch05.md",
+      "source_sha256": "dca40e2f1bbab54a889b55e87a9fbca5decd0c099a4f0b57a9cb4d4ee88bdf07"
+    },
+    "knowledge/concepts/pre-ranking-chain-consistency.md": {
+      "path": "locales/en/knowledge/concepts/pre-ranking-chain-consistency.md",
+      "source_sha256": "7bc13c3f2bf886589d2f86cdf88f957cbd32028fb796d089c84bab1b9588de95"
+    },
+    "knowledge/concepts/quota-truncation.md": {
+      "path": "locales/en/knowledge/concepts/quota-truncation.md",
+      "source_sha256": "64d681604cdbe24cb2d05276d388427e76034a300d8533f706267f9400cc656a"
+    },
+    "knowledge/concepts/pre-ranking-objective-fusion.md": {
+      "path": "locales/en/knowledge/concepts/pre-ranking-objective-fusion.md",
+      "source_sha256": "2eb036bcd3924e22490bb78eba8bbfff25f1c741a9adac4be929b91bf15dd2f3"
+    },
+    "knowledge/concepts/pre-ranking-set-optimization.md": {
+      "path": "locales/en/knowledge/concepts/pre-ranking-set-optimization.md",
+      "source_sha256": "026712283c291bff620cda995a212d781841e4ad2c4e6336eeaa7a26c7db60e6"
+    },
+    "knowledge/concepts/pre-ranking.md": {
+      "path": "locales/en/knowledge/concepts/pre-ranking.md",
+      "source_sha256": "5d0f74bb110a87ad31dd86eb7550b72be7cb104eb267d6f9f014776ed1ed8b96"
+    },
+    "knowledge/chapters/ch06.md": {
+      "path": "locales/en/knowledge/chapters/ch06.md",
+      "source_sha256": "bd4aff5321e62142f090f23e1ec04f9affe683810408087838ee7f880d79f87b"
+    },
+    "knowledge/concepts/multi-objective.md": {
+      "path": "locales/en/knowledge/concepts/multi-objective.md",
+      "source_sha256": "5946a967b86b51aec8525d1fe9489a929d096b90621b2e735eb5cf009458cf67"
+    },
+    "knowledge/concepts/ranking-traffic-control.md": {
+      "path": "locales/en/knowledge/concepts/ranking-traffic-control.md",
+      "source_sha256": "678bb125f7b847cce73ead5aee126a7f0c190a525651d8d430a372e149b29392"
+    },
+    "knowledge/concepts/ranking.md": {
+      "path": "locales/en/knowledge/concepts/ranking.md",
+      "source_sha256": "925556a426a478904aff6b4f3e3fedbf384591eace3c799e297314d55dfd51e0"
+    },
+    "knowledge/concepts/ranking-ltr-choice.md": {
+      "path": "locales/en/knowledge/concepts/ranking-ltr-choice.md",
+      "source_sha256": "e371dfaf22d8629863c3d0a7861eef7b4d3c713e5a82577b9c9f1483741ccbd3"
+    },
+    "knowledge/concepts/ranking-formula.md": {
+      "path": "locales/en/knowledge/concepts/ranking-formula.md",
+      "source_sha256": "4f614bb9fca91e426f4f898a5cba4b514cdca93f7af89fd4f64902d28a197b2e"
+    },
+    "knowledge/chapters/ch07.md": {
+      "path": "locales/en/knowledge/chapters/ch07.md",
+      "source_sha256": "6ece6d28b2f48c85a50678b7c4c96ff55feb1b13656129575462587660a72fa2"
+    },
+    "knowledge/concepts/diversity-reranking.md": {
+      "path": "locales/en/knowledge/concepts/diversity-reranking.md",
+      "source_sha256": "115a64303ca17ec23571d07ea42d9c0035f5cc7567358b307ca02e2d61be7870"
+    },
+    "knowledge/concepts/reranking-sequence-evaluation.md": {
+      "path": "locales/en/knowledge/concepts/reranking-sequence-evaluation.md",
+      "source_sha256": "268f8b0a5726a332fd81fcc1eea2953fa6033ae8c393da2ec5c2001be100ca32"
+    },
+    "knowledge/concepts/reranking.md": {
+      "path": "locales/en/knowledge/concepts/reranking.md",
+      "source_sha256": "bb3506aae4f54c18902bc4e686a218e7692d216e6a3b1d73195a50f499e69560"
+    },
+    "knowledge/concepts/diversity.md": {
+      "path": "locales/en/knowledge/concepts/diversity.md",
+      "source_sha256": "a1e0a78f7db1af8cdb11a66c85e031a872a1edf6a212ac012ae0c541c0dda60f"
+    },
+    "knowledge/concepts/reranking-sequence-generation.md": {
+      "path": "locales/en/knowledge/concepts/reranking-sequence-generation.md",
+      "source_sha256": "44199678b787a08800276aa4b5b0513c1c52daa6de73e5960a97ed961d59bad9"
+    },
+    "knowledge/concepts/reranking-postprocessing.md": {
+      "path": "locales/en/knowledge/concepts/reranking-postprocessing.md",
+      "source_sha256": "27c01862b809532d3096ffcc65a41ffe9462b18b68ee61aa602371d6cd5eabc9"
+    },
+    "knowledge/chapters/ch08.md": {
+      "path": "locales/en/knowledge/chapters/ch08.md",
+      "source_sha256": "8a724cb251431df4aa062ae9a706818f463b162a47708607d88dec5d44d704a2"
+    },
+    "knowledge/concepts/mixed-value-evaluation.md": {
+      "path": "locales/en/knowledge/concepts/mixed-value-evaluation.md",
+      "source_sha256": "4360bfcbc17db7ca016a2f252027d16bf59e79179839817c2b1d1579717957c3"
+    },
+    "knowledge/concepts/load-pid-control.md": {
+      "path": "locales/en/knowledge/concepts/load-pid-control.md",
+      "source_sha256": "85c2327169e6f968e717d42eee89db26ad18413aae11429298a94e07d6ff6beb"
+    },
+    "knowledge/concepts/mixed-ranking.md": {
+      "path": "locales/en/knowledge/concepts/mixed-ranking.md",
+      "source_sha256": "e41910b3af85181069cfabb57e667c528ccbcf827d0f552cd14dff7d23857cb1"
+    },
+    "knowledge/concepts/mixed-sequence-ranking.md": {
+      "path": "locales/en/knowledge/concepts/mixed-sequence-ranking.md",
+      "source_sha256": "93ccee6dc022233870fa043885998440b146acfa6bd1a3e6612fad7a15e41755"
+    },
+    "knowledge/concepts/score-calibration.md": {
+      "path": "locales/en/knowledge/concepts/score-calibration.md",
+      "source_sha256": "63d8fafab332e5dc5f5ace4ef18164f6076bcc3099d67728506117898fab0d27"
+    },
+    "knowledge/concepts/mixed-sequence-generation.md": {
+      "path": "locales/en/knowledge/concepts/mixed-sequence-generation.md",
+      "source_sha256": "899ec0f9ab2baee7da3046c314adb97a9bec55723ecbfe54a52c2918eba80358"
+    },
+    "knowledge/chapters/ch09.md": {
+      "path": "locales/en/knowledge/chapters/ch09.md",
+      "source_sha256": "21512f582edcbd60cb6f9b57d75e6f66415d19d9ee32f9ca4fdf19b1d4455491"
+    },
+    "knowledge/concepts/generated-item-lookup.md": {
+      "path": "locales/en/knowledge/concepts/generated-item-lookup.md",
+      "source_sha256": "2be765630c9702f425096ea4527a8e92db1ebc021cd36b92745947d8f420e701"
+    },
+    "knowledge/concepts/diger-differentiable-id.md": {
+      "path": "locales/en/knowledge/concepts/diger-differentiable-id.md",
+      "source_sha256": "b5737cd3e92c6028805f3835a13fd58dc5cbac25031b82852edc04cb74c5b3ce"
+    },
+    "knowledge/concepts/generative-token-objective.md": {
+      "path": "locales/en/knowledge/concepts/generative-token-objective.md",
+      "source_sha256": "ffed88c4e35be718f092bd6b0b6e24f03efaf4f971e679ed6c10dc1052e79548"
+    },
+    "knowledge/concepts/generative-recsys.md": {
+      "path": "locales/en/knowledge/concepts/generative-recsys.md",
+      "source_sha256": "7335b0139d61b04848a0c6780dfa3659d6929f3efd932d03ed221a76f04b0c7e"
+    },
+    "knowledge/concepts/rq-vae-quantization.md": {
+      "path": "locales/en/knowledge/concepts/rq-vae-quantization.md",
+      "source_sha256": "49450d9403a3955c291c13af4e2b06088de13b43ae78d4d957bd6b3d05754413"
+    },
+    "knowledge/concepts/unisid-joint-embedding.md": {
+      "path": "locales/en/knowledge/concepts/unisid-joint-embedding.md",
+      "source_sha256": "9ee5c29ea995853bfe3aa2fb4a123e9912ad32aa5578791a6824cd43f04165de"
+    },
+    "knowledge/concepts/semantic-id.md": {
+      "path": "locales/en/knowledge/concepts/semantic-id.md",
+      "source_sha256": "fb0f82414aa43eb7a5add96f67d6289467bcabec347fd03edcecce438465d7b3"
+    },
+    "knowledge/concepts/lfq-tokenizer.md": {
+      "path": "locales/en/knowledge/concepts/lfq-tokenizer.md",
+      "source_sha256": "4a07e4fa247ae7d8156c0e90df4aec1a333480c31c058d6077324f71b88af3c1"
+    },
+    "knowledge/concepts/pq-semantic-tokenizer.md": {
+      "path": "locales/en/knowledge/concepts/pq-semantic-tokenizer.md",
+      "source_sha256": "7968d0d57ebe16d6dc29f509bccfa1adbac6ffeb29dfbc7d47c6c6139d552976"
+    },
+    "knowledge/concepts/etegrec-end-to-end-token.md": {
+      "path": "locales/en/knowledge/concepts/etegrec-end-to-end-token.md",
+      "source_sha256": "366d46a83f182d1cc06a470f91a0c018a40175e59b2d77215d2d75010eeb7a27"
+    },
+    "knowledge/concepts/rq-kmeans-tokenizer.md": {
+      "path": "locales/en/knowledge/concepts/rq-kmeans-tokenizer.md",
+      "source_sha256": "a7f257c5e8f0e427b08a0803cca68f0c5022b148c7dab4d864c0fd36f1940f89"
+    },
+    "knowledge/concepts/one-stage-generative-alignment.md": {
+      "path": "locales/en/knowledge/concepts/one-stage-generative-alignment.md",
+      "source_sha256": "8b0640ecf533e6f0a8e0c977b1d79f709d7e30d66ef6dc1ae9c86a72b4f12c52"
+    },
+    "knowledge/concepts/fsq-tokenizer.md": {
+      "path": "locales/en/knowledge/concepts/fsq-tokenizer.md",
+      "source_sha256": "0583ba11550606ebd21ff65377d0227de669944846026f93616cb1fd2c6b4d58"
+    },
+    "learning-paths/graduate.md": {
+      "path": "locales/en/learning-paths/graduate.md",
+      "source_sha256": "1700f8d31198c8b3102e6de7b5fbf0ceafd78df35696b8c4a29c5ba5088a5fc5"
+    },
+    "learning-paths/new-engineer.md": {
+      "path": "locales/en/learning-paths/new-engineer.md",
+      "source_sha256": "139a49aed2866f0dd19c87c703f715a913caa21b2e369cfe1cac679ca434be6d"
+    },
+    "knowledge/chapters/ch10.md": {
+      "path": "locales/en/knowledge/chapters/ch10.md",
+      "source_sha256": "d887213c973560870e27ad6ad2ebc08f986c4fe3f2ec2b45d5c4270bdb29d2a0"
+    },
+    "knowledge/concepts/pinsage-neighbor-sampling.md": {
+      "path": "locales/en/knowledge/concepts/pinsage-neighbor-sampling.md",
+      "source_sha256": "4a59800a4150f36d41e2e88e123c33d219a7e7de2ad732c4c3a722889a6fe095"
+    },
+    "knowledge/concepts/two-tower.md": {
+      "path": "locales/en/knowledge/concepts/two-tower.md",
+      "source_sha256": "53ed35db4597cb7538b79a15cd2afa4d96c9c101899a718cb12a390780e3b8b3"
+    },
+    "knowledge/concepts/multi-interest-recall.md": {
+      "path": "locales/en/knowledge/concepts/multi-interest-recall.md",
+      "source_sha256": "8614d5351c861430e2f613afc20193673fea1e206a71eb8c375cc3adb5e408b2"
+    },
+    "knowledge/concepts/tdm-tree-search.md": {
+      "path": "locales/en/knowledge/concepts/tdm-tree-search.md",
+      "source_sha256": "5b81aeb2f9ab3bf14528e41094a9be4713bdb7dac8214c33f585119934fd822a"
+    },
+    "knowledge/concepts/structured-candidate-search.md": {
+      "path": "locales/en/knowledge/concepts/structured-candidate-search.md",
+      "source_sha256": "c53e47dcfcfa6ef5509732985cbc4361373d402b775bba5c32a5d59e920b87c9"
+    },
+    "knowledge/concepts/pdn-path-matching.md": {
+      "path": "locales/en/knowledge/concepts/pdn-path-matching.md",
+      "source_sha256": "2c146b60800d742b586ae33f69d924d8bdb90d78105c78bedcec13884ec15146"
+    },
+    "knowledge/concepts/swing-common-user-penalty.md": {
+      "path": "locales/en/knowledge/concepts/swing-common-user-penalty.md",
+      "source_sha256": "8867d9c3747d4673cd4b26116194931a96042aa851dd7ec35f9f4eef6b0246a5"
+    },
+    "knowledge/concepts/graph-walk-bias.md": {
+      "path": "locales/en/knowledge/concepts/graph-walk-bias.md",
+      "source_sha256": "e2448f1effd3b1ea3b5dc11bec308a8a57c74ac9560a7593d45b06dc2622e339"
+    },
+    "knowledge/concepts/negative-sampling.md": {
+      "path": "locales/en/knowledge/concepts/negative-sampling.md",
+      "source_sha256": "7675f1ddbb0ef290ab03493a02a61ab10f4d4b8ac2ab3317d8b1f84df44633e7"
+    },
+    "knowledge/concepts/graph-recall.md": {
+      "path": "locales/en/knowledge/concepts/graph-recall.md",
+      "source_sha256": "f6afff10184bfed4c9e696ca101ff89fda3ab38f902092f3ec82b792b60f3f0a"
+    },
+    "knowledge/concepts/collaborative-filtering-recall.md": {
+      "path": "locales/en/knowledge/concepts/collaborative-filtering-recall.md",
+      "source_sha256": "1b850966b2b7136ab75531c06c3683c5d8556e1ce070c626e178227440207ee7"
+    },
+    "knowledge/concepts/sequential-recall.md": {
+      "path": "locales/en/knowledge/concepts/sequential-recall.md",
+      "source_sha256": "e5f2274fb0b3c050f5a2fb85cb004d98f05a56d93ba667d82e74be41d257dab5"
+    },
+    "knowledge/concepts/bert4rec-masked-items.md": {
+      "path": "locales/en/knowledge/concepts/bert4rec-masked-items.md",
+      "source_sha256": "e72769ba4ed02a2d5001f9ea4a301a03b8a1e7df320199b2c822f030e9db6233"
+    },
+    "knowledge/concepts/semantic-item-embedding.md": {
+      "path": "locales/en/knowledge/concepts/semantic-item-embedding.md",
+      "source_sha256": "1f38b7e39006cada83c796683c454b53f1a20ab6449b1b67beaa447ac468964d"
+    },
+    "knowledge/concepts/sequence-contrast-augmentation.md": {
+      "path": "locales/en/knowledge/concepts/sequence-contrast-augmentation.md",
+      "source_sha256": "0e8d7539337c344fececeb30c7f3d3d7e89ca15dc7cb06a43609aae138f530cb"
+    },
+    "knowledge/concepts/mind-dynamic-routing.md": {
+      "path": "locales/en/knowledge/concepts/mind-dynamic-routing.md",
+      "source_sha256": "7a3b2bd6a2aa0c047277b9e2cea7c4e2d714fae3f9a715d212baeba384ed7ee8"
+    },
+    "knowledge/concepts/hard-negative.md": {
+      "path": "locales/en/knowledge/concepts/hard-negative.md",
+      "source_sha256": "cd515ed409dbe6cbed12012c47c7f555b52e3dd17001650eed0b1207a3b39b4f"
+    },
+    "knowledge/concepts/lightgcn-propagation.md": {
+      "path": "locales/en/knowledge/concepts/lightgcn-propagation.md",
+      "source_sha256": "ae4c956546daa6d933f4a5e74d938bc8656db5bde46e2e7c508673b177ab121f"
+    },
+    "knowledge/concepts/sasrec-causal-attention.md": {
+      "path": "locales/en/knowledge/concepts/sasrec-causal-attention.md",
+      "source_sha256": "1d8e9286806162be542f5d0b4651321eca3c1193332f5e5dff25a0c9f460c7a5"
+    },
+    "knowledge/concepts/eges-side-information.md": {
+      "path": "locales/en/knowledge/concepts/eges-side-information.md",
+      "source_sha256": "0b80f023766765424653406b976fac0922e0d627232a5053bcc0f3ce2a92211f"
+    },
+    "knowledge/concepts/sdm-long-short-interest.md": {
+      "path": "locales/en/knowledge/concepts/sdm-long-short-interest.md",
+      "source_sha256": "8e56b73f9357a2bca07316204468aa1ca4088a9d78e43ae4c90b99709acbff9d"
+    },
+    "knowledge/concepts/neural-cf-interaction.md": {
+      "path": "locales/en/knowledge/concepts/neural-cf-interaction.md",
+      "source_sha256": "b49d344934b2a53823a48de930c76eb35abc787ac60872edc7e87df40e946b43"
+    },
+    "knowledge/chapters/ch11.md": {
+      "path": "locales/en/knowledge/chapters/ch11.md",
+      "source_sha256": "c4610702faf50305fb0e6c4b94d2bc65bac3f44154eea1ba5afa27929c34967a"
+    },
+    "knowledge/concepts/tdssm-temporal-tower.md": {
+      "path": "locales/en/knowledge/concepts/tdssm-temporal-tower.md",
+      "source_sha256": "dd5a4fb4962bb4d089c2098a26752ab8bb88ec73e8724682918540269b953f33"
+    },
+    "knowledge/concepts/model-distillation.md": {
+      "path": "locales/en/knowledge/concepts/model-distillation.md",
+      "source_sha256": "bd80b62d07a84bffd36c4bd4db254fc72868e40fcd39c54142f3724b2e9697b9"
+    },
+    "knowledge/concepts/rocket-launching-training.md": {
+      "path": "locales/en/knowledge/concepts/rocket-launching-training.md",
+      "source_sha256": "9a18134a0384ed2dd38a3b5267d3575476b8c55be2d137a05c69d3ce4ccad06a"
+    },
+    "knowledge/concepts/mvke-interest-kernels.md": {
+      "path": "locales/en/knowledge/concepts/mvke-interest-kernels.md",
+      "source_sha256": "3c4960d8bbfe46e59c134decc0ce032b0b04785f20b47a3d8c7019917612bd1a"
+    },
+    "knowledge/concepts/fscd-feature-cost.md": {
+      "path": "locales/en/knowledge/concepts/fscd-feature-cost.md",
+      "source_sha256": "0e4a456acb1e16fd7cfe11c74f79637722f826e09aa2409e70e4853f214b93cc"
+    },
+    "knowledge/concepts/delayed-feedback-multitower.md": {
+      "path": "locales/en/knowledge/concepts/delayed-feedback-multitower.md",
+      "source_sha256": "3dd21f157e7713d9babebb4ef1914852b6ba94797900b723baf8b3c6d9ba3b46"
+    },
+    "knowledge/concepts/pre-ranking-two-tower.md": {
+      "path": "locales/en/knowledge/concepts/pre-ranking-two-tower.md",
+      "source_sha256": "6c8a954095dc37db60c09867d613092e97239c3ea62e90d00eb537bf1d76318d"
+    },
+    "knowledge/concepts/multi-tower-pre-ranking.md": {
+      "path": "locales/en/knowledge/concepts/multi-tower-pre-ranking.md",
+      "source_sha256": "349f2c0031d7b25826aea581bfe0eb446a0cf6972637937315efa5fe22dc2645"
+    },
+    "knowledge/concepts/multi-interest-pre-ranking.md": {
+      "path": "locales/en/knowledge/concepts/multi-interest-pre-ranking.md",
+      "source_sha256": "27c7ec6542447e6a4d324e95f34b35baa8a960cead7cef1d852f6f0daa83000f"
+    },
+    "knowledge/concepts/privileged-feature-distillation.md": {
+      "path": "locales/en/knowledge/concepts/privileged-feature-distillation.md",
+      "source_sha256": "33923d2df09886670205881a1305c6504ec89518030faead59342afb3ede1fcb"
+    },
+    "knowledge/concepts/dat-dual-augmentation.md": {
+      "path": "locales/en/knowledge/concepts/dat-dual-augmentation.md",
+      "source_sha256": "e91adc7ba6cc21c5ab4fc546bc52c2bc052c363a5fb77be5d0025eb4e959aa72"
+    },
+    "knowledge/concepts/lightweight-dnn-pre-ranking.md": {
+      "path": "locales/en/knowledge/concepts/lightweight-dnn-pre-ranking.md",
+      "source_sha256": "bd083aee099377a1c91c5df5cfa4ecd31a3955799ecd8f8871fce2112413984a"
+    },
+    "knowledge/concepts/inttower-interaction.md": {
+      "path": "locales/en/knowledge/concepts/inttower-interaction.md",
+      "source_sha256": "e3683cbaeb0156ab4d022ea3b2595c7b10268dd843f4d0adaeac72d42725857d"
+    },
+    "knowledge/chapters/ch12.md": {
+      "path": "locales/en/knowledge/chapters/ch12.md",
+      "source_sha256": "cd86b1944d68376e9fecb3cc8375474d40e9a2add441e217a235488cec796708"
+    },
+    "knowledge/concepts/flashattention-io.md": {
+      "path": "locales/en/knowledge/concepts/flashattention-io.md",
+      "source_sha256": "45db78b2120a0d4ba2ed9cf5696cff09d4182a6315be9782c8d8aff3f5e4efe6"
+    },
+    "knowledge/concepts/multi-task-experts.md": {
+      "path": "locales/en/knowledge/concepts/multi-task-experts.md",
+      "source_sha256": "2d0962ced5b663edd30ae27087e0d0230d31394567e8d9fc4eae81e1ea62528a"
+    },
+    "knowledge/concepts/xdeepfm-cin.md": {
+      "path": "locales/en/knowledge/concepts/xdeepfm-cin.md",
+      "source_sha256": "300455dc297fceadca59da649aee05982ac531ad9ef54757cabd0b5c85212e19"
+    },
+    "knowledge/concepts/target-attention-ranking.md": {
+      "path": "locales/en/knowledge/concepts/target-attention-ranking.md",
+      "source_sha256": "64a7e3c222e5c642c32cfc978d581e66386cb55fc6843d57cad40835d9171833"
+    },
+    "knowledge/concepts/pnn-product-interaction.md": {
+      "path": "locales/en/knowledge/concepts/pnn-product-interaction.md",
+      "source_sha256": "97f1d5eb826d9978cc3a7dd070f08cc1df8dede36786d5e6168e7bb5317cbade"
+    },
+    "knowledge/concepts/dlrm-dot-interaction.md": {
+      "path": "locales/en/knowledge/concepts/dlrm-dot-interaction.md",
+      "source_sha256": "ae1aebe243bb360514a7628849d263791a136b823f7f74c99c562dcc6ff3ca33"
+    },
+    "knowledge/concepts/ranking-loss-selection.md": {
+      "path": "locales/en/knowledge/concepts/ranking-loss-selection.md",
+      "source_sha256": "7aaf88ed3cc72233a4df823198c4d4953276d8f94df88f9d35fc2a586b42f46c"
+    },
+    "knowledge/concepts/feature-crossing-deep-ranking.md": {
+      "path": "locales/en/knowledge/concepts/feature-crossing-deep-ranking.md",
+      "source_sha256": "bf0b3a9311bc3e27d7f0f031e550ef14c5480b23b77e5f75d6de480de0cea747"
+    },
+    "knowledge/concepts/listwise-ranking-loss.md": {
+      "path": "locales/en/knowledge/concepts/listwise-ranking-loss.md",
+      "source_sha256": "001262648ac9f82eb98c80f53f05d4978c20fafed2bfb919f5b6bf60f25c6f08"
+    },
+    "knowledge/concepts/ple-progressive-separation.md": {
+      "path": "locales/en/knowledge/concepts/ple-progressive-separation.md",
+      "source_sha256": "8b5e0b1d31a92b58e3c9700533ee4b3472b2b5cd44ebe71fbd1a30f97f5e0409"
+    },
+    "knowledge/concepts/mmoe-task-gates.md": {
+      "path": "locales/en/knowledge/concepts/mmoe-task-gates.md",
+      "source_sha256": "3b21bc850dfcc9ffbabaed434e0867d34804d0cbf09af145f30c695ba2177989"
+    },
+    "knowledge/chapters/ch15.md": {
+      "path": "locales/en/knowledge/chapters/ch15.md",
+      "source_sha256": "a9eae680e9a0df8cdab3595295ebb7b72fb719e255e8b5db5aff3782f9e335bb"
+    },
+    "knowledge/concepts/gdcn-gated-cross.md": {
+      "path": "locales/en/knowledge/concepts/gdcn-gated-cross.md",
+      "source_sha256": "aa45d0714d4bea99dfad4c2eb9626dbc960c4d736c2868d5c32d49579fec44f6"
+    },
+    "knowledge/concepts/feature-engineering.md": {
+      "path": "locales/en/knowledge/concepts/feature-engineering.md",
+      "source_sha256": "28cfd4642c39d0bd3f28541e85db4daeace77d0c66a4a82bf478e7bc2358a242"
+    },
+    "knowledge/concepts/feature-pruning.md": {
+      "path": "locales/en/knowledge/concepts/feature-pruning.md",
+      "source_sha256": "efb7d0e95cfe8b9c6546cca6b2395e413b21babc5b3ac866715c62d1f4be2bdd"
+    },
+    "knowledge/concepts/lhuc-hidden-unit-adaptation.md": {
+      "path": "locales/en/knowledge/concepts/lhuc-hidden-unit-adaptation.md",
+      "source_sha256": "6df8e20e7492cb517700bff01851dd9091968710636f13fe3509f0d2c1793909"
+    },
+    "knowledge/concepts/autoint-field-attention.md": {
+      "path": "locales/en/knowledge/concepts/autoint-field-attention.md",
+      "source_sha256": "c8260e246e2b0a134546c1e0a189206e27873ea18dce7039f6c905e6f607aad1"
+    },
+    "knowledge/concepts/can-coaction.md": {
+      "path": "locales/en/knowledge/concepts/can-coaction.md",
+      "source_sha256": "2fe6b93d007158341de829e77af756b659309dfee5160df1802647aa694e3289"
+    },
+    "knowledge/concepts/feature-governance.md": {
+      "path": "locales/en/knowledge/concepts/feature-governance.md",
+      "source_sha256": "ab0540d259bd655b98e03264619fdf815ca0ed87930e660dd7853a1cc4547e52"
+    },
+    "knowledge/concepts/dcn-v2-cross.md": {
+      "path": "locales/en/knowledge/concepts/dcn-v2-cross.md",
+      "source_sha256": "2255e27e9f56ed22cbc4380cb411b075b1102e9cc8d7f875cc197ade44c81de0"
+    },
+    "knowledge/concepts/feature-interaction-models.md": {
+      "path": "locales/en/knowledge/concepts/feature-interaction-models.md",
+      "source_sha256": "7a7c2f8eb2a0311fb5da18cb100b92842af68506ffc0fc3e507e461fc0a96ebe"
+    },
+    "knowledge/concepts/feature-freshness.md": {
+      "path": "locales/en/knowledge/concepts/feature-freshness.md",
+      "source_sha256": "b1360d4585b9a65881e28854855c404cb84454c35becb97eac4fd6d02a81d9e9"
+    },
+    "knowledge/concepts/afn-adaptive-order.md": {
+      "path": "locales/en/knowledge/concepts/afn-adaptive-order.md",
+      "source_sha256": "7c2aa4b18d43202ac76cfe4eb9e49873c95aea453073fa84839c1481dcbc20fb"
+    },
+    "knowledge/concepts/fibinet-bilinear.md": {
+      "path": "locales/en/knowledge/concepts/fibinet-bilinear.md",
+      "source_sha256": "1662a88617a20c1f8178e9155b3b48c3a61316d2a2d551763c7a66ea6f8a6abd"
+    },
+    "knowledge/concepts/data-leakage.md": {
+      "path": "locales/en/knowledge/concepts/data-leakage.md",
+      "source_sha256": "8ff70e75171c93dace12dd3bd1fa1a368a7c60308d25b5f34bcc7bfaf46d8014"
+    },
+    "knowledge/chapters/ch19.md": {
+      "path": "locales/en/knowledge/chapters/ch19.md",
+      "source_sha256": "c15e6672eb2ad6ead817d9c3365bd3f852f5a684151a88da15eb770747f290c7"
+    },
+    "knowledge/concepts/position-bias.md": {
+      "path": "locales/en/knowledge/concepts/position-bias.md",
+      "source_sha256": "7b5ad9f4a1fd5580fa1bfe487517f5d0be85aa26ca1220a6f904cd1d65ff7b72"
+    },
+    "knowledge/concepts/position-debiasing.md": {
+      "path": "locales/en/knowledge/concepts/position-debiasing.md",
+      "source_sha256": "2b8894ac8ecdb795eb7645ec8f40c6cc4dba171f75736cb98f5267f4fb54a4b1"
+    },
+    "knowledge/concepts/user-group-bias.md": {
+      "path": "locales/en/knowledge/concepts/user-group-bias.md",
+      "source_sha256": "7c5bc021e119307391997c163aa9d044cba654d8c089e1289deca0b4daf7b3fe"
+    },
+    "knowledge/concepts/sample-selection-bias.md": {
+      "path": "locales/en/knowledge/concepts/sample-selection-bias.md",
+      "source_sha256": "ecadc846a4995308edce048f0dd42edb0154ac9e0e8376377f021a9ad3c2deae"
+    },
+    "knowledge/concepts/exposure-bias.md": {
+      "path": "locales/en/knowledge/concepts/exposure-bias.md",
+      "source_sha256": "757794463fe13eeed4b07656a935a9b1d72f7876d63423e3f477774ee6f7f806"
+    },
+    "knowledge/chapters/ch24.md": {
+      "path": "locales/en/knowledge/chapters/ch24.md",
+      "source_sha256": "e5f4506bc34d3bf2c23b3c23c6e59aa695b38f7963eef3592e2aeb0daaae646f"
+    },
+    "knowledge/concepts/poso-submergence.md": {
+      "path": "locales/en/knowledge/concepts/poso-submergence.md",
+      "source_sha256": "a8bc0de928d09e2a6a3ed07e886117aee1c0ea9d4a423322f8e2916f9365137c"
+    },
+    "knowledge/concepts/pepnet-gate-nu.md": {
+      "path": "locales/en/knowledge/concepts/pepnet-gate-nu.md",
+      "source_sha256": "5261033cf42087999004c9544085c707e6468787745d2e5f441067e289c67206"
+    },
+    "knowledge/concepts/appnet-feature-partition.md": {
+      "path": "locales/en/knowledge/concepts/appnet-feature-partition.md",
+      "source_sha256": "831ccae5b582d683c85c1f578708246911c7264694ae6658b71e5d607c068890"
+    },
+    "knowledge/concepts/personalized-network-parameters.md": {
+      "path": "locales/en/knowledge/concepts/personalized-network-parameters.md",
+      "source_sha256": "ea46c023348c987d17fd09f7ac22cf255fa7ee8db5a6b8cbe27f5e39bb9a527b"
+    },
+    "knowledge/concepts/apg-conditional-parameters.md": {
+      "path": "locales/en/knowledge/concepts/apg-conditional-parameters.md",
+      "source_sha256": "9c272d578a7cc78d549856ad4835f19fae5c628b95baf1433f1bd3a9e2f2fac0"
+    },
+    "knowledge/chapters/ch28.md": {
+      "path": "locales/en/knowledge/chapters/ch28.md",
+      "source_sha256": "f1356817263a3422c696be0887e3bbff89393240b564aafd388634e2945516cb"
+    },
+    "knowledge/concepts/rl-recsys.md": {
+      "path": "locales/en/knowledge/concepts/rl-recsys.md",
+      "source_sha256": "e0c110f689da0359a0dceaa6c6c2d82fd013982b77b141c83bb115be50c360fa"
+    },
+    "knowledge/concepts/safe-exploration.md": {
+      "path": "locales/en/knowledge/concepts/safe-exploration.md",
+      "source_sha256": "9a1427ba903c602ab8aba9a4b5bd251c46b7e09034d357b1e19a52ae41925713"
+    },
+    "knowledge/concepts/exploration.md": {
+      "path": "locales/en/knowledge/concepts/exploration.md",
+      "source_sha256": "7da7b31c6d96421ddd0d896bda9afc71e74b8948b184df51bf2c76e67dc95b4c"
+    },
+    "knowledge/chapters/ch17.md": {
+      "path": "locales/en/knowledge/chapters/ch17.md",
+      "source_sha256": "5dfca6f84d0b067a6a16524be98889bfd8609ab1e2ccc403485e5c7ec2d39ec1"
+    },
+    "knowledge/concepts/latency-budget.md": {
+      "path": "locales/en/knowledge/concepts/latency-budget.md",
+      "source_sha256": "20c077889b0bb318b8ff6b1e46c9a877792033514a57b1700a20c650d7d90b6f"
+    },
+    "knowledge/concepts/online-serving.md": {
+      "path": "locales/en/knowledge/concepts/online-serving.md",
+      "source_sha256": "7427f125165d8659c149029ae59e3a514c06edc896422f4bd685a68157ffcf17"
+    },
+    "knowledge/concepts/fallback.md": {
+      "path": "locales/en/knowledge/concepts/fallback.md",
+      "source_sha256": "de3ae49543d86dd06509d451197333215a87074c2681d4bf000dd6bd8adfdc8f"
+    },
+    "knowledge/concepts/overload-control.md": {
+      "path": "locales/en/knowledge/concepts/overload-control.md",
+      "source_sha256": "61619ef9e10a1cc857c6a058d3b0db177b41d0b0dea287874b2863549d5b1671"
+    },
+    "knowledge/concepts/observability.md": {
+      "path": "locales/en/knowledge/concepts/observability.md",
+      "source_sha256": "97945d0049d0c9dd9f63853ac60b49a6a8598e0fb3f15afffd4e66a69268b223"
+    },
+    "knowledge/concepts/version-consistency.md": {
+      "path": "locales/en/knowledge/concepts/version-consistency.md",
+      "source_sha256": "d7adf7f6a23ea3e6ada5b89ecfd64bdbc666bb354ee3bcd2030905125ea78bf0"
+    },
+    "knowledge/concepts/embedding-server.md": {
+      "path": "locales/en/knowledge/concepts/embedding-server.md",
+      "source_sha256": "d842cf83691346a384e3a6c51ec92a83dfd7bfc3680a83ab1b5406b15742da05"
+    },
+    "knowledge/chapters/ch25.md": {
+      "path": "locales/en/knowledge/chapters/ch25.md",
+      "source_sha256": "4412e11792ed1a8f0e76f398d86eec837f1018f822f2f105351824cf7e9a2a0f"
+    },
+    "knowledge/concepts/fusion-cross-entropy-search.md": {
+      "path": "locales/en/knowledge/concepts/fusion-cross-entropy-search.md",
+      "source_sha256": "a01827a1c664a3c0caafb9092d28749bfcd4ba8ccceb1ad49769f9b703049c16"
+    },
+    "knowledge/concepts/umre-monotonic-ensemble.md": {
+      "path": "locales/en/knowledge/concepts/umre-monotonic-ensemble.md",
+      "source_sha256": "08b58697425ac7037ab2be513ae11b3267a1d7a293606b9764c856f691b684b7"
+    },
+    "knowledge/concepts/fusion-search-boundaries.md": {
+      "path": "locales/en/knowledge/concepts/fusion-search-boundaries.md",
+      "source_sha256": "f34fdd4d9ba71b3606246ab264687754c0392c26e47394e760d7591f606f73e5"
+    },
+    "knowledge/concepts/hybrid-value-rank-fusion.md": {
+      "path": "locales/en/knowledge/concepts/hybrid-value-rank-fusion.md",
+      "source_sha256": "3d1e001ed20c6a9882c68d4120cce52b8d2f48eb7af87974ad8259135460b52f"
+    },
+    "knowledge/concepts/learnable-global-fusion.md": {
+      "path": "locales/en/knowledge/concepts/learnable-global-fusion.md",
+      "source_sha256": "97e1538d4ae892e5a0a1ab1d50c25098de90a06c91398975be24857de13bb974"
+    },
+    "knowledge/concepts/intel-intent-aware-ensemble.md": {
+      "path": "locales/en/knowledge/concepts/intel-intent-aware-ensemble.md",
+      "source_sha256": "55b90e8d4d685be5adb747855df72175e3d9919dabf9712f7c7644c33ee27863"
+    },
+    "knowledge/concepts/rank-fusion-robustness.md": {
+      "path": "locales/en/knowledge/concepts/rank-fusion-robustness.md",
+      "source_sha256": "584e931baf6fb3af264f48469741c57aa34706b9a2f88fd821a35480ac17e7ba"
+    },
+    "knowledge/concepts/ltr-fusion-supervision.md": {
+      "path": "locales/en/knowledge/concepts/ltr-fusion-supervision.md",
+      "source_sha256": "62b1499dc5e2b52c479c6ee25fecfe61265c45d528e358003a904ddfdb5ff220"
+    },
+    "knowledge/concepts/harmonrank-rank-consistency.md": {
+      "path": "locales/en/knowledge/concepts/harmonrank-rank-consistency.md",
+      "source_sha256": "94b2d0c2dc0152eadeaddb3bdedf50b21f7c7610d2fce829477778ae0c72776f"
+    },
+    "knowledge/concepts/contextual-fusion-weights.md": {
+      "path": "locales/en/knowledge/concepts/contextual-fusion-weights.md",
+      "source_sha256": "a94cff8180d216b41b214b8d0e2851528df4e971f070fd6f41358006d069b569"
+    },
+    "knowledge/concepts/dynamic-fusion-constraints.md": {
+      "path": "locales/en/knowledge/concepts/dynamic-fusion-constraints.md",
+      "source_sha256": "a295be25899a5cdef6b07d7bd058e18f16cdc96fdebb8f8281815886d8bea987"
+    },
+    "knowledge/concepts/fusion-grid-random-search.md": {
+      "path": "locales/en/knowledge/concepts/fusion-grid-random-search.md",
+      "source_sha256": "a622b4a0ffdbc47e24a40890ea1b944afff8fed6e416b23dd7fcce1f4d5517e8"
+    },
+    "knowledge/concepts/emer-request-ranking.md": {
+      "path": "locales/en/knowledge/concepts/emer-request-ranking.md",
+      "source_sha256": "41c2164d731b0391041643b86aec657f84dc16ae274837ae68376a30b74a6d99"
+    },
+    "knowledge/concepts/fusion-bayesian-optimization.md": {
+      "path": "locales/en/knowledge/concepts/fusion-bayesian-optimization.md",
+      "source_sha256": "a88155125a836865ae793b2e2dd55bd2848470cdb2a3c848a8cf922454c215a2"
+    },
+    "knowledge/concepts/value-fusion-compensation.md": {
+      "path": "locales/en/knowledge/concepts/value-fusion-compensation.md",
+      "source_sha256": "8c27078fdaadf812f5223e9d307c8a0e3b3e3d91b2e6c061242ea735e80ca480"
+    },
+    "knowledge/chapters/ch22.md": {
+      "path": "locales/en/knowledge/chapters/ch22.md",
+      "source_sha256": "814059521424acf68e9b521f90fc0450bd06721f3569d4e13bb1fc964e9987e8"
+    },
+    "knowledge/concepts/cascade-rank-final-training.md": {
+      "path": "locales/en/knowledge/concepts/cascade-rank-final-training.md",
+      "source_sha256": "15788dca0a353d2690bb40686959426099421ff6442cc29cac4f229763961c7f"
+    },
+    "knowledge/concepts/ranktower-cross-tower-interaction.md": {
+      "path": "locales/en/knowledge/concepts/ranktower-cross-tower-interaction.md",
+      "source_sha256": "f090bd1d07f8a49ff29887b38fb0c487d0868ed1fe9a42b6118d5ef46b5263ba"
+    },
+    "knowledge/concepts/asmol-all-scenario-learning.md": {
+      "path": "locales/en/knowledge/concepts/asmol-all-scenario-learning.md",
+      "source_sha256": "33699105bf0636a0c8be444aed1807105b121687ab8715033c8fa2d787b7985f"
+    },
+    "knowledge/concepts/copr-chunk-rank-alignment.md": {
+      "path": "locales/en/knowledge/concepts/copr-chunk-rank-alignment.md",
+      "source_sha256": "4b814e6e0b6136695bac40261df1f0893c230f609169c32149841a49afc8ddce"
+    },
+    "knowledge/concepts/ecmm-entire-chain-domains.md": {
+      "path": "locales/en/knowledge/concepts/ecmm-entire-chain-domains.md",
+      "source_sha256": "b4167b9a49c1abfcd543f651b6f9bc281236b5467339c4c553025a56cf457601"
+    },
+    "knowledge/concepts/unirec-cross-stage-preference.md": {
+      "path": "locales/en/knowledge/concepts/unirec-cross-stage-preference.md",
+      "source_sha256": "3508bdd9964f8a6e9399d900afa0dd7844e6edaa533c6e3bf5a85017006d3e88"
+    },
+    "knowledge/concepts/cascade-selection-bias.md": {
+      "path": "locales/en/knowledge/concepts/cascade-selection-bias.md",
+      "source_sha256": "3f9d3617767a7ae4296128e615a4e7146886d0692686ebcfb5fd590aebdc2baf"
+    },
+    "knowledge/concepts/cascade-recall-serving.md": {
+      "path": "locales/en/knowledge/concepts/cascade-recall-serving.md",
+      "source_sha256": "b49e7279e303f9038a858aa59bacbaee385e2ed2a5a471465215d7937070d1c5"
+    },
+    "knowledge/concepts/hccp-hybrid-stage-sampling.md": {
+      "path": "locales/en/knowledge/concepts/hccp-hybrid-stage-sampling.md",
+      "source_sha256": "360b2f15869c62dd6986afbb9cf0dc5cc10acd09002dd7f9f9b6c0374df057a4"
+    },
+    "knowledge/concepts/grace-topk-generalization.md": {
+      "path": "locales/en/knowledge/concepts/grace-topk-generalization.md",
+      "source_sha256": "da5d9e8c917856f83f3305f10b491489d6b1ce27ba0cf5333f5ba9bcd1bbb783"
+    },
+    "knowledge/concepts/consistency-modeling.md": {
+      "path": "locales/en/knowledge/concepts/consistency-modeling.md",
+      "source_sha256": "9a9824ee38dfcc9722b4c967c6f3aeadd35bca60838d9904a26f6459df0ac83b"
+    },
+    "knowledge/concepts/cs3-online-capability-synergy.md": {
+      "path": "locales/en/knowledge/concepts/cs3-online-capability-synergy.md",
+      "source_sha256": "509ef5dcf463712b2321b62ad6442c5f17add7dd344db131734eb4e0479e801e"
+    },
+    "knowledge/chapters/ch23.md": {
+      "path": "locales/en/knowledge/chapters/ch23.md",
+      "source_sha256": "43592d287333096329bebf72e8ee62de28950b84a81d81df6e1286c559d29654"
+    },
+    "knowledge/concepts/d2q-deconfounding.md": {
+      "path": "locales/en/knowledge/concepts/d2q-deconfounding.md",
+      "source_sha256": "43f6f4895e60cb232e10dbc98c909f55b7bbf7bb61a6db7195c4d06acb16fbed"
+    },
+    "knowledge/concepts/flowtime-personal-prior.md": {
+      "path": "locales/en/knowledge/concepts/flowtime-personal-prior.md",
+      "source_sha256": "f469023a29ce158bf5ca645b79380815e402e22a7af1bc6011f0a28cd0dd10d0"
+    },
+    "knowledge/concepts/duration-threshold-labels.md": {
+      "path": "locales/en/knowledge/concepts/duration-threshold-labels.md",
+      "source_sha256": "80d7211552e37ade771826c3443db70ee2754aa6ac689b62a090646c7e88feb1"
+    },
+    "knowledge/concepts/duration-distribution.md": {
+      "path": "locales/en/knowledge/concepts/duration-distribution.md",
+      "source_sha256": "9be3d938941afa43fc1be4c0a486b5299914323b2bc40979dea058acaddbe553"
+    },
+    "knowledge/concepts/duration-bucket-modeling.md": {
+      "path": "locales/en/knowledge/concepts/duration-bucket-modeling.md",
+      "source_sha256": "886a21869e783e70d03ec51f5d3a8962cac02601065f239d9834ec6becf0f330"
+    },
+    "knowledge/concepts/duration-modeling.md": {
+      "path": "locales/en/knowledge/concepts/duration-modeling.md",
+      "source_sha256": "681d691d58de913b52699e32594d52f868adacb00ea42003741364d723b6a95e"
+    },
+    "knowledge/concepts/tpm-progressive-regression.md": {
+      "path": "locales/en/knowledge/concepts/tpm-progressive-regression.md",
+      "source_sha256": "d979c0d93b2ef670fdce485516643b7206d455f2e6bc8b20c03e5bb4fb4a1ca7"
+    },
+    "knowledge/concepts/d2co-noise.md": {
+      "path": "locales/en/knowledge/concepts/d2co-noise.md",
+      "source_sha256": "77bf239fcfba09f88f65199f826c0a6e3ce89433b58be5f9a7593eb9d9d2bcc2"
+    },
+    "knowledge/concepts/weighted-lr-duration.md": {
+      "path": "locales/en/knowledge/concepts/weighted-lr-duration.md",
+      "source_sha256": "cce5f6b3088f3ef757791ec5bc8a717e2c15e63e8be701f7fbb5fe7b99d41279"
+    },
+    "knowledge/concepts/cread-restoration.md": {
+      "path": "locales/en/knowledge/concepts/cread-restoration.md",
+      "source_sha256": "5080f9732e7cc2cfefb2f71110b4f8709473a7c280b6ed00184c0e7cefd92bea"
+    },
+    "knowledge/chapters/ch16.md": {
+      "path": "locales/en/knowledge/chapters/ch16.md",
+      "source_sha256": "383299c7d6e95d057d2d4b302e5df6f13fd8a06d2b53a9f54105b4ab8b50fadc"
+    },
+    "knowledge/concepts/model-release.md": {
+      "path": "locales/en/knowledge/concepts/model-release.md",
+      "source_sha256": "ae7997f824db9b52d79120392ff2db34c1c79351ee40cc82790ab53c0647caec"
+    },
+    "knowledge/concepts/point-in-time-join.md": {
+      "path": "locales/en/knowledge/concepts/point-in-time-join.md",
+      "source_sha256": "8d057ab6525ba6896272bc14e521e274935a3f9ee995d6af857979a1ea490e09"
+    },
+    "knowledge/concepts/forward-inverted-index-update.md": {
+      "path": "locales/en/knowledge/concepts/forward-inverted-index-update.md",
+      "source_sha256": "02f5b1cc137cc91c38c59c2b12cf847a879d57a696bbae986797ae93b5478326"
+    },
+    "knowledge/concepts/offline-pipeline.md": {
+      "path": "locales/en/knowledge/concepts/offline-pipeline.md",
+      "source_sha256": "b774f5748b32e9fddb81affa8459bf5d8a0a8b4ae7c873f2eea5f2d1db4bd1af"
+    },
+    "knowledge/concepts/late-feedback-labels.md": {
+      "path": "locales/en/knowledge/concepts/late-feedback-labels.md",
+      "source_sha256": "9219f8cacb304157a2df44ff7e2674db49c674979fd92f32a6fb5bd221233314"
+    },
+    "knowledge/chapters/ch18.md": {
+      "path": "locales/en/knowledge/chapters/ch18.md",
+      "source_sha256": "d8419ac4d6123fd951be2ad7c1d4ff695e57b22853db6c3d4657baf17942b74e"
+    },
+    "knowledge/concepts/kd-tree-pruning.md": {
+      "path": "locales/en/knowledge/concepts/kd-tree-pruning.md",
+      "source_sha256": "1524cfc5c999db78fa5c9bc5139b352db4fe3248415a3bce2cfd0bb527234c0a"
+    },
+    "knowledge/concepts/ann-index.md": {
+      "path": "locales/en/knowledge/concepts/ann-index.md",
+      "source_sha256": "0a7f15728182e23874fa20c0c16157dc9d234f1c5e92119a0f29331dd7087248"
+    },
+    "knowledge/concepts/ann-index-lifecycle.md": {
+      "path": "locales/en/knowledge/concepts/ann-index-lifecycle.md",
+      "source_sha256": "6f081b56b0f104ea1feb377d23f6dd30971dfa1f16c9ee16713ab51e305af504"
+    },
+    "knowledge/concepts/hnsw.md": {
+      "path": "locales/en/knowledge/concepts/hnsw.md",
+      "source_sha256": "893a61075f83c43b4544d50aad237b6bdc782ab20c1c9ed6e983e1a06cae9b8b"
+    },
+    "knowledge/concepts/ivfadc-residual-code.md": {
+      "path": "locales/en/knowledge/concepts/ivfadc-residual-code.md",
+      "source_sha256": "8b3b92f41f4cd41c40a630076b856563e30090ba9a20074f9ec3248728cc15f3"
+    },
+    "knowledge/concepts/minhash-jaccard.md": {
+      "path": "locales/en/knowledge/concepts/minhash-jaccard.md",
+      "source_sha256": "221329e324f7f784725069401c582ef34e9fe3c57903378310169581fe3eaca1"
+    },
+    "knowledge/concepts/lsh-retrieval.md": {
+      "path": "locales/en/knowledge/concepts/lsh-retrieval.md",
+      "source_sha256": "27eeed5ed451226722d9da843a334deb137586647bc072b50e2a98780639fcbf"
+    },
+    "knowledge/concepts/simhash-hamming.md": {
+      "path": "locales/en/knowledge/concepts/simhash-hamming.md",
+      "source_sha256": "ce3fcc809b84151df9c51940536caf12b350567c897c52486e6ae95e33cb6fda"
+    },
+    "knowledge/concepts/hnsw-search-budget.md": {
+      "path": "locales/en/knowledge/concepts/hnsw-search-budget.md",
+      "source_sha256": "55d1a1c7562b6ae6582ac0f42a4b62f4d6b62c64c57ab3f72d8f590e40b00840"
+    },
+    "knowledge/concepts/vector-retrieval.md": {
+      "path": "locales/en/knowledge/concepts/vector-retrieval.md",
+      "source_sha256": "ea0d65c4fd21856c8ed3a0c4d4be7d5fbf23697093c3290398b4e9f2f4c79665"
+    },
+    "knowledge/concepts/quantization.md": {
+      "path": "locales/en/knowledge/concepts/quantization.md",
+      "source_sha256": "4f2f4c06287b1267f1292a2e9c00377a06bce195c2ba3996bc7b589cfe6613f7"
+    },
+    "knowledge/chapters/ch20.md": {
+      "path": "locales/en/knowledge/chapters/ch20.md",
+      "source_sha256": "39ad2d0262ffbf4740f688aaed270bf0a989998e54654f2004116cf90f835b0c"
+    },
+    "knowledge/concepts/sequence-attention-overview.md": {
+      "path": "locales/en/knowledge/concepts/sequence-attention-overview.md",
+      "source_sha256": "8bbd5d89926c889512cef8f48c54ff9128210672a5bec1691b691d6bcef04bbb"
+    },
+    "knowledge/concepts/lcn-cross-domain-lifetime.md": {
+      "path": "locales/en/knowledge/concepts/lcn-cross-domain-lifetime.md",
+      "source_sha256": "586b5b4907a9524b932c3d7bacd29831ba77307c0bd91f490c59e8ebe341668a"
+    },
+    "knowledge/concepts/cofars-context-prototype-search.md": {
+      "path": "locales/en/knowledge/concepts/cofars-context-prototype-search.md",
+      "source_sha256": "d79697eba4f0b2176e272e253c03090d649b45a0d36d04fb69cb15aeac5ce720"
+    },
+    "knowledge/concepts/sequence-memory-overview.md": {
+      "path": "locales/en/knowledge/concepts/sequence-memory-overview.md",
+      "source_sha256": "99c0144aa861229279396bdd0564c60f66c6a2cc2019e03e8469df2ed4ba381e"
+    },
+    "knowledge/concepts/multimodal-sim-search.md": {
+      "path": "locales/en/knowledge/concepts/multimodal-sim-search.md",
+      "source_sha256": "8870e0d75696310a99068acdbb3ba2625865010a01cef61e155320266526bc07"
+    },
+    "knowledge/concepts/mimn-user-memory.md": {
+      "path": "locales/en/knowledge/concepts/mimn-user-memory.md",
+      "source_sha256": "e9baba9b7f257d251e30e259f62bc4472d4d02f75f3531cf7af6a854da761af1"
+    },
+    "knowledge/concepts/sequence-contrast-overview.md": {
+      "path": "locales/en/knowledge/concepts/sequence-contrast-overview.md",
+      "source_sha256": "484f7f8265fd884d47e762e4abec75489e6644781a8fa70afea996ede40d00c0"
+    },
+    "knowledge/concepts/long-history-interest-modeling.md": {
+      "path": "locales/en/knowledge/concepts/long-history-interest-modeling.md",
+      "source_sha256": "f2cfbfacb523ad3a490cae7451b1c059b447132d23d3d92e69a977162022bc1e"
+    },
+    "knowledge/concepts/attention-polarization.md": {
+      "path": "locales/en/knowledge/concepts/attention-polarization.md",
+      "source_sha256": "0b748ccb25519a99b99f3ef0896f2b0465dff6c532194b9b69ed8a37e14ddbcd"
+    },
+    "knowledge/concepts/augmented-behavior-contrast.md": {
+      "path": "locales/en/knowledge/concepts/augmented-behavior-contrast.md",
+      "source_sha256": "fdbe9f6e496de564449c3c812dc64897cba63b5407c691cda1dc70ef44b748ce"
+    },
+    "knowledge/concepts/infonce-density-ratio.md": {
+      "path": "locales/en/knowledge/concepts/infonce-density-ratio.md",
+      "source_sha256": "18e5d24b824396c5a9fbb0dc1a63bf1b9280a53bbc01b31e95566b0f0e48397c"
+    },
+    "knowledge/concepts/sim-two-stage-search.md": {
+      "path": "locales/en/knowledge/concepts/sim-two-stage-search.md",
+      "source_sha256": "54a9834155beb174a0ba28e3f87e793872e342be659c3b1355de1e2e088cb1f0"
+    },
+    "knowledge/concepts/twin-v2-lifetime-compression.md": {
+      "path": "locales/en/knowledge/concepts/twin-v2-lifetime-compression.md",
+      "source_sha256": "c89e7b628bf77c50318d41d8c01169790e0cca58702f8aa9b1e687f10c0d83a3"
+    },
+    "knowledge/concepts/sequence-hash-aggregation.md": {
+      "path": "locales/en/knowledge/concepts/sequence-hash-aggregation.md",
+      "source_sha256": "8f9aed802ddd0c1a8ea237205539d95fb9cab01480de0e20db546425d6cb92ca"
+    },
+    "knowledge/concepts/reformer-lsh-attention.md": {
+      "path": "locales/en/knowledge/concepts/reformer-lsh-attention.md",
+      "source_sha256": "8112ad4f6bba86f9217a112fab04ef116a66a4325a681bfddeec7d9abfbba37b"
+    },
+    "knowledge/concepts/mirrn-multigranularity.md": {
+      "path": "locales/en/knowledge/concepts/mirrn-multigranularity.md",
+      "source_sha256": "ad4ecdaf61c2ff1d6df8d466f7cbfed9c57290315fbe164526656dad214119d2"
+    },
+    "knowledge/concepts/psrq-semantic-codebooks.md": {
+      "path": "locales/en/knowledge/concepts/psrq-semantic-codebooks.md",
+      "source_sha256": "10e4d22201caa7aad07bf0402db2d6353336ab586f02513543e02448cb5c1b24"
+    },
+    "knowledge/concepts/behavior-feedback-contrast.md": {
+      "path": "locales/en/knowledge/concepts/behavior-feedback-contrast.md",
+      "source_sha256": "b1b5dc6cad3513bcab735ef8b9d508dc654ddbe68cd8b94f14778a8403f32191"
+    },
+    "knowledge/concepts/multimodal-interest-modeling.md": {
+      "path": "locales/en/knowledge/concepts/multimodal-interest-modeling.md",
+      "source_sha256": "5296d016eeca188febcba249c027ac038b5920fb0d73ab9409ad921651a122ad"
+    },
+    "knowledge/concepts/din-local-activation.md": {
+      "path": "locales/en/knowledge/concepts/din-local-activation.md",
+      "source_sha256": "825e7c46b5b8b4c6df52bb4f25162be1cec4b6b6eb84256ed37d3861a26d62bc"
+    },
+    "knowledge/concepts/moco-queue.md": {
+      "path": "locales/en/knowledge/concepts/moco-queue.md",
+      "source_sha256": "80889fb429f8ca8e66d4799b65732936396fab06f68b465cadb0902a9eede5ae"
+    },
+    "knowledge/concepts/dien-interest-evolution.md": {
+      "path": "locales/en/knowledge/concepts/dien-interest-evolution.md",
+      "source_sha256": "7669decc01aa2462358eef40191f3f819fa18d0d269fee66dbe0067db264ac85"
+    },
+    "knowledge/concepts/bst-self-attention.md": {
+      "path": "locales/en/knowledge/concepts/bst-self-attention.md",
+      "source_sha256": "d3c55f8fe56e77e65727c27dd70b89cea4d802cc42959d38f7340def46d82227"
+    },
+    "knowledge/concepts/twin-search-consistency.md": {
+      "path": "locales/en/knowledge/concepts/twin-search-consistency.md",
+      "source_sha256": "1f511f47e29832c245f548d47e3778c415e8802f8e25c0a924ee7876dd63394f"
+    },
+    "knowledge/concepts/long-sequence-retrieval.md": {
+      "path": "locales/en/knowledge/concepts/long-sequence-retrieval.md",
+      "source_sha256": "db53bf6c8b77e70d330fc8d30f2fc4af319d1793ad636d45ab29ddec9121a39e"
+    },
+    "knowledge/concepts/sdim-collision-aggregation.md": {
+      "path": "locales/en/knowledge/concepts/sdim-collision-aggregation.md",
+      "source_sha256": "471520cf7c55daa3181bc77bec7c48048404564aa276a9f56fdf70d32e1c58a2"
+    },
+    "knowledge/concepts/lmn-shared-memory.md": {
+      "path": "locales/en/knowledge/concepts/lmn-shared-memory.md",
+      "source_sha256": "b0547c3c205b3cf8f5a63bce9e7658ee724f815d21f8c17b372577a24e90f734"
+    },
+    "knowledge/concepts/muse-stagewise-modality.md": {
+      "path": "locales/en/knowledge/concepts/muse-stagewise-modality.md",
+      "source_sha256": "89290fcacb3d63933db6b320a62d32b5d44d79b6a33409901d583d1e71c291ae"
+    },
+    "knowledge/concepts/context-temporal-prototypes.md": {
+      "path": "locales/en/knowledge/concepts/context-temporal-prototypes.md",
+      "source_sha256": "f76bfe0a01497f19c8721ae5a56c35172f3894b922ae4fcb73edb4e9bd6d5039"
+    },
+    "knowledge/concepts/tin-temporal-correlation.md": {
+      "path": "locales/en/knowledge/concepts/tin-temporal-correlation.md",
+      "source_sha256": "2905ea1929ddc8a7712eec5f70c939ad91668a4f020d53d4740e767e306e4165"
+    },
+    "knowledge/concepts/eta-simhash-retrieval.md": {
+      "path": "locales/en/knowledge/concepts/eta-simhash-retrieval.md",
+      "source_sha256": "40b967b820c90c9e96836c608d6392fa6e6079b5461aa2ec1535a5a6bd4d3b9a"
+    },
+    "knowledge/concepts/fim-frequency-interest.md": {
+      "path": "locales/en/knowledge/concepts/fim-frequency-interest.md",
+      "source_sha256": "6b99b9ecea1fc4abd940e7906098034a75b71c69a2dbe9c853f57c8a8509fbe4"
+    },
+    "knowledge/concepts/simsiam-stop-gradient.md": {
+      "path": "locales/en/knowledge/concepts/simsiam-stop-gradient.md",
+      "source_sha256": "09c2bcf70090b96a369e16097f2d514d8f62821a121f3c410b97703bac46e437"
+    },
+    "knowledge/concepts/cain-context-aware-history.md": {
+      "path": "locales/en/knowledge/concepts/cain-context-aware-history.md",
+      "source_sha256": "861e1189f58ea28be293ec9a3f904579ffe003759546c5727e394c21dd6910ad"
+    },
+    "knowledge/concepts/simclr-views.md": {
+      "path": "locales/en/knowledge/concepts/simclr-views.md",
+      "source_sha256": "82446686bec111205d7c623e7026b3a54c63b168ac2c634ba6fba3209de6e34c"
+    },
+    "knowledge/concepts/positive-negative-sequence.md": {
+      "path": "locales/en/knowledge/concepts/positive-negative-sequence.md",
+      "source_sha256": "b154f06441eb75cbf64495120d0db10ad9dbe02896dba3c9d7aca0d1f982171e"
+    },
+    "knowledge/concepts/eta-net-serving.md": {
+      "path": "locales/en/knowledge/concepts/eta-net-serving.md",
+      "source_sha256": "27976c057eb4addc07f0eb0f731616550efe944ffd723cb3bdd5c118c525ca59"
+    },
+    "knowledge/concepts/disenctr-dynamic-interest-graph.md": {
+      "path": "locales/en/knowledge/concepts/disenctr-dynamic-interest-graph.md",
+      "source_sha256": "b4fd841d44af86f3d3d9d0f5d5a46244cccbb8b4edf9ca40e353cddf55920fd6"
+    },
+    "knowledge/concepts/miss-multimodal-tree.md": {
+      "path": "locales/en/knowledge/concepts/miss-multimodal-tree.md",
+      "source_sha256": "2adc52bb1591426b2c960bdbd5a82e0a947695f0e360e4f024f38b1fdbaeeffd"
+    },
+    "knowledge/concepts/dsin-session-interest.md": {
+      "path": "locales/en/knowledge/concepts/dsin-session-interest.md",
+      "source_sha256": "b0b53cb70fbd1e9e8798d8bd0abf1bef7569d4fff33947e2e4c16be828d3c90c"
+    }
+  }
+}

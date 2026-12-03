@@ -82,9 +82,9 @@ def render(root: Path = ROOT) -> str:
 <title>章节与概念静态索引及 PDF 出处｜推荐系统工业架构与核心算法</title>
 <meta name="description" content="按章节浏览《推荐系统：工业架构与核心算法》已发布 PDF、阅读地图、概念卡及教学代码目录。概念入口标明可核查的 PDF 页码，覆盖召回、排序、特征和服务工程，便于查找书中依据、适用条件和后续学习主题。">
 <link rel="canonical" href="{BASE}knowledge-map/catalog.html">
-<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js" defer></script></head>
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js" defer></script><script src="./language-data.js" defer></script><script src="./language.js" defer></script></head>
 <body><a class="skip" href="#main">跳到正文</a>
-<header class="site-header"><a class="brand" href="./">RECSYS <span>／ 阅读与实践</span></a><nav aria-label="页面导航"><a href="./">知识地图</a><a href="./reader.html">阅读 PDF</a><a href="./code.html">章节代码</a><a href="../README.en.html">English</a></nav></header>
+<header class="site-header"><a class="brand" href="./">RECSYS <span>／ 阅读与实践</span></a><nav aria-label="页面导航"><a href="./">知识地图</a><a href="./reader.html">阅读 PDF</a><a href="./code.html">章节代码</a><a href="./en/index.html" lang="en">English</a></nav></header>
 <main id="main" class="document catalog-page"><h1>章节与概念静态索引</h1>
 <p>直接浏览已发布章节、独立撰写的概念导航卡及其 PDF 页码。PDF 是书稿权威正文；概念卡和代码页帮助定位与实践，不替代原书，也不证明代码实现了某篇论文。</p>
 <p>推荐系统主题包括召回与 ANN、粗排、精排、多任务学习、特征工程、离线与在线服务。回答具体问题时，请以相关概念卡的「本书依据」定位原书 PDF 页；「扩展说明」和教学代码是独立参考。</p>
@@ -100,6 +100,11 @@ def sitemap_paths(root: Path, data: dict) -> list[str]:
     paths = {"knowledge-map/", "templates/", "knowledge-map/catalog.html", "knowledge-map/reader.html",
              "knowledge-map/code.html", "knowledge-map/agent.html", "README.en.html",
              "docs/agent-guide.html", "docs/discoverability.html", "docs/local-preview.html", "cases/ann-release-checklist.html", "knowledge/", "learning-paths/new-engineer.html", "learning-paths/graduate.html"}
+    paths.update({"knowledge-map/en/index.html", "knowledge-map/en/preface.html", "knowledge-map/en/map.html", "knowledge-map/en/courses.html", "knowledge-map/en/reader.html", "docs/internationalization.html"})
+    paths.update(path.parent.relative_to(root).as_posix() + "/" if path.name == "README.md"
+                 else path.relative_to(root).as_posix().replace(".md", ".html")
+                 for path in (root / "locales/en").rglob("*.md"))
+    paths.update(path.relative_to(root).as_posix() for path in (root / "editions/en").glob("*.pdf"))
     for chapter in data["chapters"]:
         paths.add(chapter["map"].removeprefix("../").replace(".md", ".html"))
         pdf = unquote(chapter["pdf"].removeprefix("../"))
@@ -144,6 +149,7 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
         for path in (root / directory).rglob("*.md")
     )]
     paths.extend(root.glob("ch[0-9][0-9] */code/**/README.md"))
+    paths.extend((root / "locales/en").rglob("*.md"))
     result = {}
     for path in sorted(set(paths)):
         if not path.is_file() or any(part.startswith(".") for part in path.relative_to(root).parts):
@@ -196,7 +202,14 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
             description += " 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
         if relative == "README.en.md":
             title = "Industrial Recommender Systems Book and Learning Toolkit"
-            description = "Explore a Chinese-language recommender systems book with PDF chapters, retrieval and ranking examples, source-cited concept guides, and local learning tools."
+            description = "Explore industrial recommender systems: Chinese chapter PDFs, an English preface preview, a bilingual chapter catalog, teaching code, and local learning tools."
+        elif relative == "docs/internationalization.md":
+            title = "English Edition Roadmap and Multilingual Publication Workflow"
+            description = "Follow the English translation roadmap, terminology choices, PDF review requirements, and multilingual publication workflow for the recommender systems book."
+        elif relative.startswith("locales/en/"):
+            title = f"{frontmatter_title.group(1).strip() if frontmatter_title else title} | Recommender Systems English Guide"
+            kind = "chapter reading map" if "/chapters/" in relative else "concept guide"
+            description = f"Read the English {kind} for {title.split(' | ')[0]}, with PDF references, decision questions, and separate engineering guidance."[:155]
         result[relative] = {"title": title, "description": description[:155]}
     return result
 
@@ -211,7 +224,7 @@ def sitemap(root: Path = ROOT) -> str:
             source = root / relative / "README.md" if relative != "knowledge-map/" else root / "knowledge-map/index.html"
         elif relative == "README.en.html":
             source = root / "README.en.md"
-        elif relative.endswith(".html") and relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/", "cases/")):
+        elif relative.endswith(".html") and relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/", "cases/", "locales/en/")):
             source = root / (relative.removesuffix(".html") + ".md")
         else:
             source = root / relative

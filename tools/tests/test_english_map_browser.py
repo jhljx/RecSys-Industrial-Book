@@ -1,0 +1,52 @@
+"""Real-browser English map and course navigation in local and Pages modes."""
+from functools import partial
+from http.server import ThreadingHTTPServer
+from pathlib import Path
+import shutil
+import tempfile
+import threading
+import unittest
+import test_browser_navigation as browser
+
+ROOT = Path(__file__).resolve().parents[2]
+PROBE = r'''<script>
+window.addEventListener('load', () => {
+ const checks=[];const check=(name,ok)=>checks.push({name,ok:!!ok});
+ try {
+  check('English map initialized',document.querySelectorAll('#items .item').length>0);
+  check('English translation coverage',document.querySelector('#translation-coverage').textContent.includes('English reading maps'));
+  check('Two English courses',document.querySelectorAll('#course-tabs button').length===2);
+  check('English unit cards',document.querySelectorAll('#course-list').length>0 && !/[\u4e00-\u9fff]/.test(document.querySelector('#course-list').textContent));
+  check('English chapter guide',window.KNOWLEDGE_MAP.chapters.find(c=>c.number===5).map.includes('locales/en/'));
+  check('English switch returns to Chinese map',document.querySelector('[data-language-switch]').href.includes('/knowledge-map/index.html'));
+  document.querySelector('#graph-chapter').value='5';document.querySelector('#graph-chapter').dispatchEvent(new Event('change',{bubbles:true}));
+  check('English dependencies',document.querySelectorAll('#graph-view .graph-node').length>0);
+ }catch(e){checks.push({name:String(e),ok:false});}
+ const marker=document.createElement('output');marker.id='browser-test-result';marker.textContent=JSON.stringify(checks);document.body.append(marker);
+});</script>'''
+COURSE_PROBE = r'''<script>
+window.addEventListener('load', () => {
+ const anchor=document.querySelector('[data-language-switch]');
+ const checks=[{name:'course-specific Chinese route',ok:!!anchor && anchor.href.includes('/learning-paths/graduate.')},
+ {name:'all translated units',ok:document.querySelectorAll('article.boundary').length===24},
+ {name:'English learning tasks',ok:!/[\u4e00-\u9fff]/.test(document.querySelector('main').textContent)}];
+ const marker=document.createElement('output');marker.id='browser-test-result';marker.textContent=JSON.stringify(checks);document.body.append(marker);
+});</script>'''
+
+class EnglishMapBrowserTest(unittest.TestCase):
+ @unittest.skipUnless(browser.CHROME,'Chrome not installed')
+ def test_english_map_local_and_pages(self):
+  with tempfile.TemporaryDirectory() as folder:
+   root=Path(folder);shutil.copytree(ROOT/'knowledge-map',root/'knowledge-map')
+   for name in ('locales','editions','knowledge','learning-paths'):
+    (root/name).symlink_to(ROOT/name,target_is_directory=True)
+   for name,probe in [('map.html',PROBE),('courses.html',COURSE_PROBE)]:
+    page=root/'knowledge-map/en'/name;page.write_text(page.read_text().replace('</body>',probe+'</body>'))
+   server=ThreadingHTTPServer(('127.0.0.1',0),partial(browser.PagesHandler,directory=str(root)))
+   thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
+   try:
+    for name,fragment in [('map.html',''),('courses.html','#graduate')]:
+     page=root/'knowledge-map/en'/name
+     for url in [page.as_uri()+fragment,f'http://127.0.0.1:{server.server_port}{browser.PREFIX}knowledge-map/en/{name}{fragment}']:
+      with self.subTest(url=url):browser.BrowserNavigationTest().run_browser(url)
+   finally:server.shutdown();server.server_close();thread.join()

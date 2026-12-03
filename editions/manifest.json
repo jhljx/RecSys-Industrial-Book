@@ -1,0 +1,511 @@
+{
+  "version": 1,
+  "source_language": "zh-CN",
+  "target_language": "en",
+  "chapters": [
+    {
+      "number": 0,
+      "title": "Preface",
+      "source_pdf": "ch00 前言/第0章-前言.pdf",
+      "source_sha256": "15911d4e22113c34c13c9dfed70feece0e1dbbedf7860d5f7075979de3ad85d4",
+      "status": "preview",
+      "pdf": "editions/en/ch00.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          2,
+          3
+        ],
+        "printed_pages": [
+          "i",
+          "ii"
+        ],
+        "pdf_pages": 2
+      }
+    },
+    {
+      "number": 1,
+      "title": "Introduction to Recommender Systems",
+      "source_pdf": "ch01 推荐系统概述/第一章-推荐系统概述.pdf",
+      "source_sha256": "efd3d44ee591fd11b9df3b344b50e14414847f1b770240492ddcf90b9dc1b948",
+      "status": "preview",
+      "pdf": "editions/en/ch01.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          18,
+          27
+        ],
+        "printed_pages": [
+          "1",
+          "10"
+        ],
+        "pdf_pages": 10
+      }
+    },
+    {
+      "number": 2,
+      "title": "Recommender System Architecture",
+      "source_pdf": "ch02 推荐系统架构/第二章-推荐系统架构.pdf",
+      "source_sha256": "c46c9f4d986cf62243ac9959b5c537a7c1cc167ee4c0774e7bedf39f2089c6c9",
+      "status": "preview",
+      "pdf": "editions/en/ch02.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          28,
+          42
+        ],
+        "printed_pages": [
+          "11",
+          "25"
+        ],
+        "pdf_pages": 15
+      }
+    },
+    {
+      "number": 3,
+      "title": "Evaluation of Recommender Systems",
+      "source_pdf": "ch03 推荐系统评价体系/第三章-推荐系统评价体系.pdf",
+      "source_sha256": "8e6bae87046ca793004a0a4382829c915c38d09bc3728ca62c8410117b63154f",
+      "status": "preview",
+      "pdf": "editions/en/ch03.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          43,
+          50
+        ],
+        "printed_pages": [
+          "26",
+          "33"
+        ],
+        "pdf_pages": 8
+      }
+    },
+    {
+      "number": 4,
+      "title": "Retrieval and Filtering",
+      "source_pdf": "ch04 召回与过滤模块/第四章-召回与过滤模块.pdf",
+      "source_sha256": "b308eea26c865e0be3ffbbd3f7f3ecf260efe10820ac8716cb21561b16744399",
+      "status": "preview",
+      "pdf": "editions/en/ch04.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          51,
+          62
+        ],
+        "printed_pages": [
+          "34",
+          "45"
+        ],
+        "pdf_pages": 12
+      }
+    },
+    {
+      "number": 5,
+      "title": "Pre-Ranking",
+      "source_pdf": "ch05 粗排模块/第五章-粗排模块.pdf",
+      "source_sha256": "0b56a68b92285dcb6a7cd4e6ad7404a4418ae115bde16421bda5634b0d9edcd9",
+      "status": "preview",
+      "pdf": "editions/en/ch05.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          63,
+          78
+        ],
+        "printed_pages": [
+          "46",
+          "61"
+        ],
+        "pdf_pages": 16
+      }
+    },
+    {
+      "number": 6,
+      "title": "Ranking",
+      "source_pdf": "ch06 精排模块/第六章-精排模块.pdf",
+      "source_sha256": "503d0687af076135cc274eaeda13660d59f7dfd171348ec5feedfe684a0793b4",
+      "status": "preview",
+      "pdf": "editions/en/ch06.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          79,
+          96
+        ],
+        "printed_pages": [
+          "62",
+          "79"
+        ],
+        "pdf_pages": 18
+      }
+    },
+    {
+      "number": 7,
+      "title": "Reranking",
+      "source_pdf": "ch07 重排模块/第七章-重排模块.pdf",
+      "source_sha256": "d9a69e351e932ab956efdecf25fbb6aae8389ccb3ec91b10609c44986a6ba61e",
+      "status": "preview",
+      "pdf": "editions/en/ch07.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          97,
+          115
+        ],
+        "printed_pages": [
+          "80",
+          "98"
+        ],
+        "pdf_pages": 19
+      }
+    },
+    {
+      "number": 8,
+      "title": "Mixed Ranking",
+      "source_pdf": "ch08 混排模块/第八章-混排模块.pdf",
+      "source_sha256": "c55799efcf264933c08b42d85831bf0508bdd099283f4e9bef1c4e491e80f7e9",
+      "status": "preview",
+      "pdf": "editions/en/ch08.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          116,
+          136
+        ],
+        "printed_pages": [
+          "99",
+          "119"
+        ],
+        "pdf_pages": 21
+      }
+    },
+    {
+      "number": 9,
+      "title": "Generative Recommendation",
+      "source_pdf": "ch09 生成式推荐模块/第九章-生成式推荐模块.pdf",
+      "source_sha256": "dee6870f7858bf484f621069e37019d94e9bc6ac3109718e1bdaf483f0eb319c",
+      "status": "preview",
+      "pdf": "editions/en/ch09.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          137,
+          163
+        ],
+        "printed_pages": [
+          "120",
+          "146"
+        ],
+        "pdf_pages": 27
+      }
+    },
+    {
+      "number": 10,
+      "title": "Retrieval Models",
+      "source_pdf": "ch10 召回模型/第十章-召回模型.pdf",
+      "source_sha256": "8ed7008c779e55a5beb40a198c1aee2b864ee091b63c1699995db642c6b456ad",
+      "status": "preview",
+      "pdf": "editions/en/ch10.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          164,
+          262
+        ],
+        "printed_pages": [
+          "147",
+          "245"
+        ],
+        "pdf_pages": 99
+      }
+    },
+    {
+      "number": 11,
+      "title": "Pre-Ranking Models",
+      "source_pdf": "ch11 粗排模型/第十一章-粗排模型.pdf",
+      "source_sha256": "98a2ddca1253c4f96410968e8b92fde98d8873261257edbc6aa9b8ee5702b3e8",
+      "status": "preview",
+      "pdf": "editions/en/ch11.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          263,
+          302
+        ],
+        "printed_pages": [
+          "246",
+          "285"
+        ],
+        "pdf_pages": 40
+      }
+    },
+    {
+      "number": 12,
+      "title": "Ranking Models",
+      "source_pdf": "ch12 精排模型/第十二章-精排模型.pdf",
+      "source_sha256": "8904617df96f6f702150c9fbc7dce551a9c91520fc4a240bd42399fea1e3f8ef",
+      "status": "preview",
+      "pdf": "editions/en/ch12.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          303,
+          353
+        ],
+        "printed_pages": [
+          "286",
+          "336"
+        ],
+        "pdf_pages": 51
+      }
+    },
+    {
+      "number": 15,
+      "title": "Feature Engineering",
+      "source_pdf": "ch15 特征工程/第十五章-特征工程.pdf",
+      "source_sha256": "fcb74d3d99834f063c1c7cc10024f32f0357361dae04e3ab1d9f6759cb179029",
+      "status": "preview",
+      "pdf": "editions/en/ch15.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          354,
+          383
+        ],
+        "printed_pages": [
+          "337",
+          "366"
+        ],
+        "pdf_pages": 30
+      }
+    },
+    {
+      "number": 16,
+      "title": "Offline Services for Recommendation Systems",
+      "source_pdf": "ch16 推荐系统离线服务/第十六章-推荐系统离线服务.pdf",
+      "source_sha256": "dfc7843b7e2050e5c12f3c7ea607635daed76652e56bb17ebfa638466de81d96",
+      "status": "preview",
+      "pdf": "editions/en/ch16.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          384,
+          452
+        ],
+        "printed_pages": [
+          "367",
+          "435"
+        ],
+        "pdf_pages": 69
+      }
+    },
+    {
+      "number": 17,
+      "title": "Online Serving for Recommender Systems",
+      "source_pdf": "ch17 推荐系统在线服务/第十七章-推荐系统在线服务.pdf",
+      "source_sha256": "d70987cc1eafbbabdcf0e7ec4b2331e64ce7080fa8e817f91c710ae61838373f",
+      "status": "preview",
+      "pdf": "editions/en/ch17.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          453,
+          468
+        ],
+        "printed_pages": [
+          "436",
+          "451"
+        ],
+        "pdf_pages": 16
+      }
+    },
+    {
+      "number": 18,
+      "title": "Vector Retrieval Systems",
+      "source_pdf": "ch18 向量检索系统/第十八章-向量检索系统.pdf",
+      "source_sha256": "c34e4356d62102fd671ea224ed0daf7958dc3bf1403f7fdc7585320b00f5b810",
+      "status": "preview",
+      "pdf": "editions/en/ch18.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          469,
+          510
+        ],
+        "printed_pages": [
+          "452",
+          "493"
+        ],
+        "pdf_pages": 42
+      }
+    },
+    {
+      "number": 19,
+      "title": "Bias in Recommender Systems",
+      "source_pdf": "ch19 推荐系统偏差问题/第十九章-推荐系统偏差问题.pdf",
+      "source_sha256": "2b96d9b9c23353e8bb14a028e1c8b381162e1cb6b5ba8e67f5ba054118434536",
+      "status": "preview",
+      "pdf": "editions/en/ch19.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          511,
+          521
+        ],
+        "printed_pages": [
+          "494",
+          "504"
+        ],
+        "pdf_pages": 11
+      }
+    },
+    {
+      "number": 20,
+      "title": "User Interest and Sequence Modeling",
+      "source_pdf": "ch20 用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf",
+      "source_sha256": "ea79dd4d5cd217263f60589ba487cfbbcd443103d5a12bd7d64ebe15e98dfd52",
+      "status": "preview",
+      "pdf": "editions/en/ch20.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          522,
+          588
+        ],
+        "printed_pages": [
+          "505",
+          "571"
+        ],
+        "pdf_pages": 67
+      }
+    },
+    {
+      "number": 22,
+      "title": "Consistency Modeling across Recommendation Stages",
+      "source_pdf": "ch22 链路一致性建模/第二十二章-链路一致性建模.pdf",
+      "source_sha256": "357ac315fcbebdea385fa0042541495a2ee40fbea95f7b1f4ce50b945b715f1a",
+      "status": "preview",
+      "pdf": "editions/en/ch22.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          589,
+          618
+        ],
+        "printed_pages": [
+          "572",
+          "601"
+        ],
+        "pdf_pages": 30
+      }
+    },
+    {
+      "number": 23,
+      "title": "Watch-Time Prediction",
+      "source_pdf": "ch23 时长预估建模/第二十三章-时长预估建模.pdf",
+      "source_sha256": "a5df100d61f731ff4a2be25025081d9f09f55387a8461825ddf930a2953c7fc2",
+      "status": "preview",
+      "pdf": "editions/en/ch23.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          619,
+          653
+        ],
+        "printed_pages": [
+          "602",
+          "636"
+        ],
+        "pdf_pages": 35
+      }
+    },
+    {
+      "number": 24,
+      "title": "Personalized Network Parameters",
+      "source_pdf": "ch24 个性化网络参数/第二十四章-个性化网络参数.pdf",
+      "source_sha256": "3a9769ee93604419e00f98803d5d32595fe5c9f1142ab434e341bad36befce64",
+      "status": "preview",
+      "pdf": "editions/en/ch24.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          654,
+          669
+        ],
+        "printed_pages": [
+          "637",
+          "652"
+        ],
+        "pdf_pages": 16
+      }
+    },
+    {
+      "number": 25,
+      "title": "Multi-Task Fusion",
+      "source_pdf": "ch25 多任务融合/第二十五章-多任务融合.pdf",
+      "source_sha256": "08f68b7e843e1224f1cfabd1fe7ca65d2fd3e8d262f28f42f9ded1468d8f2d5d",
+      "status": "preview",
+      "pdf": "editions/en/ch25.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          670,
+          695
+        ],
+        "printed_pages": [
+          "653",
+          "678"
+        ],
+        "pdf_pages": 26
+      }
+    },
+    {
+      "number": 28,
+      "title": "Reinforcement Learning Applications in Recommendation",
+      "source_pdf": "ch28 强化学习推荐场景/第二十八章-强化学习推荐场景.pdf",
+      "source_sha256": "e1f4928ad4750698d3cd3dfc773ddddb93c0b6716fb8399b150048cb3f527b8b",
+      "status": "preview",
+      "pdf": "editions/en/ch28.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "13eac7f3ff3d7c33b22e2d5e531d93af10d77e14797ad0fad960eda811db24c4",
+        "volume_pdf_pages": [
+          696,
+          706
+        ],
+        "printed_pages": [
+          "679",
+          "689"
+        ],
+        "pdf_pages": 11
+      }
+    }
+  ]
+}

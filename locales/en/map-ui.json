@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "replacements": [
+    [
+      "知识地图数据缺失，请重新运行 python3 tools/build_knowledge_map.py。",
+      "Knowledge-map data is missing. Rebuild the map."
+    ],
+    [
+      "书中如何解释${topic}？",
+      "How does the book explain ${topic}?"
+    ],
+    [
+      "继续向本地 Agent 提问",
+      "Ask your local Agent"
+    ],
+    [
+      "在仓库根目录运行以下命令；问答使用本机 PDF 索引。",
+      "Run this command from the repository root; Q&A uses the local PDF index."
+    ],
+    [
+      "复制命令",
+      "Copy command"
+    ],
+    [
+      "已复制",
+      "Copied"
+    ],
+    [
+      "请手动选中命令复制",
+      "Select and copy the command manually"
+    ],
+    [
+      "第 ${n} 章 · 尚未发布",
+      "Chapter ${n} · Not released"
+    ],
+    [
+      "第 ${n} 章 ·",
+      "Chapter ${n} ·"
+    ],
+    [
+      "第 ${number} 章 ·",
+      "Chapter ${number} ·"
+    ],
+    [
+      "第${c.number}章",
+      "Chapter ${c.number}: "
+    ],
+    [
+      "章节地图",
+      "Chapter maps"
+    ],
+    [
+      "核心概念",
+      "Core concepts"
+    ],
+    [
+      "前置关系",
+      "Prerequisite relationships"
+    ],
+    [
+      "课程路线",
+      "Learning paths"
+    ],
+    [
+      "全部板块",
+      "All groups"
+    ],
+    [
+      "个本章概念 · ${before.length + after.length} 个跨章位置 · ${graphEdges.length} 条前置关系",
+      "local concepts · ${before.length + after.length} cross-chapter positions · ${graphEdges.length} prerequisite edges"
+    ],
+    [
+      "本章暂无独立概念卡。请通过章节目录阅读 PDF 与章节地图。",
+      "No independent concept cards for this chapter. Open its PDF or reading map."
+    ],
+    [
+      "跨章前置",
+      "Cross-chapter prerequisites"
+    ],
+    [
+      "跨章后续",
+      "Cross-chapter follow-ups"
+    ],
+    [
+      "本章概念",
+      "Local concepts"
+    ],
+    [
+      "暂无直接关系",
+      "No direct relationships"
+    ],
+    [
+      "有向关系 · 前置 → 后续",
+      "Directed relationships · prerequisite → subsequent topic"
+    ],
+    [
+      "前置",
+      "Prerequisite"
+    ],
+    [
+      "后续",
+      "Subsequent"
+    ],
+    [
+      "本章",
+      "Local"
+    ],
+    [
+      "个阅读检查点 ·",
+      "reading checkpoints ·"
+    ],
+    [
+      "个概念",
+      "concepts"
+    ],
+    [
+      "未找到匹配内容。可以试试章节名、模型名或切换知识板块。",
+      "No matches. Try a chapter or model name, or another topic group."
+    ],
+    [
+      "选择一张卡片",
+      "Select a card"
+    ],
+    [
+      "查看它的位置、知识依赖，以及对应的阅读入口。",
+      "Explore its position, prerequisites, and reading links."
+    ],
+    [
+      "站内阅读 PDF ↗",
+      "Read PDF ↗"
+    ],
+    [
+      "直接打开 PDF ↗",
+      "Open PDF directly ↗"
+    ],
+    [
+      "章节阅读地图 ↗",
+      "Chapter reading map ↗"
+    ],
+    [
+      "代码示例（${codeByChapter.get(c.number).length}）↗",
+      "code examples (${codeByChapter.get(c.number).length}) ↗"
+    ],
+    [
+      "查看Local关系图 →",
+      "View this chapter’s dependencies →"
+    ],
+    [
+      "相关概念",
+      "Related concepts"
+    ],
+    [
+      "Local暂无独立概念卡，可从阅读地图进入。",
+      "No independent cards; open the chapter reading map."
+    ],
+    [
+      "章节阅读检查点",
+      "Reading checkpoints"
+    ],
+    [
+      "· PDF 第 ${s.pages} 页",
+      "· PDF pages ${s.pages}"
+    ],
+    [
+      "定义",
+      "Definition"
+    ],
+    [
+      "暂无Definition",
+      "No definition available"
+    ],
+    [
+      "核心判断",
+      "Core judgment"
+    ],
+    [
+      "阅读概念卡 ↗",
+      "Open concept guide ↗"
+    ],
+    [
+      "站内阅读所引 PDF ↗",
+      "Read cited PDF ↗"
+    ],
+    [
+      "Local PDF ↗",
+      "Chapter PDF ↗"
+    ],
+    [
+      "相关代码讲解",
+      "Related code explanations"
+    ],
+    [
+      "暂无确认的逐概念代码关联；可从Local代码目录按方法或文件名查找。",
+      "No confirmed per-concept code links. Browse chapter code by method or filename."
+    ],
+    [
+      "浏览Local所有代码 →",
+      "Browse chapter code →"
+    ],
+    [
+      "代码讲解来自章节 README 与源码结构；本书论断以 PDF 原页为准。",
+      "Code explanations derive from chapter READMEs and source structure; book claims require the original PDF pages."
+    ],
+    [
+      "无Prerequisite要求",
+      "No prerequisites"
+    ],
+    [
+      "由此继续",
+      "Continue from here"
+    ],
+    [
+      "暂无Subsequent依赖",
+      "No subsequent dependencies"
+    ],
+    [
+      "工程检查",
+      "Engineering checks"
+    ],
+    [
+      "本书依据",
+      "Book evidence"
+    ],
+    [
+      "适用与取舍",
+      "Applicability and tradeoffs"
+    ],
+    [
+      "如何验证",
+      "Verification"
+    ],
+    [
+      "容易误判",
+      "Common misjudgments"
+    ],
+    [
+      "此概念卡关联待发布章节；请以卡片列出的已发布 PDF 引用为准。",
+      "This card relates to an unreleased chapter. Use the released-PDF citations listed on the card."
+    ],
+    [
+      "查看完整课程与验收规则 ↗",
+      "Full course and acceptance checks ↗"
+    ],
+    [
+      "复习已学的 ${unit.chapters.length} 章 · 综合迁移",
+      "Review ${unit.chapters.length} chapters · transfer assessment"
+    ],
+    [
+      "查看关联章节 →",
+      "View related chapters →"
+    ],
+    [
+      "全书",
+      "Whole book"
+    ],
+    [
+      "章节",
+      "chapters"
+    ],
+    [
+      "概念",
+      "concepts"
+    ],
+    [
+      "个",
+      " "
+    ],
+    [
+      "，",
+      ", "
+    ],
+    [
+      "（",
+      " ("
+    ],
+    [
+      "）",
+      ")"
+    ],
+    [
+      "代表论文方法 / Book evidence",
+      "Representative paper method / Book evidence"
+    ],
+    [
+      "暂无经人工策划的代表论文方法。",
+      "No curated representative paper methods yet."
+    ],
+    [
+      "图谱组件未加载；仍可通过chapters目录阅读 PDF。",
+      "The map component did not load. Chapter PDFs remain available in the catalog."
+    ],
+    [
+      "《${chapters.get(paper.chapter).title}》，PDF 第 ${paper.pages[0]}–${paper.pages[1]} 页。",
+      "Chinese source, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}."
+    ],
+    [
+      "站内阅读对应 PDF 页 ↗",
+      "Read cited Chinese PDF pages ↗"
+    ],
+    [
+      "关联concepts：",
+      "Related concepts: "
+    ],
+    [
+      "阅读concepts卡 ·",
+      "Open concept guide ·"
+    ],
+    [
+      "选型与复现：先固定Local所比较的目标、样本和线上预算，再查看关联concepts卡的Engineering checks与chapters代码；论文方法链接仅供延伸阅读。",
+      "For design and reproduction, fix objectives, samples, and serving budgets before checking concept guides and chapter code. Paper links provide extended reading."
+    ],
+    [
+      "论文原文 (扩展说明)↗",
+      "Original paper (extended guidance) ↗"
+    ],
+    [
+      "汇总concepts / 方法归属",
+      "Overview concept / method grouping"
+    ],
+    [
+      "本分支包含 ${group.papers.length}  代表论文方法；点击圆点收起或重新展开。",
+      "This branch contains ${group.papers.length} paper methods; click a circle to fold or expand."
+    ],
+    [
+      "类汇总concepts · ${rows.length}  代表论文方法",
+      "overview concepts · ${rows.length} paper methods"
+    ],
+    [
+      "图谱渲染失败：",
+      "Map rendering failed: "
+    ],
+    [
+      "Local方法路线",
+      "Chapter method overview"
+    ],
+    [
+      "类汇总concepts",
+      "overview concepts"
+    ],
+    [
+      "· ${group.papers.length} 篇",
+      "· ${group.papers.length} papers"
+    ],
+    [
+      "方法默认全部展开；点击名称查看 PDF 页码与专属concepts卡。连线仅表示归属。",
+      "Methods start expanded. Select a name for PDF pages and method-specific concept cards. Edges show grouping only."
+    ],
+    [
+      "《${chapters.get(paper.chapter).title}》, PDF 第 ${paper.pages[0]}–${paper.pages[1]} 页。",
+      "Chinese source, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}."
+    ],
+    [
+      "选型与复现：先固定Local所比较的目标、样本和线上预算, 再查看关联concepts卡的Engineering checks与chapters代码；论文方法链接仅供延伸阅读。",
+      "For design and reproduction, fix objectives, samples, and serving budgets before checking concept guides and chapter code. Paper links provide extended reading."
+    ],
+    [
+      "${local.length}  Local concepts · ${before.length + after.length}  跨章位置 · ${graphEdges.length} 条Prerequisite relationships",
+      "${local.length} local concepts · ${before.length + after.length} cross-chapter positions · ${graphEdges.length} prerequisite edges"
+    ],
+    [
+      "Local暂无独立concepts卡。请通过chapters目录阅读 PDF 与Chapter maps。",
+      "No independent concept cards for this chapter. Open its PDF or reading map."
+    ]
+  ]
+}

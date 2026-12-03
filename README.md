@@ -7,14 +7,14 @@
 
 # RecSys-Industrial-Book
 
-**中文说明** · [English overview](README.en.md) · [静态章节与概念索引](knowledge-map/catalog.html)
+**中文说明** · [English edition](knowledge-map/en/index.html) · [English overview](README.en.md) · [静态章节与概念索引](knowledge-map/catalog.html)
 
 
 **《推荐系统：工业架构与核心算法》开源书稿 + AI-native 学习工作台**
 
 把已发布章节 PDF 作为权威知识源，通过本地优先的 AI Agent 将书稿连接到检索引用、课程学习、复习评估和可运行的推荐系统实践。知识地图帮助定位内容，Agent 帮助读者把内容学会、用起来。
 
-> 面向具备机器学习或推荐基础的研究生、推荐/算法工程师、架构师和技术研究者。零基础读者建议先补机器学习与深度学习基础。书稿和主要学习资料以中文为主。
+> 面向具备机器学习或推荐基础的研究生、推荐/算法工程师、架构师和技术研究者。零基础读者建议先补机器学习与深度学习基础。[英文预览入口](knowledge-map/en/index.html)已覆盖全部 24 份已发布 PDF（含前言）、223 张概念卡及 24 个课程单元，待作者与技术审阅；中文 PDF 仍为参考版本，代码说明与 Agent 文档的英文化仍在推进。
 
 **搜索与传播**：英文项目介绍见 [English overview](README.en.md)；不依赖 JS 的[章节／概念静态索引](knowledge-map/catalog.html)可逐项进入章节 PDF、概念卡和相关教学代码。站外引用入口、sitemap 提交及实际收录检查见[可发现性与引用指南](docs/discoverability.md)。
 

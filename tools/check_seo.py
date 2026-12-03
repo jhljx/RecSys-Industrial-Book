@@ -49,6 +49,8 @@ def check(root: Path = ROOT) -> tuple[int, list[str]]:
             failures.append(f"{relative}: public Markdown has no page-specific metadata")
     for path in root.rglob("*.html"):
         relative = path.relative_to(root)
+        if relative.parts[:2] == ("tools", "templates"):
+            continue  # Generator inputs are not published reader pages.
         if any(part.startswith(".") or part.startswith("_") for part in relative.parts):
             continue
         source = path.read_text(encoding="utf-8")

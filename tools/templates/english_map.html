@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Knowledge Map | Industrial Recommender Systems</title>
+<meta name="description" content="Explore industrial recommender systems through English chapter maps, concept dependencies, paper methods, and courses, with PDF translation status.">
+<link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/map.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/">
+<link rel="alternate" hreflang="en" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/map.html">
+<link rel="stylesheet" href="../style.css">
+<script src="./map-data.js?v=english-map-1" defer></script>
+<script src="../code-data.js" defer></script>
+<script src="../vendor/d3-7.9.0.min.js" defer></script>
+<script src="../vendor/markmap-view-0.18.12.js" defer></script>
+<script src="./map-app.js?v=english-map-1" defer></script>
+<script src="./map-papers.js?v=english-map-1" defer></script>
+<script src="../site-links.js" defer></script>
+<script src="../language-data.js" defer></script><script src="../language.js" defer></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ Knowledge map</span></a>
+<nav aria-label="Navigation"><a href="./reader.html">Read PDFs</a><a href="./index.html">Chapter catalog</a><a href="#blueprint">Blueprint</a><a href="#graph">Dependencies</a><a href="#papers">Paper methods</a><a href="#catalog">Explore</a><a href="#courses">Learning paths</a><a href="../index.html" lang="zh-CN">简体中文</a></nav></header>
+<main id="main">
+<section class="hero"><div class="eyebrow">READER'S ATLAS / ENGLISH</div>
+<h1>Explore the book,<br><em>one connection at a time.</em></h1>
+<p>Connect objectives, feedback, and evaluation to retrieval, ranking, features, serving, and exploration. Follow the system workflow or use prerequisite relationships to choose your next topic.</p>
+<p id="translation-coverage" class="edition-status"></p>
+<div class="hero-actions"><a class="button primary" href="./reader.html">Read chapter PDFs ↗</a><a class="button secondary" href="./index.html">Check edition availability</a><a class="button secondary" href="#courses">Choose a learning path</a></div>
+<div class="stats" id="stats" aria-label="Map size"></div></section>
+<section class="overview" id="blueprint"><div class="section-heading"><div><span class="overline">01 / STRUCTURE</span><h2>Book blueprint</h2><p>Organized by system responsibilities. Select a group to focus its chapters and concepts.</p></div></div><div class="flow-caption">Decision flow → objectives, candidates, ranking, and feedback</div><div class="blueprint-grid" id="blueprint-groups"></div><p class="legend">This independently curated navigation layer does not replace the book. Group order suggests a reading sequence; concept edges indicate prerequisites.</p></section>
+<section class="graph-section" id="graph"><div class="section-heading"><div><span class="overline">02 / CONNECTIONS</span><h2>Chapter concept dependencies</h2><p>Focus on one chapter's overview concepts and their directly connected cross-chapter concepts. Arrows mean prerequisite → subsequent topic. Paper-specific cards remain in the catalog.</p></div></div>
+<div class="graph-toolbar"><label for="graph-chapter">Focus chapter <select id="graph-chapter"></select></label><p id="graph-count" role="status" aria-live="polite"></p></div><div class="graph-key" aria-hidden="true"><span class="graph-key-local">Local concepts</span><span class="graph-key-external">Cross-chapter concepts</span><span>Prerequisite → subsequent topic</span></div><div id="graph-view" class="graph-view" role="group" aria-label="Concept dependencies"></div><div id="graph-relations" class="graph-relations" aria-label="Directed relationships"></div><p class="graph-note">Click a concept or focus it with Tab and press Enter or Space to open details. The graph does not infer additional dependencies.</p></section>
+<section class="paper-section" id="papers"><div class="section-heading"><div><span class="overline">03 / PAPER METHODS</span><h2>Chapter → overview concept → paper method</h2><p>Each paper belongs to one main branch. Edges show method grouping; prerequisite dependencies appear above. Paper citations retain explicitly labeled Chinese source pages until English coordinates are checked.</p></div></div>
+<div class="graph-toolbar"><label for="paper-chapter">Paper chapter <select id="paper-chapter"></select></label><p id="paper-count" role="status" aria-live="polite"></p></div><div class="paper-layout"><svg id="paper-map-view" class="paper-map-view" role="img" aria-label="Paper method map"></svg><aside id="paper-detail" class="paper-detail" aria-live="polite"></aside></div><p class="graph-note">Methods start expanded. Select a name for source pages; drag to pan, scroll to zoom, and click a circle to fold or expand a branch.</p></section>
+<section class="explorer" id="catalog"><div class="section-heading"><div><span class="overline">04 / EXPLORE</span><h2>Start with a chapter, explore its concepts</h2><p>Search chapters and concepts, then open PDFs, reading maps, and prerequisites.</p></div></div><div class="toolbar"><label class="search-label" for="search">Search the map <input id="search" type="search" placeholder="Try retrieval, MMoE, or watch time…" autocomplete="off"></label><div class="tabs" role="group" aria-label="Content type"><button class="tab active" type="button" data-kind="chapters" aria-pressed="true">Chapters</button><button class="tab" type="button" data-kind="concepts" aria-pressed="false">Concepts</button></div></div><div class="filter-row" id="filters" role="group" aria-label="Topic groups"></div><p class="result-count" id="result-count" role="status"></p><div class="explore-layout"><div class="item-grid" id="items"></div><aside class="detail" id="detail" tabindex="-1" aria-live="polite"></aside></div></section>
+<section class="courses" id="courses"><div class="section-heading"><div><span class="overline">05 / LEARNING PATHS</span><h2>Two paths through the same map</h2><p>Units include prerequisites, practice, and acceptance checks. This public page does not access personal progress. Untranslated units are clearly identified.</p></div></div><div id="course-tabs" class="tabs course-tabs" role="group" aria-label="Learning path"></div><div class="course-list" id="course-list"></div></section>
+<section class="boundary"><span class="overline">SOURCE &amp; BOUNDARY</span><h2>The map guides; PDFs contain the book.</h2><p>Released PDFs are the book's authoritative content. Concept cards contain independently written navigation and engineering checks. Full-text search, learning progress, and evidence run locally in the Agent workflow.</p><div class="hero-actions"><a class="button primary" href="../../README.en.html">English project guide</a><a class="button secondary" id="concept-catalog-link" href="#catalog">Concept catalog</a></div></section>
+</main><footer><span>Recommender Systems / English knowledge map</span><a href="./index.html">Chapter catalog ↑</a></footer></body></html>

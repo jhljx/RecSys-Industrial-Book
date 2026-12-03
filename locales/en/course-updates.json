@@ -1,0 +1,1148 @@
+{
+  "version": 1,
+  "updates": [
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-01",
+        "week": 1,
+        "title": "The Pipeline, Feedback, and Cold Start",
+        "chapters": [
+          0,
+          1
+        ],
+        "concepts": [
+          "industrial-recsys-scope",
+          "feedback-loop",
+          "cold-start"
+        ],
+        "reading": "English previews: ch00.pdf pages 1–3; ch01.pdf pages 1–10. Chinese source: ch00 PDF pages 1–3; ch01 PDF pages 5–10. English editions have independent pagination.",
+        "deliverable": "A system feedback-loop diagram and a cold-start design",
+        "acceptance": [
+          "Mark objectives, data, retrieval, ranking, serving, and feedback",
+          "Distinguish new-user strategies from new-item strategies"
+        ],
+        "questions": [
+          "How does the feedback loop change the training-data distribution?",
+          "What are the exit conditions for a cold-start strategy?"
+        ]
+      },
+      "source_unit_sha256": "9551b50a242b27fb96273ae7a49d92e7ca401eca7520278d802b488bb99094b5"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-01",
+        "week": 1,
+        "title": "Problem Definition, the Pipeline, and Feedback",
+        "chapters": [
+          0,
+          1,
+          2
+        ],
+        "concepts": [
+          "industrial-recsys-scope",
+          "feedback-loop",
+          "recsys-funnel",
+          "hybrid-architecture",
+          "cold-start",
+          "creator-side-recommendation",
+          "offline-online-architecture",
+          "recommendation-log-contract"
+        ],
+        "reading": "English previews: ch00.pdf pages 1–3; ch01.pdf pages 1–10; ch02.pdf pages 1–15. Chinese source: ch00 PDF pages 1–3; ch01 PDF pages 5–10; ch02 PDF pages 1–19. English editions have independent pagination.",
+        "deliverable": "A falsifiable problem statement and a system-boundary diagram",
+        "acceptance": [
+          "Define the population, observations, decisions, objectives, constraints, and strong baselines",
+          "Specify feedback and selection mechanisms"
+        ],
+        "questions": [
+          "At which stage of the system does the research problem arise?",
+          "Which observed variables are jointly determined by the current policy?"
+        ]
+      },
+      "source_unit_sha256": "7e30cd31c414fa031c92c6acad741223a586aa8167c41a62432259625652654a"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-02",
+        "week": 2,
+        "title": "Architecture, Evaluation, and Experiments",
+        "chapters": [
+          2,
+          3
+        ],
+        "concepts": [
+          "recsys-funnel",
+          "hybrid-architecture",
+          "offline-online-evaluation",
+          "ab-experiment",
+          "creator-side-recommendation",
+          "offline-online-architecture",
+          "recommendation-log-contract",
+          "ranking-evaluation-metrics"
+        ],
+        "reading": "English previews: ch02.pdf pages 1–15; ch03.pdf pages 1–8. Chinese source: ch02 PDF pages 1–19; ch03 PDF pages 1–8. English editions have independent pagination.",
+        "deliverable": "Request and data flows, with a table of metrics and guardrails",
+        "acceptance": [
+          "Specify candidate counts, P99 latency, and fallbacks at each stage",
+          "Map offline metrics to online objectives and guardrails"
+        ],
+        "questions": [
+          "Why does an offline improvement not imply an online business gain?",
+          "How do cascade errors propagate downstream?"
+        ]
+      },
+      "source_unit_sha256": "632d1e2a16cdcd981d20940933646e47b229fd717ed783a6ed2670f07c5264f6"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-05",
+        "week": 5,
+        "title": "List Learning, Re-Ranking, and Blending",
+        "chapters": [
+          7,
+          8
+        ],
+        "concepts": [
+          "reranking",
+          "diversity-reranking",
+          "mixed-ranking",
+          "score-calibration",
+          "load-pid-control",
+          "diversity",
+          "reranking-postprocessing",
+          "reranking-sequence-evaluation",
+          "reranking-sequence-generation",
+          "mixed-sequence-generation",
+          "mixed-sequence-ranking",
+          "mixed-value-evaluation"
+        ],
+        "reading": "English previews: ch07.pdf pages 1–19; ch08.pdf pages 1–21. Chinese sources: ch07 PDF 1–19; ch08 PDF 1–23",
+        "deliverable": "Experiment with list-level objectives, constraints, and calibration",
+        "acceptance": [
+          "Compare strong pointwise and listwise baselines",
+          "Report calibration, constraint violations, and list experience"
+        ],
+        "questions": [
+          "How do offline list metrics connect to online experience?",
+          "Why can control policies oscillate?"
+        ]
+      },
+      "source_unit_sha256": "9d65b424e0c3e33fa74ca03573f3696ecf242a8f5b2a8468b3ce3c873adfe288"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-05",
+        "week": 5,
+        "title": "Re-Ranking and Blending",
+        "chapters": [
+          7,
+          8
+        ],
+        "concepts": [
+          "reranking",
+          "diversity",
+          "diversity-reranking",
+          "mixed-ranking",
+          "score-calibration",
+          "load-pid-control",
+          "reranking-postprocessing",
+          "reranking-sequence-evaluation",
+          "reranking-sequence-generation",
+          "mixed-sequence-generation",
+          "mixed-sequence-ranking",
+          "mixed-value-evaluation"
+        ],
+        "reading": "English previews: ch07.pdf pages 1–19; ch08.pdf pages 1–21. Chinese sources: ch07 PDF 3–19; ch08 PDF 2–23",
+        "deliverable": "Design list constraints, calibration, and traffic control",
+        "practice": [
+          "python3 templates/recommendation-pipeline/app.py --user u1 --limit 5",
+          "python3 templates/recommendation-pipeline/app.py --user u1 --limit 5 --simulate-overload"
+        ],
+        "acceptance": [
+          "Distinguish item relevance from list objectives",
+          "Explain monitoring for calibration drift and control oscillation"
+        ],
+        "questions": [
+          "Why is the best list different from individually best items?",
+          "What risks arise from uncalibrated blending scores?"
+        ]
+      },
+      "source_unit_sha256": "40d1580a522675dae7f3bf92270e5cc83e5276536996c1565ba5485242392904"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-06",
+        "week": 6,
+        "title": "Generative Recommendation Research",
+        "chapters": [
+          9
+        ],
+        "concepts": [
+          "generative-recsys",
+          "semantic-id",
+          "generated-item-lookup",
+          "generative-token-objective",
+          "one-stage-generative-alignment",
+          "diger-differentiable-id",
+          "etegrec-end-to-end-token",
+          "fsq-tokenizer",
+          "lfq-tokenizer",
+          "pq-semantic-tokenizer",
+          "rq-kmeans-tokenizer",
+          "rq-vae-quantization",
+          "unisid-joint-embedding"
+        ],
+        "reading": "English previews: ch09.pdf pages 1–27. Chinese source: ch09 PDF 1–26",
+        "deliverable": "Compare generative recommendation and traditional cascades under equal budgets",
+        "acceptance": [
+          "Cover semantic-ID ablations, validity, collisions, and new items",
+          "Report inference and update costs"
+        ],
+        "questions": [
+          "Which mechanism explains semantic-ID gains?",
+          "How can parameter-count and computation differences be excluded?"
+        ]
+      },
+      "source_unit_sha256": "dd9e5b21f6811c0cd3a853aef48a6fd94feb519d8b6fd0a21f23ea71eeb1cd0e"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-06",
+        "week": 6,
+        "title": "Generative Recommendation",
+        "chapters": [
+          9
+        ],
+        "concepts": [
+          "generative-recsys",
+          "semantic-id",
+          "generated-item-lookup",
+          "generative-token-objective",
+          "one-stage-generative-alignment",
+          "diger-differentiable-id",
+          "etegrec-end-to-end-token",
+          "fsq-tokenizer",
+          "lfq-tokenizer",
+          "pq-semantic-tokenizer",
+          "rq-kmeans-tokenizer",
+          "rq-vae-quantization",
+          "unisid-joint-embedding"
+        ],
+        "reading": "English previews: ch09.pdf pages 1–27. Chinese source: ch09 PDF 1–26",
+        "deliverable": "Compare generative recommendation with two-tower ANN under equal budgets",
+        "acceptance": [
+          "Cover ID validity, collisions, updates, and new items",
+          "State conditions for adoption and rejection"
+        ],
+        "questions": [
+          "Why is semantic-ID stability a serving issue?",
+          "Which strong baseline should generative recommendation be compared with?"
+        ]
+      },
+      "source_unit_sha256": "9188fd730707bd6c4adb95fee4067fd453b0f420a71b4c68cd5a3243ec2d7e2a"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-03",
+        "week": 3,
+        "title": "Retrieval, Filtering, and Two-Tower Models",
+        "chapters": [
+          4,
+          10
+        ],
+        "concepts": [
+          "multi-recall",
+          "filtering",
+          "recall-fusion",
+          "two-tower",
+          "negative-sampling",
+          "hard-negative",
+          "collaborative-filtering-recall",
+          "graph-recall",
+          "multi-interest-recall",
+          "sequential-recall",
+          "recall-concurrency-isolation",
+          "recall-route-selection",
+          "bert4rec-masked-items",
+          "eges-side-information",
+          "graph-walk-bias",
+          "lightgcn-propagation",
+          "mind-dynamic-routing",
+          "neural-cf-interaction",
+          "pdn-path-matching",
+          "pinsage-neighbor-sampling",
+          "sasrec-causal-attention",
+          "sdm-long-short-interest",
+          "semantic-item-embedding",
+          "sequence-contrast-augmentation",
+          "swing-common-user-penalty",
+          "tdm-tree-search",
+          "structured-candidate-search"
+        ],
+        "reading": "English previews: ch04 PDF 3–11; ch10 PDF 1–19 and 43–65. Chinese sources: ch04 PDF 3–12; ch10 PDF 2–23 and 54–80.",
+        "deliverable": "A three-route retrieval design and explanation of negative sampling",
+        "practice": [
+          "python3 templates/two-tower-ann/app.py --user u1 --limit 3",
+          "python3 templates/two-tower-ann/app.py --user u1 --limit 3 --inject-version-mismatch"
+        ],
+        "acceptance": [
+          "Explain incremental route value, quotas, deduplication, and filtering order",
+          "Explain differences between training negatives and the online candidate population"
+        ],
+        "questions": [
+          "How should incremental retrieval value be assessed?",
+          "Why can negative sampling bias scores?"
+        ]
+      },
+      "source_unit_sha256": "ffcef0ef55fa9caf18a510c7ace6839d9f0b7575ff9c9e8fd35ec52b5421761b"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-03",
+        "week": 3,
+        "title": "Multi-Route Retrieval, Two-Tower Models, and Negative Sampling",
+        "chapters": [
+          4,
+          10
+        ],
+        "concepts": [
+          "multi-recall",
+          "recall-fusion",
+          "two-tower",
+          "negative-sampling",
+          "hard-negative",
+          "collaborative-filtering-recall",
+          "graph-recall",
+          "multi-interest-recall",
+          "sequential-recall",
+          "filtering",
+          "recall-concurrency-isolation",
+          "recall-route-selection",
+          "bert4rec-masked-items",
+          "eges-side-information",
+          "graph-walk-bias",
+          "lightgcn-propagation",
+          "mind-dynamic-routing",
+          "neural-cf-interaction",
+          "pdn-path-matching",
+          "pinsage-neighbor-sampling",
+          "sasrec-causal-attention",
+          "sdm-long-short-interest",
+          "semantic-item-embedding",
+          "sequence-contrast-augmentation",
+          "swing-common-user-penalty",
+          "tdm-tree-search",
+          "structured-candidate-search"
+        ],
+        "reading": "English previews: ch04 PDF 3–11; ch10 PDF 1–88. Chinese sources: ch04 PDF 3–12; ch10 PDF 2–108.",
+        "deliverable": "Strong baselines, sampling correction, and ANN-interface experiments",
+        "practice": [
+          "python3 templates/two-tower-ann/app.py --user u1 --limit 3"
+        ],
+        "acceptance": [
+          "Use time splits without future information",
+          "Report Recall, popularity, coverage, and subgroup ablations"
+        ],
+        "questions": [
+          "How does the sampling distribution change the learning objective?",
+          "Against which strong baselines does a complex retrieval model improve?"
+        ]
+      },
+      "source_unit_sha256": "68b888f28ef2ec5e0a685b7cb660247f6afaf7ad6ee03d9ab92a7986e1cfdd43"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-07",
+        "week": 7,
+        "title": "Feature Interactions, Leakage, and Governance",
+        "chapters": [
+          15
+        ],
+        "concepts": [
+          "feature-engineering",
+          "feature-freshness",
+          "feature-governance",
+          "data-leakage",
+          "feature-pruning",
+          "afn-adaptive-order",
+          "autoint-field-attention",
+          "can-coaction",
+          "dcn-v2-cross",
+          "fibinet-bilinear",
+          "gdcn-gated-cross",
+          "feature-interaction-models",
+          "lhuc-hidden-unit-adaptation"
+        ],
+        "reading": "ch15 English PDF 1–30 (feature forms 1–9, interactions 9–23, selection and governance 24–29); Chinese PDF 1–40.",
+        "deliverable": "Produce a point-in-time data card and interaction-architecture ablations",
+        "practice": [
+          "python3 templates/feature-consistency/app.py --inject-leakage"
+        ],
+        "acceptance": [
+          "The leakage path must actually be rejected",
+          "Compare with an MLP matched for parameters and latency"
+        ],
+        "questions": [
+          "How can feature redundancy and interaction benefits be separated?",
+          "How should training-serving skew be monitored?"
+        ]
+      },
+      "source_unit_sha256": "44e3c1698cea25189ca43085838dd41c90067bcefbca67aa3a0513a76662cc42"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-07",
+        "week": 7,
+        "title": "Feature Engineering and Offline Production",
+        "chapters": [
+          15,
+          16
+        ],
+        "concepts": [
+          "feature-engineering",
+          "feature-freshness",
+          "feature-governance",
+          "data-leakage",
+          "point-in-time-join",
+          "offline-pipeline",
+          "model-release",
+          "feature-pruning",
+          "forward-inverted-index-update",
+          "late-feedback-labels",
+          "afn-adaptive-order",
+          "autoint-field-attention",
+          "can-coaction",
+          "dcn-v2-cross",
+          "fibinet-bilinear",
+          "gdcn-gated-cross",
+          "feature-interaction-models",
+          "lhuc-hidden-unit-adaptation"
+        ],
+        "reading": "ch15 English PDF 1–30 (feature forms 1–9, interactions 9–23, selection and governance 24–29); Chinese PDF 1–40. ch16 English PDF 1–19 and 42–68 (Chinese PDF 1–20 and 46–75).",
+        "deliverable": "Produce feature contracts, a sample timeline, and a release manifest",
+        "practice": [
+          "python3 templates/feature-consistency/app.py",
+          "python3 templates/feature-consistency/app.py --inject-leakage"
+        ],
+        "acceptance": [
+          "Define event/available time, TTL, defaults, and ownership",
+          "Reject future features and enable whole-release rollback"
+        ],
+        "questions": [
+          "How do available time and event time differ?",
+          "Which assets must an atomic model release bind together?"
+        ]
+      },
+      "source_unit_sha256": "e68eb949aeaa9c43705e49b1dd28a1003c642b2b899974f019124a42c52d70e5"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-08",
+        "week": 8,
+        "title": "Offline Production and Reproducible Releases",
+        "chapters": [
+          16
+        ],
+        "concepts": [
+          "offline-pipeline",
+          "point-in-time-join",
+          "model-release",
+          "forward-inverted-index-update",
+          "late-feedback-labels"
+        ],
+        "reading": "ch16 English PDF 1–68; Chinese PDF 1–75.",
+        "deliverable": "Define contracts for snapshots, training, evaluation, release, and rollback",
+        "acceptance": [
+          "Trace configuration, code, data, models, and evaluation",
+          "Late backfills must not contaminate historical samples"
+        ],
+        "questions": [
+          "What must be frozen for reproducible training?",
+          "How can backfills preserve point-in-time semantics?"
+        ]
+      },
+      "source_unit_sha256": "22f2c14be6078eeee344b151a3d23f071f7c27abb530a3b1bd329efb9bf669ea"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-08",
+        "week": 8,
+        "title": "Online Serving Reliability",
+        "chapters": [
+          17
+        ],
+        "concepts": [
+          "online-serving",
+          "latency-budget",
+          "overload-control",
+          "fallback",
+          "observability",
+          "embedding-server",
+          "version-consistency"
+        ],
+        "reading": "Readings: ch17 English PDF 1–16 (architecture 1–5, monitoring 5–6, data services 6–10, models 10–15); Chinese PDF 1–26",
+        "deliverable": "Design capacity, P99, degradation, monitoring, and rollback",
+        "practice": [
+          "python3 templates/serving-reliability/app.py --requests 100 --capacity 80",
+          "python3 templates/serving-reliability/app.py --requests 100 --capacity 80 --dependency-latency-ms 100"
+        ],
+        "acceptance": [
+          "Normal, timeout, overload, and version-mismatch paths must be bounded and observable",
+          "Fallback must be nonempty and version-compatible"
+        ],
+        "questions": [
+          "Why cannot stages independently consume the end-to-end P99 budget?",
+          "Which evidence triggers overload control and degradation?"
+        ]
+      },
+      "source_unit_sha256": "630e2cba2139a37aa1e66e3a59e3b206683fa2888f704709fe3e2be13a1a3b67"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-09",
+        "week": 9,
+        "title": "Vector Retrieval Systems",
+        "chapters": [
+          18
+        ],
+        "concepts": [
+          "vector-retrieval",
+          "ann-index",
+          "hnsw",
+          "quantization",
+          "ann-index-lifecycle",
+          "lsh-retrieval",
+          "hnsw-search-budget",
+          "ivfadc-residual-code",
+          "kd-tree-pruning",
+          "minhash-jaccard",
+          "simhash-hamming"
+        ],
+        "reading": "Readings: ch18 English PDF 2–41 (Chinese PDF 3–46)",
+        "deliverable": "Select an ANN approach and evaluate capacity",
+        "acceptance": [
+          "Compare Recall, P99, memory, build costs, and updates",
+          "Provide hot-update and rollback procedures"
+        ],
+        "questions": [
+          "How do HNSW quality, memory, and latency trade off?",
+          "How should quantization errors be evaluated end to end?"
+        ]
+      },
+      "source_unit_sha256": "8939f270b022281a987d722972ebbc3980eacfd7dfd73c3ae13b7b4a3acff597"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-09",
+        "week": 9,
+        "title": "Serving Constraints and Vector Retrieval",
+        "chapters": [
+          17,
+          18
+        ],
+        "concepts": [
+          "online-serving",
+          "version-consistency",
+          "latency-budget",
+          "vector-retrieval",
+          "hnsw",
+          "quantization",
+          "embedding-server",
+          "fallback",
+          "observability",
+          "overload-control",
+          "ann-index-lifecycle",
+          "ann-index",
+          "lsh-retrieval",
+          "hnsw-search-budget",
+          "ivfadc-residual-code",
+          "kd-tree-pruning",
+          "minhash-jaccard",
+          "simhash-hamming"
+        ],
+        "reading": "Readings: ch17 English PDF 1–16 (architecture 1–5, monitoring 5–6, data services 6–10, models 10–15); Chinese PDF 1–26; ch18 English PDF 2–41 (Chinese PDF 3–46)",
+        "deliverable": "Establish serving budgets and ANN effectiveness–cost curves",
+        "practice": [
+          "python3 templates/serving-reliability/app.py --requests 100 --capacity 80 --dependency-latency-ms 100"
+        ],
+        "acceptance": [
+          "Model conclusions must include P99, throughput, memory, and update boundaries",
+          "Reproduce version-mismatch and slow-dependency paths"
+        ],
+        "questions": [
+          "How do serving budgets change model selection?",
+          "How does ANN approximation affect final business metrics?"
+        ]
+      },
+      "source_unit_sha256": "08342b2df0411d431ab1a764daa9777245e61adda7fcf362e40a6e0a67f4c8e0"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-10",
+        "week": 10,
+        "title": "Bias Diagnosis and Correction",
+        "chapters": [
+          19
+        ],
+        "concepts": [
+          "exposure-bias",
+          "position-bias",
+          "position-debiasing",
+          "sample-selection-bias",
+          "user-group-bias"
+        ],
+        "reading": "Readings: ch19 English PDF 1–10 (bias mechanisms 1–8, exploration and governance 8–10); Chinese PDF 1–13",
+        "deliverable": "Document data-generation mechanisms and diagnose bias",
+        "acceptance": [
+          "Identify selection mechanisms before choosing correction methods",
+          "Report overall and subgroup effects and variance"
+        ],
+        "questions": [
+          "How do exposure and position bias differ?",
+          "Why can correction weights increase variance?"
+        ]
+      },
+      "source_unit_sha256": "d640179c02e19bef970ce296931fece32309f07a49dfd14134703994f79e2a58"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-02",
+        "week": 2,
+        "title": "Evaluation, Experiments, and Bias",
+        "chapters": [
+          3,
+          19
+        ],
+        "concepts": [
+          "offline-online-evaluation",
+          "ab-experiment",
+          "exposure-bias",
+          "position-bias",
+          "position-debiasing",
+          "ranking-evaluation-metrics",
+          "sample-selection-bias",
+          "user-group-bias"
+        ],
+        "reading": "Readings: ch03 PDF pages 1–8; ch19 English PDF 1–10 (bias mechanisms 1–8, exploration and governance 8–10); Chinese PDF 1–13. English editions have independent pagination.",
+        "deliverable": "A metric mapping, randomization design, and bias-diagnosis plan",
+        "acceptance": [
+          "Define experimental units, MDE assumptions, guardrails, and stopping conditions",
+          "Distinguish predictive improvements from causal gains"
+        ],
+        "questions": [
+          "Which policy generated the offline samples?",
+          "What bias–variance tradeoff does the correction introduce?"
+        ]
+      },
+      "source_unit_sha256": "ae56e280d50005994c86c3e4e5fa0bdc9713dbfcfbc85fe8d080cad6fee1bee9"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-10",
+        "week": 10,
+        "title": "Consistency and Watch-Time Distributions",
+        "chapters": [
+          22,
+          23
+        ],
+        "concepts": [
+          "consistency-modeling",
+          "duration-modeling",
+          "duration-distribution",
+          "duration-bucket-modeling",
+          "duration-threshold-labels",
+          "weighted-lr-duration",
+          "cread-restoration",
+          "d2co-noise",
+          "d2q-deconfounding",
+          "flowtime-personal-prior",
+          "tpm-progressive-regression"
+        ],
+        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch22 English PDF 1–30 (Chinese PDF 1–38).",
+        "deliverable": "Compare threshold, weighted, bucketed, and distribution modeling",
+        "acceptance": [
+          "Report calibration, content-length subgroups, and confidence intervals",
+          "Exclude content-length shortcuts"
+        ],
+        "questions": [
+          "Which objectives suit long-tail watch-time distributions?",
+          "How can gains be shown not to arise from content-length leakage?"
+        ]
+      },
+      "source_unit_sha256": "5c20fb6866c8e91e03bff69d927d3ff9430c4f07c9de5862fc3d6a5a300a86b9"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-04",
+        "week": 4,
+        "title": "Pre-Ranking and Ranking Models",
+        "chapters": [
+          5,
+          6,
+          11,
+          12,
+          20,
+          22,
+          24,
+          25
+        ],
+        "concepts": [
+          "pre-ranking",
+          "quota-truncation",
+          "ranking",
+          "multi-objective",
+          "ranking-formula",
+          "model-distillation",
+          "feature-crossing-deep-ranking",
+          "multi-task-experts",
+          "listwise-ranking-loss",
+          "multi-tower-pre-ranking",
+          "pre-ranking-two-tower",
+          "ranking-loss-selection",
+          "target-attention-ranking",
+          "pre-ranking-chain-consistency",
+          "pre-ranking-objective-fusion",
+          "pre-ranking-set-optimization",
+          "ranking-ltr-choice",
+          "ranking-traffic-control",
+          "lightweight-dnn-pre-ranking",
+          "multi-interest-pre-ranking",
+          "behavior-feedback-contrast",
+          "long-sequence-retrieval",
+          "sequence-hash-aggregation",
+          "context-temporal-prototypes",
+          "attention-polarization",
+          "augmented-behavior-contrast",
+          "bst-self-attention",
+          "cain-context-aware-history",
+          "cofars-context-prototype-search",
+          "dien-interest-evolution",
+          "din-local-activation",
+          "disenctr-dynamic-interest-graph",
+          "dsin-session-interest",
+          "eta-net-serving",
+          "eta-simhash-retrieval",
+          "fim-frequency-interest",
+          "infonce-density-ratio",
+          "lcn-cross-domain-lifetime",
+          "lmn-shared-memory",
+          "mimn-user-memory",
+          "mirrn-multigranularity",
+          "miss-multimodal-tree",
+          "moco-queue",
+          "multimodal-sim-search",
+          "muse-stagewise-modality",
+          "positive-negative-sequence",
+          "psrq-semantic-codebooks",
+          "reformer-lsh-attention",
+          "sdim-collision-aggregation",
+          "sim-two-stage-search",
+          "simclr-views",
+          "simsiam-stop-gradient",
+          "tin-temporal-correlation",
+          "twin-search-consistency",
+          "twin-v2-lifetime-compression",
+          "dat-dual-augmentation",
+          "delayed-feedback-multitower",
+          "fscd-feature-cost",
+          "inttower-interaction",
+          "mvke-interest-kernels",
+          "privileged-feature-distillation",
+          "rocket-launching-training",
+          "tdssm-temporal-tower",
+          "dlrm-dot-interaction",
+          "flashattention-io",
+          "mmoe-task-gates",
+          "ple-progressive-separation",
+          "pnn-product-interaction",
+          "xdeepfm-cin",
+          "sequence-attention-overview",
+          "sequence-contrast-overview",
+          "sequence-memory-overview",
+          "long-history-interest-modeling",
+          "multimodal-interest-modeling",
+          "apg-conditional-parameters",
+          "appnet-feature-partition",
+          "pepnet-gate-nu",
+          "personalized-network-parameters",
+          "poso-submergence",
+          "contextual-fusion-weights",
+          "dynamic-fusion-constraints",
+          "emer-request-ranking",
+          "fusion-bayesian-optimization",
+          "fusion-cross-entropy-search",
+          "fusion-grid-random-search",
+          "fusion-search-boundaries",
+          "harmonrank-rank-consistency",
+          "hybrid-value-rank-fusion",
+          "intel-intent-aware-ensemble",
+          "learnable-global-fusion",
+          "ltr-fusion-supervision",
+          "rank-fusion-robustness",
+          "umre-monotonic-ensemble",
+          "value-fusion-compensation",
+          "asmol-all-scenario-learning",
+          "cascade-rank-final-training",
+          "cascade-recall-serving",
+          "cascade-selection-bias",
+          "copr-chunk-rank-alignment",
+          "cs3-online-capability-synergy",
+          "ecmm-entire-chain-domains",
+          "grace-topk-generalization",
+          "hccp-hybrid-stage-sampling",
+          "ranktower-cross-tower-interaction",
+          "unirec-cross-stage-preference"
+        ],
+        "reading": "English previews: ch05.pdf pages 1–15; ch06.pdf pages 1–18; ch11.pdf pages 1–40. Chinese sources: ch11 PDF 1–49 (select by gaps); ch12 English PDF 1–51 (focus: 7–9, 22–27, 41–43, 47–50); Chinese PDF 1–68; ch20 English PDF 1–64 (focus 11–23, 24–50, 59–64); Chinese PDF 1–83 (focus 13–23, 31–65, 78–83); ch24 English PDF 1–16 (POSO 1–6, APG 6–8, PEPNet 8–11, APPNet 11–15); Chinese PDF 1–18; ch25 English PDF 1–26 (methods 2–9, IntEL 9–13, UMRE 13–17, EMER 17–20, HarmonRank 20–24); Chinese PDF 1–32; ch22 English PDF 1–30 (models 1–23, pre-ranking 23–27, retrieval 27–29); Chinese PDF 1–38.",
+        "deliverable": "An effectiveness–cost Pareto table, feature-interaction ablations, multitask architecture and ranking-loss design; Compare long-sequence interest retrieval and target attention at equal cost; compare POSO/APG/PEPNet/APPNet for cold-start groups, parameter costs, and serving latency. Compare Value/Rank/Hybrid fusion baselines with automated tuning, explaining labels and online guardrails; produce cross-stage request samples, Rank/Final labels, and a retrieval two-tower version-switch plan.",
+        "acceptance": [
+          "Compare candidate retention, feature-interaction ablations, and ranking metrics at fixed serving budgets",
+          "Check task conflicts, list grouping, formula monotonicity, and online costs",
+          "At fixed candidate counts and latency, check long-history retrieval, interest representations, and fallback",
+          "At fixed training windows and serving budgets, compare group calibration and P99 for new/returning users and scenarios; verify gating inputs are available",
+          "On identical requests, candidates, and evaluation windows, compare per-objective benefits and P99 for value/rank fusion, parameter search, and dynamic weights",
+          "Use candidates from the same request at each stage to verify sample provenance, Top-K retention, hard negatives, online budgets, and index versions"
+        ],
+        "questions": [
+          "How do ablations establish incremental feature-interaction value?",
+          "How should multi-expert architectures verify task-sharing benefits?",
+          "What goes wrong when listwise training groups are incorrect?",
+          "How can retrieval truncation and target-attention gains be verified under one budget?",
+          "How does POSO’s treatment of cold-start signal submergence relate structurally to PEPNet’s LHUC-style hidden-unit modulation?",
+          "How do Value and Rank fusion respond to changing prediction-score scales?",
+          "Why does training pre-ranking only on final exposures omit valuable upstream candidates?"
+        ]
+      },
+      "source_unit_sha256": "ce9b2232a64118c513a00c552e67db6448aeafe89ea89920301fc96aecb5a81b"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-04",
+        "week": 4,
+        "title": "Pre-Ranking, Ranking, Multitask Learning, and Distillation",
+        "chapters": [
+          5,
+          6,
+          11,
+          12,
+          20,
+          22,
+          24,
+          25
+        ],
+        "concepts": [
+          "pre-ranking",
+          "ranking",
+          "multi-objective",
+          "ranking-formula",
+          "model-distillation",
+          "feature-crossing-deep-ranking",
+          "multi-task-experts",
+          "listwise-ranking-loss",
+          "multi-tower-pre-ranking",
+          "pre-ranking-two-tower",
+          "ranking-loss-selection",
+          "target-attention-ranking",
+          "pre-ranking-chain-consistency",
+          "pre-ranking-objective-fusion",
+          "pre-ranking-set-optimization",
+          "quota-truncation",
+          "ranking-ltr-choice",
+          "ranking-traffic-control",
+          "lightweight-dnn-pre-ranking",
+          "multi-interest-pre-ranking",
+          "behavior-feedback-contrast",
+          "long-sequence-retrieval",
+          "sequence-hash-aggregation",
+          "context-temporal-prototypes",
+          "attention-polarization",
+          "augmented-behavior-contrast",
+          "bst-self-attention",
+          "cain-context-aware-history",
+          "cofars-context-prototype-search",
+          "dien-interest-evolution",
+          "din-local-activation",
+          "disenctr-dynamic-interest-graph",
+          "dsin-session-interest",
+          "eta-net-serving",
+          "eta-simhash-retrieval",
+          "fim-frequency-interest",
+          "infonce-density-ratio",
+          "lcn-cross-domain-lifetime",
+          "lmn-shared-memory",
+          "mimn-user-memory",
+          "mirrn-multigranularity",
+          "miss-multimodal-tree",
+          "moco-queue",
+          "multimodal-sim-search",
+          "muse-stagewise-modality",
+          "positive-negative-sequence",
+          "psrq-semantic-codebooks",
+          "reformer-lsh-attention",
+          "sdim-collision-aggregation",
+          "sim-two-stage-search",
+          "simclr-views",
+          "simsiam-stop-gradient",
+          "tin-temporal-correlation",
+          "twin-search-consistency",
+          "twin-v2-lifetime-compression",
+          "dat-dual-augmentation",
+          "delayed-feedback-multitower",
+          "fscd-feature-cost",
+          "inttower-interaction",
+          "mvke-interest-kernels",
+          "privileged-feature-distillation",
+          "rocket-launching-training",
+          "tdssm-temporal-tower",
+          "dlrm-dot-interaction",
+          "flashattention-io",
+          "mmoe-task-gates",
+          "ple-progressive-separation",
+          "pnn-product-interaction",
+          "xdeepfm-cin",
+          "sequence-attention-overview",
+          "sequence-contrast-overview",
+          "sequence-memory-overview",
+          "long-history-interest-modeling",
+          "multimodal-interest-modeling",
+          "apg-conditional-parameters",
+          "appnet-feature-partition",
+          "pepnet-gate-nu",
+          "personalized-network-parameters",
+          "poso-submergence",
+          "contextual-fusion-weights",
+          "dynamic-fusion-constraints",
+          "emer-request-ranking",
+          "fusion-bayesian-optimization",
+          "fusion-cross-entropy-search",
+          "fusion-grid-random-search",
+          "fusion-search-boundaries",
+          "harmonrank-rank-consistency",
+          "hybrid-value-rank-fusion",
+          "intel-intent-aware-ensemble",
+          "learnable-global-fusion",
+          "ltr-fusion-supervision",
+          "rank-fusion-robustness",
+          "umre-monotonic-ensemble",
+          "value-fusion-compensation",
+          "asmol-all-scenario-learning",
+          "cascade-rank-final-training",
+          "cascade-recall-serving",
+          "cascade-selection-bias",
+          "copr-chunk-rank-alignment",
+          "cs3-online-capability-synergy",
+          "ecmm-entire-chain-domains",
+          "grace-topk-generalization",
+          "hccp-hybrid-stage-sampling",
+          "ranktower-cross-tower-interaction",
+          "unirec-cross-stage-preference"
+        ],
+        "reading": "English previews: ch05.pdf pages 1–15; ch06.pdf pages 1–18; ch11.pdf pages 1–40. Chinese sources: ch11 PDF 1–49 (select by gaps); ch12 English PDF 1–51 (focus: 7–9, 22–27, 41–43, 47–50); Chinese PDF 1–68; ch20 English PDF 1–64 (focus 11–23, 24–50, 59–64); Chinese PDF 1–83 (focus 13–23, 31–65, 78–83); ch24 English PDF 1–16 (POSO 1–6, APG 6–8, PEPNet 8–11, APPNet 11–15); Chinese PDF 1–18; ch25 English PDF 1–26 (methods 2–9, IntEL 9–13, UMRE 13–17, EMER 17–20, HarmonRank 20–24); Chinese PDF 1–32; ch22 English PDF 1–30 (models 1–23, pre-ranking 23–27, retrieval 27–29); Chinese PDF 1–38.",
+        "deliverable": "Fixed-budget ablations for feature interaction, teacher–student models, multiple experts, and listwise learning; Compare long-sequence interest retrieval and target attention at equal cost; compare POSO/APG/PEPNet/APPNet for cold-start groups, parameter costs, and serving latency. Plan supervision, architecture, and ranking-objective ablations for IntEL, UMRE, EMER, and HarmonRank; compare eight consistency methods by samples, supervision, architecture, and online cost, and design cascade-retrieval serving.",
+        "acceptance": [
+          "Report Pareto frontiers, per-task benefits, and list metrics",
+          "Control parameter counts, latency, training data, and request-group semantics",
+          "At fixed candidate counts and latency, check long-history retrieval, interest representations, and fallback",
+          "At fixed training windows and serving budgets, compare group calibration and P99 for new/returning users and scenarios; verify gating inputs are available",
+          "Verify intent supervision, monotonicity, request-level labels, and differentiable ordering for the four models; report objective benefits and computation",
+          "Verify cross-stage supervision and gradient boundaries for each method; report per-source retention, long-tail coverage, P99, and rollback conditions"
+        ],
+        "questions": [
+          "How can feature-interaction benefits be separated from parameter-count growth?",
+          "How can multitask gains be separated from parameter-count growth?",
+          "Under which data conditions can listwise objectives underperform pointwise ones?",
+          "How can retrieval truncation and target-attention gains be verified under one budget?",
+          "How does POSO’s treatment of cold-start signal submergence relate structurally to PEPNet’s LHUC-style hidden-unit modulation?",
+          "Which objective mismatch is addressed by request-level multi-objective supervision versus AUC proxy targets?",
+          "When cross-stage consistency is already high, how can further alignment’s effect on exploration be assessed?"
+        ]
+      },
+      "source_unit_sha256": "4e81498c5c504faa55fe1c69459f7bea3b7228adaed4c734252e781a76315109"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-11",
+        "week": 11,
+        "title": "Consistency, Watch Time, and Exploration",
+        "chapters": [
+          22,
+          23,
+          28
+        ],
+        "concepts": [
+          "consistency-modeling",
+          "duration-modeling",
+          "duration-distribution",
+          "exploration",
+          "safe-exploration",
+          "rl-recsys",
+          "duration-bucket-modeling",
+          "duration-threshold-labels",
+          "weighted-lr-duration",
+          "cread-restoration",
+          "d2co-noise",
+          "d2q-deconfounding",
+          "flowtime-personal-prior",
+          "tpm-progressive-regression"
+        ],
+        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; ch22 English PDF 1–30 (Chinese PDF 1–38).",
+        "deliverable": "Design watch-time labels and a safe-exploration decision table",
+        "acceptance": [
+          "Handle long-tail distributions, calibration, and outliers",
+          "Use rules or bandits when they suffice rather than introducing RL"
+        ],
+        "questions": [
+          "Why is ordinary regression insufficient for watch-time labels?",
+          "What are the necessary adoption and stopping conditions for RL?"
+        ]
+      },
+      "source_unit_sha256": "18d212e590da62a74e51b01f256022470d9b0acf3b0102a212b59aa22ea357fb"
+    },
+    {
+      "course": "new-engineer",
+      "unit": {
+        "id": "ne-12",
+        "week": 12,
+        "title": "Capstone Project and Transfer Testing",
+        "chapters": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          28
+        ],
+        "concepts": [
+          "recsys-funnel"
+        ],
+        "reading": "Revisit chapter maps and PDFs according to identified weaknesses; ch19 English PDF 1–10 (Chinese PDF 1–13).; ch24 English PDF 1–16 (Chinese PDF 1–18).; ch28 English PDF 1–11 (Chinese PDF 1–18).",
+        "deliverable": "A runnable end-to-end design, two failure paths, and a retrospective",
+        "acceptance": [
+          "A third party can reproduce the work from its documentation",
+          "Conclusions are traceable to PDFs, configuration, or output",
+          "Transfer the design to a new business setting"
+        ],
+        "questions": [
+          "Which single assumption creates the greatest system risk?",
+          "If QPS doubles, what fails first, and what evidence supports that prediction?"
+        ]
+      },
+      "source_unit_sha256": "72479415c4df529957d33ee8ad80b5212f72b4d8502207035d468dd25f083609"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-11",
+        "week": 11,
+        "title": "Reinforcement Learning and Safe Exploration",
+        "chapters": [
+          28
+        ],
+        "concepts": [
+          "exploration",
+          "safe-exploration",
+          "rl-recsys"
+        ],
+        "reading": "Readings: ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18",
+        "deliverable": "Define an MDP, non-RL baselines, and safety evaluation",
+        "acceptance": [
+          "Define states, actions, rewards, termination, and the behavior policy",
+          "Do not claim deployability when offline evaluation is unreliable"
+        ],
+        "questions": [
+          "Why must the problem be a sequential decision?",
+          "How should exploration budgets and safety floors be set?"
+        ]
+      },
+      "source_unit_sha256": "28830a9617aa89ccba91737c9c13dfcd52b800d14fb603ef12d04a426c37ed50"
+    },
+    {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-12",
+        "week": 12,
+        "title": "Research Defense and Transfer Reproduction",
+        "chapters": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          28
+        ],
+        "concepts": [
+          "offline-online-evaluation"
+        ],
+        "reading": "Revisit all chapter maps and PDFs according to evidence gaps; ch19 English PDF 1–10 (Chinese PDF 1–13).; ch24 English PDF 1–16 (Chinese PDF 1–18).; ch28 English PDF 1–11 (Chinese PDF 1–18).",
+        "deliverable": "A paper-style report, reproducible experiment package, failure cases, and deployment boundaries",
+        "acceptance": [
+          "A third party can reproduce the results, and conclusions include confidence intervals",
+          "Separate book evidence, experimental findings, and inferences",
+          "Complete a transfer test under a new data distribution"
+        ],
+        "questions": [
+          "Which conclusion is most sensitive to distribution shifts?",
+          "How do failed results change the original hypothesis?"
+        ]
+      },
+      "source_unit_sha256": "fb10183d14a0440490f8cdb1b70cf9ed36e2aef79345cde6e689d228b943bc39"
+    }
+  ]
+}

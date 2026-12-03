@@ -12,7 +12,7 @@
     if (local) {
       if (target.pathname.endsWith('/')) {
         target.pathname += path === '' ? 'knowledge-map/index.html' : path === 'knowledge-map/' ? 'index.html' : 'README.md';
-      } else if (/^(?:README\.en|(?:knowledge|learning-paths|docs|templates)\/.*)\.html$/.test(path)) {
+      } else if (/^(?:README\.en|(?:knowledge|learning-paths|docs|templates|locales/en)\/.*)\.html$/.test(path)) {
         target.pathname = target.pathname.replace(/\.html$/, '.md');
       }
     } else if (/\/README\.md$/.test(path)) {

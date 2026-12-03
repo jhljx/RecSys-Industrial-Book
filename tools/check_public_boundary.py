@@ -25,6 +25,7 @@ ALLOWED_MARKDOWN = {
     "docs/ai-native-validation-report.md",
     "docs/discoverability.md",
     "docs/local-preview.md",
+    "docs/internationalization.md",
     "CONTRIBUTING.md",
     "docs/learning-agent-guide.md",
 }
@@ -32,6 +33,8 @@ ALLOWED_MARKDOWN = {
 
 def markdown_allowed(relative: Path) -> bool:
     path = relative.as_posix()
+    if path.startswith("locales/en/"):
+        return markdown_allowed(Path(path.removeprefix("locales/en/")))
     return (
         path in ALLOWED_MARKDOWN
         or (path.startswith(".claude/skills/") and path.endswith(".md"))

@@ -36,6 +36,16 @@ jobs:
           python3 tools/build_code_pages.py
           git diff --exit-code -- knowledge-map/code-data.js knowledge-map/code/
           test -z "$(git ls-files --others --exclude-standard knowledge-map/code-data.js knowledge-map/code/)"
+      - name: Check committed English edition pages
+        run: |
+          python3 tools/build_english_pages.py
+          git diff --exit-code -- knowledge-map/en/
+          test -z "$(git ls-files --others --exclude-standard knowledge-map/en/)"
+      - name: Check language routes and English source freshness
+        run: |
+          python3 tools/build_language_routes.py
+          git diff --exit-code -- knowledge-map/language-data.js knowledge-map/en/untranslated.html
+          test -z "$(git ls-files --others --exclude-standard knowledge-map/language-data.js)"
       - name: Check committed static catalog and sitemap
         run: |
           python3 tools/build_search_pages.py
