@@ -687,7 +687,7 @@
           "How can gains be shown not to arise from content-length leakage?"
         ]
       },
-      "source_unit_sha256": "5c20fb6866c8e91e03bff69d927d3ff9430c4f07c9de5862fc3d6a5a300a86b9"
+      "source_unit_sha256": "a18098cb56a9e31b6be50fe26243e1c84cfe911f222cc149e3b56991445b6aa3"
     },
     {
       "course": "new-engineer",
@@ -1017,7 +1017,7 @@
           "What are the necessary adoption and stopping conditions for RL?"
         ]
       },
-      "source_unit_sha256": "18d212e590da62a74e51b01f256022470d9b0acf3b0102a212b59aa22ea357fb"
+      "source_unit_sha256": "5ce159da1102edfe8a3417f6a8cf1e9a2f7671b8334b6e0be4057569c2a0d84d"
     },
     {
       "course": "new-engineer",

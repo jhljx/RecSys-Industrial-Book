@@ -28,7 +28,9 @@ COURSE_PROBE = r'''<script>
 window.addEventListener('load', () => {
  const anchor=document.querySelector('[data-language-switch]');
  const checks=[{name:'course-specific Chinese route',ok:!!anchor && anchor.href.includes('/learning-paths/graduate.')},
- {name:'all translated units',ok:document.querySelectorAll('article.boundary').length===24},
+ {name:'all translated units',ok:document.querySelectorAll('article.course-card').length===24},
+ {name:'courses fit viewport',ok:document.documentElement.scrollWidth<=window.innerWidth},
+ {name:'weeks in order',ok:[...document.querySelectorAll('.course-section')].every(section=>[...section.querySelectorAll('article .overline')].every((el,i)=>el.textContent.startsWith(`WEEK ${i+1} /`)))},
  {name:'English learning tasks',ok:!/[\u4e00-\u9fff]/.test(document.querySelector('main').textContent)}];
  const marker=document.createElement('output');marker.id='browser-test-result';marker.textContent=JSON.stringify(checks);document.body.append(marker);
 });</script>'''

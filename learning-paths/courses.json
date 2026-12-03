@@ -477,7 +477,7 @@
             "flowtime-personal-prior",
             "tpm-progressive-regression"
           ],
-          "reading": "ch23 PDF 2-46；ch28 PDF 3-18",
+          "reading": "ch22 PDF 2-37；ch23 PDF 2-46；ch28 PDF 3-18",
           "deliverable": "时长标签方案与安全探索决策表",
           "acceptance": [
             "处理长尾分布、校准和异常值",
@@ -981,7 +981,7 @@
             "flowtime-personal-prior",
             "tpm-progressive-regression"
           ],
-          "reading": "ch23 PDF 2-46",
+          "reading": "ch22 PDF 2-37；ch23 PDF 2-46",
           "deliverable": "阈值、加权、分桶或分布建模对比",
           "acceptance": [
             "报告校准、内容时长分群和置信区间",

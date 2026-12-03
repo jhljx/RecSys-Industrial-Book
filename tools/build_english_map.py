@@ -117,17 +117,34 @@ def main(root: Path = ROOT) -> None:
     sections = []
     for path in data['paths']:
         cards = []
-        for row in courses:
-            if row['course'] != path['id']:
+        by_id = {row['unit']['id']: row['unit'] for row in courses if row['course'] == path['id']}
+        for original in path['units']:
+            if original['id'] not in by_id:
                 continue
-            unit = row['unit']
+            unit = by_id[original['id']]
             checks = ''.join('<li>' + escape(s) + '</li>' for s in unit['acceptance'])
             questions = ''.join('<li>' + escape(s) + '</li>' for s in unit['questions'])
             practice = ''.join('<pre><code>' + escape(s) + '</code></pre>' for s in unit.get('practice', []))
-            links = ' · '.join(f'<a href="./reader.html#ch{n}&amp;page=1">Chapter {n}: {escape(chapters[n]["title"])}</a>' for n in unit['chapters'])
-            cards.append(f'<article class="boundary" id="{unit["id"]}"><span class="overline">WEEK {unit["week"]} / {unit["id"]}</span><h3>{escape(unit["title"])}</h3><p>{links}</p><p>{escape(unit["reading"])}</p><h4>Deliverable</h4><p>{escape(unit["deliverable"])}</p><h4>Acceptance checks</h4><ul>{checks}</ul><h4>Questions</h4><ul>{questions}</ul>{practice}<details><summary>Stable concept IDs</summary><p>{escape(", ".join(unit["concepts"]))}</p></details></article>')
-        sections.append(f'<section id="{path["id"]}"><h2>{escape(path["title"])}</h2><p>{escape(path["audience"])}</p>{"".join(cards)}</section>')
-    (out / 'courses.html').write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>English Learning Paths | Industrial Recommender Systems</title><meta name="description" content="Study industrial recommender systems through two English courses, with chapter readings, practical tasks, deliverables, and acceptance checks."><link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/courses.html"><link rel="stylesheet" href="../style.css"><script src="../site-links.js" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body><header class="site-header"><a class="brand" href="./map.html">RECSYS / Learning paths</a><nav><a href="./index.html">Chapters</a><a href="../../learning-paths/new-engineer.md" lang="zh-CN">简体中文</a></nav></header><main><h1>English learning paths</h1><p>Practice runs locally. PDF readings explicitly name their language; English and Chinese pagination differ. Course translations do not imply the corresponding book chapters are translated.</p>' + ''.join(sections) + '</main></body></html>')
+            links = ''.join(f'<a href="./reader.html#ch{n}&amp;page=1">Chapter {n}: {escape(chapters[n]["title"])}</a>' for n in unit['chapters'])
+            card_class = 'course-card course-card--capstone' if unit['id'].endswith('-12') else 'course-card'
+            cards.append(f'<article class="{card_class}" id="{unit["id"]}"><span class="overline">WEEK {unit["week"]} / {unit["id"]}</span><h3>{escape(unit["title"])}</h3><div class="course-chapters">{links}</div><p class="course-reading">{escape(unit["reading"])}</p><h4>Deliverable</h4><p>{escape(unit["deliverable"])}</p><h4>Acceptance checks</h4><ul>{checks}</ul><h4>Questions</h4><ul>{questions}</ul>{practice}<details><summary>Stable concept IDs</summary><p>{escape(", ".join(unit["concepts"]))}</p></details></article>')
+        sections.append(f'<section class="course-section" id="{path["id"]}"><div class="section-heading"><div><h2>{escape(path["title"])}</h2><p>{escape(path["audience"])}</p></div></div><div class="course-card-grid">{"".join(cards)}</div></section>')
+    (out / 'courses.html').write_text("""<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Learning Paths | Industrial Recommender Systems</title>
+<meta name="description" content="Study industrial recommender systems through two English courses, with chapter readings, practical tasks, deliverables, and acceptance checks.">
+<link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/courses.html">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./style.css?v=english-layout-2">
+<script src="../site-links.js" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ Learning paths</span></a>
+<nav aria-label="Main navigation"><a href="./map.html">Knowledge map</a><a href="./index.html">Chapters</a><a href="./reader.html">Read PDFs</a><a href="../../learning-paths/new-engineer.md" lang="zh-CN">简体中文</a></nav></header>
+<main id="main" class="english-courses"><div class="courses-intro"><span class="overline">TWO PATHS / TWELVE WEEKS</span>
+<h1>English learning paths</h1><p>Choose the engineering or research path. Each week connects chapter readings with a practical deliverable and acceptance checks.</p>
+<nav class="courses-nav" aria-label="Choose a learning path"><a class="button primary" href="#new-engineer">New Engineer Path</a><a class="button secondary" href="#graduate">Graduate Research Path</a></nav>
+<p class="courses-note">Practice runs locally. PDF readings name their language and use each chapter file's page positions.</p></div>""" + ''.join(sections) +
+        '<footer><span>Recommender Systems / Learning paths</span><a href="#main">Back to top ↑</a></footer></main></body></html>')
+
     (out / 'map-data.js').write_text('/* Generated English curated metadata. */\nwindow.KNOWLEDGE_MAP = '
                                   + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
     replacements = json.loads((root / 'locales/en/map-ui.json').read_text())['replacements']

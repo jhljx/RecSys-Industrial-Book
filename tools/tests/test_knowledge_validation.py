@@ -16,6 +16,14 @@ import check_knowledge  # noqa: E402
 
 
 class KnowledgeValidationTest(unittest.TestCase):
+    def test_published_knowledge_and_courses_pass_validation(self) -> None:
+        # Negative tests can pass even when the unmodified catalog is invalid.
+        # Exercise the same real metadata entrypoint that runs first in CI.
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            check_knowledge.main()
+        self.assertIn("knowledge check passed", output.getvalue())
+
     def test_pdf_page_count_ignores_bookmark_count(self) -> None:
         objects = [
             b"<< /Type /Catalog /Pages 2 0 R /Outlines 5 0 R >>",

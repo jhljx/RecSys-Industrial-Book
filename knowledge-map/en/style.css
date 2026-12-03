@@ -1,2 +1,27 @@
 .hero h1{font-size:clamp(38px,5vw,68px);max-width:1050px;letter-spacing:-.035em}.hero>p{max-width:820px}.edition-status{margin-top:30px!important;font-size:14px!important;color:var(--color-text-secondary)}.chapter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.chapter{background:var(--color-bg-card);border:1px solid var(--color-border);padding:24px;scroll-margin-top:20px}.chapter h3{font:600 23px/1.4 var(--serif);color:var(--color-text-primary);margin:12px 0}.chapter p{font-size:14px}.chapter a{color:#9b3924;text-underline-offset:3px}.pdf-reader{max-width:1280px;margin:auto;padding:28px 36px}.pdf-reader h1{font:600 32px/1.3 var(--serif)}.edition-frame{display:block;width:100%;height:75vh;min-height:400px;border:1px solid var(--color-border);background:white}@media(max-width:900px){.chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.chapter-grid{grid-template-columns:1fr}.pdf-reader{padding:24px 20px}.hero h1{font-size:38px}}
 .edition-reader-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px}.edition-reader-layout aside{max-height:85vh;overflow:auto}.edition-reader-layout ul{padding-left:20px}.edition-reader-layout li{margin:10px 0;font-size:13px}.edition-reader-layout a[aria-current=page]{color:var(--color-accent);font-weight:700}#page-form{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:16px 0}#page-number{width:80px;padding:6px}@media(max-width:700px){.edition-reader-layout{grid-template-columns:1fr}.edition-reader-layout aside{max-height:220px}}
+
+/* Standalone learning paths use their own content width and card spacing. */
+.english-courses{max-width:1280px;margin:0 auto;padding:48px 36px 0;overflow:visible}
+.courses-intro{max-width:820px;margin-bottom:40px}
+.courses-intro h1{font:650 clamp(34px,4.5vw,54px)/1.15 var(--serif);letter-spacing:-.035em;color:var(--color-text-primary);margin:14px 0 20px}
+.courses-intro>p{margin:0 0 20px}
+.courses-nav{gap:12px;margin:24px 0 18px}
+.courses-note{font-size:13px;color:var(--color-text-secondary)}
+.english-courses .course-section{padding:36px 0 48px;scroll-margin-top:24px;border-top:1px solid var(--color-border)}
+.course-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.course-card{min-width:0;background:var(--color-bg-card);border:1px solid var(--color-border);padding:26px}
+.course-card h3{font:650 24px/1.3 var(--serif);color:var(--color-text-primary);margin:12px 0 18px;overflow-wrap:anywhere}
+.course-card h4{font-size:13px;letter-spacing:.02em;color:var(--color-text-primary);margin:22px 0 8px}
+.course-card p,.course-card li{font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+.course-card p{margin:8px 0}.course-card ul{padding-left:20px;margin:8px 0}.course-card li+li{margin-top:5px}
+.course-chapters{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+.course-chapters a{font-size:12px;line-height:1.5;text-decoration:none;color:var(--color-text-body);border:1px solid var(--color-border);background:var(--color-bg-subtle);padding:5px 8px;overflow-wrap:anywhere;max-width:100%}
+.course-chapters a:hover{border-color:var(--color-accent);color:var(--color-accent)}
+.course-card .course-reading{font-size:13px;color:var(--color-text-secondary);border-left:2px solid var(--color-border);padding-left:12px}
+.course-card pre{max-width:100%;overflow:auto;background:var(--color-bg-subtle);border:1px solid var(--color-divider);padding:12px;font-size:12px;line-height:1.6}
+.course-card details{border-top:1px solid var(--color-divider);padding-top:14px;margin-top:20px;font-size:12px;color:var(--color-text-secondary)}
+.course-card summary{cursor:pointer}.course-card details p{font-size:12px}
+.course-card--capstone{grid-column:1/-1}
+.english-courses footer{padding:28px 0 36px}
+@media(max-width:760px){.english-courses{padding:32px 20px 0}.course-card-grid{grid-template-columns:1fr}.course-card{padding:22px}.course-card h3{font-size:22px}.english-courses .course-section{padding:28px 0 36px}.courses-nav .button{justify-content:center}}

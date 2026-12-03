@@ -12,7 +12,7 @@
   };
   for (const row of rows) {
     const a = document.createElement('a'); a.href = `#ch${row.number}&page=1`;
-    a.dataset.chapter = String(row.number); a.textContent = `Chapter ${row.number}: ${row.title}${row.pdf ? ' — English' : ' — Chinese PDF'}`;
+    a.dataset.chapter = String(row.number); a.textContent = `Chapter ${row.number}: ${row.title}${row.pdf ? '' : ' — Chinese PDF'}`;
     const item = document.createElement('li'); item.append(a); $('chapter-list').append(item);
   }
   const render = () => {

@@ -13,6 +13,7 @@ window.addEventListener('load', async () => {
   const checks = [];
   const check = (name, ok) => checks.push({name, ok: !!ok});
   const pause = () => new Promise(resolve => setTimeout(resolve, 100));
+  check('English chapter titles omit redundant suffix', [...document.querySelectorAll('#chapter-list a')].filter(a => window.ENGLISH_EDITIONS.find(row => String(row.number) === a.dataset.chapter)?.pdf).every(a => !a.textContent.endsWith(' — English')));
   check('English PDF selected', document.querySelector('#pdf-frame').src.includes('/editions/en/ch00.pdf'));
   check('English preview status', document.querySelector('#reader-status').textContent.includes('English translation preview'));
   const missing = window.ENGLISH_EDITIONS.find(row => !row.pdf);
