@@ -208,7 +208,7 @@
       appendHeading(panel, `CHAPTER ${String(c.number).padStart(2, '0')} / ${groups.get(c.group).title}`, c.title);
       const actions = el('div', 'detail-links'); add(actions, link('Read PDF ↗', `./reader.html#ch${c.number}`), link('Open PDF directly ↗', c.pdf), link('Chapter reading map ↗', c.map));
       addAgentCommand(panel, `Chapter ${c.number}: ${c.title}`);
-      if (codeByChapter.has(c.number)) add(actions, link(`Localcode examples (${codeByChapter.get(c.number).length}) ↗`, `../code.html#ch${c.number}`));
+      if (codeByChapter.has(c.number)) add(actions, link(`Localcode examples (${codeByChapter.get(c.number).length}) ↗`, `./code.html#ch${c.number}`));
       const graphAction = el('button', 'graph-jump', 'View this chapter’s dependencies →'); graphAction.type = 'button';
       graphAction.addEventListener('click', () => { state.graphChapter = c.number; renderGraph(); $('graph').scrollIntoView({ behavior: 'smooth' }); graphChapter.focus({ preventScroll: true }); });
       add(actions, graphAction); add(panel, actions);
@@ -233,9 +233,9 @@
       add(panel, el('h4', '', 'Related code explanations'));
       const examples = codeForConcept(c);
       if (examples.length) {
-        const list = el('ul'); examples.forEach(row => add(list, add(el('li'), link(`${row.path.split('/').at(-1)} ↗`, '../' + row.url.replace(/^\.\//, ''))))); add(panel, list);
+        const list = el('ul'); examples.forEach(row => add(list, add(el('li'), link(`${row.path.split('/').at(-1)} ↗`, row.url)))); add(panel, list);
       } else add(panel, el('p', '', 'No confirmed per-concept code links. Browse chapter code by method or filename.'));
-      if (codeByChapter.has(c.chapter)) add(panel, link('Browse chapter code →', `../code.html#ch${c.chapter}`));
+      if (codeByChapter.has(c.chapter)) add(panel, link('Browse chapter code →', `./code.html#ch${c.chapter}`));
       add(panel, el('p', '', 'Code explanations derive from chapter READMEs and source structure; book claims require the original PDF pages.'));
       const prerequisites = data.edges.filter(edge => edge[1] === c.id).map(edge => concepts.get(edge[0]));
       const next = data.edges.filter(edge => edge[0] === c.id).map(edge => concepts.get(edge[1]));

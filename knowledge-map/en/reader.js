@@ -2,6 +2,7 @@
 (() => {
   'use strict';
   const rows = window.ENGLISH_EDITIONS || [];
+  const documents = window.LANGUAGE_ROUTES || {};
   const $ = id => document.getElementById(id);
   if (!rows.length) { $('reader-status').textContent = 'No released chapters are available.'; return; }
   const link = (path, page) => '../../' + path.split('/').map(encodeURIComponent).join('/') + `#page=${page}&view=FitH`;
@@ -15,6 +16,12 @@
     a.dataset.chapter = String(row.number); a.textContent = `Chapter ${row.number}: ${row.title}${row.pdf ? '' : ' — Chinese PDF'}`;
     const item = document.createElement('li'); item.append(a); $('chapter-list').append(item);
   }
+  $('chapter-count').textContent = `${rows.length} chapters · In published chapter order`;
+  const adjacent = (id, row) => {
+    const anchor = $(id);
+    if (row) { anchor.href = `#ch${row.number}&page=1`; anchor.removeAttribute('aria-disabled'); }
+    else { anchor.removeAttribute('href'); anchor.setAttribute('aria-disabled', 'true'); }
+  };
   const render = () => {
     const {row, page} = selection();
     $('chapter-title').textContent = `Chapter ${row.number}: ${row.title}`;
@@ -26,6 +33,13 @@
     $('pdf-frame').title = `${row.pdf ? 'English' : 'Chinese'} PDF: ${row.title}`;
     $('direct-pdf').href = href; $('direct-pdf').textContent = `Open ${row.pdf ? 'English' : 'Chinese'} PDF`;
     $('page-number').value = String(page);
+    const index = rows.indexOf(row);
+    adjacent('previous', rows[index - 1]); adjacent('next', rows[index + 1]);
+    const source = `knowledge/chapters/ch${String(row.number).padStart(2, '0')}.md`;
+    const guide = documents[source];
+    const guidePath = guide ? '../../' + guide.en : './map.html';
+    $('chapter-map').href = location.protocol === 'file:' ? guidePath : guidePath.replace(/\.md(?=#|$)/, '.html');
+    $('chapter-map').textContent = guide?.translated ? 'English chapter reading map ↗' : 'Chapter reading map availability ↗';
     $('chapter-list').querySelectorAll('a').forEach(a => {
       if (Number(a.dataset.chapter) === row.number) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');

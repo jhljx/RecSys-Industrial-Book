@@ -112,6 +112,8 @@ def main(root: Path = ROOT) -> None:
     out.mkdir(exist_ok=True)
     (out / 'map.html').write_text((root / 'tools/templates/english_map.html').read_text())
     data = dataset(root)
+    from build_english_catalog import render as render_catalog
+    (out / 'catalog.html').write_text(render_catalog(data, root))
     courses = json.loads((root / 'locales/en/course-updates.json').read_text())['updates']
     chapters = {c['number']: c for c in data['chapters']}
     sections = []
@@ -135,10 +137,10 @@ def main(root: Path = ROOT) -> None:
 <meta name="description" content="Study industrial recommender systems through two English courses, with chapter readings, practical tasks, deliverables, and acceptance checks.">
 <link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/courses.html">
 <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./style.css?v=english-layout-2">
-<script src="../site-links.js" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script>
+<script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ Learning paths</span></a>
-<nav aria-label="Main navigation"><a href="./map.html">Knowledge map</a><a href="./index.html">Chapters</a><a href="./reader.html">Read PDFs</a><a href="../../learning-paths/new-engineer.md" lang="zh-CN">简体中文</a></nav></header>
+<nav aria-label="Main navigation"><a href="./map.html">Knowledge map</a><a href="./index.html">Chapters</a><a href="./reader.html">Read PDFs</a><a href="./code.html">Code</a><a href="./agent.html">Local Agent</a><a href="../../learning-paths/new-engineer.md" lang="zh-CN">简体中文</a></nav></header>
 <main id="main" class="english-courses"><div class="courses-intro"><span class="overline">TWO PATHS / TWELVE WEEKS</span>
 <h1>English learning paths</h1><p>Choose the engineering or research path. Each week connects chapter readings with a practical deliverable and acceptance checks.</p>
 <nav class="courses-nav" aria-label="Choose a learning path"><a class="button primary" href="#new-engineer">New Engineer Path</a><a class="button secondary" href="#graduate">Graduate Research Path</a></nav>
@@ -152,10 +154,7 @@ def main(root: Path = ROOT) -> None:
         script = (root / 'knowledge-map' / name).read_text()
         for source, translated in replacements:
             script = script.replace(source, translated)
-        # Code pages currently remain Chinese; preserve their real URLs.
-        script = script.replace('`./code.html#', '`../code.html#')
         if name == 'app.js':
-            script = script.replace('row.url))', r"'../' + row.url.replace(/^\.\//, '')))")
             script = script.replace("  const chapters = new Map", "  $('translation-coverage').textContent = `${data.translationCoverage.chapters}/${data.translationCoverage.totalChapters} English reading maps · ${data.translationCoverage.concepts}/${data.translationCoverage.totalConcepts} English concept guides. Untranslated entries are labeled explicitly.`;\n  const chapters = new Map")
         else:
             script = script.replace('`./reader.html#ch${paper.chapter}&page=${paper.pages[0]}`',

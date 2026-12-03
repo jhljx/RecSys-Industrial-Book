@@ -1,10 +1,19 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English Edition PDF Reader | Industrial Recommender Systems Book</title>
 <meta name="description" content="Read English chapter translations with their own PDF pagination, browse all released chapters, and use explicitly labeled Chinese fallbacks when needed.">
-<link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/reader.html"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./style.css">
-<script src="./editions.js" defer></script><script src="./reader.js?v=edition-reader-2" defer></script>
-<script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
-<a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English PDF reader</span></a><nav aria-label="Reader navigation"><a href="./index.html">English catalog</a></nav></header>
-<main id="main" class="pdf-reader"><div class="edition-reader-layout"><aside><h2>Chapters</h2><ul id="chapter-list"></ul></aside><div><h1 id="chapter-title">Choose a chapter</h1><p id="reader-status" role="status"></p>
-<form id="page-form"><label for="page-number">PDF page <input id="page-number" type="number" min="1" value="1" required></label><button type="submit">Go</button> <a id="direct-pdf" href="../../editions/en/ch00.pdf">Open PDF</a></form>
-<iframe id="pdf-frame" class="edition-frame" title="Chapter PDF"></iframe><p>PDF viewers vary by browser. Use the direct PDF link if embedding is unavailable. English and Chinese page numbers are independent.</p></div></div></main></body></html>
+<link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/reader.html"><link rel="stylesheet" href="../reader.css?v=fit-1">
+<script src="./editions.js" defer></script><script src="../language-data.js" defer></script><script src="./reader.js?v=edition-reader-3" defer></script>
+<script src="../site-links.js?v=routes-2" defer></script><script src="../language.js" defer></script></head><body>
+<a class="skip" href="#reader">Skip to PDF reader</a>
+<header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ PDF reader</span></a><nav aria-label="Reader navigation"><a href="./map.html">Knowledge map</a><a href="./index.html">Book home</a><a href="../reader.html" lang="zh-CN">简体中文</a></nav></header>
+<main id="reader" class="reader-layout" tabindex="-1">
+<aside class="sidebar" aria-labelledby="chapters-heading"><h1 id="chapters-heading">Released chapters</h1><p id="chapter-count">Loading chapters…</p><nav aria-label="Chapter list"><ol id="chapter-list"></ol></nav></aside>
+<section class="reading" aria-labelledby="chapter-title">
+<div class="reading-heading"><span class="overline">ENGLISH EDITION / CHAPTER PDF</span><h2 id="chapter-title">Choose a chapter</h2><p id="reader-status" role="status" aria-live="polite"></p></div>
+<div class="controls" aria-label="Reading controls"><div class="chapter-controls"><a id="previous" href="#">← Previous chapter</a><a id="next" href="#">Next chapter →</a></div>
+<form id="page-form"><label for="page-number">PDF page</label><input id="page-number" type="number" min="1" step="1" inputmode="numeric" value="1" required aria-describedby="page-help"><button type="submit">Go</button></form></div>
+<p class="hint" id="page-help">Use the page position in this PDF, not the printed book page. Chapters start at page 1; English and Chinese pagination are independent.</p>
+<div class="pdf-area"><iframe id="pdf-frame" title="Chapter PDF" loading="eager"></iframe></div>
+<div class="fallback"><p>If your browser cannot embed PDFs or preview local files, open the original file directly.</p><a id="direct-pdf" href="../../editions/en/ch00.pdf">Open English PDF ↗</a><a id="chapter-map" href="./map.html">Chapter reading map ↗</a></div>
+</section></main>
+<footer><span>Chapter PDFs are the book text · Reading progress stays private</span><a href="./map.html">Back to knowledge map ↑</a></footer></body></html>

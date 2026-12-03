@@ -38,7 +38,7 @@ class SearchPagesTest(unittest.TestCase):
     def test_static_catalog_has_real_links_and_pdf_evidence(self):
         generated = build_search_pages.render()
         self.assertEqual(generated, (ROOT / "knowledge-map/catalog.html").read_text(encoding="utf-8"))
-        self.assertIn('<script src="./site-links.js" defer></script>', generated)
+        self.assertIn('<script src="./site-links.js?v=routes-2" defer></script>', generated)
         self.assertNotIn('window.KNOWLEDGE_MAP', generated)
         self.assertIn("双塔召回", generated)
         self.assertIn("PDF 第 60 页", generated)

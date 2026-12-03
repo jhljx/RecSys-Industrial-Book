@@ -77,14 +77,14 @@ def render(root: Path = ROOT) -> str:
 <link rel="alternate" hreflang="en" href="{BASE}knowledge-map/en/">
 <link rel="alternate" hreflang="zh-CN" href="{BASE}knowledge-map/">
 <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./style.css">
-<script src="../site-links.js" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
+<script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English edition</span></a>
-<nav aria-label="Main navigation"><a href="#chapters">Chapters</a><a href="./map.html">Knowledge map</a><a href="./courses.html">Learning paths</a><a href="./preface.html">Read the preface</a><a href="../../README.en.html">Project guide</a><a href="../index.html" lang="zh-CN">简体中文</a></nav></header>
+<nav aria-label="Main navigation"><a href="./catalog.html">Catalog</a><a href="./map.html">Knowledge map</a><a href="./reader.html">Read PDFs</a><a href="./code.html">Code</a><a href="./courses.html">Learning paths</a><a href="./agent.html">Local Agent</a><a href="../../README.en.html">Project guide</a><a href="../catalog.html" lang="zh-CN">简体中文</a></nav></header>
 <main id="main"><section class="hero"><div class="eyebrow">ENGLISH EDITION / IN PROGRESS</div>
 <h1>Recommender Systems:<br><em>Industrial Architecture and Core Algorithms</em></h1>
 <p>By Jingxin Liu. Learn how retrieval, ranking, models, data, and serving fit together in industrial recommender systems.</p>
-<p>See each chapter below for PDF language and review status. English reading maps, concept guides, learning paths, and interactive navigation accompany the available previews. Code explanations and Agent documentation are still being translated; untranslated pages retain explicit Chinese source links.</p>
+<p>See each chapter below for PDF language and review status. English reading maps, concept guides, learning paths, and interactive navigation accompany the available previews. English code descriptions and the local Agent guide cover the same public examples and workflows as the Chinese site.</p>
 <div class="hero-actions"><a class="button primary" href="./preface.html">Read the English preface</a><a class="button secondary" href="#chapters">Browse all chapters</a></div>
 <p class="edition-status">{len(rows)} released Chinese chapters · {count} English PDFs · {previews} translation previews · {reviewed} reviewed translations</p></section>
 <section id="chapters"><div class="section-heading"><div><span class="overline">CHAPTER CATALOG</span><h2>Choose a chapter</h2>
@@ -93,7 +93,7 @@ def render(root: Path = ROOT) -> str:
 <section id="roadmap" class="boundary"><span class="overline">TRANSLATION ROADMAP</span><h2>From a preview to a complete edition</h2>
 <ol><li>Validate terminology and typesetting with the full preface translation.</li><li>Translate the introductory chapters and recommendation pipeline, then the model and engineering chapters.</li><li>Review formulas, figures, tables, references, and cross-references against each released source PDF.</li><li>Translate concept navigation, learning paths, teaching-code explanations, and Agent instructions.</li></ol>
 <p>Translated PDFs have their own pagination. Cite the language, PDF filename, and PDF page. A preview is not an author-reviewed edition.</p>
-<p><a href="../../docs/internationalization.html">Translation workflow and terminology</a> · <a href="../code.html">Teaching-code explorer (Chinese interface)</a> · <a href="../agent.html">Local Agent guide (Chinese)</a></p>
+<p><a href="../../docs/internationalization.html">Translation workflow and terminology</a> · <a href="./code.html">Teaching-code explorer</a> · <a href="./agent.html">Local Agent guide</a></p>
 <p>This is a static reading site. AI Q&amp;A and personal learning progress run locally. Check the <a href="../../LICENSE">repository license</a> and the notice inside each PDF before reusing content.</p></section></main>
 <footer><span>Recommender Systems / English edition in progress</span><a href="#main">Back to top ↑</a></footer></body></html>
 '''
@@ -126,6 +126,8 @@ def main() -> None:
     rows = load_editions()
     (output / "editions.js").write_text("/* Generated edition metadata; no PDF text. */\nwindow.ENGLISH_EDITIONS = " + json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (output / "reader.html").write_text(render_reader(), encoding="utf-8")
+    from build_english_code import build as build_code
+    build_code(ROOT)
     from build_english_map import main as build_map
     build_map(ROOT)
     print("English catalog and preface reader generated")
@@ -135,13 +137,22 @@ def render_reader() -> str:
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English Edition PDF Reader | Industrial Recommender Systems Book</title>
 <meta name="description" content="Read English chapter translations with their own PDF pagination, browse all released chapters, and use explicitly labeled Chinese fallbacks when needed.">
-<link rel="canonical" href="{BASE}knowledge-map/en/reader.html"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./style.css">
-<script src="./editions.js" defer></script><script src="./reader.js?v=edition-reader-2" defer></script>
-<script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
-<a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English PDF reader</span></a><nav aria-label="Reader navigation"><a href="./index.html">English catalog</a></nav></header>
-<main id="main" class="pdf-reader"><div class="edition-reader-layout"><aside><h2>Chapters</h2><ul id="chapter-list"></ul></aside><div><h1 id="chapter-title">Choose a chapter</h1><p id="reader-status" role="status"></p>
-<form id="page-form"><label for="page-number">PDF page <input id="page-number" type="number" min="1" value="1" required></label><button type="submit">Go</button> <a id="direct-pdf" href="../../editions/en/ch00.pdf">Open PDF</a></form>
-<iframe id="pdf-frame" class="edition-frame" title="Chapter PDF"></iframe><p>PDF viewers vary by browser. Use the direct PDF link if embedding is unavailable. English and Chinese page numbers are independent.</p></div></div></main></body></html>'''
+<link rel="canonical" href="{BASE}knowledge-map/en/reader.html"><link rel="stylesheet" href="../reader.css?v=fit-1">
+<script src="./editions.js" defer></script><script src="../language-data.js" defer></script><script src="./reader.js?v=edition-reader-3" defer></script>
+<script src="../site-links.js?v=routes-2" defer></script><script src="../language.js" defer></script></head><body>
+<a class="skip" href="#reader">Skip to PDF reader</a>
+<header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ PDF reader</span></a><nav aria-label="Reader navigation"><a href="./map.html">Knowledge map</a><a href="./index.html">Book home</a><a href="../reader.html" lang="zh-CN">简体中文</a></nav></header>
+<main id="reader" class="reader-layout" tabindex="-1">
+<aside class="sidebar" aria-labelledby="chapters-heading"><h1 id="chapters-heading">Released chapters</h1><p id="chapter-count">Loading chapters…</p><nav aria-label="Chapter list"><ol id="chapter-list"></ol></nav></aside>
+<section class="reading" aria-labelledby="chapter-title">
+<div class="reading-heading"><span class="overline">ENGLISH EDITION / CHAPTER PDF</span><h2 id="chapter-title">Choose a chapter</h2><p id="reader-status" role="status" aria-live="polite"></p></div>
+<div class="controls" aria-label="Reading controls"><div class="chapter-controls"><a id="previous" href="#">← Previous chapter</a><a id="next" href="#">Next chapter →</a></div>
+<form id="page-form"><label for="page-number">PDF page</label><input id="page-number" type="number" min="1" step="1" inputmode="numeric" value="1" required aria-describedby="page-help"><button type="submit">Go</button></form></div>
+<p class="hint" id="page-help">Use the page position in this PDF, not the printed book page. Chapters start at page 1; English and Chinese pagination are independent.</p>
+<div class="pdf-area"><iframe id="pdf-frame" title="Chapter PDF" loading="eager"></iframe></div>
+<div class="fallback"><p>If your browser cannot embed PDFs or preview local files, open the original file directly.</p><a id="direct-pdf" href="../../editions/en/ch00.pdf">Open English PDF ↗</a><a id="chapter-map" href="./map.html">Chapter reading map ↗</a></div>
+</section></main>
+<footer><span>Chapter PDFs are the book text · Reading progress stays private</span><a href="./map.html">Back to knowledge map ↑</a></footer></body></html>'''
 
 
 if __name__ == "__main__":

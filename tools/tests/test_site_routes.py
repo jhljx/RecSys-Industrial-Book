@@ -91,7 +91,8 @@ class SiteRoutesTest(unittest.TestCase):
         for page in pages:
             links = parsed(page)
             if page.name == "catalog.html" or page.name == "agent.html":
-                self.assertIn('src="./site-links.js"', page.read_text(encoding="utf-8"))
+                relative = '../' if page.parent == ROOT / 'knowledge-map/en' else './'
+                self.assertIn(f'src="{relative}site-links.js?v=routes-2"', page.read_text(encoding="utf-8"))
             for href in links.targets:
                 if href.startswith("#"):
                     if href[1:] and page.parent == ROOT / "knowledge-map":

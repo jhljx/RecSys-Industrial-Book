@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Agent Setup, Search and Learning Guide | Industrial Recommender Systems</title>
+<meta name="description" content="Set up the local book Agent, search released PDFs, follow learning paths, locate teaching code, and use evidence-based engineering workflows privately.">
+<link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/agent.html">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../agent.css">
+<script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ Local Agent</span></a><nav aria-label="Main navigation"><a href="./map.html">Knowledge map</a><a href="./catalog.html">Catalog</a><a href="./reader.html">Read PDFs</a><a href="./code.html">Code</a><a href="./courses.html">Learning paths</a><a href="./agent.html">Local Agent</a><a href="../agent.html" lang="zh-CN">简体中文</a></nav></header>
+<main id="main">
+<section class="agent-hero" aria-labelledby="title"><span class="overline">LOCAL WORKFLOW / PERSONAL DATA STAYS LOCAL</span><h1 id="title">Bring the map<br><em>into your workflow.</em></h1>
+<p>Released PDFs are the authoritative book text. Concept cards provide navigation; the local CLI supports search, citations, courses, self-checks and engineering tasks. Public pages cannot read your index or learning progress.</p>
+<div class="hero-actions"><a class="button primary" href="#start">Get started ↗</a><a class="button secondary" href="#commands">Command reference</a></div></section>
+<section class="agent-section" id="start" aria-labelledby="start-title"><div class="section-heading"><div><span class="overline">01 / GET STARTED</span><h2 id="start-title">Get started locally</h2><p>Run commands from the repository root. You need Python 3.10+ and the system command <code>pdftotext</code>.</p></div></div>
+<pre><code>python3 tools/recsys_agent.py index
+python3 tools/recsys_agent.py doctor
+python3 tools/recsys_agent.py search "two-tower negative sampling"
+python3 tools/recsys_agent.py page --chapter 10 --page 60</code></pre>
+<p><code>doctor</code> should report <code>index=ready</code>. Rebuild the index after PDF updates. The index is stored only in the Git-ignored local directory <code>.recsys-agent/</code>. Run <code>python3 tools/recsys_agent.py --help</code> for all options.</p>
+<p>The CLI uses the released source chapters for its book evidence. The English reader uses the English edition's own PDF page positions; never transfer a source PDF page number to an English PDF without checking it.</p></section>
+<section class="agent-section alternate" aria-labelledby="work-title"><div class="section-heading"><div><span class="overline">02 / WORKFLOWS</span><h2 id="work-title">Choose your task</h2><p>Find PDF evidence before making a learning or engineering judgment. Navigation cards do not replace the book.</p></div></div>
+<div class="agent-grid">
+<article><span class="overline">BOOK SEARCH AND CITATIONS</span><h3>Search · Read · Explain</h3><p><code>ask --session reading</code> supports continued local questions. <code>search</code> discovers PDF pages and <code>page</code> checks the original page. Concept details provide copyable questions. Separate book evidence from supplementary explanations.</p><a href="./reader.html">Open the PDF reader →</a></article>
+<article><span class="overline">LEARNING LOOP</span><h3>Courses · Practice · Review</h3><p>Start with <code>course list</code>, <code>course start new-engineer</code> and <code>course today</code>. Submit evidence and use <code>course review</code> for delayed review.</p><a href="./courses.html">Explore both learning paths →</a></article>
+<article><span class="overline">CHAPTER CODE</span><h3>Concepts · Examples · Source</h3><p><code>code "HNSW"</code> locates chapter examples. The code explorer provides English descriptions, function entry points and the complete original source. Check PDF pages separately for claims in the book.</p><a href="./code.html">Browse chapter code →</a></article>
+<article><span class="overline">ENGINEERING TASKS</span><h3>Design · Review · Debug</h3><p><code>design</code> organizes constraints and capacity budgets; <code>review</code> identifies code risks; <code>debug</code> ranks hypotheses by evidence. A root cause requires actual telemetry.</p><a href="#commands">See command examples →</a></article></div></section>
+<section class="agent-section" id="commands" aria-labelledby="commands-title"><div class="section-heading"><div><span class="overline">COMMAND REFERENCE</span><h2 id="commands-title">Keep evidence in the loop</h2><p>These are local commands, not actions performed by the static website. Check each subcommand's help before supplying business-specific constraints.</p></div></div>
+<pre><code>python3 tools/recsys_agent.py ask --session reading
+python3 tools/recsys_agent.py course list
+python3 tools/recsys_agent.py course start new-engineer
+python3 tools/recsys_agent.py course today
+python3 tools/recsys_agent.py course review --help
+python3 tools/recsys_agent.py code "HNSW"
+python3 tools/recsys_agent.py navigate "embedding-server"
+python3 tools/recsys_agent.py design --help
+python3 tools/recsys_agent.py review --help
+python3 tools/recsys_agent.py debug --help</code></pre>
+<p>Engineering work should state the objective, traffic and latency limits, feature scale, freshness, consistency, deployment and cost constraints. Record actual runs, failure paths and recovery checks. Teaching examples marked <code>[MOCK]</code> need real integrations before production use.</p></section>
+<section class="agent-section" aria-labelledby="install-title"><div class="section-heading"><div><span class="overline">03 / INSTALL AND BOUNDARIES</span><h2 id="install-title">Use Skills in your Agent client</h2><p>Canonical Skills live in <code>.agents/skills/</code>. Install them in a target project or invoke them naturally in a session opened in this repository.</p></div></div>
+<pre><code>python3 tools/install_skills.py --client claude --target /path/to/project
+python3 tools/install_skills.py --client agents --target /path/to/project</code></pre>
+<p>Installing Skills does not copy PDFs or personal indexes. Course state stays in the Git-ignored local directory <code>.recsys-workspace/</code>. The public website has no full-text book search and does not collect your learning evidence.</p>
+<div class="hero-actions"><a class="button primary" href="./courses.html">Choose a learning path ↗</a><a class="button secondary" href="./map.html">Back to knowledge map</a></div></section>
+</main><footer><span>Recommender Systems / Local Agent</span><a href="./map.html">Back to knowledge map ↑</a></footer></body></html>

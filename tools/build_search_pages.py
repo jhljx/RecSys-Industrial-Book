@@ -82,7 +82,7 @@ def render(root: Path = ROOT) -> str:
 <title>章节与概念静态索引及 PDF 出处｜推荐系统工业架构与核心算法</title>
 <meta name="description" content="按章节浏览《推荐系统：工业架构与核心算法》已发布 PDF、阅读地图、概念卡及教学代码目录。概念入口标明可核查的 PDF 页码，覆盖召回、排序、特征和服务工程，便于查找书中依据、适用条件和后续学习主题。">
 <link rel="canonical" href="{BASE}knowledge-map/catalog.html">
-<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js" defer></script><script src="./language-data.js" defer></script><script src="./language.js" defer></script></head>
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js?v=routes-2" defer></script><script src="./language-data.js" defer></script><script src="./language.js" defer></script></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-header"><a class="brand" href="./">RECSYS <span>／ 阅读与实践</span></a><nav aria-label="页面导航"><a href="./">知识地图</a><a href="./reader.html">阅读 PDF</a><a href="./code.html">章节代码</a><a href="./en/index.html" lang="en">English</a></nav></header>
 <main id="main" class="document catalog-page"><h1>章节与概念静态索引</h1>
@@ -101,6 +101,8 @@ def sitemap_paths(root: Path, data: dict) -> list[str]:
              "knowledge-map/code.html", "knowledge-map/agent.html", "README.en.html",
              "docs/agent-guide.html", "docs/discoverability.html", "docs/local-preview.html", "cases/ann-release-checklist.html", "knowledge/", "learning-paths/new-engineer.html", "learning-paths/graduate.html"}
     paths.update({"knowledge-map/en/index.html", "knowledge-map/en/preface.html", "knowledge-map/en/map.html", "knowledge-map/en/courses.html", "knowledge-map/en/reader.html", "docs/internationalization.html"})
+    paths.update({"knowledge-map/en/catalog.html", "knowledge-map/en/code.html", "knowledge-map/en/agent.html"})
+    paths.update(path.relative_to(root).as_posix() for path in (root / "knowledge-map/en/code").glob("*.html"))
     paths.update(path.parent.relative_to(root).as_posix() + "/" if path.name == "README.md"
                  else path.relative_to(root).as_posix().replace(".md", ".html")
                  for path in (root / "locales/en").rglob("*.md"))

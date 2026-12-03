@@ -49,17 +49,24 @@ def routes(root: Path = ROOT) -> dict:
         target = row["path"] if row else None
         if source == "knowledge-map/index.html":
             target = "knowledge-map/en/map.html"
-        elif source in {"index.html", "knowledge-map/catalog.html"}:
+        elif source == "index.html":
             target = "knowledge-map/en/index.html"
+        elif source == "knowledge-map/catalog.html":
+            target = "knowledge-map/en/catalog.html"
         elif source == "README.md":
             target = "README.en.md"
         elif source == "knowledge-map/reader.html":
             target = "knowledge-map/en/reader.html"
+        elif source in {"knowledge-map/code.html", "knowledge-map/agent.html"} or source.startswith("knowledge-map/code/"):
+            candidate = source.replace("knowledge-map/", "knowledge-map/en/", 1)
+            if (root / candidate).is_file():
+                target = candidate
         elif row is None and source in {"learning-paths/new-engineer.md", "learning-paths/graduate.md"}:
             target = "knowledge-map/en/courses.html#" + path.stem
         if target is None:
             target = "knowledge-map/en/untranslated.html?source=" + quote(source, safe="")
-        result[source] = {"zh": source, "en": target, "translated": row is not None or source == "README.md"}
+        result[source] = {"zh": source, "en": target, "translated": row is not None or source == "README.md" or
+                          (target.startswith("knowledge-map/en/code") or target in {"knowledge-map/en/agent.html", "knowledge-map/en/catalog.html"})}
     return result
 
 

@@ -1,0 +1,1153 @@
+{
+  "version": 1,
+  "sources": {
+    "ch03 推荐系统评价体系/code/ch01_offline_metrics/auc_gauc.py": {
+      "description": "AUC, UAUC and GAUC, including a counterexample where global AUC selects the wrong model.",
+      "source_description_sha256": "7fa3b2b6fcaecea6737859fa9fdb4e3e9e40c02fdf0a16ab4d02549af9247e52"
+    },
+    "ch03 推荐系统评价体系/code/ch01_offline_metrics/calibration_metrics.py": {
+      "description": "Calibration with PCOC, COPC, ECE and MCE; Platt scaling and isotonic post-calibration.",
+      "source_description_sha256": "f119c0314364e0650d5e337d26a5942c590b35f5714e53561924d601e3158b5d"
+    },
+    "ch03 推荐系统评价体系/code/ch01_offline_metrics/classification_metrics.py": {
+      "description": "Accuracy, precision, recall and F1, and how classification metrics depend on the threshold.",
+      "source_description_sha256": "8b29ecfd5e0813560bba31c6f03ec1617a61002e10057e19a0d3b0e7276fc532"
+    },
+    "ch03 推荐系统评价体系/code/ch01_offline_metrics/ranking_topk_metrics.py": {
+      "description": "Ranking metrics: NDCG, MAP, MRR, HitRate@K and Recall@K.",
+      "source_description_sha256": "61449cd8f0418bcd885e8ec0efd9624b4df55158184bf622741fb5ae0cf50adc"
+    },
+    "ch03 推荐系统评价体系/code/ch02_online_metrics/core_and_guardrail_metrics.py": {
+      "description": "North-star and guardrail metrics, with a clickbait counterexample.",
+      "source_description_sha256": "a7f7568dad59347c076dae0dbc4812c72c170f6ca8462310a79e209926641fdf"
+    },
+    "ch03 推荐系统评价体系/code/ch02_online_metrics/pxtr_metrics.py": {
+      "description": "Numerator and denominator definitions for nine pxtr metrics and the consumption funnel.",
+      "source_description_sha256": "b5225dab5c82436ba46ddddfccd9d40f7e70d0f2ec505f35d147d57ec77c2ebd"
+    },
+    "ch03 推荐系统评价体系/code/ch03_ab_test/experiment_platform.py": {
+      "description": "Experiment-platform configuration, distribution, bucketing, metrics, analysis and risk controls.",
+      "source_description_sha256": "b36ebce313db9c77bba62fd9ead00378b526b2ea97c25c83561592e485877acb"
+    },
+    "ch03 推荐系统评价体系/code/ch03_ab_test/layered_traffic_split.py": {
+      "description": "Hash-based traffic splitting, checks for experimental assumptions and layer orthogonality.",
+      "source_description_sha256": "ad982d8627d92ae026f06884c5bfee815fa13725ef4fdbfbe450a83268c4d8f7"
+    },
+    "ch03 推荐系统评价体系/code/ch03_ab_test/logging_data_quality.py": {
+      "description": "Log joins, missing and duplicate events, delays, SRM and feature-snapshot consistency.",
+      "source_description_sha256": "5fe3d8d56353af3005a9362170cbd338269235866fa2db2f3f7d08403df54bc1"
+    },
+    "ch03 推荐系统评价体系/code/ch03_ab_test/rollout_iteration.py": {
+      "description": "Staged rollout from 5% to 100%, novelty effects and a 1% holdout.",
+      "source_description_sha256": "b108f2dd1c59f683c0e05ad6c4ea69d3e9039916375cd1016933670c638a3eae"
+    },
+    "ch03 推荐系统评价体系/code/ch03_ab_test/significance_testing.py": {
+      "description": "A/A tests, Welch's t-test, two-proportion z-tests, sample size and multiple-testing corrections.",
+      "source_description_sha256": "0555aa8d7bb042dfd2e1828c97c49ec94d977944e8c11d41fdfcf5070f2a4f3f"
+    },
+    "ch03 推荐系统评价体系/code/ch04_monitoring/anomaly_alerting.py": {
+      "description": "Metric collection, year-over-year and period comparisons, quantiles, robust z-scores and alert suppression.",
+      "source_description_sha256": "2bd2886261caade2c997275beb177784c6c6ca0e42cbe57d4009d7556be76a91"
+    },
+    "ch03 推荐系统评价体系/code/ch04_monitoring/degradation_fallback.py": {
+      "description": "Circuit breaking, staged degradation, half-open probes, recovery and degradation monitoring.",
+      "source_description_sha256": "614a16ec4c0410b831f75a5f93ea25b51c94c4db222cbbf2266ad77664e85509"
+    },
+    "ch03 推荐系统评价体系/code/ch04_monitoring/module_metric_dashboard.py": {
+      "description": "Per-module dashboards across the pipeline and diagnosis of four failure scenarios.",
+      "source_description_sha256": "a02a507fea30f597d2c1fb5edd710dec04e6c43170154ee20c59a074454ecb0e"
+    },
+    "ch04 召回与过滤模块/code/ch01_why_retrieval/cascade_budget_simulation.py": {
+      "description": "Compute-budget analysis and measurements of quality loss through a cascading funnel.",
+      "source_description_sha256": "aa19367700b93820aba08234bc359b6cea1ea93f7a8ec6066fddb00893a98d54"
+    },
+    "ch04 召回与过滤模块/code/ch02_multi_channel/multi_channel_retrieval_service.py": {
+      "description": "[MOCK] Concurrent multi-channel retrieval with quotas, deduplication, fallback and load testing.",
+      "source_description_sha256": "9a96b47dea5b93bc56ad0e63f3d604ab7b87ba80682fbc7b29bf8282513c73cf"
+    },
+    "ch04 召回与过滤模块/code/ch03_retrieval_taxonomy/collaborative_filtering_retrieval.py": {
+      "description": "Offline Item-CF, Swing and User-CF tables with online I2I and U2U2I retrieval.",
+      "source_description_sha256": "493573ad01c940c2a8772b3fe334746edd53b8f1e552e134130f36a5cb00a9d7"
+    },
+    "ch04 召回与过滤模块/code/ch03_retrieval_taxonomy/content_and_rule_retrieval.py": {
+      "description": "Tag inverted indexes and category, popularity, cold-start and operational retrieval rules.",
+      "source_description_sha256": "3bd7da8b09066ae7005155d904bae4712ba92621060bd2f888228a909082070d"
+    },
+    "ch04 召回与过滤模块/code/ch03_retrieval_taxonomy/embedding_retrieval.py": {
+      "description": "Two-tower training, item-embedding export and IVF or HNSW approximate nearest-neighbor search.",
+      "source_description_sha256": "2bc6c19ba4fc9f8ccf3ff10868e40a01bbd9daaffdbd3cb7e44e407c78f7cce2"
+    },
+    "ch04 召回与过滤模块/code/ch03_retrieval_taxonomy/graph_walk_retrieval.py": {
+      "description": "Two-hop paths, PPR graph diffusion, DeepWalk and Node2Vec.",
+      "source_description_sha256": "24430fe60d950d22a8a45368ad7949b2ee991db95d91354842213f1880e5a575"
+    },
+    "ch04 召回与过滤模块/code/ch03_retrieval_taxonomy/retrieval_path_patterns.py": {
+      "description": "Relationship paths for retrieval: U2I, I2I, A2A, U2U2I, U2I2I, I2U2U and I2I2U.",
+      "source_description_sha256": "ea3349e01bce559c2e631fac79879215845228c59a2811d144bf2ee4ed1887ad"
+    },
+    "ch04 召回与过滤模块/code/ch04_result_fusion/retrieval_fusion_pipeline.py": {
+      "description": "Deduplication with reasons, quotas, four truncation policies, monitoring, dynamic allocation and fallback.",
+      "source_description_sha256": "3b3ea955f8645cbcc483d3cc38a661cc533b59ed9af0a8e5bed0c61277cc81ac"
+    },
+    "ch04 召回与过滤模块/code/ch05_filter_and_throttle/filter_and_throttle_strategies.py": {
+      "description": "Runnable filtering and throttling rules, fatigue, frequency limits, sliding windows and token buckets.",
+      "source_description_sha256": "f594ba5ec386f716efe875f245539faa9d56bac72eb3192b175838b9ba219f20"
+    },
+    "ch04 召回与过滤模块/code/ch05_filter_and_throttle/filter_positions_pipeline.py": {
+      "description": "Compute costs of filtering before retrieval, after retrieval and after ranking.",
+      "source_description_sha256": "f77a61da32a425b2caad79a5af77fe9582274b3a43c0d0489de1242909ecb448"
+    },
+    "ch04 召回与过滤模块/code/ch05_filter_and_throttle/penalty_system.py": {
+      "description": "Decayed negative-signal aggregation, severity levels and four penalty actions.",
+      "source_description_sha256": "d854498d603743507079179e250b5f3eb698d40f49389f0e94fba9a6bfea60a8"
+    },
+    "ch04 召回与过滤模块/code/ch05_filter_and_throttle/read_history_bloom_filter.py": {
+      "description": "Bloom-filter implementation for read-history filtering and measured false-positive rates.",
+      "source_description_sha256": "855b1450e9c9e60a7858fd29484e77c3f5cfa1bd8d0ceb01494ff8227e323883"
+    },
+    "ch04 召回与过滤模块/code/ch05_filter_and_throttle/risk_control_evolution.py": {
+      "description": "Task-specific risk models, unified multimodal models and cascades of rules, small models and large models.",
+      "source_description_sha256": "d9f19f997d12d0310376f7cb5b5f06156a66101361b38a0c75ce6604189edf71"
+    },
+    "ch05 粗排模块/code/ch01_why_prerank/prerank_pipeline.py": {
+      "description": "The pre-ranking pipeline: retrieval, scoring, fusion, guaranteed delivery, quotas, truncation and ranking.",
+      "source_description_sha256": "3de5ccbdf64eb6f7355ac365b793e87b2ccb6211bb2f0e1668eccf04eead9442"
+    },
+    "ch05 粗排模块/code/ch02_prerank_model/two_tower_multi_task.py": {
+      "description": "Lightweight multi-task two-tower models with offline item computation, online dot products and Recall@K.",
+      "source_description_sha256": "ba4fcda59ed00fea2389997917df8b66ebac975637d070e0e0e60c48c9822730"
+    },
+    "ch05 粗排模块/code/ch03_pipeline_consistency/consistency_metrics_and_funnel.py": {
+      "description": "Consistency metrics, funnel losses and a sweep of the consistency strength alpha.",
+      "source_description_sha256": "1726ee426d9ce90e02029379e74e4500a39e24e69d2001357210484074b35524"
+    },
+    "ch05 粗排模块/code/ch04_multi_objective_fusion/bayesian_optimization_auto_fusion.py": {
+      "description": "Automated fusion with Gaussian processes and EI, UCB, PI and TPE search policies.",
+      "source_description_sha256": "7d2b661ce883218384798bf7821fc0a9ae25f7e2e209cc6b5d567c11dc7a20c2"
+    },
+    "ch05 粗排模块/code/ch04_multi_objective_fusion/hybrid_value_rank_fusion.py": {
+      "description": "Hybrid value and rank fusion: s = f(pxtr) times g(rank).",
+      "source_description_sha256": "74b41991557dd0a3d60ea27e223656722f1bcb2258a7604291f9e3b4faec9cd3"
+    },
+    "ch05 粗排模块/code/ch04_multi_objective_fusion/rank_based_fusion.py": {
+      "description": "Five decay transformations based on rank position.",
+      "source_description_sha256": "2b588dc7496b3a954f24147be26d5266fe9989243b5542d289715a8ad98ffeec"
+    },
+    "ch05 粗排模块/code/ch04_multi_objective_fusion/value_based_fusion.py": {
+      "description": "Value-based fusion with linear and multiplicative formulas.",
+      "source_description_sha256": "9ef41d4d553d0acd36392f5a1504c7048eeafbeb489923aac5ad0aa875eabb84"
+    },
+    "ch05 粗排模块/code/ch05_fusion_mechanism_analysis/additive_vs_multiplicative.py": {
+      "description": "Additive and multiplicative fusion: contours, bottlenecks, log space and top-K structure.",
+      "source_description_sha256": "3d824e22facd170440b4aa55151f60505dd455814df1ed8279adac7a8651b920"
+    },
+    "ch05 粗排模块/code/ch05_fusion_mechanism_analysis/gamma_traffic_sharpness.py": {
+      "description": "The exponent gamma and traffic concentration measured by Gini, entropy and HHI.",
+      "source_description_sha256": "9c21145cae179a69afd33e8a7cc57cdc6341a381c13d18cf619303ed96865bce"
+    },
+    "ch05 粗排模块/code/ch05_fusion_mechanism_analysis/generalized_product_taylor.py": {
+      "description": "Expansion of generalized multiplicative fusion and degeneration as the offset beta changes.",
+      "source_description_sha256": "11f37e8cb1b76286848c1fe3b7b32a06964149f539ab1074c01515e7c52e11d9"
+    },
+    "ch05 粗排模块/code/ch06_quota_and_truncation/guarantee_mechanism.py": {
+      "description": "Guaranteed delivery through score compensation or reserved positions.",
+      "source_description_sha256": "2c25c9945a8cdac9ead4c58476486f5af9a52a2f2187fd3a96b72091ac3a5d19"
+    },
+    "ch05 粗排模块/code/ch06_quota_and_truncation/quota_control.py": {
+      "description": "Fixed and dynamic quotas, with a PI feedback-control simulation.",
+      "source_description_sha256": "d37c07415f2e147d7f065b6cd6dc68d5c439c083449bc04c6e68154961cec6a0"
+    },
+    "ch05 粗排模块/code/ch06_quota_and_truncation/truncation_funnel_tradeoff.py": {
+      "description": "The effect of truncation length K on downstream quality and compute cost.",
+      "source_description_sha256": "d131a17561a3ddaa98ce7d1cfc53460824451d67b4ea34eaf4d57a2513650996"
+    },
+    "ch05 粗排模块/code/ch07_candidate_set_optimization/pointwise_listwise_setwise.py": {
+      "description": "Comparing pointwise, listwise and setwise modeling.",
+      "source_description_sha256": "aeadb49113fc56b48a6da989af6cfdb67851736cb61f352bea401f84de08ac1a"
+    },
+    "ch05 粗排模块/code/ch07_candidate_set_optimization/set_level_candidate_selection.py": {
+      "description": "Greedy optimization of a set-value function versus independent top-K selection.",
+      "source_description_sha256": "121c91866c2a291e3917206b968575521c96ae93dc0f1bc1d37dc6965cb86c5a"
+    },
+    "ch06 精排模块/code/ch01_ranking_architecture/ranking_pipeline.py": {
+      "description": "An in-process ranking pipeline covering scoring, fusion, control and forced insertion.",
+      "source_description_sha256": "bbd731fe3798571a45336915ea16bcfa25ec3a43b4c2e6114bdce6e48cc35ae4"
+    },
+    "ch06 精排模块/code/ch02_ranking_and_ltr_models/dnn_vs_two_tower.py": {
+      "description": "Expressiveness and compute costs of concatenation-based ranking DNNs and pre-ranking two-tower models.",
+      "source_description_sha256": "1a0669d3d6e5005a6ef7bff65b8ad8cfd596687c3ef733dd6e44f14942f6a5a8"
+    },
+    "ch06 精排模块/code/ch02_ranking_and_ltr_models/ltr_pointwise_pairwise_listwise.py": {
+      "description": "Pointwise, pairwise and listwise learning-to-rank objectives compared with the same network.",
+      "source_description_sha256": "03825807a037d4dba8095a706e100dc4c14bf4de84d7286197c23d50c8ed8cd6"
+    },
+    "ch06 精排模块/code/ch03_prediction_tasks/behavior_chain_aitm.py": {
+      "description": "Behavior dependencies and funnel consistency in SharedBottom, MMoE, PLE and AITM.",
+      "source_description_sha256": "5bdbc1aba4abb9cf8d4395288969d5ba62949d1bfa7172969d5583d15b845167"
+    },
+    "ch06 精排模块/code/ch03_prediction_tasks/dense_to_sparse_esmm.py": {
+      "description": "Using dense auxiliary feedback for sparse CVR targets: Base-CVR, MTL, CTCVR-Only and ESMM.",
+      "source_description_sha256": "6a7ad4d14150af368f0b7ae1ee46efb1403b3699d70aa26205f02b1104bd9255"
+    },
+    "ch06 精排模块/code/ch03_prediction_tasks/sample_weighting.py": {
+      "description": "Five sample-weighting schemes for live-stream gift targets and G-Value.",
+      "source_description_sha256": "fb406cb797f09d887fcdaef5b55d6c0723cd24e1c7cd98d578637d3f0f9b91c5"
+    },
+    "ch06 精排模块/code/ch03_prediction_tasks/sparse_interaction_signals.py": {
+      "description": "Progressively sparse interaction targets from CTR through LTR, CMTR, FTR and CVR.",
+      "source_description_sha256": "e06554a267b9acd504cb5cc7ae650664274fbcbf2400763412f6fe424ff4f99a"
+    },
+    "ch06 精排模块/code/ch03_prediction_tasks/watch_time_prediction.py": {
+      "description": "Watch-time prediction using direct regression, log regression, bucket classification and ordinal regression.",
+      "source_description_sha256": "b072b94e3bc3d2477a445ad0f255b5f800feadd578b4f6863363a6c02a226b4c"
+    },
+    "ch06 精排模块/code/ch04_multi_objective_fusion/cem_formula_tuning.py": {
+      "description": "Cross-entropy search with noisy or delayed feedback, high dimensionality and alternative objective functions.",
+      "source_description_sha256": "6321a8701650b001671bacd866692d5c2438d208d4a449df838fc4186cca0bec"
+    },
+    "ch06 精排模块/code/ch04_multi_objective_fusion/multiplicative_formula_shape.py": {
+      "description": "Shape analysis of alpha, beta and gamma in multiplicative fusion formulas.",
+      "source_description_sha256": "7ead6c32a2246fc90161f59af03030a206001a234c905779956049549b908c10"
+    },
+    "ch06 精排模块/code/ch04_multi_objective_fusion/rank_transform_shape.py": {
+      "description": "Five rank transformations, redistribution of discrimination and robustness to score scale.",
+      "source_description_sha256": "2cd59e41a861c440a7f915a3f7d59516872fbdbdf214cf01993495a1f5c00d6a"
+    },
+    "ch06 精排模块/code/ch05_traffic_control/cascading_traffic_control.py": {
+      "description": "Cascaded traffic control from fusion to top-K, including boost-strength tradeoffs.",
+      "source_description_sha256": "cbe10c76501e445b32819cb98d59352837be9a5517f8e5453c02fd0d483016fe"
+    },
+    "ch06 精排模块/code/ch05_traffic_control/guarantee_delivery_force_insert.py": {
+      "description": "Guaranteed delivery and forced insertion: implementations, positions, pacing and marginal delivery cost.",
+      "source_description_sha256": "d8903e5d2337bc7f8799d771ebe4f669a1c2477089bdbc346c04ba1bfc018ca0"
+    },
+    "ch06 精排模块/code/ch05_traffic_control/multi_channel_quota.py": {
+      "description": "Multi-channel quotas, constrained ranking optimization and closed-loop dynamic allocation.",
+      "source_description_sha256": "292d5194bd66c5853622eebaf7e8a9cfae9553c658c1bced4987fb006b0049db"
+    },
+    "ch07 重排模块/code/ch01_why_rerank/pointwise_vs_listwise.py": {
+      "description": "Pointwise greedy ranking versus sequence-level optimization verified by exhaustive permutations.",
+      "source_description_sha256": "9350ba91bb14e161490046d93128209c79a4d40ee6d7f4feba04452b1faec648"
+    },
+    "ch07 重排模块/code/ch01_why_rerank/position_bias.py": {
+      "description": "Fitting position-bias curves and comparing three position-weight functions.",
+      "source_description_sha256": "22f9a07d8ada5c424c926cd165582c671f466fe14023186d891ff2b1bd13f5da"
+    },
+    "ch07 重排模块/code/ch02_rerank_architecture/rerank_pipeline.py": {
+      "description": "A five-stage reranking pipeline: candidates, generation, evaluation, diversification and postprocessing.",
+      "source_description_sha256": "7e9a61542430cf49dbb0e5c38eee0a3ad1a2a32b0ab72ba41a7d14d1aab13a3d"
+    },
+    "ch07 重排模块/code/ch03_list_generation/beam_search_generation.py": {
+      "description": "Position-by-position beam search with business-constraint pruning and an exhaustive optimal baseline.",
+      "source_description_sha256": "4b83cdb4505d6df80b3757897e726951f82207947e9c41bae9aedfe1f7484696"
+    },
+    "ch07 重排模块/code/ch03_list_generation/greedy_fusion_gaussian_sampling.py": {
+      "description": "Greedy sequence generation with fusion formulas and Gaussian sampling of fusion weights.",
+      "source_description_sha256": "9a46026f8767bcf482f76d31b5fd5ffb361403d576563ef92182c9452a963dc0"
+    },
+    "ch07 重排模块/code/ch04_list_evaluation/list_selection_strategies.py": {
+      "description": "Parallel actor generation and critic selection using argmax, soft penalties, hard filtering or sampling.",
+      "source_description_sha256": "970c9b3e66362d47fe7de4f8ec69114f068f99e868844a1f27e305e3b0b47011"
+    },
+    "ch07 重排模块/code/ch04_list_evaluation/list_value_definitions.py": {
+      "description": "Three list-value definitions: position-weighted sums, threshold classification and cumulative continuation probabilities.",
+      "source_description_sha256": "c91f1e9a05d7bdf25431cafa9f7049943344f0f74b2974ebc18180e044db54c9"
+    },
+    "ch07 重排模块/code/ch04_list_evaluation/listwise_evaluator_model.py": {
+      "description": "List evaluators: pointwise baselines, GRU-based DLCM and self-attention PRM.",
+      "source_description_sha256": "de2264849cf378db2b198d8012a8c828728927e9d1588222b771b4961629e504"
+    },
+    "ch07 重排模块/code/ch05_diversity/diversity_algorithms_comparison.py": {
+      "description": "Diversity algorithms compared on the same candidates at equal relevance loss and by complexity.",
+      "source_description_sha256": "4cb50786cc5627d0c3551fa661789a8c7859f5aba103d3eac9aa8d629350ea27"
+    },
+    "ch07 重排模块/code/ch05_diversity/dpp_greedy_map.py": {
+      "description": "DPP kernel construction, greedy MAP selection and incremental Cholesky acceleration.",
+      "source_description_sha256": "6f902969e3352089e18e0a986f32f5e2e8646dd02cadc25d30991bf0f01735d5"
+    },
+    "ch07 重排模块/code/ch05_diversity/mmr_diversification.py": {
+      "description": "MMR for information retrieval and a lambda sweep for recommendation.",
+      "source_description_sha256": "77723a227efc197830d407b6a14ef21c8c7237b2e8cf1fca996866aa020682de"
+    },
+    "ch07 重排模块/code/ch05_diversity/ssd_sliding_spectrum.py": {
+      "description": "Sliding spectrum decomposition with GS, MGS, one-step MGS and sliding windows.",
+      "source_description_sha256": "e024a2a46a11e15305ae963bc9d7bd7dc9c20a75fb6d742e11e425de1c96187e"
+    },
+    "ch07 重排模块/code/ch06_post_processing/quota_injection_and_data_closure.py": {
+      "description": "Forced insertion and guaranteed delivery with [MOCK] Redis tracing and [MOCK] Kafka logging.",
+      "source_description_sha256": "18975638acb4b88d5c811f4eaa2f59751ff07b4004d7faf1a9c7edeebdaf3a6b"
+    },
+    "ch07 重排模块/code/ch06_post_processing/rule_based_shuffle_and_repair.py": {
+      "description": "Rule-based diversification, sequence validation, minimum-displacement repair and fallback completion.",
+      "source_description_sha256": "348b55c46118d4274b6bf6617b2760c148e19d5c2be9a1577edf23e0df0e7e19"
+    },
+    "ch08 混排模块/code/ch01_mixrank_problem/mixrank_pipeline.py": {
+      "description": "An end-to-end mixed-ranking pipeline with four processing stages.",
+      "source_description_sha256": "1ccf0e2f8b34388e35166df0822cf2367079786ee007e10e561eb6a309ad968a"
+    },
+    "ch08 混排模块/code/ch02_pre_processing/score_calibration.py": {
+      "description": "Score calibration with IR, SIR, Bayesian-SIR and PAVA.",
+      "source_description_sha256": "c59b7e6f7f7d9036b7544fc6ad0f95d6c630582a5bc2010c42a8855a942e2249"
+    },
+    "ch08 混排模块/code/ch02_pre_processing/score_normalization.py": {
+      "description": "Score normalization with Min-Max, LogMin-Max, Z-Score and Gaussian CDF.",
+      "source_description_sha256": "9f8b8b823efa9ee43ca41bd76376fc53259adeefea0d2b4ad8cf1b75bd9f22b1"
+    },
+    "ch08 混排模块/code/ch03_sequence_generation/auction_architecture.py": {
+      "description": "Pre-auction, full-auction and compromise architectures and their information boundaries.",
+      "source_description_sha256": "d75f70b96d50d5a6fb6b930fe298109fda01bb5c9c82abc987486acad8168de1"
+    },
+    "ch08 混排模块/code/ch03_sequence_generation/constraint_rule_engine.py": {
+      "description": "A constraint rule engine with pruned beam search.",
+      "source_description_sha256": "238031c55b20eafdce941e5eb254f777b1da01a0c06549c1179d5c703a413021"
+    },
+    "ch08 混排模块/code/ch04_sequence_ranking/length_normalization.py": {
+      "description": "Comparing sequence lengths using length normalization or mock-item padding.",
+      "source_description_sha256": "d424f79fddbe81d6eee7ef1da1c427f46de4ee3f88ea2481ea4e9f4ee8332685"
+    },
+    "ch08 混排模块/code/ch04_sequence_ranking/sequence_fusion_score.py": {
+      "description": "List fusion scores, multi-objective weights, position decay and top-one selection.",
+      "source_description_sha256": "482dba3493092f57122a7374bfb48bdb14a82f3b2e63803016f12667e824667e"
+    },
+    "ch08 混排模块/code/ch05_sequence_value/exchange_rate_value.py": {
+      "description": "Exchange rates between business values and a common value space.",
+      "source_description_sha256": "7fc94b0844a56fb8f25aef1d416683dd01e0716af3457b40224510c7cbee8883"
+    },
+    "ch08 混排模块/code/ch05_sequence_value/unified_value_model.py": {
+      "description": "A unified value model with four task heads and weighted aggregation.",
+      "source_description_sha256": "fa7ee8c39126223c18b767602649c31c8e7d800f52b79885cde3f9823df2bbee"
+    },
+    "ch08 混排模块/code/ch06_post_processing_and_control/force_insertion.py": {
+      "description": "Targeted and global forced insertion and their quota costs.",
+      "source_description_sha256": "7ee77e6c0347b5cc46d0cd673d562003b7d816e0f32f117314799614dada0715"
+    },
+    "ch08 混排模块/code/ch06_post_processing_and_control/load_control_window.py": {
+      "description": "Request-window load control and circuit-breaker protection.",
+      "source_description_sha256": "667429895625d141f05d1a2483c8fc67322a7f8ecaf34e7eac1ef52b5b9f8b5b"
+    },
+    "ch08 混排模块/code/ch06_post_processing_and_control/pid_controller.py": {
+      "description": "PID simulation, tuning tables and anti-windup control.",
+      "source_description_sha256": "ae224e6e5414839c1dffcd4d1d442a238e8cc5d631fbbce8bada3dca50ec2113"
+    },
+    "ch08 混排模块/code/ch06_post_processing_and_control/quota_and_demotion.py": {
+      "description": "Guaranteed delivery and demotion using multiplicative weights or reserved positions.",
+      "source_description_sha256": "9d0989e1eac11d99856415e46197c39a031f54bfe89d70c88e7151068d36de9d"
+    },
+    "ch09 生成式推荐模块/code/ch01_overview/item_id_vs_semantic_id.py": {
+      "description": "Item IDs and semantic IDs: vocabulary size, output-layer parameters and next-token training data.",
+      "source_description_sha256": "56c342b81a4079b00f372cc46ba97228b97657986f96fc25adbd1f13c617a1e3"
+    },
+    "ch09 生成式推荐模块/code/ch02_architecture/cascade_vs_generative.py": {
+      "description": "Cascading funnels and single-model generation: compute, candidate scale, controllability and failure impact.",
+      "source_description_sha256": "00316a887a4bf96a2a1f19b754f0d4bf6612dedec9de2f0139fe5919999dde1f"
+    },
+    "ch09 生成式推荐模块/code/ch02_architecture/gen_rec_pipeline.py": {
+      "description": "End-to-end generative recommendation with five stages and two deployment patterns.",
+      "source_description_sha256": "019d5d2eb241f3a3fc801086cb75cd80b090f3b59213d971ee6d8bb2cb301feb"
+    },
+    "ch09 生成式推荐模块/code/ch03_semantic_id/codebook_collapse.py": {
+      "description": "Codebook-collapse diagnosis and mitigation with entropy regularization, code resets and KMeans++.",
+      "source_description_sha256": "b7a7b749ab8cf0e25f9a3fdce51797edaff128ea2ac85153c281ce67061ba317"
+    },
+    "ch09 生成式推荐模块/code/ch03_semantic_id/other_tokenizers.py": {
+      "description": "PQ, FSQ and LFQ: grouped quantization and quantization without lookup tables.",
+      "source_description_sha256": "eb89d660dbb1742cfd6f8bfba09117a4e1f3abb051e0a23df3417b524e2ab80b"
+    },
+    "ch09 生成式推荐模块/code/ch03_semantic_id/rq_kmeans.py": {
+      "description": "RQ-KMeans and RQ-KMeans++ for the OneRec tokenization approach.",
+      "source_description_sha256": "c52f8768d1ea74b63ec5e64fca0461f9edea7fee83cd056794d004ad37b39278"
+    },
+    "ch09 生成式推荐模块/code/ch03_semantic_id/rq_vae.py": {
+      "description": "RQ-VAE with residual quantization and straight-through estimation.",
+      "source_description_sha256": "f6e06d3bab6e15fdc292f7c874befdbaed18a2505e1280e3417f7e56d9c18802"
+    },
+    "ch09 生成式推荐模块/code/ch04_generative_model/decoder_only_transformer.py": {
+      "description": "A decoder-only Transformer with causal masking and next-token training.",
+      "source_description_sha256": "276c85c7a2545b926c87dafc310aa6f29354835fe727c148083f33171c6e43b3"
+    },
+    "ch09 生成式推荐模块/code/ch04_generative_model/training_objectives.py": {
+      "description": "Comparing next-token, multi-token and masked training objectives.",
+      "source_description_sha256": "9a8b2722abc0168657246a27814dc83aebadc8bd0fd9d64401a35a23557dca90"
+    },
+    "ch09 生成式推荐模块/code/ch05_item_retrieval/sid_conflict_and_index.py": {
+      "description": "Semantic-ID collisions and hash, trie and ANN indexes.",
+      "source_description_sha256": "006cad18314709db3d74b68a722adc7cdacf6a0b34ace0f791245e9fe77c4182"
+    },
+    "ch09 生成式推荐模块/code/ch05_item_retrieval/trie_constrained_beam_search.py": {
+      "description": "Trie-constrained beam search that generates only valid semantic IDs.",
+      "source_description_sha256": "4f567f36482bb6ffa5a788069edc3797802359f7554df5dff2211b172e0146d3"
+    },
+    "ch09 生成式推荐模块/code/ch06_one_stage/diger_differentiable_sid.py": {
+      "description": "DIGER with Gumbel-Max and SDUD or FrqUD differentiable discretization.",
+      "source_description_sha256": "3709add2e9688c22b72c44686e17960ccd62d1c5c6ba062ab8590ca452dba451"
+    },
+    "ch09 生成式推荐模块/code/ch06_one_stage/etegrec_end_to_end.py": {
+      "description": "ETEGRec with alternating optimization and SIA or PSA alignment.",
+      "source_description_sha256": "8d62c17b271639f52218b01eb7a8fef4071f642e668c4e847d0fcb8b2d08d7fa"
+    },
+    "ch09 生成式推荐模块/code/ch06_one_stage/unisid_one_stage.py": {
+      "description": "UniSID with joint learning of embeddings and semantic IDs.",
+      "source_description_sha256": "9923e9fc2e5dc51daa4102ee2f52125ebe0b34b5e0de231ee89443900dcab7ed"
+    },
+    "ch09 生成式推荐模块/code/ch07_deployment/diffusion_lm_parallel_decode.py": {
+      "description": "Masked discrete diffusion and tradeoffs between parallel denoising steps and output quality.",
+      "source_description_sha256": "1992299d0504caed189339563d94b7f262484d6763315445121d51626ec6373c"
+    },
+    "ch09 生成式推荐模块/code/ch07_deployment/exposure_bias_and_diversity.py": {
+      "description": "Exposure-bias feedback loops and diversity constraints in beam search.",
+      "source_description_sha256": "e9854fa0f5d488ce578da3313b81a25432f27cb0d0eb1383054ca01a12495306"
+    },
+    "ch09 生成式推荐模块/code/ch07_deployment/mtp_speculative_decoding.py": {
+      "description": "Multi-token prediction heads and speculative decoding.",
+      "source_description_sha256": "20808d1de565ea8c31b1321140d05dbe7688ddbb7b8653e575af394f38ce5dd4"
+    },
+    "ch09 生成式推荐模块/code/ch08_discussion/gradient_conflict_pcgrad.py": {
+      "description": "Multi-task gradient conflicts: equal weighting, PCGrad and GradNorm.",
+      "source_description_sha256": "f84ff6a60bb3ee6e6a596e7aeacb499d8b50792aa9d045dff0c8af7fca763945"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/heterogeneous_cf.py": {
+      "description": "Heterogeneous collaborative filtering with weighted multi-behavior co-occurrence and EHCF.",
+      "source_description_sha256": "a11c8391da3931d16ccb79d494b5a2d725a269a39aa6964ffb0360e4d4981ccb"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/item_cf.py": {
+      "description": "Item-based collaborative filtering.",
+      "source_description_sha256": "86f01a90f2b2707d4e4c346c8f997b7a4e649b29a52234a46153f89bdfea9e5b"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/mf.py": {
+      "description": "Bayesian personalized ranking with matrix factorization.",
+      "source_description_sha256": "69bc103cb22dac105ad785d4f152a89e789acdfe0cdf143bf46a59da6a248b9f"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/neumf.py": {
+      "description": "NeuMF with GMF and MLP branches.",
+      "source_description_sha256": "e3776eae6f2542a0abee4222b09121c1a279afb477aaf13a06cb11ab2ddc027a"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/online_cf.py": {
+      "description": "Online collaborative filtering with incremental updates, time decay and lazy recomputation.",
+      "source_description_sha256": "e6906bdfb801ab3cac1c99449220e264abe4a47d587f12b69520fa454adae62f"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/svd.py": {
+      "description": "Truncated singular-value decomposition using Jacobi rotations.",
+      "source_description_sha256": "efe5dc768e0f870f6fd57e7694ec2f3011697ec2c3d86b1ebe72e0428a10ff3c"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/swing.py": {
+      "description": "Swing with penalties for overlap among co-occurring users.",
+      "source_description_sha256": "d07c29faf1f9686daf22fd4f6682b0aa01aaf67a3dc7eb853e10f469a5ef11e8"
+    },
+    "ch10 召回模型/code/ch01_collaborative_filtering/user_cf.py": {
+      "description": "User-based collaborative filtering.",
+      "source_description_sha256": "6efefb87092ecab4f40f7aaf7950cdddd77d199d9748bd9807e6a7ab435b1bb2"
+    },
+    "ch10 召回模型/code/ch02_graph_embedding/deepwalk.py": {
+      "description": "DeepWalk with random walks and Skip-Gram.",
+      "source_description_sha256": "afd87039c20e48ebb6300bd58c356acecf5ce7964a40f0f0ec67851a8d8962e8"
+    },
+    "ch10 召回模型/code/ch02_graph_embedding/eges.py": {
+      "description": "EGES with item-specific learnable weights for side information.",
+      "source_description_sha256": "118cdcf17683f4ad2057c3a399d0c5c4a2d88c5782aa7a99d9f5ddf620c59a86"
+    },
+    "ch10 召回模型/code/ch02_graph_embedding/node2vec.py": {
+      "description": "Node2Vec with second-order p/q-biased walks and alias sampling.",
+      "source_description_sha256": "2c16f8da23959d80a64bff9cc88c2ae389bdf201690d9c3fd469d12fce900ee3"
+    },
+    "ch10 召回模型/code/ch03_graph_network/gat.py": {
+      "description": "Graph attention networks with multi-head neighbor aggregation.",
+      "source_description_sha256": "9f2c59d4ca9f8ae769b23fcc469df2c9a5207115e2e802c4342e0c7e2873537b"
+    },
+    "ch10 召回模型/code/ch03_graph_network/gcn.py": {
+      "description": "Graph convolution using symmetrically normalized adjacency matrices.",
+      "source_description_sha256": "d884bba46ffd42a08b6f26ba89f33fc5c0acabef7720d81813aa162c00fbe572"
+    },
+    "ch10 召回模型/code/ch03_graph_network/graphsage.py": {
+      "description": "Inductive GraphSAGE with neighbor sampling and mean or pooling aggregation.",
+      "source_description_sha256": "b48b813fc921e94e1f917a05697b065c5d5e6dff26b88bbd87c633d9f28cd34e"
+    },
+    "ch10 召回模型/code/ch03_graph_network/hybridgnn.py": {
+      "description": "HybridGNN with relation-specific aggregation and cross-relation attention.",
+      "source_description_sha256": "1737d999562b693a29f8c2cc46df4dba9d5840909166681eacb9d78dcd6c5634"
+    },
+    "ch10 召回模型/code/ch03_graph_network/lightgcn.py": {
+      "description": "LightGCN without feature transformations.",
+      "source_description_sha256": "71f81881635f51b84cdd790595d9ce8e045c5035757e6a61382608cdcd68dfa9"
+    },
+    "ch10 召回模型/code/ch03_graph_network/pinsage.py": {
+      "description": "PinSage with random-walk-with-restart importance sampling and margin ranking loss.",
+      "source_description_sha256": "da60a0d3bc693df29a4758ea30760386a00bf51a4f96a29252e5b40e08624014"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/e5.py": {
+      "description": "E5 with asymmetric query and passage prefixes and hard negatives.",
+      "source_description_sha256": "217eda9be9aa290e0167d08f7320475598d94d8b11537d5192fac9b756febe0e"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/fasttext.py": {
+      "description": "FastText character n-gram hashing for out-of-vocabulary tokens.",
+      "source_description_sha256": "3adf20776ae39e6b97e0393890f48c2e50ca94f78c9a1b92f19a09a08d07325d"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/mini_bert.py": {
+      "description": "A minimal BERT Transformer encoder with masked-language pretraining.",
+      "source_description_sha256": "bbe5fa18351b879bee706cc07eb039602f2540154b8a635d49e1fafe9401e3c5"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/sentence_bert.py": {
+      "description": "Sentence-BERT with siamese networks and mean pooling.",
+      "source_description_sha256": "530c51163a33312fd1c892eacb6857b404d926a947535ebda49c11a79b66fba1"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/simcse.py": {
+      "description": "SimCSE with two dropout views and InfoNCE contrastive learning.",
+      "source_description_sha256": "32c3b612c4a38954ec427df7e3039b6ae3c7545351fa767c5d50d9dd0f4f3835"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/two_tower.py": {
+      "description": "Two-tower retrieval with in-batch negatives and softmax training.",
+      "source_description_sha256": "f06dc5e7abf9893f23b910787e4c0f4f97a501bf21c610fc3a076cb61573454a"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/two_tower_debias.py": {
+      "description": "Negative-sampling bias correction with LogQ and streaming frequency estimation.",
+      "source_description_sha256": "10279991237ac5c7d793f063039d322beabc734cd61f60d3c7d01439602c9718"
+    },
+    "ch10 召回模型/code/ch04_vector_retrieval/youtube_dnn.py": {
+      "description": "YouTubeDNN with mean-pooled behavior histories and sampled softmax.",
+      "source_description_sha256": "5f51c8d9be13904a0c23a6a04967dd6c44a3901444ea4a6df3552a21f0130b1a"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/bert4rec.py": {
+      "description": "BERT4Rec with bidirectional attention and cloze training.",
+      "source_description_sha256": "c8faa6dad6dc37f92a8e1eecef6f51a17303e97ee089e1cc92b8e70cfd7b1fcf"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/cl4srec.py": {
+      "description": "CL4SRec with cropping, masking and reordering augmentations for contrastive learning.",
+      "source_description_sha256": "ec2456aedcd8f4686cbd1505c8a6b98dbfe0e6e7157ba742f40433b72cf05236"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/gru4rec.py": {
+      "description": "GRU4Rec with session-parallel training and TOP1 or BPR losses.",
+      "source_description_sha256": "ddaeb8b11561977b782dbf4bce1f21d52e792395034dae44f7ac9edc76826498"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/icsrec.py": {
+      "description": "ICSRec with intent-prototype clustering and CICL or FICL contrastive objectives.",
+      "source_description_sha256": "684a11c83e4ad42a41d32c330344a58f1abb5cc272177062770a037c27977fff"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/item2vec.py": {
+      "description": "Item2Vec with pairwise co-occurrence within sessions, without a sliding window.",
+      "source_description_sha256": "ccea6d8899a90705bb477acaf9d4e9def541645c47af1d7c0360b540063fb852"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/list2vec.py": {
+      "description": "List2Vec with joint item-item and item-list modeling.",
+      "source_description_sha256": "b8a5dc7d63e9df33b4f336801f84ae2af218957fdbc19fc6b969c0f3ecd2cb84"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/sasrec.py": {
+      "description": "SASRec with causal self-attention.",
+      "source_description_sha256": "e703eb980efd6d38e9ff48e22cb31303908444debf5945830b80f54ccc897c5b"
+    },
+    "ch10 召回模型/code/ch05_sequence_retrieval/sdm.py": {
+      "description": "SDM with long-term and short-term interests and gated fusion.",
+      "source_description_sha256": "1b205b09d10da3820941786671dd7d9de1803f19ea64ceb885227af1a1a57ec6"
+    },
+    "ch10 召回模型/code/ch06_multi_interest/comirec.py": {
+      "description": "ComiRec dynamic-routing and self-attention variants with controllable diversity aggregation.",
+      "source_description_sha256": "e5110f6407d3f6a66484d2fe1e967cee7cb48547dc32f263c77ff91e76b3a577"
+    },
+    "ch10 召回模型/code/ch06_multi_interest/mind.py": {
+      "description": "MIND with capsule dynamic routing and label-aware attention.",
+      "source_description_sha256": "16a379dbe6a830745ee655b74552d5ad86f292672de2bdca26295041162ea4c5"
+    },
+    "ch10 召回模型/code/ch06_multi_interest/remi.py": {
+      "description": "REMI with interest-aware hard negatives and routing regularization.",
+      "source_description_sha256": "b1df89de985cdb90e9dc790848d108f3518787ceb01b4a709dcd544583a967f7"
+    },
+    "ch10 召回模型/code/ch07_others/pdn.py": {
+      "description": "PDN path modeling with a trigger network and a similarity network.",
+      "source_description_sha256": "0a95d0cdc6e084562acde1044d7f0de1a7d9fe00b141198e47f194ca7eb3c18f"
+    },
+    "ch10 召回模型/code/ch07_others/tdm.py": {
+      "description": "TDM with tree retrieval, layerwise beam search and tree rebuilding.",
+      "source_description_sha256": "cb09f878664737e1177a444da94e73ad81c4d36acd69551ef27c7c69fb62d33d"
+    },
+    "ch11 粗排模型/code/ch01_two_tower/dat.py": {
+      "description": "DAT with augmented two-tower vectors, adaptive imitation and category alignment.",
+      "source_description_sha256": "7deb783dcfb0fb7575eafcd1571609c373ff177161fc405e8450297ed56e72dd"
+    },
+    "ch11 粗排模型/code/ch01_two_tower/dssm.py": {
+      "description": "DSSM with two towers and in-batch sampled softmax.",
+      "source_description_sha256": "0e9debb64eaa72c359463205fda5a30903864abaa648dcab6c8f3d23591e935c"
+    },
+    "ch11 粗排模型/code/ch01_two_tower/dssm_transformer.py": {
+      "description": "Transformer-enhanced sequence encoding in the DSSM user tower.",
+      "source_description_sha256": "6c781721af8be57f8c25dfa72b07e7b353e3b0979d236c083a321ea005189e44"
+    },
+    "ch11 粗排模型/code/ch01_two_tower/tdssm.py": {
+      "description": "TDSSM with a static long-term MLP and short-term LSTM.",
+      "source_description_sha256": "6d31dc33c0e183528b62e346c5615d6959fc34f7e37bac3b15c53281451b8bc5"
+    },
+    "ch11 粗排模型/code/ch02_multi_tower/cross_feature_tower.py": {
+      "description": "Two towers augmented with a lightweight cross-feature tower.",
+      "source_description_sha256": "91465ca783daec8529f48061a387afaeacd10e0a95bda284c185eef934e55c12"
+    },
+    "ch11 粗排模型/code/ch02_multi_tower/delayed_feedback.py": {
+      "description": "Delayed-feedback correction for false negatives and backfill-window handling.",
+      "source_description_sha256": "d7dc90ea8418f220294120b46aabd7e8e4a67fc8da154d9dd8248e3148c00a52"
+    },
+    "ch11 粗排模型/code/ch02_multi_tower/dssm_fm.py": {
+      "description": "DSSM dot products combined with second-order FM interactions.",
+      "source_description_sha256": "a61e7d31757f24de9bc59b07f7cc347f92b13c53c74edc3e10afac8d1a9db259"
+    },
+    "ch11 粗排模型/code/ch02_multi_tower/mv_dssm.py": {
+      "description": "MV-DSSM with a shared user tower and separate item towers for each domain.",
+      "source_description_sha256": "d47ce0ccccd92613fc06e08e00b9649b39d8f4ff5f77864f24a6e23fdfce31a4"
+    },
+    "ch11 粗排模型/code/ch03_distillation/pfd.py": {
+      "description": "Privileged feature distillation.",
+      "source_description_sha256": "7779aab0f665f9d7c098587516008b1e2ed47e49c0a4d9307396389bdeb578f7"
+    },
+    "ch11 粗排模型/code/ch03_distillation/teacher_student_rocket.py": {
+      "description": "Teacher-student KL distillation and Rocket Launching.",
+      "source_description_sha256": "7b6d615a4edf0c6e735cc85205607d99af0e2a97458f731d03b8eb8b5b85cc33"
+    },
+    "ch11 粗排模型/code/ch04_prerank_dnn/cold.py": {
+      "description": "COLD with squeeze-and-excitation feature-group selection and compute-aware costs.",
+      "source_description_sha256": "6c4bb34667e234c0f1d10e37a97ab347f0644dffcd50a399eedf130aef3326c3"
+    },
+    "ch11 粗排模型/code/ch04_prerank_dnn/fscd.py": {
+      "description": "FSCD with complexity-aware variational-dropout feature selection.",
+      "source_description_sha256": "300bea9565ed2520ca0b185a93e75baf318f4284d83e30afa290315234ef5aaa"
+    },
+    "ch11 粗排模型/code/ch04_prerank_dnn/inttower.py": {
+      "description": "IntTower with Light-SE, FE-Block and CIR.",
+      "source_description_sha256": "a0de46337c94fe754225b54c2c3a25eb5d5f1f902effb0e0ade505e74a4cfce9"
+    },
+    "ch11 粗排模型/code/ch04_prerank_dnn/two_tower_dnn.py": {
+      "description": "Two-tower DNNs with cross features and a lightweight top network.",
+      "source_description_sha256": "62b54e589b314da5095b133e5e51d7826b99d28a9c45bc602626718b1a3397d1"
+    },
+    "ch11 粗排模型/code/ch05_multi_interest/hit.py": {
+      "description": "HIT with coarse generation and fine matching.",
+      "source_description_sha256": "0f32b5a559f620646e6413c8496dfa03b8616a0dabccf4bc61487f8378cca0b3"
+    },
+    "ch11 粗排模型/code/ch05_multi_interest/mvke.py": {
+      "description": "MVKE with virtual-kernel experts and VKG gating.",
+      "source_description_sha256": "95dfbd804917ed72dd36fd220482e4ee606b59901a1370fd0027ba967c7190b7"
+    },
+    "ch12 精排模型/code/ch01_traditional_ranking/ffm.py": {
+      "description": "Field-aware factorization machines.",
+      "source_description_sha256": "de7e347a7c817e842a493d83ca56bc7c4bdeb500079f16215fad3851d5b650fd"
+    },
+    "ch12 精排模型/code/ch01_traditional_ranking/fm.py": {
+      "description": "Factorization machines using the square-of-sum minus sum-of-squares identity.",
+      "source_description_sha256": "13940d4ddd0d627129a02c4601df0a81de8225c333b00a9eb8e888fa4e0c2a72"
+    },
+    "ch12 精排模型/code/ch01_traditional_ranking/gbdt_lr.py": {
+      "description": "GBDT leaf features followed by a linear classifier.",
+      "source_description_sha256": "791ca42d5a79a56235e3299bb618c11909b8ffe4789ded7d5a3f9c8af9d9eec4"
+    },
+    "ch12 精排模型/code/ch01_traditional_ranking/lr.py": {
+      "description": "Logistic regression with manually crossed features and PCOC calibration.",
+      "source_description_sha256": "04fe9c527dc85ed933ee199a2578bb2a34894dd197dd56383da338065170f7c8"
+    },
+    "ch12 精排模型/code/ch02_deep_ranking/deepfm.py": {
+      "description": "DeepFM with shared embeddings for FM and DNN components.",
+      "source_description_sha256": "3c4029987a1f33ca2c46599e3be062ee055a51b2f2f4178a17b182f9f8e0ac37"
+    },
+    "ch12 精排模型/code/ch02_deep_ranking/deepmcp.py": {
+      "description": "DeepMCP prediction, matching and correlation subnetworks.",
+      "source_description_sha256": "9b69ac38603a5a7a99c7e31c84597ccd3ba7a224a6875cc6044676256da64b3a"
+    },
+    "ch12 精排模型/code/ch02_deep_ranking/dfn.py": {
+      "description": "Deep feedback networks with positive and negative feedback interactions.",
+      "source_description_sha256": "c19f77dcfaca52a2abebdcb44a9ae608a58e53791da289a6989d8dda57d0bde5"
+    },
+    "ch12 精排模型/code/ch02_deep_ranking/dlrm.py": {
+      "description": "DLRM with explicit pairwise dot products and a top MLP.",
+      "source_description_sha256": "260c9c246cfc2e623bd0137e2fc244a8b93ad52df338f767980cde938d94dfc2"
+    },
+    "ch12 精排模型/code/ch02_deep_ranking/pnn.py": {
+      "description": "Product neural networks with inner-product IPNN or outer-product OPNN layers.",
+      "source_description_sha256": "c523abd12d594bdcf5f278cfdf816877939d7dd2c813c4f9dd7bfc2a1b9014c8"
+    },
+    "ch12 精排模型/code/ch02_deep_ranking/wide_deep.py": {
+      "description": "Wide & Deep with a generalized linear model and an embedding MLP.",
+      "source_description_sha256": "d37fcdcb5660f5d5dab119b4949590a7ba89935353eeaaf59f05f9c66c3efa30"
+    },
+    "ch12 精排模型/code/ch02_deep_ranking/xdeepfm.py": {
+      "description": "xDeepFM with explicit high-order CIN interactions and a DNN.",
+      "source_description_sha256": "7fa77a5b256cf7a657f41a487cac4c6ddfda2d6889c1a22938e494b4907ad995"
+    },
+    "ch12 精排模型/code/ch03_multi_task/mmoe.py": {
+      "description": "MMoE with shared experts and task-specific gates.",
+      "source_description_sha256": "1b5d6f9c7816211995bb0a94987d1c7c43eba9704958857b5f7282735aebbffd"
+    },
+    "ch12 精排模型/code/ch03_multi_task/ple.py": {
+      "description": "PLE and CGC with progressive separation of task-specific and shared experts.",
+      "source_description_sha256": "36a3f509578dc3acbfaadc152fdba415fa7682a380f2d697706f52b0e07ae02d"
+    },
+    "ch12 精排模型/code/ch04_attention/moe_ranking.py": {
+      "description": "Mixture-of-experts ranking with sparse top-K routing and load-balancing loss.",
+      "source_description_sha256": "b687604ca3ad02c36e047909ddee35e88e9c7d67af57ebc00fa8e2f80d2c74f2"
+    },
+    "ch12 精排模型/code/ch04_attention/target_attention.py": {
+      "description": "Target attention compared with scaled dot-product attention.",
+      "source_description_sha256": "683592e51dd7a70815bc11a345ac1279af93861df1cbf4658e4ab5a4201cca78"
+    },
+    "ch12 精排模型/code/ch05_ranking_loss/pointwise.py": {
+      "description": "Comparing BCE, pairwise, BCE-plus-pairwise, focal and ListNet losses.",
+      "source_description_sha256": "a72212a496fec18230fefb6c468e8c9039968aa31bb8e59ff846bc77e94590e6"
+    },
+    "ch15 特征工程/code/ch01_feature_system/multimodal_fusion.py": {
+      "description": "Multimodal feature fusion by concatenation, weighting or attention.",
+      "source_description_sha256": "c28cc6fbfb73d1280c87a855bd7a0fca3a35c9a7abda6e1644a4db2108773d88"
+    },
+    "ch15 特征工程/code/ch01_feature_system/user_item_context_features.py": {
+      "description": "User, item, context and behavior feature inventories and coverage measurements.",
+      "source_description_sha256": "1cacd0adf5dc28ded0646ad94dfe4f4bf378235af1d8a0b039b94b7e8def03e7"
+    },
+    "ch15 特征工程/code/ch02_representation/representation_compare.py": {
+      "description": "AUC comparisons across sparse, dense, bucketed and sequence representations.",
+      "source_description_sha256": "831c794d3ef10adcd7d7d012b1b34f2e2c731dc5b0f87a08ff7f895e3ed68ca7"
+    },
+    "ch15 特征工程/code/ch02_representation/sparse_dense_cost.py": {
+      "description": "Sparse-embedding parameters, GPU memory and four compression approaches.",
+      "source_description_sha256": "f99413813f36bcfb46d7ac8b2bcf6a10bf8538259a27ad03a040d1dfa877c821"
+    },
+    "ch15 特征工程/code/ch03_behavior_and_realtime/multi_window_behavior_features.py": {
+      "description": "Behavior features with multiple time windows, decay weights and frequency, recency and intensity profiles.",
+      "source_description_sha256": "1ec90af1fff8224a4f8834ffc7fadc2c1c0a7d532f3382b7e73c0ede0bb6d6e6"
+    },
+    "ch15 特征工程/code/ch03_behavior_and_realtime/realtime_session_features.py": {
+      "description": "Offline, near-real-time, real-time and session features, and update latency.",
+      "source_description_sha256": "1e159c5b0894c10e16a43f57ddaef3f86135349bbe9c39d92f4e0347481be4f2"
+    },
+    "ch15 特征工程/code/ch03_behavior_and_realtime/training_serving_skew.py": {
+      "description": "Training-serving skew from leakage, delays, missing values and normalization.",
+      "source_description_sha256": "775601877efe9a7c26e48c7cba6cfc5237adf7119735d6e1b3ee3efaf80153ea"
+    },
+    "ch15 特征工程/code/ch03_behavior_and_realtime/user_profile_interests.py": {
+      "description": "Long-term and short-term interests and multiple interest centers.",
+      "source_description_sha256": "604cf96c002722591c135b73c76ffc883a7600b20b6363d8dcfadb0559b868a9"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/_train_utils.py": {
+      "description": "Shared utilities for synthetic CTR data, training loops, AUC and embedding tables.",
+      "source_description_sha256": "4fa1ff3149c7deeed4866f1a109a73a85b0d025dcd3b86e2a9d8c717be52f68e"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/afn.py": {
+      "description": "AFN with logarithmic neurons and adaptive interaction orders.",
+      "source_description_sha256": "82adf2de92131938eb3050b67ca25893ea362de363de74d2a76fb792268b05dc"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/autoint.py": {
+      "description": "AutoInt with multi-head self-attention and attention visualizations.",
+      "source_description_sha256": "c0ce1ed065196ab1a302c74e9f4d16ef3f8656ad594136fbbd2b5c502085abdf"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/can.py": {
+      "description": "CAN with co-action units and multi-order interactions.",
+      "source_description_sha256": "d8dd782a920ed70678ffdc638e230a3a49e2de4b5693278dcd58cf1daab0c94b"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/dcn.py": {
+      "description": "DCN cross layers with the original vector-based interaction formula.",
+      "source_description_sha256": "7679b6a4a242961f4bc45d5a247cca59b4d7006140f44651e738ff1b3dfe6a2e"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/dcn_v2.py": {
+      "description": "DCN-V2 with full or low-rank matrices and the rank-zero vector degeneration.",
+      "source_description_sha256": "3926b1ff09f712944acafa683c57f7b72dbbc4ec6696aed39779b5015f085c40"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/fed.py": {
+      "description": "FED with dimensional, fieldwise and elementwise components.",
+      "source_description_sha256": "eefcc5f31beadf0eabce5a35fe01963703bee18408998f35d40dd30d69336345"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/fibinet.py": {
+      "description": "FiBiNet with SENET reweighting and shared or field-specific bilinear interactions.",
+      "source_description_sha256": "27e9f84c9dff4ca520df94135152557d6a837483774aab17c45b49fd5dd67d25"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/fint.py": {
+      "description": "FINT with stacked field-aware interaction layers.",
+      "source_description_sha256": "d0f0f6bbaaa79bc5a7c8e1f0d5fcfa66fe3a8b5653ffc5873b4d457dbfe66918"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/gdcn.py": {
+      "description": "GDCN with gated cross layers and serial or parallel architectures.",
+      "source_description_sha256": "7b01746fd4668bddc947360f6074b393a6c3fa45595423996c8e968b0f2c8185"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/interaction_benchmark.py": {
+      "description": "A common benchmark table for the feature-interaction models.",
+      "source_description_sha256": "d9fa733c7bfe4bcd838f1198415bef59f5210b4f51cb88878f3e0ef80f85d0d4"
+    },
+    "ch15 特征工程/code/ch04_feature_interaction/ipa.py": {
+      "description": "IPA as a combination of interaction functions, layer pooling and layer aggregation.",
+      "source_description_sha256": "46bce3228d3d58cf89b684b6aa3305d12c52bd375e425e75c807192b0ba24bad"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/_lr_utils.py": {
+      "description": "Shared synthetic CTR data with known signals and logistic regression.",
+      "source_description_sha256": "f481b37b0e78b7876581f1bd28f3ae34c773dd7b8e2d0576396a065b0e00e615"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/data_drift.py": {
+      "description": "Distribution drift measured by PSI, KL divergence and label drift.",
+      "source_description_sha256": "895d61895bc8b2cad4b5798c5fadca00d1cbb5fc88eb2b831d67504f030fcbc5"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/feature_cost_roi.py": {
+      "description": "Feature-cost decomposition and return-on-investment ranking.",
+      "source_description_sha256": "57402e0535fdcfd7c2539736007eaa17b5d40144ac66822fa6606a40900d9c36"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/feature_governance.py": {
+      "description": "Feature registries, lifecycles and retirement decisions.",
+      "source_description_sha256": "49a45c20a42690e598d6fbeb2af767a355808d95b01e537c67b08afca6bc42f2"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/feature_importance.py": {
+      "description": "Static and permutation importance and LHUC-style gating.",
+      "source_description_sha256": "347979182f3f2943e3e42d08f5b363b0aec10739209b0332fb78a47837a854cd"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/feature_leakage.py": {
+      "description": "Feature leakage from future behaviors, invalid windows and misaligned action lists.",
+      "source_description_sha256": "998fd88b090dc912763511a82b8955d489a6259b289ba2724e03ede01eaf69f2"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/feature_quality.py": {
+      "description": "Monitoring feature coverage, freshness and distribution anomalies.",
+      "source_description_sha256": "ae67d584707700b6aa9564519bb01cb23b74e04b49f9c064fdaf706649ed8e0c"
+    },
+    "ch15 特征工程/code/ch05_feature_selection/feature_redundancy.py": {
+      "description": "Feature correlation, forward marginal gains and grouped ablations.",
+      "source_description_sha256": "f36c2351444de2f7d0f33396f83b1f2217fbe42cb91afdea3cb4934c452ab219"
+    },
+    "ch15 特征工程/code/common.py": {
+      "description": "Shared synthetic streams of users, items and behavior events.",
+      "source_description_sha256": "95fa535a4c7c7f038074fbefe0052fa142e6ffd402d886e5c872a1afac3f4fb4"
+    },
+    "ch16 推荐系统离线服务/code/ch01_sample_flow/sample_join.sql": {
+      "description": "Hive SQL for non-real-time sample joins.",
+      "source_description_sha256": "3b699f010a8522c6ba2e8b9f4a98946ed32b7edd4b19e0fe1af82b076174e367"
+    },
+    "ch16 推荐系统离线服务/code/ch01_sample_flow/src/main/java/com/reco/offline/sample/FlinkSampleJoiner.java": {
+      "description": "Flink joins for standard sample streams.",
+      "source_description_sha256": "3a2379f442e3864203e2ba1759ada350ae94ddcef6593c07e1b91d6d0ef3c27d"
+    },
+    "ch16 推荐系统离线服务/code/ch01_sample_flow/src/main/java/com/reco/offline/sample/NormalSampleFlow.java": {
+      "description": "Processing logic for standard sample streams.",
+      "source_description_sha256": "04b90d8b4614ac80b80edf0b70ad58b0b1b33776157560ad13a0b20d78b67d3b"
+    },
+    "ch16 推荐系统离线服务/code/ch01_sample_flow/src/main/java/com/reco/offline/sample/SampleFlowService.java": {
+      "description": "The service entry point for standard sample streams.",
+      "source_description_sha256": "926f5e7695a5036d1029d974993c462d357e61360a19a13d8750b9d724504301"
+    },
+    "ch16 推荐系统离线服务/code/ch01_sample_flow/src/main/java/com/reco/offline/sample/SampleFlowTypes.java": {
+      "description": "Data types for standard sample streams.",
+      "source_description_sha256": "337083ca9c8d003c4a06a83463b6a36a57c46b9417684c1333c649b6f3da43b9"
+    },
+    "ch16 推荐系统离线服务/code/ch01_sample_flow/src/test/java/com/reco/offline/sample/NormalSampleFlowTest.java": {
+      "description": "Tests for standard sample streams.",
+      "source_description_sha256": "7416c3a06776cd9df694850443c82e2945291ac017063fb5efa8d01c2593d68f"
+    },
+    "ch16 推荐系统离线服务/code/ch02_rl_sample_flow/src/main/java/com/reco/offline/rl/FlinkRLJoiner.java": {
+      "description": "Flink joins for reinforcement-learning sample streams.",
+      "source_description_sha256": "c0ca4a9cad5816aa7a79d2fb7c238ca268b09be6b2e79f5bffb385df154d0aaa"
+    },
+    "ch16 推荐系统离线服务/code/ch02_rl_sample_flow/src/main/java/com/reco/offline/rl/RLSampleFlow.java": {
+      "description": "Processing logic for reinforcement-learning sample streams.",
+      "source_description_sha256": "a538ab521f933fe3f487889b774628aa0ad1c6d8d5aed427a4fb773ed2bfdafe"
+    },
+    "ch16 推荐系统离线服务/code/ch02_rl_sample_flow/src/main/java/com/reco/offline/rl/RLSampleFlowService.java": {
+      "description": "The service entry point for reinforcement-learning sample streams.",
+      "source_description_sha256": "6889ce10821432a761528be692235c80282da5e68dfffc7d8923ec1c9dd3fe38"
+    },
+    "ch16 推荐系统离线服务/code/ch02_rl_sample_flow/src/test/java/com/reco/offline/rl/RLSampleFlowTest.java": {
+      "description": "Tests for reinforcement-learning sample streams.",
+      "source_description_sha256": "de3ee70714fc8dd02091b50de80688a7fafd5297dbca40fd9cca7e2a6b521d00"
+    },
+    "ch16 推荐系统离线服务/code/ch03_behavior_log/src/main/java/com/reco/offline/behavior/BehaviorLogService.java": {
+      "description": "A behavior-log processing service.",
+      "source_description_sha256": "74e6e094aa4cd180e5754bbe7e7eed40193d2d0495cb8e02dce6bba7ef4bc0d3"
+    },
+    "ch16 推荐系统离线服务/code/ch03_behavior_log/src/test/java/com/reco/offline/behavior/BehaviorLogServiceTest.java": {
+      "description": "Tests for the behavior-log service.",
+      "source_description_sha256": "3f447e3bfbc420bb9237930906488ca58097413e15cf9e93a7af9e982e0d56ad"
+    },
+    "ch16 推荐系统离线服务/code/ch04_stat_features/src/main/java/com/reco/offline/stat/StatFeatureService.java": {
+      "description": "A statistical-feature production service.",
+      "source_description_sha256": "63c0d66b4d93ed96022465208579a8a65d5049bef955744e8d0e59448d342e1b"
+    },
+    "ch16 推荐系统离线服务/code/ch04_stat_features/src/test/java/com/reco/offline/stat/StatFeatureServiceTest.java": {
+      "description": "Tests for statistical-feature production.",
+      "source_description_sha256": "7e003ec366efe0a1c10aa657587800200e4108e8f961e49451d838f7a08cc946"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/java/src/main/java/com/reco/offline/content/ContentEmbeddingService.java": {
+      "description": "A Java service for item-content embeddings.",
+      "source_description_sha256": "88b14c9e49cb7593bb92330920e901f864104dc37a191b9e8d4157b2ff1d0309"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/java/src/main/java/com/reco/offline/content/GrpcImageEmbeddingClient.java": {
+      "description": "A gRPC client for item-content embeddings.",
+      "source_description_sha256": "36dbea1ac8177dab30a5fa363eabada3a19c1714c9c50f50c35548830062a157"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/java/src/main/java/com/reco/offline/content/proto/ImageEmbeddingRequest.java": {
+      "description": "Image-embedding request messages.",
+      "source_description_sha256": "9ce714138429b646b49877f415f7680e58fc1e70329489bc66a465d80bcd3d71"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/java/src/main/java/com/reco/offline/content/proto/ImageEmbeddingResponse.java": {
+      "description": "Image-embedding response messages.",
+      "source_description_sha256": "fc188cd892009e667112a8f120efe79ac919dce37d1922a3924778a4921ba2eb"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/java/src/main/java/com/reco/offline/content/proto/ImageEmbeddingServiceGrpc.java": {
+      "description": "Generated gRPC interfaces for the image-embedding service.",
+      "source_description_sha256": "f8efee3187d3dcf1a65fc0e79151765ed3cba4aa0a9f3725657f00c191ab12d2"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/java/src/test/java/com/reco/offline/content/ContentEmbeddingServiceTest.java": {
+      "description": "Tests for the Java content-embedding service.",
+      "source_description_sha256": "dd1db8b57bf0bc897ed5b70b1f022517b4cf14621cb545cba29e01ca686bda00"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/java/src/test/java/com/reco/offline/content/GrpcIntegrationTest.java": {
+      "description": "Java gRPC integration tests.",
+      "source_description_sha256": "3bf352822eec653336bce31b01c3c1a8ca7faae7b7205396777496d335a40732"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/src/content_embedding_service.py": {
+      "description": "A Python service for content embeddings.",
+      "source_description_sha256": "8786cc6d334c9805f3cf833e7b0d2a1d7606d17eabf91ae330d497dc0a2cf8a1"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/src/image_embedding_service_pb2.py": {
+      "description": "Protobuf-generated Python message types.",
+      "source_description_sha256": "39b62ba22822a2cf8ad836741ae9673d8c8798ce1b174031db95c43dec8603a7"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/src/image_embedding_service_pb2_grpc.py": {
+      "description": "Protobuf-generated Python gRPC stubs.",
+      "source_description_sha256": "9ceefdecf8d22c869fab109ab42ed22a5508ee0dd147cba4a1ec15fa43b496de"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/src/qwen_vl_rpc_service.py": {
+      "description": "A Qwen-VL RPC service for image-text content.",
+      "source_description_sha256": "c50cb703ae3581c1ee8429dcc2c8bae888eb101fde52ccd5a66e815f505ec55d"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/src/test_content_embedding.py": {
+      "description": "Tests for Python content embeddings.",
+      "source_description_sha256": "896048c09f21dccfa5fd17edc0b4923ff90f1c7b2bbb02f19e60a8c9a07bf40b"
+    },
+    "ch16 推荐系统离线服务/code/ch05_content_understanding/src/test_qwen_vl_rpc.py": {
+      "description": "Tests for the Qwen-VL RPC service.",
+      "source_description_sha256": "cfd5483c1d7a37a5af64cb8ad636508d784d6728e555a1d0323c9bcfe4576fe8"
+    },
+    "ch16 推荐系统离线服务/code/ch06_item_index/src/main/java/com/reco/offline/index/ItemIndexService.java": {
+      "description": "An item-index feature service.",
+      "source_description_sha256": "b4b8e7834f3473e5f85ac00bfd5281ff923ff4297ad16176922d5f75249dc752"
+    },
+    "ch16 推荐系统离线服务/code/ch06_item_index/src/test/java/com/reco/offline/index/ItemIndexServiceTest.java": {
+      "description": "Tests for the item-index service.",
+      "source_description_sha256": "87fe5dc87f8cf53b2d63b6412e108b4d3ac2a24e348af930dc1d0fd2ff2b3528"
+    },
+    "ch16 推荐系统离线服务/code/ch07_graph_storage/graph_kafka_consumer.h": {
+      "description": "An action-log consumer for graph edges.",
+      "source_description_sha256": "dfe4ca9e98e1d8798d2a750efef7d5e894ebc440d41a2bd9798b85463ad41d22"
+    },
+    "ch16 推荐系统离线服务/code/ch07_graph_storage/graph_neighbor_service.h": {
+      "description": "A one-hop graph-neighbor query service.",
+      "source_description_sha256": "71cbb16f5f8eafe2b6b7c926f4c9a72283b371a2c1fb542d0553d017670f86b3"
+    },
+    "ch16 推荐系统离线服务/code/ch07_graph_storage/graph_store.h": {
+      "description": "[MOCK] Graph-storage implementation.",
+      "source_description_sha256": "7c5eb0d7816c6a2d3e7a96aa3d903d3d1bf3d6abd4431a66058b2a642de9244a"
+    },
+    "ch16 推荐系统离线服务/code/ch07_graph_storage/graph_types.h": {
+      "description": "Shared graph-service types.",
+      "source_description_sha256": "80d64083274334300479bc0f0946e1bf9a90d14dddd197d7dc49208a3bd6a1a1"
+    },
+    "ch16 推荐系统离线服务/code/ch07_graph_storage/test_graph_service.cpp": {
+      "description": "Unit tests for graph services.",
+      "source_description_sha256": "86b764e2df64324510690f3fdb4820c6dfcb954eca1f411a87bb09f53ae9268b"
+    },
+    "ch16 推荐系统离线服务/code/ch08_offline_training/distributed_train.py": {
+      "description": "A distributed DDP training worker.",
+      "source_description_sha256": "ff24d416390c794fefee7ab746d983fbe27a300222d849e1e2443a27cd989eb6"
+    },
+    "ch16 推荐系统离线服务/code/ch08_offline_training/single_machine_train.py": {
+      "description": "Single-machine DNN training with PyTorch.",
+      "source_description_sha256": "7fe25cf8e161966499719719029aa946d09a34e0f44e231bff3d71107f25225c"
+    },
+    "ch16 推荐系统离线服务/code/ch08_offline_training/test_training.py": {
+      "description": "Unit tests for model training.",
+      "source_description_sha256": "49557a1921b108dc201eea7687bd54e11975c93236f2f4821796189090ae98c7"
+    },
+    "ch18 向量检索系统/code/ch01_ann_basics/ann_cost.py": {
+      "description": "ANN compute and storage costs, scan fraction versus recall and complexity comparisons.",
+      "source_description_sha256": "9b5056449765255d062960769797c1feda281fbee4eec74b21a00e24b763a61b"
+    },
+    "ch18 向量检索系统/code/ch02_tree_based/ball_tree.py": {
+      "description": "Ball-tree sphere merging, a documented formula correction and triangle-inequality lower bounds.",
+      "source_description_sha256": "ead0245c67e64f8f407fd050c97810da3b573060bbb29ac2b32b18d2d90d6406"
+    },
+    "ch18 向量检索系统/code/ch02_tree_based/kd_tree.py": {
+      "description": "KD-tree construction, hyperrectangle pruning and the curse of dimensionality.",
+      "source_description_sha256": "752213514cffdc907b3f881dea56c2f7bdb1bee4b19f7ca8b5fa9349ae813f0c"
+    },
+    "ch18 向量检索系统/code/ch02_tree_based/rp_tree.py": {
+      "description": "Random-projection trees, Annoy-style multiple trees and best-first search.",
+      "source_description_sha256": "d14cba2306f4d63a50e20fcb1d4e78104cbc7fbb5272ef9cea119a03b74d9347"
+    },
+    "ch18 向量检索系统/code/ch03_lsh/lsh_banding.py": {
+      "description": "LSH banding collision probabilities, S-curves and measured candidate sets.",
+      "source_description_sha256": "c19d2d66ed131386791e9022d421bfa93c0613149a77dff2b8020fadd0ceccbf"
+    },
+    "ch18 向量检索系统/code/ch03_lsh/minhash.py": {
+      "description": "Permutation and linear MinHash, including estimator variance.",
+      "source_description_sha256": "74f0038914addb5d66743faaa8cb009ce7b214df45ed69c63d738fe20e98ed4f"
+    },
+    "ch18 向量检索系统/code/ch03_lsh/simhash.py": {
+      "description": "SimHash with random hyperplanes, 64-bit fingerprints and block inverted indexes.",
+      "source_description_sha256": "0f7437d61e64440c241df8bcfc5e2223dc56eb507083f604f0948518ed8d4e10"
+    },
+    "ch18 向量检索系统/code/ch04_pq/ivfadc.py": {
+      "description": "IVF with residual product quantization and sweeps of n_probe and n_list.",
+      "source_description_sha256": "f1cae045f951f6134a2c9fc63a24e23a37d4b50582b0f722a03061e439a513e8"
+    },
+    "ch18 向量检索系统/code/ch04_pq/product_quantization.py": {
+      "description": "Product-quantization subspaces, codebooks and symmetric or asymmetric distance computation.",
+      "source_description_sha256": "2c7b6aa106d22bb3e7d33f543dd89bc74a0ad5ab95813c475b056fdf084c1adb"
+    },
+    "ch18 向量检索系统/code/ch05_hnsw/hnsw.py": {
+      "description": "HNSW layer sampling, graph construction, efSearch, M, efConstruction and edge-selection heuristics.",
+      "source_description_sha256": "464b4878ec297f6e1251d49a75e48361cc1e297b81154452b7795f770ff7fe90"
+    },
+    "ch18 向量检索系统/code/ch06_tools_and_architecture/index_lifecycle.py": {
+      "description": "Missing indexes, double-buffered switching and validation before activation.",
+      "source_description_sha256": "976aa56deef38f7cf66f1731c3707be2047736f9c561409e51840045ffdad4ab"
+    },
+    "ch18 向量检索系统/code/ch06_tools_and_architecture/tool_matrix.py": {
+      "description": "Weighted tool selection using scores that are all [MOCK].",
+      "source_description_sha256": "2ab46c563a63bce5f967d42858d00651f4db16c198586309c5e3e1d613aa60bc"
+    },
+    "ch18 向量检索系统/code/common.py": {
+      "description": "Shared clustered vectors, batched squared distances, brute-force top-K, recall and timing.",
+      "source_description_sha256": "9b48e21f28099790e7276bb66c8904d9a53c5d39d0bddd78bd88fac3f039c99f"
+    },
+    "ch22 链路一致性建模/code/cascade_data.py": {
+      "description": "Request-level cascade logs and teacher-signal generation.",
+      "source_description_sha256": "3bda98e74a8cd65dd35d532b485f96ceae32a919b81b8a2e0d867991326c69ab"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/asmol.py": {
+      "description": "ASMoL with all-scenario objectives and selective distillation.",
+      "source_description_sha256": "0b98a2d10d4a6266d40da1e72cb0a22a3fcf9857f42ece387a24f01e2134e0ba"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/copr.py": {
+      "description": "COPR with block sampling and ECPM ranking alignment.",
+      "source_description_sha256": "ad7dbbddd9d8e76d9f433e43d2d3700ddee11eccdb9851582829e795fff99410"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/cs3.py": {
+      "description": "CS3 with two-tower CAS, CTS and CMS objectives.",
+      "source_description_sha256": "2c710a6b00491652eac1c7b8aaa9b70438492daba4fd45451991bab1c2ffe4d0"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/ecmm.py": {
+      "description": "ECMM with cross-domain cascade samples and multi-task routing.",
+      "source_description_sha256": "9dbc35d3ba6e52d88f771422a923b6e9f6d020de780dcbc37902ae67df87d015"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/grace.py": {
+      "description": "GRACE with multi-threshold top-K consistency and item contrastive learning.",
+      "source_description_sha256": "3bb994ce3c18a88a813ca3a9e0ffec837840f7512064489e30b7c3d784e0f0a4"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/hccp.py": {
+      "description": "HCCP with N1-N5 samples and a hybrid objective.",
+      "source_description_sha256": "d3614ba816f22769d92c96f1449e4c5fe535955fa0b0e2dd4b16733b416a441e"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/ranktower.py": {
+      "description": "RankTower with multi-head gating, bidirectional GCAN and hybrid losses.",
+      "source_description_sha256": "442b171983a2cb2fb0802a74e288dad0e833b69b549b2d2b4913278772a2ea02"
+    },
+    "ch22 链路一致性建模/code/ch01_prerank_consistency/unirec.py": {
+      "description": "UniRec with two-stage fusion and joint preference optimization.",
+      "source_description_sha256": "78e6e5455e5510da01fb0e215bf80b5b13a587c120c8da29564e9d8c6de3119e"
+    },
+    "ch22 链路一致性建模/code/ch02_industrial_practice/cascade.py": {
+      "description": "Rank and final-stage modeling with cascading retrieval.",
+      "source_description_sha256": "f3193ea94acc7aed4f0583a2972388034332c3d7bb43d53b6e0e9cdc2bf85121"
+    },
+    "ch22 链路一致性建模/code/train_examples.py": {
+      "description": "Training and validation loops for nine methods.",
+      "source_description_sha256": "05bb3c0a6133b0a13d73886f4c32c80f20e7fcd34ff8e578691ec51169bfddee"
+    },
+    "ch22 链路一致性建模/code/verify_all.py": {
+      "description": "Mechanism assertions and per-script training entry points.",
+      "source_description_sha256": "ee6c5d6036ab44883172a4aa536ef52b23099a75fcf1d1aaed10fca80e3f9149"
+    },
+    "ch23 时长预估建模/code/ch01_threshold_labels/threshold_labels.py": {
+      "description": "Fixed, bucketed, calibrated, quantile and jointly modeled watch-time thresholds.",
+      "source_description_sha256": "527785584058aff449e71d176ae3d7b68dcabbce198baa425de67d1a4e00aa12"
+    },
+    "ch23 时长预估建模/code/ch02_weighted_binary/weighted_lr.py": {
+      "description": "Exposure-expanded data, iteration curves, long-tail errors and three watch-time weighting schemes.",
+      "source_description_sha256": "3e5c0b309341f666d9aed6e6ed0465a53f083be042475ed4ae59ea55754fd43d"
+    },
+    "ch23 时长预估建模/code/ch03_discretization/soft_label.py": {
+      "description": "One-hot and Gaussian soft labels, adaptive quantiles and two decoding methods.",
+      "source_description_sha256": "cd578058be17568fd6f83f80ca71e9cb264104e9d465043dc934fab4d59bf672"
+    },
+    "ch23 时长预估建模/code/ch04_classic_methods/cread.py": {
+      "description": "CREAD classification, restoration, ordinal regularization and EAD bucketing.",
+      "source_description_sha256": "22d09f855aedb92b593ee0e1236819ae3459b9b7f4ee013e780a8447952d81eb"
+    },
+    "ch23 时长预估建模/code/ch04_classic_methods/d2co.py": {
+      "description": "D2Co with a two-component GMM and linear or exponential corrections.",
+      "source_description_sha256": "92e736392307843ed4e98659527858c91cd04b71fe8a26abbc1ed05e632c9024"
+    },
+    "ch23 时长预估建模/code/ch04_classic_methods/d2q.py": {
+      "description": "D2Q with quantile labels and a shared model.",
+      "source_description_sha256": "ca5876d85bfc9f40f2d2cf37af6af6e3dbf4cd6081206e775dbe2718cf5125dc"
+    },
+    "ch23 时长预估建模/code/ch04_classic_methods/dvr.py": {
+      "description": "DVR with within-group WTG normalization and adversarial debiasing.",
+      "source_description_sha256": "b303092e9927019e6fd3251c523f4fa1650c60863a6a94f4503951bb6ff1d6b8"
+    },
+    "ch23 时长预估建模/code/ch04_classic_methods/egmn.py": {
+      "description": "EGMN exponential and Gaussian mixture modeling in PyTorch.",
+      "source_description_sha256": "d15c785a3f9a4a063a0d677395498c34b55045d17cf5eaafca85b93f703c06fb"
+    },
+    "ch23 时长预估建模/code/ch04_classic_methods/or_model.py": {
+      "description": "Ordinal regression with cumulative threshold classification and survival-integral decoding.",
+      "source_description_sha256": "6eabea5078af153aec4d207c792a04714e3cd6dee926e86875d0eeed11959e83"
+    },
+    "ch23 时长预估建模/code/ch04_classic_methods/tpm.py": {
+      "description": "TPM with quantile-balanced trees, leaf distributions and backdoor adjustment.",
+      "source_description_sha256": "cd6ed13e3e77ea4e02d56bf45fe35a98da1c02aebd88e7aaab3a8f45f9bd63d1"
+    },
+    "ch23 时长预估建模/code/ch05_generative/flowtime.py": {
+      "description": "FlowTime with a VAE, conditional planar flows and historical-distribution alignment in PyTorch.",
+      "source_description_sha256": "302103400b0558d15126ee28f2d5b10a3d31d0a3129221837d8c869dd49c2f9b"
+    },
+    "ch23 时长预估建模/code/ch05_generative/gr.py": {
+      "description": "Generative watch-time modeling with a DQA vocabulary, greedy decomposition and an autoregressive Transformer.",
+      "source_description_sha256": "0c339abfd37255d375f23ad1a027019c2dc4b779b3213ebda1869f144dba397d"
+    },
+    "ch23 时长预估建模/code/ch06_industrial_practice/label_design.py": {
+      "description": "Duration-bias audits for EVR, LVR, SVR and FPR label designs.",
+      "source_description_sha256": "5e79202d827ce7dc92e509c351d3ab108886bb10ade344437d0c0264b7d97609"
+    },
+    "ch23 时长预估建模/code/ch06_industrial_practice/quantile_labels.py": {
+      "description": "Quantile labels and curves, distribution drift and long-tail handling.",
+      "source_description_sha256": "86432987112c36d6d10d00e8c37ad877aec8094483cc4509b69538df2e353708"
+    },
+    "ch23 时长预估建模/code/common.py": {
+      "description": "Shared synthetic watch data, linear and logistic regression, metrics and table output.",
+      "source_description_sha256": "f5e4c84e2e04004d1b294bdd9ff6b84ef216dd9a3e85b6be04c2ac930673cc29"
+    },
+    "ch25 多任务融合/code/ch01_manual/fusion.py": {
+      "description": "Value, rank and hybrid value-rank fusion formulas.",
+      "source_description_sha256": "b439ffdbfe184ca1b4ac57edd99a0f6d67e2addb7fb39a279ea73b914841dbf6"
+    },
+    "ch25 多任务融合/code/ch02_search/search.py": {
+      "description": "Grid, random, Gaussian-process Bayesian and cross-entropy parameter search.",
+      "source_description_sha256": "075abd4ac0413c63ad4b805e6ff2becaec00035257aaa23b3772c3de40a4c6d2"
+    },
+    "ch25 多任务融合/code/ch03_learned_ltr/learned_ltr.py": {
+      "description": "Global and dynamic weights and three learning-to-rank objectives.",
+      "source_description_sha256": "75acca4e79341c6f7146475e3489f946c52838cce1011c5ce2a8f11920aba815"
+    },
+    "ch25 多任务融合/code/ch04_intel/intel.py": {
+      "description": "IntEL with intent prediction, list fusion and EA-MSE.",
+      "source_description_sha256": "72151659ed8767ce1ede2c6f7db486057c31dbf679ed3acb4bee49255fd6b812"
+    },
+    "ch25 多任务融合/code/ch05_umre/umre.py": {
+      "description": "UMRE with UMNN, dual cross-attention and reward weights.",
+      "source_description_sha256": "af2c873bb4039d1d9b37abdf43eb0c02606315522dd6b662f03d9c428d22bc52"
+    },
+    "ch25 多任务融合/code/ch06_emer/emer.py": {
+      "description": "EMER with a request-level Transformer and supervision from two sources.",
+      "source_description_sha256": "f520566f6ef1f30f267b90f0b040654eb1f14f4301ccdcda0de3852c5d6b0c2c"
+    },
+    "ch25 多任务融合/code/ch07_harmonrank/harmonrank.py": {
+      "description": "HarmonRank with shared and independent branches and soft ranking.",
+      "source_description_sha256": "d8ee171e5bbdbe0da64e463a7f63447770f83a8984db1ca423ea0bc4a2f8b29d"
+    },
+    "ch25 多任务融合/code/common.py": {
+      "description": "Request-level candidates, histories, exposures, upstream predictions and multi-objective feedback.",
+      "source_description_sha256": "90e6889968d50e7f69ad7f528c7d674ab6992c2f94efe9feaa3b2f3874adef06"
+    },
+    "ch25 多任务融合/code/verify_all.py": {
+      "description": "Method-specific mechanism checks for seven groups.",
+      "source_description_sha256": "84fcde7ac9125ad7e6c411197c967af474c325457e41d1fea631ec3b685fdacf"
+    }
+  },
+  "page_sources": {
+    "knowledge-map/agent.html": "9006e30f3ec63b6a3e49285ac4b7a11b894a9261b501ff599e393dace1a01de5",
+    "knowledge-map/code.html": "ad98bf3739a66c7a8eba16dcf34a1917c72d7d6c4737e3f96fac81dd36a50107"
+  }
+}

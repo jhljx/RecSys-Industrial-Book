@@ -80,5 +80,8 @@ jobs:
           node --check knowledge-map/reader.js
           node --check knowledge-map/code.js
           node --check knowledge-map/document.js
+          node --check knowledge-map/site-links.js
+          node --check knowledge-map/code.js
+          node --check knowledge-map/en/reader.js
       - name: Test pipeline internals (including deadline degradation)
         run: python3 -m unittest discover -s templates/recommendation-pipeline/tests -p 'test_*.py' -v

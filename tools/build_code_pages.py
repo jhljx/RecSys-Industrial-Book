@@ -97,7 +97,7 @@ def build(root: Path = ROOT) -> list[dict[str, object]]:
 <meta name="description" content="{html.escape(seo_description, quote=True)}">
 <link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/code/{url}">
 <link rel="stylesheet" href="{relative}style.css"><link rel="stylesheet" href="{relative}code.css">
-<script src="{relative}code.js" defer></script><script src="{relative}language-data.js" defer></script><script src="{relative}language.js" defer></script></head><body>
+<script src="{relative}code.js?v=bilingual-code-1" defer></script><script src="{relative}language-data.js" defer></script><script src="{relative}language.js" defer></script></head><body>
 <a class="skip" href="#main">跳到正文</a><header class="site-header"><a class="brand" href="{relative}index.html">RECSYS <span>／ 代码讲解</span></a>
 <nav aria-label="页面导航"><a href="{relative}index.html">知识地图</a><a href="{relative}code.html#ch{chapter}">代码目录</a><a href="{pdf_link}">阅读 PDF</a></nav></header>
 <main id="main" class="code-page" data-source="{html.escape(str(row['path']), quote=True)}">

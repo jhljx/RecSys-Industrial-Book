@@ -19,6 +19,8 @@ window.addEventListener('load', () => {
   check('English unit cards',document.querySelectorAll('#course-list').length>0 && !/[\u4e00-\u9fff]/.test(document.querySelector('#course-list').textContent));
   check('English chapter guide',window.KNOWLEDGE_MAP.chapters.find(c=>c.number===5).map.includes('locales/en/'));
   check('English switch returns to Chinese map',document.querySelector('[data-language-switch]').href.includes('/knowledge-map/index.html'));
+  check('English code navigation', [...document.querySelectorAll('.site-header nav a')].some(a => a.textContent === 'Code' && a.href.includes('/en/code.html')));
+  check('English Agent navigation', [...document.querySelectorAll('.site-header nav a')].some(a => a.textContent === 'Local Agent' && a.href.includes('/en/agent.html')));
   document.querySelector('#graph-chapter').value='5';document.querySelector('#graph-chapter').dispatchEvent(new Event('change',{bubbles:true}));
   check('English dependencies',document.querySelectorAll('#graph-view .graph-node').length>0);
  }catch(e){checks.push({name:String(e),ok:false});}
