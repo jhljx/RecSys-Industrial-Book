@@ -13,6 +13,26 @@ import build_language_routes as language
 
 
 class LanguageRoutesTests(unittest.TestCase):
+    def test_local_caches_do_not_change_public_routes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            public = root / "ch16 Example/code/component/README.md"
+            public.parent.mkdir(parents=True)
+            public.write_text("# Public teaching example")
+            clean_routes = language.routes(root)
+            self.assertIn(public.relative_to(root).as_posix(), clean_routes)
+            for name in (
+                "ch16 Example/code/component/.pytest_cache/README.md",
+                "ch16 Example/code/component/src/.pytest_cache/README.md",
+                "ch16 Example/code/.venv/lib/README.md",
+                "knowledge/.cache/note.md",
+                "knowledge-map/.cache/preview.html",
+            ):
+                cached = root / name
+                cached.parent.mkdir(parents=True, exist_ok=True)
+                cached.write_text("Local cache, not a public page")
+            self.assertEqual(language.routes(root), clean_routes)
+
     def test_every_static_source_page_has_a_language_destination(self):
         rows = language.routes()
         for path in (ROOT / "knowledge-map").rglob("*.html"):

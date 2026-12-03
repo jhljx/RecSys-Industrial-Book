@@ -39,7 +39,10 @@ def routes(root: Path = ROOT) -> dict:
     markdown = [*root.glob("*.md"), *(p for folder in ("knowledge", "learning-paths", "docs", "templates", "cases", "evals")
                                       for p in (root / folder).rglob("*.md")), *root.glob("ch*/code/**/README.md")]
     for path in sorted(set(html + markdown)):
-        source = path.relative_to(root).as_posix()
+        relative = path.relative_to(root)
+        if not path.is_file() or any(part.startswith(".") for part in relative.parts):
+            continue
+        source = relative.as_posix()
         if source.startswith("knowledge-map/en/") or source == "README.en.md":
             continue
         row = translated.get(source)
