@@ -25,7 +25,7 @@ Align samples and candidate populations. Compare an undistilled student, differe
 A higher student AUC without improved retention, or a larger serving budget without extra gains, does not establish useful distillation. Check truncation and downstream ranking contributions.
 
 ## Book evidence
-Original Chinese edition: `第十一章-粗排模型.pdf`, PDF pages 22–28. [Chinese PDF](../../../../ch11%20粗排模型/第十一章-粗排模型.pdf#page=22). English preview: `ch11.pdf`, PDF pages 18–24. [English PDF](../../../../editions/en/ch11.pdf#page=18). English pagination is independent.
+Original Chinese edition: `第十一章-粗排模型.pdf`, PDF pages 22–28. English preview: `ch11.pdf`, PDF pages 18–24. [English PDF](../../../../editions/en/ch11.pdf#page=18). English pagination is independent.
 
 ## Extended guidance
 Offline AUC alone is insufficient. Retention of valuable ranking candidates at equal cost is a central engineering check.

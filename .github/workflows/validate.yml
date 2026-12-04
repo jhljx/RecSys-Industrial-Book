@@ -39,8 +39,9 @@ jobs:
       - name: Check committed English edition pages
         run: |
           python3 tools/build_english_pages.py
-          git diff --exit-code -- knowledge-map/en/
-          test -z "$(git ls-files --others --exclude-standard knowledge-map/en/)"
+          git diff --exit-code -- knowledge-map/en/ _data/english_concept_links.json
+          test -z "$(git ls-files --others --exclude-standard knowledge-map/en/ _data/english_concept_links.json)"
+          python3 tools/check_english_links.py
       - name: Check language routes and English source freshness
         run: |
           python3 tools/build_language_routes.py

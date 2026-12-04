@@ -16,7 +16,7 @@ Hidden-unit contributions can be adjusted independently above a shared backbone.
 Compare shared-backbone and layer-wise gating parameter counts and latency. Inspect coefficient distributions, saturation, and low-data cohorts, and ensure conditioning information is available at inference.
 
 ## Book evidence
-English preview: `ch15.pdf`, PDF pages 24–25. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 32–33. [English PDF](../../../../editions/en/ch15.pdf#page=24); [Chinese PDF](../../../../ch15%20特征工程/第十五章-特征工程.pdf#page=32).
+English preview: `ch15.pdf`, PDF pages 24–25. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 32–33. [English PDF](../../../../editions/en/ch15.pdf#page=24).
 
 ## Extended guidance
 Transfer from speech to recommendation requires new validation of conditions, cohort fairness, and online budgets. PEPNet’s Gate NU is related but is not identical to LHUC.

@@ -1,0 +1,1257 @@
+{
+  "version": 1,
+  "chapters": {
+    "12": {
+      "pdf_sha256": "8de26662f73b19535afd8f7c4fb583d564747256b69c86917d912fb344da627a",
+      "source_pdf_sha256": "8904617df96f6f702150c9fbc7dce551a9c91520fc4a240bd42399fea1e3f8ef"
+    },
+    "7": {
+      "pdf_sha256": "0441a433d0f0ffed6d5cd27e5da54027b3fd216887f738a2bfbe33a82a1ba773",
+      "source_pdf_sha256": "d9a69e351e932ab956efdecf25fbb6aae8389ccb3ec91b10609c44986a6ba61e"
+    },
+    "9": {
+      "pdf_sha256": "adbff026929ac1ca59606f3396c3492b85af98279225ea7c243cbc7f36aaaf62",
+      "source_pdf_sha256": "dee6870f7858bf484f621069e37019d94e9bc6ac3109718e1bdaf483f0eb319c"
+    },
+    "10": {
+      "pdf_sha256": "d82cc3b2219d472362c9527e23b0de1844745cbf6e5745c5250e4fe17d0493e8",
+      "source_pdf_sha256": "8ed7008c779e55a5beb40a198c1aee2b864ee091b63c1699995db642c6b456ad"
+    },
+    "11": {
+      "pdf_sha256": "3a2c26da14b74f044ef85d3f773f9e48fab4c66cae78e200685951cf3511a249",
+      "source_pdf_sha256": "98a2ddca1253c4f96410968e8b92fde98d8873261257edbc6aa9b8ee5702b3e8"
+    },
+    "15": {
+      "pdf_sha256": "22d659861ba4d7488d6729b9bd42bda7da7940779115b1dc26ddb556d02d3d74",
+      "source_pdf_sha256": "fcb74d3d99834f063c1c7cc10024f32f0357361dae04e3ab1d9f6759cb179029"
+    },
+    "23": {
+      "pdf_sha256": "b84dc8dbe3d874bbdf5eb278b714a5213fcb33f4384b518f3e3c44888dde649d",
+      "source_pdf_sha256": "a5df100d61f731ff4a2be25025081d9f09f55387a8461825ddf930a2953c7fc2"
+    },
+    "20": {
+      "pdf_sha256": "bb935a94648b7a0009ab8fca464603a3d8e52606ef36c75f2ff6677db5cefe57",
+      "source_pdf_sha256": "ea79dd4d5cd217263f60589ba487cfbbcd443103d5a12bd7d64ebe15e98dfd52"
+    },
+    "24": {
+      "pdf_sha256": "47870aa623a9517fd89e90d08f1e6da64dd7c3a9d803c8a026871987e44a8b79",
+      "source_pdf_sha256": "3a9769ee93604419e00f98803d5d32595fe5c9f1142ab434e341bad36befce64"
+    },
+    "25": {
+      "pdf_sha256": "b58fdc77fb5c0c3b6a40994404839e9c297ec2a80aa67389245e1bca75cd780e",
+      "source_pdf_sha256": "08f68b7e843e1224f1cfabd1fe7ca65d2fd3e8d262f28f42f9ded1468d8f2d5d"
+    },
+    "22": {
+      "pdf_sha256": "532a1d41a778cd08e155c93c3b8bc9a741422056ad8df7117a17c7e04f110f99",
+      "source_pdf_sha256": "357ac315fcbebdea385fa0042541495a2ee40fbea95f7b1f4ce50b945b715f1a"
+    }
+  },
+  "papers": [
+    {
+      "id": "wide-and-deep",
+      "chapter": 12,
+      "pages": [
+        7,
+        8
+      ],
+      "section": "12.4.1.1"
+    },
+    {
+      "id": "deepfm",
+      "chapter": 12,
+      "pages": [
+        11,
+        13
+      ],
+      "section": "12.4.1.3"
+    },
+    {
+      "id": "xdeepfm",
+      "chapter": 12,
+      "pages": [
+        13,
+        15
+      ],
+      "section": "12.4.1.4"
+    },
+    {
+      "id": "mmoe",
+      "chapter": 12,
+      "pages": [
+        23,
+        24
+      ],
+      "section": "12.4.2.1"
+    },
+    {
+      "id": "ple",
+      "chapter": 12,
+      "pages": [
+        24,
+        27
+      ],
+      "section": "12.4.2.2"
+    },
+    {
+      "id": "pnn",
+      "chapter": 12,
+      "pages": [
+        8,
+        11
+      ],
+      "section": "12.4.1.2"
+    },
+    {
+      "id": "dlrm",
+      "chapter": 12,
+      "pages": [
+        15,
+        17
+      ],
+      "section": "12.4.1.5"
+    },
+    {
+      "id": "deepmcp",
+      "chapter": 12,
+      "pages": [
+        17,
+        19
+      ],
+      "section": "12.4.1.6"
+    },
+    {
+      "id": "dfn",
+      "chapter": 12,
+      "pages": [
+        19,
+        22
+      ],
+      "section": "12.4.1.7"
+    },
+    {
+      "id": "transformer",
+      "chapter": 12,
+      "pages": [
+        29,
+        41
+      ],
+      "section": "12.4.3"
+    },
+    {
+      "id": "rope",
+      "chapter": 12,
+      "pages": [
+        36,
+        37
+      ],
+      "section": "12.4.3.4"
+    },
+    {
+      "id": "flashattention",
+      "chapter": 12,
+      "pages": [
+        37,
+        38
+      ],
+      "section": "12.4.3.5"
+    },
+    {
+      "id": "deepseekmoe",
+      "chapter": 12,
+      "pages": [
+        38,
+        40
+      ],
+      "section": "12.4.3.8"
+    },
+    {
+      "id": "mmr",
+      "chapter": 7,
+      "pages": [
+        9,
+        11
+      ],
+      "section": "7.5.1"
+    },
+    {
+      "id": "dpp",
+      "chapter": 7,
+      "pages": [
+        11,
+        15
+      ],
+      "section": "7.5.2"
+    },
+    {
+      "id": "ssd",
+      "chapter": 7,
+      "pages": [
+        15,
+        17
+      ],
+      "section": "7.5.3"
+    },
+    {
+      "id": "rq-vae",
+      "chapter": 9,
+      "pages": [
+        4,
+        6
+      ],
+      "section": "9.3.1"
+    },
+    {
+      "id": "diger",
+      "chapter": 9,
+      "pages": [
+        14,
+        17
+      ],
+      "section": "9.6.1"
+    },
+    {
+      "id": "etegrec",
+      "chapter": 9,
+      "pages": [
+        17,
+        20
+      ],
+      "section": "9.6.2"
+    },
+    {
+      "id": "unisid",
+      "chapter": 9,
+      "pages": [
+        20,
+        22
+      ],
+      "section": "9.6.3"
+    },
+    {
+      "id": "itemcf",
+      "chapter": 10,
+      "pages": [
+        1,
+        3
+      ],
+      "section": "10.1.1"
+    },
+    {
+      "id": "usercf",
+      "chapter": 10,
+      "pages": [
+        3,
+        4
+      ],
+      "section": "10.1.2"
+    },
+    {
+      "id": "online-cf",
+      "chapter": 10,
+      "pages": [
+        4,
+        7
+      ],
+      "section": "10.1.3"
+    },
+    {
+      "id": "swing",
+      "chapter": 10,
+      "pages": [
+        7,
+        13
+      ],
+      "section": "10.1.4"
+    },
+    {
+      "id": "matrix-factorization-recall",
+      "chapter": 10,
+      "pages": [
+        13,
+        15
+      ],
+      "section": "10.1.5"
+    },
+    {
+      "id": "neural-cf",
+      "chapter": 10,
+      "pages": [
+        15,
+        18
+      ],
+      "section": "10.1.6"
+    },
+    {
+      "id": "heterogeneous-cf",
+      "chapter": 10,
+      "pages": [
+        18,
+        20
+      ],
+      "section": "10.1.7"
+    },
+    {
+      "id": "deepwalk",
+      "chapter": 10,
+      "pages": [
+        20,
+        22
+      ],
+      "section": "10.2.1.1"
+    },
+    {
+      "id": "node2vec",
+      "chapter": 10,
+      "pages": [
+        22,
+        25
+      ],
+      "section": "10.2.1.2"
+    },
+    {
+      "id": "eges",
+      "chapter": 10,
+      "pages": [
+        25,
+        29
+      ],
+      "section": "10.2.1.3"
+    },
+    {
+      "id": "gcn",
+      "chapter": 10,
+      "pages": [
+        30,
+        32
+      ],
+      "section": "10.2.2.1"
+    },
+    {
+      "id": "gat",
+      "chapter": 10,
+      "pages": [
+        32,
+        33
+      ],
+      "section": "10.2.2.2"
+    },
+    {
+      "id": "graphsage",
+      "chapter": 10,
+      "pages": [
+        33,
+        36
+      ],
+      "section": "10.2.2.3"
+    },
+    {
+      "id": "lightgcn",
+      "chapter": 10,
+      "pages": [
+        36,
+        37
+      ],
+      "section": "10.2.2.4"
+    },
+    {
+      "id": "pinsage",
+      "chapter": 10,
+      "pages": [
+        37,
+        40
+      ],
+      "section": "10.2.2.5"
+    },
+    {
+      "id": "hybridgnn",
+      "chapter": 10,
+      "pages": [
+        40,
+        43
+      ],
+      "section": "10.2.2.6"
+    },
+    {
+      "id": "youtube-dnn",
+      "chapter": 10,
+      "pages": [
+        43,
+        44
+      ],
+      "section": "10.3.1"
+    },
+    {
+      "id": "two-tower-recall",
+      "chapter": 10,
+      "pages": [
+        44,
+        49
+      ],
+      "section": "10.3.2"
+    },
+    {
+      "id": "fasttext",
+      "chapter": 10,
+      "pages": [
+        49,
+        53
+      ],
+      "section": "10.3.3.1"
+    },
+    {
+      "id": "bert",
+      "chapter": 10,
+      "pages": [
+        53,
+        58
+      ],
+      "section": "10.3.3.2"
+    },
+    {
+      "id": "sentence-bert",
+      "chapter": 10,
+      "pages": [
+        58,
+        61
+      ],
+      "section": "10.3.3.3"
+    },
+    {
+      "id": "simcse",
+      "chapter": 10,
+      "pages": [
+        61,
+        62
+      ],
+      "section": "10.3.3.4"
+    },
+    {
+      "id": "e5",
+      "chapter": 10,
+      "pages": [
+        62,
+        64
+      ],
+      "section": "10.3.3.5"
+    },
+    {
+      "id": "item2vec",
+      "chapter": 10,
+      "pages": [
+        65,
+        66
+      ],
+      "section": "10.4.1.1"
+    },
+    {
+      "id": "list2vec",
+      "chapter": 10,
+      "pages": [
+        65,
+        68
+      ],
+      "section": "10.4.1"
+    },
+    {
+      "id": "gru4rec",
+      "chapter": 10,
+      "pages": [
+        68,
+        69
+      ],
+      "section": "10.4.2.1"
+    },
+    {
+      "id": "sasrec",
+      "chapter": 10,
+      "pages": [
+        70,
+        72
+      ],
+      "section": "10.4.3.1"
+    },
+    {
+      "id": "bert4rec",
+      "chapter": 10,
+      "pages": [
+        72,
+        74
+      ],
+      "section": "10.4.3.2"
+    },
+    {
+      "id": "sdm",
+      "chapter": 10,
+      "pages": [
+        75,
+        77
+      ],
+      "section": "10.4.4"
+    },
+    {
+      "id": "cl4srec",
+      "chapter": 10,
+      "pages": [
+        77,
+        78
+      ],
+      "section": "10.4.5.1"
+    },
+    {
+      "id": "icsrec",
+      "chapter": 10,
+      "pages": [
+        78,
+        80
+      ],
+      "section": "10.4.5.2"
+    },
+    {
+      "id": "mind",
+      "chapter": 10,
+      "pages": [
+        80,
+        84
+      ],
+      "section": "10.5.1"
+    },
+    {
+      "id": "comirec",
+      "chapter": 10,
+      "pages": [
+        84,
+        86
+      ],
+      "section": "10.5.2"
+    },
+    {
+      "id": "remi",
+      "chapter": 10,
+      "pages": [
+        86,
+        88
+      ],
+      "section": "10.5.3"
+    },
+    {
+      "id": "pdn",
+      "chapter": 10,
+      "pages": [
+        88,
+        91
+      ],
+      "section": "10.6.1"
+    },
+    {
+      "id": "tdm",
+      "chapter": 10,
+      "pages": [
+        91,
+        95
+      ],
+      "section": "10.6.2"
+    },
+    {
+      "id": "dssm",
+      "chapter": 11,
+      "pages": [
+        2,
+        3
+      ],
+      "section": "11.1.1"
+    },
+    {
+      "id": "tdssm",
+      "chapter": 11,
+      "pages": [
+        3,
+        4
+      ],
+      "section": "11.1.2"
+    },
+    {
+      "id": "dssm-transformer",
+      "chapter": 11,
+      "pages": [
+        4,
+        6
+      ],
+      "section": "11.1.3"
+    },
+    {
+      "id": "dat",
+      "chapter": 11,
+      "pages": [
+        6,
+        8
+      ],
+      "section": "11.1.4"
+    },
+    {
+      "id": "mv-dssm",
+      "chapter": 11,
+      "pages": [
+        9,
+        10
+      ],
+      "section": "11.2.1"
+    },
+    {
+      "id": "dssm-fm",
+      "chapter": 11,
+      "pages": [
+        10,
+        12
+      ],
+      "section": "11.2.2"
+    },
+    {
+      "id": "delayed-feedback-multi-tower",
+      "chapter": 11,
+      "pages": [
+        12,
+        17
+      ],
+      "section": "11.2.3"
+    },
+    {
+      "id": "cross-feature-multi-tower",
+      "chapter": 11,
+      "pages": [
+        17,
+        18
+      ],
+      "section": "11.2.4"
+    },
+    {
+      "id": "teacher-student",
+      "chapter": 11,
+      "pages": [
+        19,
+        20
+      ],
+      "section": "11.3.1"
+    },
+    {
+      "id": "rocket-launching",
+      "chapter": 11,
+      "pages": [
+        20,
+        22
+      ],
+      "section": "11.3.2"
+    },
+    {
+      "id": "pfd",
+      "chapter": 11,
+      "pages": [
+        22,
+        24
+      ],
+      "section": "11.3.3"
+    },
+    {
+      "id": "cold",
+      "chapter": 11,
+      "pages": [
+        26,
+        27
+      ],
+      "section": "11.4.2"
+    },
+    {
+      "id": "fscd",
+      "chapter": 11,
+      "pages": [
+        27,
+        28
+      ],
+      "section": "11.4.3"
+    },
+    {
+      "id": "inttower",
+      "chapter": 11,
+      "pages": [
+        28,
+        31
+      ],
+      "section": "11.4.4"
+    },
+    {
+      "id": "mvke",
+      "chapter": 11,
+      "pages": [
+        31,
+        33
+      ],
+      "section": "11.5.1"
+    },
+    {
+      "id": "hit",
+      "chapter": 11,
+      "pages": [
+        33,
+        36
+      ],
+      "section": "11.5.2"
+    },
+    {
+      "id": "dcn",
+      "chapter": 15,
+      "pages": [
+        9,
+        10
+      ],
+      "section": "15.5.1"
+    },
+    {
+      "id": "dcn-v2",
+      "chapter": 15,
+      "pages": [
+        10,
+        10
+      ],
+      "section": "15.5.2"
+    },
+    {
+      "id": "autoint",
+      "chapter": 15,
+      "pages": [
+        10,
+        11
+      ],
+      "section": "15.5.3"
+    },
+    {
+      "id": "fibinet",
+      "chapter": 15,
+      "pages": [
+        11,
+        13
+      ],
+      "section": "15.5.4"
+    },
+    {
+      "id": "afn",
+      "chapter": 15,
+      "pages": [
+        13,
+        15
+      ],
+      "section": "15.5.5"
+    },
+    {
+      "id": "fed",
+      "chapter": 15,
+      "pages": [
+        15,
+        17
+      ],
+      "section": "15.5.6"
+    },
+    {
+      "id": "can",
+      "chapter": 15,
+      "pages": [
+        17,
+        19
+      ],
+      "section": "15.5.7"
+    },
+    {
+      "id": "fint",
+      "chapter": 15,
+      "pages": [
+        19,
+        20
+      ],
+      "section": "15.5.8"
+    },
+    {
+      "id": "gdcn",
+      "chapter": 15,
+      "pages": [
+        20,
+        21
+      ],
+      "section": "15.5.9"
+    },
+    {
+      "id": "ipa",
+      "chapter": 15,
+      "pages": [
+        21,
+        22
+      ],
+      "section": "15.5.10"
+    },
+    {
+      "id": "d2q",
+      "chapter": 23,
+      "pages": [
+        17,
+        19
+      ],
+      "section": "23.4.1"
+    },
+    {
+      "id": "dvr",
+      "chapter": 23,
+      "pages": [
+        19,
+        20
+      ],
+      "section": "23.4.2"
+    },
+    {
+      "id": "d2co",
+      "chapter": 23,
+      "pages": [
+        20,
+        22
+      ],
+      "section": "23.4.3"
+    },
+    {
+      "id": "cread",
+      "chapter": 23,
+      "pages": [
+        23,
+        24
+      ],
+      "section": "23.4.5"
+    },
+    {
+      "id": "tpm",
+      "chapter": 23,
+      "pages": [
+        24,
+        26
+      ],
+      "section": "23.4.6"
+    },
+    {
+      "id": "egmn",
+      "chapter": 23,
+      "pages": [
+        26,
+        28
+      ],
+      "section": "23.4.7"
+    },
+    {
+      "id": "generative-regression-duration",
+      "chapter": 23,
+      "pages": [
+        28,
+        30
+      ],
+      "section": "23.5.1"
+    },
+    {
+      "id": "flowtime",
+      "chapter": 23,
+      "pages": [
+        30,
+        32
+      ],
+      "section": "23.5.2"
+    },
+    {
+      "id": "ch20-infonce-density-ratio",
+      "chapter": 20,
+      "pages": [
+        1,
+        4
+      ],
+      "section": "20.1.1"
+    },
+    {
+      "id": "ch20-simclr-views",
+      "chapter": 20,
+      "pages": [
+        4,
+        5
+      ],
+      "section": "20.1.2"
+    },
+    {
+      "id": "ch20-moco-queue",
+      "chapter": 20,
+      "pages": [
+        5,
+        6
+      ],
+      "section": "20.1.3"
+    },
+    {
+      "id": "ch20-simsiam-stop-gradient",
+      "chapter": 20,
+      "pages": [
+        6,
+        8
+      ],
+      "section": "20.1.4"
+    },
+    {
+      "id": "ch20-din-local-activation",
+      "chapter": 20,
+      "pages": [
+        11,
+        12
+      ],
+      "section": "20.2.1"
+    },
+    {
+      "id": "ch20-dien-interest-evolution",
+      "chapter": 20,
+      "pages": [
+        12,
+        13
+      ],
+      "section": "20.2.2"
+    },
+    {
+      "id": "ch20-dsin-session-interest",
+      "chapter": 20,
+      "pages": [
+        13,
+        15
+      ],
+      "section": "20.2.3"
+    },
+    {
+      "id": "ch20-bst-self-attention",
+      "chapter": 20,
+      "pages": [
+        15,
+        16
+      ],
+      "section": "20.2.4"
+    },
+    {
+      "id": "ch20-tin-temporal-correlation",
+      "chapter": 20,
+      "pages": [
+        16,
+        17
+      ],
+      "section": "20.2.5"
+    },
+    {
+      "id": "ch20-attention-polarization",
+      "chapter": 20,
+      "pages": [
+        17,
+        18
+      ],
+      "section": "20.2.6"
+    },
+    {
+      "id": "ch20-mimn-user-memory",
+      "chapter": 20,
+      "pages": [
+        19,
+        21
+      ],
+      "section": "20.3.1"
+    },
+    {
+      "id": "ch20-lmn-shared-memory",
+      "chapter": 20,
+      "pages": [
+        21,
+        23
+      ],
+      "section": "20.3.2"
+    },
+    {
+      "id": "ch20-sim-two-stage-search",
+      "chapter": 20,
+      "pages": [
+        23,
+        26
+      ],
+      "section": "20.4.1"
+    },
+    {
+      "id": "ch20-twin-search-consistency",
+      "chapter": 20,
+      "pages": [
+        26,
+        28
+      ],
+      "section": "20.4.2"
+    },
+    {
+      "id": "ch20-twin-v2-lifetime-compression",
+      "chapter": 20,
+      "pages": [
+        28,
+        30
+      ],
+      "section": "20.4.3"
+    },
+    {
+      "id": "ch20-mirrn-multigranularity",
+      "chapter": 20,
+      "pages": [
+        30,
+        33
+      ],
+      "section": "20.4.4"
+    },
+    {
+      "id": "ch20-fim-frequency-interest",
+      "chapter": 20,
+      "pages": [
+        33,
+        36
+      ],
+      "section": "20.4.5"
+    },
+    {
+      "id": "ch20-lcn-cross-domain-lifetime",
+      "chapter": 20,
+      "pages": [
+        36,
+        38
+      ],
+      "section": "20.4.6"
+    },
+    {
+      "id": "ch20-cain-context-aware-history",
+      "chapter": 20,
+      "pages": [
+        38,
+        41
+      ],
+      "section": "20.4.7"
+    },
+    {
+      "id": "ch20-reformer-lsh-attention",
+      "chapter": 20,
+      "pages": [
+        42,
+        44
+      ],
+      "section": "20.5.1"
+    },
+    {
+      "id": "ch20-eta-simhash-retrieval",
+      "chapter": 20,
+      "pages": [
+        45,
+        47
+      ],
+      "section": "20.5.2.2"
+    },
+    {
+      "id": "ch20-eta-net-serving",
+      "chapter": 20,
+      "pages": [
+        47,
+        48
+      ],
+      "section": "20.5.2.3"
+    },
+    {
+      "id": "ch20-sdim-collision-aggregation",
+      "chapter": 20,
+      "pages": [
+        48,
+        50
+      ],
+      "section": "20.5.3"
+    },
+    {
+      "id": "ch20-psrq-semantic-codebooks",
+      "chapter": 20,
+      "pages": [
+        51,
+        53
+      ],
+      "section": "20.6.2"
+    },
+    {
+      "id": "ch20-miss-multimodal-tree",
+      "chapter": 20,
+      "pages": [
+        53,
+        56
+      ],
+      "section": "20.6.3"
+    },
+    {
+      "id": "ch20-muse-stagewise-modality",
+      "chapter": 20,
+      "pages": [
+        56,
+        59
+      ],
+      "section": "20.6.4"
+    },
+    {
+      "id": "ch20-disenctr-dynamic-interest-graph",
+      "chapter": 20,
+      "pages": [
+        59,
+        62
+      ],
+      "section": "20.7.1"
+    },
+    {
+      "id": "ch20-cofars-context-prototype-search",
+      "chapter": 20,
+      "pages": [
+        62,
+        64
+      ],
+      "section": "20.7.2"
+    },
+    {
+      "id": "ch24-poso",
+      "chapter": 24,
+      "pages": [
+        1,
+        6
+      ],
+      "section": "24.1"
+    },
+    {
+      "id": "ch24-apg",
+      "chapter": 24,
+      "pages": [
+        6,
+        8
+      ],
+      "section": "24.2"
+    },
+    {
+      "id": "ch24-pepnet",
+      "chapter": 24,
+      "pages": [
+        8,
+        11
+      ],
+      "section": "24.3"
+    },
+    {
+      "id": "ch24-appnet",
+      "chapter": 24,
+      "pages": [
+        11,
+        15
+      ],
+      "section": "24.4"
+    },
+    {
+      "id": "ch25-intel",
+      "chapter": 25,
+      "pages": [
+        9,
+        13
+      ],
+      "section": "25.6.1"
+    },
+    {
+      "id": "ch25-umre",
+      "chapter": 25,
+      "pages": [
+        13,
+        17
+      ],
+      "section": "25.6.2"
+    },
+    {
+      "id": "ch25-emer",
+      "chapter": 25,
+      "pages": [
+        17,
+        20
+      ],
+      "section": "25.6.3"
+    },
+    {
+      "id": "ch25-harmonrank",
+      "chapter": 25,
+      "pages": [
+        20,
+        24
+      ],
+      "section": "25.6.4"
+    },
+    {
+      "id": "ch22-ecmm",
+      "chapter": 22,
+      "pages": [
+        3,
+        4
+      ],
+      "section": "22.1.2.1"
+    },
+    {
+      "id": "ch22-asmol",
+      "chapter": 22,
+      "pages": [
+        4,
+        6
+      ],
+      "section": "22.1.2.2"
+    },
+    {
+      "id": "ch22-copr",
+      "chapter": 22,
+      "pages": [
+        7,
+        9
+      ],
+      "section": "22.1.3.1"
+    },
+    {
+      "id": "ch22-grace",
+      "chapter": 22,
+      "pages": [
+        9,
+        11
+      ],
+      "section": "22.1.3.2"
+    },
+    {
+      "id": "ch22-ranktower",
+      "chapter": 22,
+      "pages": [
+        11,
+        14
+      ],
+      "section": "22.1.4.1"
+    },
+    {
+      "id": "ch22-hccp",
+      "chapter": 22,
+      "pages": [
+        14,
+        17
+      ],
+      "section": "22.1.4.2"
+    },
+    {
+      "id": "ch22-cs3",
+      "chapter": 22,
+      "pages": [
+        17,
+        19
+      ],
+      "section": "22.1.5.1"
+    },
+    {
+      "id": "ch22-unirec",
+      "chapter": 22,
+      "pages": [
+        19,
+        23
+      ],
+      "section": "22.1.5.2"
+    }
+  ]
+}

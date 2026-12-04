@@ -16,7 +16,7 @@ Time targets are long-tailed, truncated, and content-length-dependent. Full dist
 Compare bucket, point, and distribution models in calibration, ordering, cohorts, outlier robustness, and inference cost.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 28–32. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 37–42. [English PDF](../../../../editions/en/ch23.pdf#page=28); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=37).
+English preview: `ch23.pdf`, PDF pages 28–32. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 37–42. [English PDF](../../../../editions/en/ch23.pdf#page=28).
 
 ## Extended guidance
 Additional distribution-model serving cost is justified when downstream decisions actually use uncertainty.

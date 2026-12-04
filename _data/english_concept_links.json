@@ -1,0 +1,1786 @@
+{
+  "ab-experiment": {
+    "chapter": 3,
+    "pdf": "/editions/en/ch03.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch03.html",
+    "code": "/knowledge-map/en/code/d5fafca58e2359d31e19.html",
+    "summary": "Randomization establishes a causal comparison between a strategy and changes in business metrics. It is central evidence for online recommendation evaluation."
+  },
+  "afn-adaptive-order": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 13,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/8f0f539af9bcd95b5162.html",
+    "summary": "Learnable order does not eliminate input-quality problems; higher-order terms can still amplify noise."
+  },
+  "ann-index-lifecycle": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 39,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/7c95d82ff12c649f6d96.html",
+    "summary": "A completed offline build is not necessarily ready to serve. Mixed model, vector, and index versions can lose candidates during switching."
+  },
+  "ann-index": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 37,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/7c95d82ff12c649f6d96.html",
+    "summary": "Choose jointly for recall, latency, memory, construction speed, and incremental updates."
+  },
+  "apg-conditional-parameters": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "Low rank reduces representation size but does not remove forward reconstruction cost if full weights are rebuilt. Sharing outer factors and generating only the small middle matrix is more efficient."
+  },
+  "appnet-feature-partition": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 13,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "Both branches retain full forward features; masks control gradients. Bit-wise allocation is finer but has more parameters. The joint target constrains exposure conversion through CTR times CVR, without treating unclicked exposures as observed CVR negatives."
+  },
+  "asmol-all-scenario-learning": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/9959c1a4496c3062f780.html",
+    "summary": "Pre-ranking need not reproduce the complete ranking order. All-scenario hit rate better matches filtering responsibilities, and teacher signals should apply only to meaningful samples."
+  },
+  "attention-polarization": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 18,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Sparse attention can also be useful selection; diagnose before smoothing."
+  },
+  "augmented-behavior-contrast": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Augmentation must preserve fields belonging to the same event."
+  },
+  "autoint-field-attention": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/f81bfec72c16df937c21.html",
+    "summary": "High-frequency fields can dominate attention, and apparent interpretability is not equivalent to causal importance."
+  },
+  "behavior-feedback-contrast": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Clicks and long viewing are not synonymous; short viewing differs from explicit negatives. Preserve behavior semantics and target labels."
+  },
+  "bert4rec-masked-items": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 72,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/2728bfe1396c472f60b5.html",
+    "summary": "Training may use context after a masked historical item; online prediction can only use events that have already occurred. Specify the difference between training tasks and serving inputs."
+  },
+  "bst-self-attention": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 15,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Measure long-sequence pairwise interaction costs separately."
+  },
+  "cain-context-aware-history": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 38,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Isolated target similarity can misjudge an event's importance."
+  },
+  "can-coaction": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/707eb6020f3b7fcf6e15.html",
+    "summary": "Dynamic parameters increase flexibility but may add storage and lookup pressure."
+  },
+  "cascade-rank-final-training": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 23,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/92320c18ca9d0c7e26ca.html",
+    "summary": "Very high training AUC may indicate easy negatives. Design Hard Negatives, sharing depth, Focal Loss, and positive-position weights together."
+  },
+  "cascade-recall-serving": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 27,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/d7bc9bab7b9de002c256.html",
+    "summary": "Reuse saves model and service cost, but retrieval can use only currently available features. User towers and indexed item towers must have compatible versions."
+  },
+  "cascade-selection-bias": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/d7bc9bab7b9de002c256.html",
+    "summary": "Earlier stages should identify user feedback and retain downstream-preferred candidates. Downstream rejection is not observed negative feedback."
+  },
+  "cofars-context-prototype-search": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 62,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Candidate-independent selection suits requests whose candidates share a context."
+  },
+  "cold-start": {
+    "chapter": 1,
+    "pdf": "/editions/en/ch01.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch01.html",
+    "code": "",
+    "summary": "Cold start is a decision problem under limited interaction evidence. Content features, prior knowledge, exploration, and popular-item fallbacks should be considered together."
+  },
+  "collaborative-filtering-recall": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/694f99e53ed329d03071.html",
+    "summary": "Interaction neighborhoods provide an interpretable, easy-to-iterate baseline. Sparsity, popularity bias, and refresh rates determine the choice of ItemCF, UserCF, or more complex variants."
+  },
+  "consistency-modeling": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "",
+    "summary": "Learning downstream preferences or final objectives reduces valuable-candidate loss caused by mismatched stage objectives."
+  },
+  "context-temporal-prototypes": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 62,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Prototypes enable candidate-independent scene selection; transition graphs add evolution."
+  },
+  "contextual-fusion-weights": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Conditioning features must be real and available at serving time. Extra freedom is worthwhile only with stable cohort gains."
+  },
+  "copr-chunk-rank-alignment": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/d6535fdefa43fedb8ed8.html",
+    "summary": "Full-list alignment is costly and can be dominated by easy examples. Chunks and ranking-gain weights emphasize pairs affecting downstream order."
+  },
+  "cread-restoration": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 23,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/29f61f1722ad337b9744.html",
+    "summary": "Bucket classification helps long-tail training, but coarse restoration can lose accuracy."
+  },
+  "creator-side-recommendation": {
+    "chapter": 2,
+    "pdf": "/editions/en/ch02.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch02.html",
+    "code": "",
+    "summary": "Consumer-side recommendation finds content for users; creator-side recommendation finds audiences for content. Supply growth and long-tail exposure require explicit rules for merging creator-side candidates into the main user-side pipeline, rather than treating exposure needs as an individual relevance score."
+  },
+  "cs3-online-capability-synergy": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/21c126e8eae926603bdb.html",
+    "summary": "Independent towers limit interaction. Gains from online synchronization and downstream representations must justify cache updates, version consistency, and tail latency."
+  },
+  "d2co-noise": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 20,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/d3f9e33cac7f2c7958a9.html",
+    "summary": "Short views can reflect accidental interruptions and long views autoplay; raw seconds are not noise-free interest labels."
+  },
+  "d2q-deconfounding": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/95a9321cf312ab4b587a.html",
+    "summary": "Aggregate error improvements can hide unfair ordering between long and short videos unless evaluated by physical-duration bucket."
+  },
+  "dat-dual-augmentation": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/5eadd0b840e5961effe0.html",
+    "summary": "Augmentation is constrained by precomputation boundaries; measure gains together with repeated online computation."
+  },
+  "data-leakage": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 27,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/990271b17a63bcd9158a.html",
+    "summary": "Future information can create offline gains that cannot be reproduced online."
+  },
+  "dcn-v2-cross": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/51c2335e9cf4e05b3aac.html",
+    "summary": "Assess gains together with extra parameters and input dimensions; offline AUC alone cannot decide adoption."
+  },
+  "delayed-feedback-multitower": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 12,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/d0235daf8fd1f0638b89.html",
+    "summary": "Treating not-yet-converted examples as negatives too early systematically underestimates slow-feedback objectives."
+  },
+  "dien-interest-evolution": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 12,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Temporal state and target weighting serve distinct roles."
+  },
+  "diger-differentiable-id": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/915f15a51043da5f339c.html",
+    "summary": "Single-stage training can reduce mismatch between a frozen tokenizer and the recommendation objective, but approximate discrete sampling may increase training variance and codebook instability."
+  },
+  "din-local-activation": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "It still reads relevant history for every candidate."
+  },
+  "disenctr-dynamic-interest-graph": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 59,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Evaluate higher-order collaboration, disentangling, and temporal influence together."
+  },
+  "diversity-reranking": {
+    "chapter": 7,
+    "pdf": "/editions/en/ch07.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch07.html",
+    "code": "/knowledge-map/en/code/be3c4d321bb2488e3fdd.html",
+    "summary": "Compare algorithms after fixing objectives and similarity. MMR incrementally balances relevance and redundancy; DPP models repulsion at the set level; SSD uses vector orthogonalization. Candidate scale, interpretability, and compute budget determine the choice. This card does not redefine diversity metrics."
+  },
+  "diversity": {
+    "chapter": 7,
+    "pdf": "/editions/en/ch07.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch07.html",
+    "code": "/knowledge-map/en/code/1f9163ebd1db2ef223c6.html",
+    "summary": "First define the repetition to prevent: topics, creators, representations, or similar neighboring items. Without an explicit similarity measure and display window, a diversification algorithm cannot address a specific experience problem. This card defines objectives rather than selecting MMR, DPP, or SSD."
+  },
+  "dlrm-dot-interaction": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 15,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/9ee2067a35a360a428c0.html",
+    "summary": "Embedding lookups may dominate online costs more than the interaction layer itself; assess memory access and model computation together."
+  },
+  "dsin-session-interest": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Fixed-window truncation can break session boundaries."
+  },
+  "duration-bucket-modeling": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 13,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/29f61f1722ad337b9744.html",
+    "summary": "Buckets retain intensity between direct regression and binary targets. Boundaries, smoothing, and tail samples determine calibration and resolution."
+  },
+  "duration-distribution": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 28,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/95a9321cf312ab4b587a.html",
+    "summary": "Time targets are long-tailed, truncated, and content-length-dependent. Full distributions express uncertainty and utilities unavailable from point estimates."
+  },
+  "duration-modeling": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/95a9321cf312ab4b587a.html",
+    "summary": "Long tails, truncation, and content-length dependence require care beyond ordinary regression. Threshold classification, Weighted LR, and buckets are alternative label/loss paths; weighted classification is not a subsequent step of thresholding or binning."
+  },
+  "duration-threshold-labels": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/2790b5db86d99a3e652a.html",
+    "summary": "Threshold classification simplifies learning but changes the target. Absolute, proportional, and multiple thresholds retain different information."
+  },
+  "dynamic-fusion-constraints": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Unrestricted weights can amplify noise, favor one goal, or drift with inputs. Constraints must fit the formula and business objectives."
+  },
+  "ecmm-entire-chain-domains": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/a47936cebb4416964bef.html",
+    "summary": "Pre-ranking training should see more than exposures. Cross-domain objectives and routing must reflect stage distributions and observable-label boundaries."
+  },
+  "eges-side-information": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/48fd72d24e5662484ef2.html",
+    "summary": "Side information helps new items with few interactions, but poor attributes can incorrectly bring different products together."
+  },
+  "embedding-server": {
+    "chapter": 17,
+    "pdf": "/editions/en/ch17.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch17.html",
+    "code": "",
+    "summary": "Large sparse parameter or vector tables require explicit versioning, caching, and batch access."
+  },
+  "emer-request-ranking": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/4b245a32f54fc4cddd9b.html",
+    "summary": "Request comparisons address missing universal satisfaction labels. An advantage evaluator adapts weights; IPUT supplements item metrics with interaction efficiency per unit time."
+  },
+  "eta-net-serving": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 47,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Benefits depend on feature storage and the serving computation path."
+  },
+  "eta-simhash-retrieval": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 44,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Include approximate retrieval misses in overall ranking assessment."
+  },
+  "etegrec-end-to-end-token": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/a8dfd02006f25d9982e3.html",
+    "summary": "Joint objectives promote alignment, but encoding updates affect historical behavior tokens and reverse item mappings."
+  },
+  "exploration": {
+    "chapter": 28,
+    "pdf": "/editions/en/ch28.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch28.html",
+    "code": "",
+    "summary": "Exploration trades some known value for information, while exploitation favors current estimated value. Both are constrained by risk budgets."
+  },
+  "exposure-bias": {
+    "chapter": 19,
+    "pdf": "/editions/en/ch19.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch19.html",
+    "code": "",
+    "summary": "Unexposed items lack observed counterfactual feedback. Learning only from historical exposure can perpetuate the old policy."
+  },
+  "fallback": {
+    "chapter": 17,
+    "pdf": "/editions/en/ch17.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch17.html",
+    "code": "",
+    "summary": "Degradation trades some personalization for availability. Fallback must be fast, nonempty, explainable, and independent of the failing dependency."
+  },
+  "feature-crossing-deep-ranking": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/83fe41bc3cd0be844cd7.html",
+    "summary": "Ranking uses both low-order combinations with business meaning and nonlinear relationships learned by deep networks. Wide & Deep combines manually designed crosses and a DNN in parallel. DeepFM learns second-order interactions with FM and shares embeddings with a DNN. DLRM explicitly computes embedding interactions before its top network. Their interaction locations, parameter sharing, and costs differ, so model names alone are not sufficient grounds for replacement."
+  },
+  "feature-engineering": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/85e95694a208b7cf5470.html",
+    "summary": "Its value depends on information content, freshness, and consistency across behavior data, models, and serving."
+  },
+  "feature-freshness": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/85e95694a208b7cf5470.html",
+    "summary": "End-to-end event-to-availability delay determines freshness; stale inputs make models respond late."
+  },
+  "feature-governance": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/c338defe0dd7ed94c64d.html",
+    "summary": "Construction alone is insufficient: definitions, lineage, reuse, versions, and training-serving consistency must be governed for local gains to remain reliable."
+  },
+  "feature-interaction-models": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/85e95694a208b7cf5470.html",
+    "summary": "DCN, AutoInt, FiBiNet, and AFN model different interaction forms. Compare them with field count, sparsity, and online budgets in mind."
+  },
+  "feature-pruning": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 25,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/85e95694a208b7cf5470.html",
+    "summary": "Highly correlated features need not all remain, but low individual importance alone does not justify deletion. Measure marginal value over the current feature set and assess redundancy in groups before trading quality against cost."
+  },
+  "feedback-loop": {
+    "chapter": 1,
+    "pdf": "/editions/en/ch01.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch01.html",
+    "code": "",
+    "summary": "Recommendations change exposure and behavior. That behavior becomes future training data, so optimization operates within a continuously evolving data-generation loop."
+  },
+  "fibinet-bilinear": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/03809b2c364910416b0f.html",
+    "summary": "Field importance and pairwise interaction are distinct signals and require separate ablations. LHUC modulates hidden-unit contributions; FiBiNet’s SE branch modulates fields. Both relate to dynamic contributions and reweighting, but they are not the same architecture."
+  },
+  "filtering": {
+    "chapter": 4,
+    "pdf": "/editions/en/ch04.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch04.html",
+    "code": "/knowledge-map/en/code/8222ff4e9554951ea529.html",
+    "summary": "Filtering supports compliance, experience, and deduplication. Irreversible hard filters should precede expensive ranking."
+  },
+  "fim-frequency-interest": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 34,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Verify frequency information adds value beyond time-domain modeling."
+  },
+  "flashattention-io": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 37,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/9226042ce24621063785.html",
+    "summary": "Its throughput advantage depends on sequence lengths and hardware conditions that make memory traffic a bottleneck."
+  },
+  "flowtime-personal-prior": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 30,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/b3a2f1f74311b34f1e41.html",
+    "summary": "Greater flexibility needs calibration and tail-probability validation; point MSE alone does not demonstrate value."
+  },
+  "forward-inverted-index-update": {
+    "chapter": 16,
+    "pdf": "/editions/en/ch16.pdf",
+    "page": 55,
+    "chapter_map": "/locales/en/knowledge/chapters/ch16.html",
+    "code": "/knowledge-map/en/code/d2f500783b3833dc7d0a.html",
+    "summary": "Updating only one side creates unresolved candidates or stale attributes. Full and incremental updates share input versions and visibility boundaries."
+  },
+  "fscd-feature-cost": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 27,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/73676578a8e4b995a992.html",
+    "summary": "Highly predictive but expensive features can reduce total throughput; assess end-to-end latency."
+  },
+  "fsq-tokenizer": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/a8dfd02006f25d9982e3.html",
+    "summary": "There is no conventional vector-codebook lookup; the number of levels and compressed dimensions jointly limit representation capacity."
+  },
+  "fusion-bayesian-optimization": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "For expensive offline or A/B evaluations, predicted reward and uncertainty balance exploitation and exploration while the formula stays fixed."
+  },
+  "fusion-cross-entropy-search": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "CEM updates a distribution directly without a surrogate; elite share and variance govern premature concentration."
+  },
+  "fusion-grid-random-search": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Grids suit few discrete parameters but grow exponentially; random search covers more regions under a fixed budget."
+  },
+  "fusion-search-boundaries": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Search cannot repair incorrect objectives or missing candidate features. An aggregate score can hide task regression."
+  },
+  "gdcn-gated-cross": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 20,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "/knowledge-map/en/code/c719907eac29f17d5925.html",
+    "summary": "Deeper crossing is not necessarily better. Establish layer-level evidence that gates suppress ineffective higher-order terms."
+  },
+  "generated-item-lookup": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 12,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/d1a4228ecb4b77286ff1.html",
+    "summary": "A generated token sequence is not yet displayable content. Valid semantic IDs must map to inventory items, with duplicate and missing mappings handled before comparison with traditional retrieval."
+  },
+  "generative-recsys": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/484d41b03605426f4a5b.html",
+    "summary": "It unifies candidate modeling through sequence generation while retaining requirements for serving latency, constraints, and fallback."
+  },
+  "generative-token-objective": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/7b651f51819289571f5c.html",
+    "summary": "An autoregressive model learns the next-token conditional distribution. Token prediction alone does not establish valid item generation or business value."
+  },
+  "grace-topk-generalization": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/6004e7692e6e4233f45f.html",
+    "summary": "One cutoff cannot fully describe downstream preferences. Evaluate auxiliary contrastive objectives using actually available representations and valid positives."
+  },
+  "graph-recall": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 20,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/7a3a68e2514e850f3c90.html",
+    "summary": "Graph construction and training are justified when structural signals add value over strong collaborative-filtering and embedding baselines."
+  },
+  "graph-walk-bias": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 22,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/f3136b6a8b34bf8b7dbb.html",
+    "summary": "The balance of local and distant exploration affects whether embeddings capture similar neighbors or structural roles. Aggregate offline similarity is insufficient."
+  },
+  "hard-negative": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 63,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "",
+    "summary": "Hard negatives improve discrimination among similar candidates, but false negatives can damage training."
+  },
+  "harmonrank-rank-consistency": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 20,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/595afe5a95da018b6fda.html",
+    "summary": "Classification and ranking objectives may differ. Relation-aware attention and relation-agnostic gates preserve shared and distinctive information respectively; the linear path adds baseline capacity."
+  },
+  "hccp-hybrid-stage-sampling": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/93dde4315c6d1a079916.html",
+    "summary": "Negative sources differ in difficulty and business meaning. Local supervision requires feedback; unexposed pool items are not observed negative feedback."
+  },
+  "hnsw-search-budget": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 35,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/63e64134e9cd1dca5fe1.html",
+    "summary": "Increasing efSearch generally improves recall and increases distance computations; accept graph quality and search budget together."
+  },
+  "hnsw": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 34,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/63e64134e9cd1dca5fe1.html",
+    "summary": "Hierarchical navigation offers high retrieval quality at additional memory and construction cost."
+  },
+  "hybrid-architecture": {
+    "chapter": 2,
+    "pdf": "/editions/en/ch02.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch02.html",
+    "code": "",
+    "summary": "Combining signals or strategies at candidate, score, or list level can complement coverage, accuracy, and business constraints."
+  },
+  "hybrid-value-rank-fusion": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Values retain prediction gaps and ranks retain relative ordering; hybridization requires complementary information."
+  },
+  "industrial-recsys-scope": {
+    "chapter": 0,
+    "pdf": "/editions/en/ch00.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch00.html",
+    "code": "",
+    "summary": "Evaluate a model improvement within the pipeline's objectives and constraints. Data, algorithms, serving, and feedback jointly determine the resulting system behavior."
+  },
+  "infonce-density-ratio": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "The mutual-information bound assumes marginal negatives; similar events are not automatically valid negatives."
+  },
+  "intel-intent-aware-ensemble": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/6563e250bc929676ce42.html",
+    "summary": "IntEL learns heterogeneous ranking ensembles from ranking loss, ambiguity, and intention supervision. EA bounds require weight conditions and do not guarantee arbitrary ensembles beat base models."
+  },
+  "inttower-interaction": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 28,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/b6147af6a354522274d7.html",
+    "summary": "Richer interaction can constrain reuse of candidate precomputation; identify the actual cacheable serving components."
+  },
+  "ivfadc-residual-code": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 32,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/9a00d04f2c6dbdbf2731.html",
+    "summary": "More probed lists may not compensate for quantization error; tune encoding error and search coverage together."
+  },
+  "kd-tree-pruning": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/1f9968fb02b5762cb15b.html",
+    "summary": "Pruning deteriorates with dimensionality; spatial partitioning outperforms scanning only for suitable dimensions and data sizes."
+  },
+  "late-feedback-labels": {
+    "chapter": 16,
+    "pdf": "/editions/en/ch16.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch16.html",
+    "code": "",
+    "summary": "Immediate output can mistake pending positive feedback for negatives; waiting must still be bounded. Define per-label merging and preserve fuller results across redelivery."
+  },
+  "latency-budget": {
+    "chapter": 17,
+    "pdf": "/editions/en/ch17.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch17.html",
+    "code": "",
+    "summary": "Allocate end-to-end time across stages and reserve network, scheduling, and assembly headroom. Each dependency cannot independently consume the whole request budget."
+  },
+  "lcn-cross-domain-lifetime": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 36,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Disjoint source and target items require aligned representations before selecting useful source history."
+  },
+  "learnable-global-fusion": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Learned weights reduce manual search but cannot represent different trade-offs across users, items, and contexts."
+  },
+  "lfq-tokenizer": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/a8dfd02006f25d9982e3.html",
+    "summary": "A large vocabulary avoids large code-vector lookups, but binary-combination utilization and training objectives still need constraints."
+  },
+  "lhuc-hidden-unit-adaptation": {
+    "chapter": 15,
+    "pdf": "/editions/en/ch15.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch15.html",
+    "code": "",
+    "summary": "Hidden-unit contributions can be adjusted independently above a shared backbone. This inspires conditioning intermediate recommendation representations on users or scenarios, but LHUC originally adapts acoustic models and is not evidence of measured recommendation gains."
+  },
+  "lightgcn-propagation": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 35,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/f9b1fb3c8eb4bdb11a5e.html",
+    "summary": "Deeper propagation can mix distinct interests. Examine each layer rather than adding depth indiscriminately."
+  },
+  "lightweight-dnn-pre-ranking": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/bdbc58dc4696fe38bc07.html",
+    "summary": "Use lightweight interactions when inner products miss necessary relationships, provided gains justify per-candidate inference and feature-access costs. Parameter counts alone are insufficient."
+  },
+  "listwise-ranking-loss": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 43,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/962074915d8183602799.html",
+    "summary": "Listwise objectives jointly optimize candidates within a request using relative distributions constructed from labels and scores. They improve within-request ordering supervision but do not inherently produce absolute click probabilities suitable for multi-task fusion."
+  },
+  "lmn-shared-memory": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 21,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Global slots differ in capacity and update boundaries from per-user states."
+  },
+  "load-pid-control": {
+    "chapter": 8,
+    "pdf": "/editions/en/ch08.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch08.html",
+    "code": "/knowledge-map/en/code/30c3c606f70c25e5d337.html",
+    "summary": "When request variation makes static proportions unreliable, observe deviations through load statistics and apply window-based PID feedback. It controls traffic targets while leaving list-value ranking and hard insertion/guarantee decisions to their own components."
+  },
+  "long-history-interest-modeling": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 23,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "SIM, TWIN, MIRRN, FIM, LCN, and CAIN organize history differently; they are not all two-stage retrieval."
+  },
+  "long-sequence-retrieval": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 23,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Selection controls per-candidate computation, but lost events can offset longer-history benefits."
+  },
+  "lsh-retrieval": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/a0c30f5c9e659a76e0f3.html",
+    "summary": "Match the family to similarity: MinHash for sets, random-hyperplane SimHash for angles. Signature similarity still involves missed neighbors and bucket growth."
+  },
+  "ltr-fusion-supervision": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/b90f6f61a6f4ec6976f3.html",
+    "summary": "Upstream pxtr is an input rather than real supervision. Pointwise, Pairwise, or Listwise choices depend on label and request-group quality."
+  },
+  "mimn-user-memory": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 19,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Independent interest updates decouple behavior writes from serving requests."
+  },
+  "mind-dynamic-routing": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 81,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/bfa322e0d233c4cbefd2.html",
+    "summary": "Too few vectors miss secondary interests; too many increase retrieval work and duplicate candidates from similar intents."
+  },
+  "minhash-jaccard": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/1e09a8074ca937a9c6b6.html",
+    "summary": "First confirm that set overlap matches business similarity; treating continuous semantic vectors as sets changes the problem."
+  },
+  "mirrn-multigranularity": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 30,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Target-only retrieval can overlook stable and local preferences."
+  },
+  "miss-multimodal-tree": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 54,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "User--node interactions affect candidate coverage and hierarchical search costs."
+  },
+  "mixed-ranking": {
+    "chapter": 8,
+    "pdf": "/editions/en/ch08.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch08.html",
+    "code": "/knowledge-map/en/code/30c3c606f70c25e5d337.html",
+    "summary": "It allocates display positions across businesses and content types, requiring a common value scale and experience constraints."
+  },
+  "mixed-sequence-generation": {
+    "chapter": 8,
+    "pdf": "/editions/en/ch08.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch08.html",
+    "code": "/knowledge-map/en/code/b7989e98e612cd1e5c38.html",
+    "summary": "Position and supply rules constrain combinations. Pre-auction reduces participation upstream; full auction lets more candidates compete. Compare global value loss against online computation cost."
+  },
+  "mixed-sequence-ranking": {
+    "chapter": 8,
+    "pdf": "/editions/en/ch08.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch08.html",
+    "code": "/knowledge-map/en/code/b7989e98e612cd1e5c38.html",
+    "summary": "Generation establishes feasibility; ranking compares whole-list value. Simply summing item scores introduces length and position effects and does not equal joint user, platform, and ecosystem benefit."
+  },
+  "mixed-value-evaluation": {
+    "chapter": 8,
+    "pdf": "/editions/en/ch08.pdf",
+    "page": 12,
+    "chapter_map": "/locales/en/knowledge/chapters/ch08.html",
+    "code": "/knowledge-map/en/code/bc593db38633016bd081.html",
+    "summary": "Consumption and monetization scores use different definitions. Short-term revenue alone cannot define the best list. Explicitly distinguish user experience, platform reward, and ecosystem objectives before choosing constraints and weights."
+  },
+  "mmoe-task-gates": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 23,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/b0bba57922892eb861da.html",
+    "summary": "Tasks have different correlations, so a fixed shared bottom may cause negative transfer. Assess gate effectiveness separately for each target."
+  },
+  "moco-queue": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Momentum stabilizes cross-batch representations, with historical representation lag as a tradeoff."
+  },
+  "model-distillation": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 18,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/1aa61c5d91d3f7c62da3.html",
+    "summary": "Teacher supervision helps an inexpensive student approach downstream ranking quality within the serving budget."
+  },
+  "model-release": {
+    "chapter": 16,
+    "pdf": "/editions/en/ch16.pdf",
+    "page": 63,
+    "chapter_map": "/locales/en/knowledge/chapters/ch16.html",
+    "code": "",
+    "summary": "Deliver traceable data, code, feature, model, evaluation, and dependency versions together rather than copying one weight file."
+  },
+  "multi-interest-pre-ranking": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 31,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/09b731131e42c1f6d6c4.html",
+    "summary": "When content or behavioral preferences diverge, one vector can suppress intent relevant to the current item. Select interests by target item or label rather than indiscriminately adding slots."
+  },
+  "multi-interest-recall": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 80,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/bfa322e0d233c4cbefd2.html",
+    "summary": "One vector can collapse distinct interests. Gains should appear as additional unique candidates, beyond the effect of issuing more queries."
+  },
+  "multi-objective": {
+    "chapter": 6,
+    "pdf": "/editions/en/ch06.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch06.html",
+    "code": "/knowledge-map/en/code/8558e32d9a15200f5c09.html",
+    "summary": "Models predict the individual targets; fusion determines the final business tradeoffs."
+  },
+  "multi-recall": {
+    "chapter": 4,
+    "pdf": "/editions/en/ch04.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch04.html",
+    "code": "/knowledge-map/en/code/c182199872244eca2ebb.html",
+    "summary": "Different interest signals and content sources expand coverage. Complementarity matters more than channel count alone."
+  },
+  "multi-task-experts": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 22,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/b0bba57922892eb861da.html",
+    "summary": "MMoE combines shared experts with task-specific gates. CGC and PLE further distinguish shared and private experts and adjust sharing through multiple layers. All trade off transfer against task conflict; more tasks or experts do not guarantee better results."
+  },
+  "multi-tower-pre-ranking": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/82d9e7cd0fcebd716c20.html",
+    "summary": "Each additional tower should address a verifiable representation gap, beyond increased capacity alone."
+  },
+  "multimodal-interest-modeling": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 50,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "PSRQ codebooks, MISS tree retrieval, and MUSE stage-specific fusion solve different problems; they are not all multimodal SIM."
+  },
+  "multimodal-sim-search": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 50,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Pretrained modality-vector quality determines first-stage retrieval effectiveness."
+  },
+  "muse-stagewise-modality": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 56,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Place complex fusion where experiments show benefits."
+  },
+  "mvke-interest-kernels": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 31,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/09b731131e42c1f6d6c4.html",
+    "summary": "Collapsed expert specialization adds parameters without improving retention across objectives."
+  },
+  "negative-sampling": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 48,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/ead8f9251950d64f54ef.html",
+    "summary": "Sampling shapes the learned decision boundary. A mismatch between training negatives and online candidates introduces bias."
+  },
+  "neural-cf-interaction": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 15,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/ae728cf3ee7457f96652.html",
+    "summary": "If matrix factorization already fits sparse interactions well, adding an MLP may not improve cold-start or tail retrieval."
+  },
+  "observability": {
+    "chapter": 17,
+    "pdf": "/editions/en/ch17.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch17.html",
+    "code": "",
+    "summary": "Cover the business funnel, model distributions, and service health to distinguish supply, policy, model, and system failures."
+  },
+  "offline-online-architecture": {
+    "chapter": 2,
+    "pdf": "/editions/en/ch02.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch02.html",
+    "code": "",
+    "summary": "Offline production generates samples, features, models, and indexes; online requests obtain the latest available user and item information. Before choosing publication frequency, distinguish signals requiring real-time updates from those that can be published periodically."
+  },
+  "offline-online-evaluation": {
+    "chapter": 3,
+    "pdf": "/editions/en/ch03.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch03.html",
+    "code": "",
+    "summary": "Offline metrics screen candidate methods at low cost; online metrics test real business gains. Their targets and data distributions differ, so neither substitutes for the other."
+  },
+  "offline-pipeline": {
+    "chapter": 16,
+    "pdf": "/editions/en/ch16.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch16.html",
+    "code": "",
+    "summary": "Preserve versions and temporal semantics throughout the conversion of logs to samples, features, models, and release artifacts."
+  },
+  "one-stage-generative-alignment": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/caaddc587d185cb78a39.html",
+    "summary": "Quantizing items before generator training may misalign objectives. Judge whether alignment gains outweigh training and serving complexity."
+  },
+  "online-serving": {
+    "chapter": 17,
+    "pdf": "/editions/en/ch17.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch17.html",
+    "code": "",
+    "summary": "Retrieval, ranking, and policies form a pipeline constrained by an end-to-end deadline."
+  },
+  "overload-control": {
+    "chapter": 17,
+    "pdf": "/editions/en/ch17.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch17.html",
+    "code": "",
+    "summary": "Rate limiting and circuit breaking must act before resources are completely exhausted."
+  },
+  "pdn-path-matching": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 88,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/3e4da0de37b4169b1265.html",
+    "summary": "Path expansion adds relationships but can be dominated by popular intermediate nodes. Separate structural gains from repeated co-occurrence."
+  },
+  "pepnet-gate-nu": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "Gate NU draws on Chapter 15 LHUC hidden-unit modulation but addresses recommendation scenarios and tasks. Stop-gradient on the EPNet gate input does not freeze shared embeddings."
+  },
+  "personalized-network-parameters": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "Personalized inputs alone do not guarantee minority-group learning. POSO emphasizes cold-start gates; APG generates conditional weights; PEPNet modulates embeddings and towers from priors; APPNet learns branch gradient allocation. Chapter 15 LHUC provides related hidden-unit modulation concepts."
+  },
+  "pinsage-neighbor-sampling": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 37,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/ab49dcabb165a23debb3.html",
+    "summary": "The neighbor budget controls both scale and retrieval quality; frequent inclusion of popular nodes can overwhelm long-tail signals."
+  },
+  "ple-progressive-separation": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/7b4694f12d911514adfa.html",
+    "summary": "Too little private capacity cannot resolve conflicts; too much sacrifices transfer and increases serving costs."
+  },
+  "pnn-product-interaction": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/101e7cf1aad55bd28907.html",
+    "summary": "The number of product combinations grows rapidly with the number of fields. First test whether a small set of important crosses explains the gain."
+  },
+  "point-in-time-join": {
+    "chapter": 16,
+    "pdf": "/editions/en/ch16.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch16.html",
+    "code": "/knowledge-map/en/code/1abdfabd5717d027b0b3.html",
+    "summary": "Use only versions visible at the sample label time; later events and records unavailable then cause leakage."
+  },
+  "position-bias": {
+    "chapter": 19,
+    "pdf": "/editions/en/ch19.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch19.html",
+    "code": "",
+    "summary": "Observed clicks mix relevance with position-dependent attention. A higher CTR need not imply a better user–item match."
+  },
+  "position-debiasing": {
+    "chapter": 19,
+    "pdf": "/editions/en/ch19.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch19.html",
+    "code": "",
+    "summary": "Prevent the model from interpreting earlier placement as intrinsically greater relevance. IPW, clipping, SNIPS, and doubly robust estimation introduce different assumptions and variance trade-offs."
+  },
+  "positive-negative-sequence": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Short viewing does not universally imply dislike."
+  },
+  "poso-submergence": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "Cold start reflects both missing history and mainstream-dominated training. Bucketed accumulated views and item age/exposure codes influence intermediate computation without replicating the entire model."
+  },
+  "pq-semantic-tokenizer": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/d1a4228ecb4b77286ff1.html",
+    "summary": "Group coding is parallelizable and controllable, but independent subspaces may lose correlations between groups. It differs from residual quantization."
+  },
+  "pre-ranking-chain-consistency": {
+    "chapter": 5,
+    "pdf": "/editions/en/ch05.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch05.html",
+    "code": "/knowledge-map/en/code/925666b5a9dc8f948529.html",
+    "summary": "Preserve downstream-preferred candidates, but avoid making pre-ranking merely a copy. Balance fidelity, incremental information, and per-request computation."
+  },
+  "pre-ranking-objective-fusion": {
+    "chapter": 5,
+    "pdf": "/editions/en/ch05.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch05.html",
+    "code": "/knowledge-map/en/code/925666b5a9dc8f948529.html",
+    "summary": "Value fusion retains benefit scales but depends on score magnitudes. Rank fusion reduces scale differences but loses score gaps. Choose formulas for candidate retention, not merely easy weight tuning."
+  },
+  "pre-ranking-set-optimization": {
+    "chapter": 5,
+    "pdf": "/editions/en/ch05.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch05.html",
+    "code": "/knowledge-map/en/code/925666b5a9dc8f948529.html",
+    "summary": "Reasonable individual scores can still produce a redundant Top-K. When downstream quality depends on coverage and combinations, optimize the set rather than only truncating individual scores."
+  },
+  "pre-ranking-two-tower": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/c916ab627f692466bcc3.html",
+    "summary": "Independent encoding controls cost but limits interactions. At a fixed serving budget, measure retention of candidates favored by ranking."
+  },
+  "pre-ranking": {
+    "chapter": 5,
+    "pdf": "/editions/en/ch05.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch05.html",
+    "code": "/knowledge-map/en/code/925666b5a9dc8f948529.html",
+    "summary": "Under large candidate counts and limited latency, pre-ranking approximates downstream preferences to retain good candidates rather than independently optimize the final ordering."
+  },
+  "privileged-feature-distillation": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 22,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/1aa61c5d91d3f7c62da3.html",
+    "summary": "Training-only teacher signals are intentional, but they must not enter the student serving path."
+  },
+  "psrq-semantic-codebooks": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 51,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Evaluate codebooks beyond reconstruction error."
+  },
+  "quantization": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 29,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/42c3cda17dd2fab71f69.html",
+    "summary": "Memory and computation savings come with errors that may change neighbor ordering."
+  },
+  "quota-truncation": {
+    "chapter": 5,
+    "pdf": "/editions/en/ch05.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch05.html",
+    "code": "/knowledge-map/en/code/ccbe158776d4078b8e1b.html",
+    "summary": "Within a computation budget, these controls determine which source and business candidates reach downstream models and thus which distribution those models see."
+  },
+  "rank-fusion-robustness": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Ranks reduce absolute-scale drift when ordering is stable, but discard score gaps between adjacent items."
+  },
+  "ranking-evaluation-metrics": {
+    "chapter": 3,
+    "pdf": "/editions/en/ch03.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch03.html",
+    "code": "/knowledge-map/en/code/dd8b309a409fc007f8f5.html",
+    "summary": "Global AUC and request-level top-of-list metrics assess different qualities. Choose offline admission metrics according to retrieval, ranking, and calibration responsibilities rather than replacing the entire funnel with one score."
+  },
+  "ranking-formula": {
+    "chapter": 6,
+    "pdf": "/editions/en/ch06.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch06.html",
+    "code": "/knowledge-map/en/code/00eaf14e76dbc946a8af.html",
+    "summary": "Multiplication, rank transformations, and weight search map prediction tasks to final scores, changing scale sensitivity, monotonicity, and tradeoffs between objectives."
+  },
+  "ranking-loss-selection": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 41,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/962074915d8183602799.html",
+    "summary": "Pointwise prediction directly learns target probabilities, pairwise training optimizes candidate order within a request, and listwise training targets the full list. When interpretable probabilities are needed, ranking metrics alone are insufficient."
+  },
+  "ranking-ltr-choice": {
+    "chapter": 6,
+    "pdf": "/editions/en/ch06.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch06.html",
+    "code": "/knowledge-map/en/code/9b13b388e02512789702.html",
+    "summary": "Behavioral prediction provides interpretable click, watch-time, and interaction estimates. LTR directly learns integrated ranking preferences. They complement each other; improved ranking loss does not establish accurate predictions for every target."
+  },
+  "ranking-traffic-control": {
+    "chapter": 6,
+    "pdf": "/editions/en/ch06.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch06.html",
+    "code": "/knowledge-map/en/code/dde58816c947b75b7726.html",
+    "summary": "Fused scores do not automatically satisfy new-content, commercial, or supply-side objectives. Assess guarantees and forced insertion separately for business benefit, user loss, and constraint priority. This differs from the cross-business load/PID loop in mixed ranking."
+  },
+  "ranking": {
+    "chapter": 6,
+    "pdf": "/editions/en/ch06.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch06.html",
+    "code": "/knowledge-map/en/code/c71eba90f79aba140a36.html",
+    "summary": "Fine ranking performs expensive personalized scoring on a smaller candidate set and is the main stage for modeling multi-objective effectiveness."
+  },
+  "ranktower-cross-tower-interaction": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/92320c18ca9d0c7e26ca.html",
+    "summary": "Cross-tower attention adds capacity, but only one-sided representations can be precomputed. Pairwise online computation and candidate scale determine feasibility."
+  },
+  "recall-concurrency-isolation": {
+    "chapter": 4,
+    "pdf": "/editions/en/ch04.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch04.html",
+    "code": "",
+    "summary": "Parallel retrieval reduces total waiting time, but a slow channel should not prevent candidate formation. Define responsibilities for timeouts and empty channels across preprocessing, asynchronous execution, and postprocessing."
+  },
+  "recall-fusion": {
+    "chapter": 4,
+    "pdf": "/editions/en/ch04.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch04.html",
+    "code": "/knowledge-map/en/code/1a43a5985d789d115e51.html",
+    "summary": "Fusion handles deduplication, quotas, and source balance so high-volume channels do not crowd out other signals."
+  },
+  "recall-route-selection": {
+    "chapter": 4,
+    "pdf": "/editions/en/ch04.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch04.html",
+    "code": "",
+    "summary": "Collaborative filtering exploits co-occurrence; content and rule channels offer controllable supply; embeddings capture interests in representation space; graphs expose higher-order relationships. Choose channels for their signals and incremental candidate value rather than applying one model everywhere."
+  },
+  "recommendation-log-contract": {
+    "chapter": 2,
+    "pdf": "/editions/en/ch02.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch02.html",
+    "code": "",
+    "summary": "Online decisions can reliably feed training and evaluation only when requests, exposure, feedback, and experiments are stored with joinable identifiers and time semantics. Aggregate reports cannot replace request-level facts."
+  },
+  "recsys-funnel": {
+    "chapter": 2,
+    "pdf": "/editions/en/ch02.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch02.html",
+    "code": "",
+    "summary": "Progressively shrinking candidate sets balances quality and latency. Later stages use heavier models on fewer items."
+  },
+  "reformer-lsh-attention": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 42,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Reformer is not directly a CTR model."
+  },
+  "reranking-postprocessing": {
+    "chapter": 7,
+    "pdf": "/editions/en/ch07.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch07.html",
+    "code": "",
+    "summary": "Use it for mandatory exposure or compliance constraints. Deferring every soft objective to this stage can damage optimized list scores; account for predictable constraints during search when possible."
+  },
+  "reranking-sequence-evaluation": {
+    "chapter": 7,
+    "pdf": "/editions/en/ch07.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch07.html",
+    "code": "",
+    "summary": "Choose the final display using whole-list value rather than the highest individual score. A sum of pointwise scores that ignores positions and interactions cannot capture reranking benefits."
+  },
+  "reranking-sequence-generation": {
+    "chapter": 7,
+    "pdf": "/editions/en/ch07.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch07.html",
+    "code": "/knowledge-map/en/code/8a74640f3fcfecdfae47.html",
+    "summary": "The search space grows rapidly with positions and candidate count. Weight perturbation, incremental construction, and beam search should generate enough distinct, comparable lists rather than simply increase search width."
+  },
+  "reranking": {
+    "chapter": 7,
+    "pdf": "/editions/en/ch07.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch07.html",
+    "code": "/knowledge-map/en/code/64d9845ea0985ff68c1f.html",
+    "summary": "It uses fine-ranking scores while handling list constraints, repetition, diversity, and business rules."
+  },
+  "rl-recsys": {
+    "chapter": 28,
+    "pdf": "/editions/en/ch28.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch28.html",
+    "code": "",
+    "summary": "RL targets sequential decisions and long-term returns, subject to representation limits, delayed feedback, and difficult offline evaluation."
+  },
+  "rocket-launching-training": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 20,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/49bf61587f100e1c2a01.html",
+    "summary": "Teacher gains matter only when transferred to the deployed student within acceptable latency. Teacher metrics alone are insufficient."
+  },
+  "rq-kmeans-tokenizer": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/3a9205b6f107ecdb7571.html",
+    "summary": "It avoids joint encoder/decoder training and STE approximation, but codebook quality still depends on input embeddings and initialization."
+  },
+  "rq-vae-quantization": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/c38f21262c05ce06187b.html",
+    "summary": "Successive residuals reduce quantization error, but nearest-code selection is nondifferentiable and needs approximate gradients. Better reconstruction does not automatically improve downstream recommendation."
+  },
+  "safe-exploration": {
+    "chapter": 28,
+    "pdf": "/editions/en/ch28.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch28.html",
+    "code": "",
+    "summary": "Exploration must gather information within value, experience, and risk guardrails. Unconstrained randomness transfers learning costs to users and the ecosystem."
+  },
+  "sample-selection-bias": {
+    "chapter": 19,
+    "pdf": "/editions/en/ch19.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch19.html",
+    "code": "",
+    "summary": "Position correction alone cannot repair missing candidate support. Identify selection before choosing a correction."
+  },
+  "sasrec-causal-attention": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 70,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/08b19ddc36c6b331b728.html",
+    "summary": "Attention can help with changing interests and mixed histories, while longer sequences increase computation and noise."
+  },
+  "score-calibration": {
+    "chapter": 8,
+    "pdf": "/editions/en/ch08.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch08.html",
+    "code": "/knowledge-map/en/code/5f8f746f1f37271bcf02.html",
+    "summary": "Different models and businesses usually produce incomparable raw scores. Calibration provides consistent interpretation and a basis for mixed ranking."
+  },
+  "sdim-collision-aggregation": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 48,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "It replaces standard target attention over individual matched events with collision aggregation."
+  },
+  "sdm-long-short-interest": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 75,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/7b357311fb6929762434.html",
+    "summary": "Noisy recent actions can mislead retrieval. Evaluate fusion weights by user activity and interest drift."
+  },
+  "semantic-id": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/c38f21262c05ce06187b.html",
+    "summary": "Discrete token sequences enable direct candidate-ID generation while introducing quantization error and ID-validity requirements."
+  },
+  "semantic-item-embedding": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 58,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/a2579a2812feb4ad417a.html",
+    "summary": "Semantic similarity does not imply similar consumption preferences. Evaluate encoder choices against click or watch objectives."
+  },
+  "sequence-attention-overview": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "DIN, DIEN, DSIN, BST, and TIN differ in history organization and temporal modeling. Account jointly for candidate count and sequence complexity."
+  },
+  "sequence-contrast-augmentation": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 77,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/866e5510eca11290f78a.html",
+    "summary": "Cropping or reordering that changes intent creates misleading positive pairs. Augmentation strength must respect behavior semantics."
+  },
+  "sequence-contrast-overview": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "InfoNCE, SimCLR, MoCo, and SimSiam differ in negatives and gradient paths; augmentation must preserve intent."
+  },
+  "sequence-hash-aggregation": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 41,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Hashing lowers target retrieval/aggregation costs, but collisions change bucket composition and coverage."
+  },
+  "sequence-memory-overview": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 18,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "MIMN and LMN organize states differently; compare reuse benefits with update lag and personalization loss."
+  },
+  "sequential-recall": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 65,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/b3503f7e311b950f915b.html",
+    "summary": "Recent behavior can shift candidate preferences, making sequence modeling useful beyond long-term aggregation. History truncation and inference costs still matter."
+  },
+  "sim-two-stage-search": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "First-stage retrieval coverage constrains downstream modeling."
+  },
+  "simclr-views": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Recommendation augmentation must preserve target-relevant semantics."
+  },
+  "simhash-hamming": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 21,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "/knowledge-map/en/code/fe0ef98041e5489438d8.html",
+    "summary": "Hashing reduces computation but loses fine ordering; evaluate candidate retrieval separately from exact reranking."
+  },
+  "simsiam-stop-gradient": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Do not merely remove negatives from an unchanged loss."
+  },
+  "structured-candidate-search": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 88,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "",
+    "summary": "PDN models higher-order relationships through paths; TDM filters a tree level by level. Their structures differ from two-tower models and ordinary graph convolution."
+  },
+  "swing-common-user-penalty": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/6d48f5e24bdf11c95c86.html",
+    "summary": "When popular items share many users but poorly distinguish interests, compare Swing and ItemCF on long-tail coverage. Excessive penalties can suppress valid popular interests."
+  },
+  "target-attention-ranking": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 31,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/9226042ce24621063785.html",
+    "summary": "Target attention extracts candidate-relevant interests, whereas self-attention models dependencies among behaviors. They address different problems and cannot be compared solely by layer count."
+  },
+  "tdm-tree-search": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 91,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/cebe98ac96a55aa26a42.html",
+    "summary": "A tree that mismatches current interests can irreversibly discard relevant leaves during early pruning."
+  },
+  "tdssm-temporal-tower": {
+    "chapter": 11,
+    "pdf": "/editions/en/ch11.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch11.html",
+    "code": "/knowledge-map/en/code/dec2f7b8d8aea3f10296.html",
+    "summary": "Short-term refresh rates affect both gains and freshness requirements for cached user vectors and retrieval indexes."
+  },
+  "tin-temporal-correlation": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 16,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Adding time features alone does not model semantic--temporal interaction."
+  },
+  "tpm-progressive-regression": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 25,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/012be62b8135cc633a8a.html",
+    "summary": "Earlier branch errors affect later decisions; compare early-branch error rates across content durations."
+  },
+  "twin-search-consistency": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 26,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Consistent first-stage and exact-stage target relevance reduces mismatch-related misses."
+  },
+  "twin-v2-lifetime-compression": {
+    "chapter": 20,
+    "pdf": "/editions/en/ch20.pdf",
+    "page": 28,
+    "chapter_map": "/locales/en/knowledge/chapters/ch20.html",
+    "code": "",
+    "summary": "Compression quality and update lag can affect niche long-term interests."
+  },
+  "two-tower": {
+    "chapter": 10,
+    "pdf": "/editions/en/ch10.pdf",
+    "page": 45,
+    "chapter_map": "/locales/en/knowledge/chapters/ch10.html",
+    "code": "/knowledge-map/en/code/77eef1cbff00cb8ce25f.html",
+    "summary": "Independent item encoding enables offline embedding computation and online ANN search."
+  },
+  "umre-monotonic-ensemble": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 13,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/0d9b8aae373ddda51128.html",
+    "summary": "Transforms adjust scales and are monotonic for fixed personalized features. They do not remove conflicting preferences or guarantee cross-item order when those features differ."
+  },
+  "unirec-cross-stage-preference": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 19,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/e69298cd38108e80d6d6.html",
+    "summary": "Downstream-score distillation alone cannot directly coordinate both fusion modules. Preference pairs, task weights, and attribute-group rewards determine alignment direction."
+  },
+  "unisid-joint-embedding": {
+    "chapter": 9,
+    "pdf": "/editions/en/ch09.pdf",
+    "page": 20,
+    "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
+    "code": "/knowledge-map/en/code/caaddc587d185cb78a39.html",
+    "summary": "Argmax-based IDs require no RQ-VAE nearest-code lookup, but discrimination across levels and recommendation objectives still require joint validation."
+  },
+  "user-group-bias": {
+    "chapter": 19,
+    "pdf": "/editions/en/ch19.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch19.html",
+    "code": "",
+    "summary": "Overall gains can conceal deterioration for new or low-activity users. This source of bias differs from position-dependent attention."
+  },
+  "value-fusion-compensation": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/1df9a3bfc1e3b5410449.html",
+    "summary": "Define allowed business substitutions before choosing a formula. Multiplication does not automatically balance goals; biases and exponents also determine ordering."
+  },
+  "vector-retrieval": {
+    "chapter": 18,
+    "pdf": "/editions/en/ch18.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch18.html",
+    "code": "",
+    "summary": "Approximate neighbors improve large-scale discovery efficiency; jointly assess recall, latency, and memory."
+  },
+  "version-consistency": {
+    "chapter": 17,
+    "pdf": "/editions/en/ch17.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch17.html",
+    "code": "",
+    "summary": "A compatible release set is required across model, features, embeddings, and indexes; independent updates can introduce silent errors."
+  },
+  "weighted-lr-duration": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/7972b3f7f1f3dfe03d99.html",
+    "summary": "Weighted LR is a separate alternative to threshold classification and discrete buckets. Its output probability encodes time through weighting and must not be interpreted as ordinary CTR or viewing probability."
+  },
+  "xdeepfm-cin": {
+    "chapter": 12,
+    "pdf": "/editions/en/ch12.pdf",
+    "page": 13,
+    "chapter_map": "/locales/en/knowledge/chapters/ch12.html",
+    "code": "/knowledge-map/en/code/3612e6610add4e19e542.html",
+    "summary": "Deeper interaction stacks are not necessarily better; compare the contributions of CIN and DNN under a fixed computation budget."
+  }
+}

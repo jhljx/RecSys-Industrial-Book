@@ -16,7 +16,7 @@ Observed clicks mix relevance with position-dependent attention. A higher CTR ne
 Log position and exposure context; avoid treating raw clicks or position CTR as direct relevance labels.
 
 ## Book evidence
-English preview: `ch19.pdf`, PDF pages 4–6. Original Chinese edition: `第十九章-推荐系统偏差问题.pdf`, PDF pages 2–7. [English PDF](../../../../editions/en/ch19.pdf#page=4); [Chinese PDF](../../../../ch19%20推荐系统偏差问题/第十九章-推荐系统偏差问题.pdf#page=2).
+English preview: `ch19.pdf`, PDF pages 4–6. Original Chinese edition: `第十九章-推荐系统偏差问题.pdf`, PDF pages 2–7. [English PDF](../../../../editions/en/ch19.pdf#page=4).
 
 ## Extended guidance
 Randomized exposure or interventions usually provide stronger identification evidence than observational comparisons alone.

@@ -1,6 +1,6 @@
 ---
 id: cascade-recall-serving
-title: Cascade Retrieval: Tower Reuse and Version Constraints
+title: Cascade Retrieval — Tower Reuse and Version Constraints
 chapter: 22
 prerequisites: [cascade-rank-final-training, vector-retrieval, version-consistency]
 lang: en
@@ -16,7 +16,7 @@ Reuse saves model and service cost, but retrieval can use only currently availab
 Verify feature availability, dimensions, and similarity conventions. Monitor index freshness, recall coverage, long-tail/new-content shares, P99, and version-switch rollback.
 
 ## Book evidence
-English preview: `ch22.pdf`, PDF pages 27–29. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 35–37; 37. [English PDF](../../../../editions/en/ch22.pdf#page=27); [Chinese PDF](../../../../ch22%20链路一致性建模/第二十二章-链路一致性建模.pdf#page=35).
+English preview: `ch22.pdf`, PDF pages 27–29. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 35–37; 37. [English PDF](../../../../editions/en/ch22.pdf#page=27).
 
 ## Extended guidance
 Chapter code uses exact-dot-product [MOCK] ANN. Real systems need incremental index updates and multi-channel quotas.

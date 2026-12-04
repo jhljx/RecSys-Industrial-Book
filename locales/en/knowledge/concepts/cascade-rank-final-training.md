@@ -16,7 +16,7 @@ Very high training AUC may indicate easy negatives. Design Hard Negatives, shari
 Count Top/Bottom/intermediate and pre-ranking-rejected negatives per request. Compare task gradients, source-specific AUC, downstream retention, and online gains; verify position weights affect only losses.
 
 ## Book evidence
-English preview: `ch22.pdf`, PDF pages 23–27; 29. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 30–35; 37. [English PDF](../../../../editions/en/ch22.pdf#page=23); [Chinese PDF](../../../../ch22%20链路一致性建模/第二十二章-链路一致性建模.pdf#page=30).
+English preview: `ch22.pdf`, PDF pages 23–27; 29. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 30–35; 37. [English PDF](../../../../editions/en/ch22.pdf#page=23).
 
 ## Extended guidance
 Consistency is an intermediate objective for candidate transfer. Continually increasing its weight can restrict pre-ranking interest discovery.

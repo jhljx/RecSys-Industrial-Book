@@ -16,7 +16,7 @@ IntEL learns heterogeneous ranking ensembles from ranking loss, ambiguity, and i
 Verify candidate unions and missing base scores in request-level matrices; ablate intentions, categories, self-attention, and ambiguity, and inspect weight constraints and P99.
 
 ## Book evidence
-English preview: `ch25.pdf`, PDF pages 9–13. Original Chinese edition: `第二十五章-多任务融合.pdf`, PDF pages 12–16. [English PDF](../../../../editions/en/ch25.pdf#page=9); [Chinese PDF](../../../../ch25%20多任务融合/第二十五章-多任务融合.pdf#page=12).
+English preview: `ch25.pdf`, PDF pages 9–13. Original Chinese edition: `第二十五章-多任务融合.pdf`, PDF pages 12–16. [English PDF](../../../../editions/en/ch25.pdf#page=9).
 
 ## Extended guidance
 Behavior priorities and intention labels are business-defined. Base models remain fixed during fusion training.

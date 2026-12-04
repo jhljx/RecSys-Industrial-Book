@@ -16,7 +16,7 @@ The search space grows rapidly with positions and candidate count. Weight pertur
 Bound candidate count, sequence length, and beam width. Record unique feasible lists, generation time, coverage, and list gains over a simple score-sorting baseline.
 
 ## Book evidence
-Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 3–7, section 7.3. English preview: `ch07.pdf`, PDF pages 3–7. [English PDF](../../../../editions/en/ch07.pdf); [Chinese PDF](../../../../ch07%20重排模块/第七章-重排模块.pdf).
+Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 3–7, section 7.3. English preview: `ch07.pdf`, PDF pages 3–7. [English PDF](../../../../editions/en/ch07.pdf).
 
 ## Extended guidance
 Use deterministic seeds to reproduce experiments. This card concerns generation within one business, not bidding across businesses.

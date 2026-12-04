@@ -16,7 +16,7 @@ Low rank reduces representation size but does not remove forward reconstruction 
 Fix conditioning and latency budgets; compare shared and dynamic weights. Sweep rank and verify precomputed shared matrices, versions, memory, and P99.
 
 ## Book evidence
-English preview: `ch24.pdf`, PDF pages 6–7, 7–8. Original Chinese edition: `第二十四章-个性化网络参数.pdf`, PDF pages 6–7, 7–9. [English PDF](../../../../editions/en/ch24.pdf#page=6); [Chinese PDF](../../../../ch24%20个性化网络参数/第二十四章-个性化网络参数.pdf#page=6).
+English preview: `ch24.pdf`, PDF pages 6–7, 7–8. Original Chinese edition: `第二十四章-个性化网络参数.pdf`, PDF pages 6–7, 7–9. [English PDF](../../../../editions/en/ch24.pdf#page=6).
 
 ## Extended guidance
 Missing or drifting conditions and insufficient rank require fallback to shared parameters. Recheck offline gains under equal resources.

@@ -16,7 +16,7 @@ Fine ranking performs expensive personalized scoring on a smaller candidate set 
 Check feature timestamps, calibration, score definitions, and the cost of online batch inference.
 
 ## Book evidence
-Original Chinese edition: `第六章-精排模块.pdf`, PDF page 1. English preview: `ch06.pdf`, PDF pages 1–2. [English PDF](../../../../editions/en/ch06.pdf); [Chinese PDF](../../../../ch06%20精排模块/第六章-精排模块.pdf).
+Original Chinese edition: `第六章-精排模块.pdf`, PDF page 1. English preview: `ch06.pdf`, PDF pages 1–2. [English PDF](../../../../editions/en/ch06.pdf).
 
 ## Extended guidance
 Validate offline metric improvements through online experiments.

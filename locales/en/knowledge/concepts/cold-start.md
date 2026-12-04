@@ -20,7 +20,7 @@ Define separate metrics for new users, new items, and new contexts, so mature-tr
 
 ## Book evidence
 
-English preview: `ch01.pdf`, PDF page 9, Section 1.5.4. Original Chinese edition: `第一章-推荐系统概述.pdf`, PDF page 5 onward; retrieval and exploration are also covered in Chapters 4 and 28. The explicit cold-start discussion is on Chinese PDF page 11. [Chinese source](../../../../ch01%20推荐系统概述/第一章-推荐系统概述.pdf#page=11); [English preview](../../../../editions/en/ch01.pdf#page=9). Chinese and English pagination are independent.
+English preview: `ch01.pdf`, PDF page 9, Section 1.5.4. Original Chinese edition: `第一章-推荐系统概述.pdf`, PDF page 5 onward; retrieval and exploration are also covered in Chapters 4 and 28. The explicit cold-start discussion is on Chinese PDF page 11. Chinese source; [English preview](../../../../editions/en/ch01.pdf#page=9). Chinese and English pagination are independent.
 
 ## Extended guidance
 

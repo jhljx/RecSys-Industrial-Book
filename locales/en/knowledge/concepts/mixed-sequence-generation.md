@@ -18,7 +18,7 @@ Align candidate interfaces and position/gap constraints. Compare feasible list c
 ## Book evidence
 English preview: `ch08.pdf`, PDF pages 6–10. [English PDF](../../../../editions/en/ch08.pdf).
 
-Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 7–12, section 8.3. [Chinese PDF](../../../../ch08%20混排模块/第八章-混排模块.pdf).
+Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 7–12, section 8.3.
 
 ## Extended guidance
 Specify constraint priorities and fallback when no feasible list exists. Auction implementation depends on business contracts rather than a universal template.

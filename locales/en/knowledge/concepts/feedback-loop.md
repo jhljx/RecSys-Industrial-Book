@@ -20,7 +20,7 @@ Distinguish naturally occurring behavior from strategy-induced behavior. Record 
 
 ## Book evidence
 
-English preview: `ch01.pdf`, PDF pages 4–9. Original Chinese edition: `第一章-推荐系统概述.pdf`, PDF pages 5–10. [Chinese source](../../../../ch01%20推荐系统概述/第一章-推荐系统概述.pdf#page=5); [English preview](../../../../editions/en/ch01.pdf#page=4).
+English preview: `ch01.pdf`, PDF pages 4–9. Original Chinese edition: `第一章-推荐系统概述.pdf`, PDF pages 5–10. Chinese source; [English preview](../../../../editions/en/ch01.pdf#page=4).
 
 ## Extended guidance
 

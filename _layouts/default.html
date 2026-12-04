@@ -11,23 +11,27 @@
   <link rel="alternate" hreflang="zh-CN" href="{{ '/knowledge-map/' | absolute_url }}">
   <link rel="alternate" hreflang="en" href="{{ '/README.en.html' | absolute_url }}">{% else %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
-  <link rel="stylesheet" href="{{ '/knowledge-map/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/knowledge-map/style.css' | relative_url }}?v=english-nav-1">
   <link rel="stylesheet" href="{{ '/knowledge-map/document.css' | relative_url }}">
 </head>
 <body>
   {% assign english = false %}{% if page.path contains 'README.en.md' or page.path == 'docs/internationalization.md' or page.lang == 'en' %}{% assign english = true %}{% endif %}
   <a class="skip" href="#main">{% if english %}Skip to content{% else %}跳到主要内容{% endif %}</a>
   {% if english %}<header class="site-header"><a class="brand" href="{{ '/knowledge-map/en/index.html' | relative_url }}">RECSYS <span>/ English edition</span></a><nav aria-label="Main navigation"><a href="{{ '/knowledge-map/en/index.html' | relative_url }}">English catalog</a><a href="{{ '/knowledge-map/en/reader.html' | relative_url }}">Read PDFs</a><a href="{{ '/knowledge-map/en/code.html' | relative_url }}">Code</a><a href="{{ '/knowledge-map/en/agent.html' | relative_url }}">Local Agent</a><a href="{{ '/knowledge-map/' | relative_url }}" lang="zh-CN">简体中文</a></nav></header>{% else %}  <header class="site-header"><a class="brand" href="{{ '/knowledge-map/' | relative_url }}">RECSYS <span>／ 阅读与实践</span></a><nav aria-label="页面导航"><a href="{{ '/knowledge-map/' | relative_url }}">知识地图</a><a href="{{ '/knowledge-map/reader.html' | relative_url }}">阅读 PDF</a><a href="{{ '/knowledge-map/agent.html' | relative_url }}">本地 Agent</a><a href="{{ '/knowledge-map/#courses' | relative_url }}">学习路径</a><a href="{{ '/knowledge-map/en/index.html' | relative_url }}" lang="en">English</a></nav></header>{% endif %}
-  <main id="main" class="document">{% if page.path contains 'knowledge/concepts/' and english == false %}{% assign concept_links = site.data.concept_links[page.id] %}
+  <main id="main" class="document">{% if page.path contains 'knowledge/concepts/' %}{% if english %}{% assign concept_links = site.data.english_concept_links[page.id] %}{% else %}{% assign concept_links = site.data.concept_links[page.id] %}{% endif %}
     <header class="concept-hero">
-      <p class="concept-eyebrow">核心概念 <span aria-hidden="true">／</span> 第 {{ page.chapter }} 章</p>
+      <p class="concept-eyebrow">{% if english %}CORE CONCEPT <span aria-hidden="true">/</span> Chapter {{ page.chapter }}{% else %}核心概念 <span aria-hidden="true">／</span> 第 {{ page.chapter }} 章{% endif %}</p>
       <h1>{{ page.title | escape }}</h1>
       <p class="concept-id">{{ page.id | escape }}</p>
-      <div class="concept-actions"><a href="{{ '/knowledge-map/' | relative_url }}#catalog">浏览概念目录与已发布 PDF</a>{% if concept_links %}
+      <div class="concept-actions">{% if english %}<a href="{{ '/knowledge-map/en/catalog.html' | relative_url }}">Browse concepts and released PDFs</a>{% if concept_links %}
+        <a href="{{ concept_links.chapter_map | relative_url }}">Chapter {{ concept_links.chapter }} reading map</a>
+        <a href="{{ concept_links.pdf | relative_url }}#page={{ concept_links.page }}&amp;view=FitH">English PDF · page {{ concept_links.page }}</a>
+        {% if concept_links.code != '' %}<a href="{{ concept_links.code | relative_url }}">Related teaching code</a>{% endif %}
+      {% endif %}{% else %}<a href="{{ '/knowledge-map/' | relative_url }}#catalog">浏览概念目录与已发布 PDF</a>{% if concept_links %}
         <a href="{{ concept_links.chapter_map | relative_url }}">第 {{ concept_links.chapter }} 章阅读地图</a>
         <a href="{{ concept_links.pdf | relative_url }}#page={{ concept_links.page }}">原书 PDF 第 {{ concept_links.page }} 页</a>
         {% if concept_links.code != '' %}<a href="{{ concept_links.code | relative_url }}">相关教学代码（仅供参考）</a>{% endif %}
-      {% endif %}</div>
+      {% endif %}{% endif %}</div>
     </header>{% endif %}
     {{ content }}</main>
   {% if english %}<footer><span>Recommender Systems / Documentation</span><a href="{{ '/knowledge-map/en/index.html' | relative_url }}">English catalog ↑</a></footer>{% else %}<footer><span>推荐系统：工业架构与核心算法 · 文档</span><a href="{{ '/knowledge-map/' | relative_url }}">返回知识地图 ↑</a></footer>{% endif %}

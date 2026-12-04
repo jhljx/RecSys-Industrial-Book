@@ -22,7 +22,7 @@ List update schedules and versions for models, user features, item forward-index
 
 English translation preview: `ch02.pdf`, PDF pages 4–7. English and Chinese pagination are independent. [English PDF](../../../../editions/en/ch02.pdf).
 
-Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 5–8, Section 2.3. [Chinese source](../../../../ch02%20推荐系统架构/第二章-推荐系统架构.pdf#page=5); [English preview](../../../../editions/en/ch02.pdf).
+Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 5–8, Section 2.3. Chinese source; [English preview](../../../../editions/en/ch02.pdf).
 
 ## Extended guidance
 

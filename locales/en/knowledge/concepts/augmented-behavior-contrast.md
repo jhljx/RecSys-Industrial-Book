@@ -16,7 +16,7 @@ Augmentation must preserve fields belonging to the same event.
 Transform video IDs and watch time together; check samples by feedback type, auxiliary weights, and ablations.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 9–10. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 11–12. [English PDF](../../../../editions/en/ch20.pdf#page=9); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=11).
+English preview: `ch20.pdf`, PDF pages 9–10. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 11–12. [English PDF](../../../../editions/en/ch20.pdf#page=9).
 
 ## Extended guidance
 Do not independently shuffle associated fields within an event.

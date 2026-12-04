@@ -16,7 +16,7 @@ Ranking uses both low-order combinations with business meaning and nonlinear rel
 Fix the features and training samples and compare linear/FM, pure DNN, and fusion models. Check the temporal boundaries of ID and statistical features, cross-feature coverage, embedding dimensions, sparse parameter count, and inference time. Ablate explicit crosses and deep branches separately, then compare prediction metrics and online gains at equal latency budgets.
 
 ## Book evidence
-English preview: `ch12.pdf`, PDF pages 7–22. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 8–30. [English PDF](../../../../editions/en/ch12.pdf#page=7); [Chinese PDF](../../../../ch12%20精排模型/第十二章-精排模型.pdf#page=8).
+English preview: `ch12.pdf`, PDF pages 7–22. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 8–30. [English PDF](../../../../editions/en/ch12.pdf#page=7).
 
 ## Extended guidance
 When serving budgets are tight, first select high-value crosses or compress embeddings. More elaborate interaction structures do not guarantee incremental gains over an existing feature system.

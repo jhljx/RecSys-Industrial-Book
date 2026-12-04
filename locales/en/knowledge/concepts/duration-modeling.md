@@ -16,7 +16,7 @@ Long tails, truncation, and content-length dependence require care beyond ordina
 Specify effective-view definitions, truncation, bin distributions, and content-duration normalization.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 1–19. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 2–21; 23. [English PDF](../../../../editions/en/ch23.pdf#page=1); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=2).
+English preview: `ch23.pdf`, PDF pages 1–19. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 2–21; 23. [English PDF](../../../../editions/en/ch23.pdf#page=1).
 
 ## Extended guidance
 Lower offline error need not improve total consumption or satisfaction.

@@ -16,7 +16,7 @@ Noisy recent actions can mislead retrieval. Evaluate fusion weights by user acti
 Ablate long- and short-term branches at a fixed budget; monitor short-history users and users with abrupt preference changes.
 
 ## Book evidence
-English preview: `ch10.pdf`, PDF pages 75–77. Original Chinese edition: `第十章-召回模型.pdf`, PDF pages 93–95. [English PDF](../../../../editions/en/ch10.pdf#page=75); [Chinese PDF](../../../../ch10%20召回模型/第十章-召回模型.pdf#page=93). Pagination is independent between editions.
+English preview: `ch10.pdf`, PDF pages 75–77. Original Chinese edition: `第十章-召回模型.pdf`, PDF pages 93–95. [English PDF](../../../../editions/en/ch10.pdf#page=75). Pagination is independent between editions.
 
 ## Extended guidance
 Evaluate method gains at equal candidate budgets, with the same available features and measured online resource costs.

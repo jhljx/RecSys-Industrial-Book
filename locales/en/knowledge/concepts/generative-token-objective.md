@@ -18,7 +18,7 @@ Check behavior truncation, semantic-ID level order, training objectives, and onl
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 10–12. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 10–12. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 10–12.
 
 ## Extended guidance
 Evaluate exposure bias and business constraints separately; training loss cannot replace online validation.

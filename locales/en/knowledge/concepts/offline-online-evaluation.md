@@ -32,7 +32,7 @@ If substantial offline gains yield no online improvement, first inspect objectiv
 
 ## Book evidence
 
-English preview: `ch03.pdf`, PDF pages 1–5. Original Chinese edition: `第三章-推荐系统评价体系.pdf`, PDF pages 1–5. [Chinese source](../../../../ch03%20推荐系统评价体系/第三章-推荐系统评价体系.pdf#page=1); [English preview](../../../../editions/en/ch03.pdf). Chinese coordinates are not English page numbers.
+English preview: `ch03.pdf`, PDF pages 1–5. Original Chinese edition: `第三章-推荐系统评价体系.pdf`, PDF pages 1–5. Chinese source; [English preview](../../../../editions/en/ch03.pdf). Chinese coordinates are not English page numbers.
 
 ## Extended guidance
 

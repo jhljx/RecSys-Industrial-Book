@@ -16,7 +16,7 @@ First define the repetition to prevent: topics, creators, representations, or si
 Fix similarity features, the observation window, and relevance-loss guardrails. Monitor topic and creator coverage, adjacent repetition, negative feedback, and excessive diversification under strong user intent.
 
 ## Book evidence
-Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 9–10, section 7.5. English preview: `ch07.pdf`, PDF pages 8–9. [English PDF](../../../../editions/en/ch07.pdf); [Chinese PDF](../../../../ch07%20重排模块/第七章-重排模块.pdf).
+Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 9–10, section 7.5. English preview: `ch07.pdf`, PDF pages 8–9. [English PDF](../../../../editions/en/ch07.pdf).
 
 ## Extended guidance
 Constraint strength may vary by request intent. Validate it experimentally rather than setting thresholds solely from site-wide average diversity.

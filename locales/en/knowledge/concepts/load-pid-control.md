@@ -18,7 +18,7 @@ Define traffic targets, observation windows, actuator outputs, and update interv
 ## Book evidence
 English preview: `ch08.pdf`, PDF pages 14–20. [English PDF](../../../../editions/en/ch08.pdf).
 
-Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 17–23, section 8.6 including PID in 8.6.2. [Chinese PDF](../../../../ch08%20混排模块/第八章-混排模块.pdf).
+Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 17–23, section 8.6 including PID in 8.6.2.
 
 ## Extended guidance
 Tune Kp, Ki, Kd, and windows with traffic replay and limited online experiments. One stable simulation does not replace online guardrails and rollback verification.

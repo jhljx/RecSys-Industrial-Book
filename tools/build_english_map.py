@@ -11,6 +11,7 @@ import re
 from urllib.parse import quote
 
 from build_knowledge_map import build, frontmatter, section
+from build_english_evidence import concept_evidence, paper_evidence
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS = {
@@ -52,9 +53,11 @@ def dataset(root: Path = ROOT) -> dict:
             cells = [s.strip() for s in line.strip('| ').split('|')]
             if line.startswith('| ') and len(cells) == 5 and re.search(r'\d', cells[1]):
                 chapter['sections'].append(dict(section=cells[0], pages=cells[1], question=cells[3], check=cells[4]))
-    headings = {'definition': 'Definition', 'summary': 'Core judgment', 'check': 'Engineering checks',
-                'source': 'Book evidence', 'tradeoffs': 'Applicability and tradeoffs',
-                'verification': 'Verification', 'misjudgments': 'Common misjudgments'}
+    headings = {'definition': ('Definition',), 'summary': ('Core judgment', 'Key judgment'),
+                'check': ('Engineering checks',), 'source': ('Book evidence',),
+                'tradeoffs': ('Applicability and tradeoffs', 'Applicability and trade-offs'),
+                'verification': ('Verification', 'Validation'),
+                'misjudgments': ('Common misjudgments', 'Common misjudgment', 'Common misinterpretations')}
     translated_concepts = 0
     for concept in data['concepts']:
         key = f"knowledge/concepts/{concept['id']}.md"
@@ -64,8 +67,9 @@ def dataset(root: Path = ROOT) -> dict:
             translated_concepts += 1
             text = (root / registry[key]['path']).read_text()
             concept.update(title=frontmatter(text)['title'], url='../../' + registry[key]['path'])
-            for field, heading in headings.items():
-                concept[field] = section(text, heading)
+            for field, aliases in headings.items():
+                concept[field] = next((value for heading in aliases if (value := section(text, heading))), '')
+            concept['evidence'] = concept_evidence(concept['source'], editions)
         else:
             for field in headings:
                 concept[field] = ''
@@ -99,9 +103,11 @@ def dataset(root: Path = ROOT) -> dict:
     data['translationCoverage'] = dict(chapters=translated_chapters, concepts=translated_concepts,
                                        units=len(by_unit), totalChapters=len(data['chapters']),
                                        totalConcepts=len(data['concepts']))
-    # Paper metadata already uses original English publication titles. Source
-    # page coordinates remain Chinese and the UI labels them explicitly.
+    pointers = paper_evidence(data['papers'], editions, root)
     for paper in data['papers']:
+        paper['sourcePages'] = paper['pages']
+        paper['pages'] = pointers[paper['id']]['pages']
+        paper['section'] = pointers[paper['id']]['section']
         if re.search(r'[\u4e00-\u9fff]', paper['method']):
             paper['method'] = paper['id']
     return data
@@ -112,8 +118,9 @@ def main(root: Path = ROOT) -> None:
     out.mkdir(exist_ok=True)
     (out / 'map.html').write_text((root / 'tools/templates/english_map.html').read_text())
     data = dataset(root)
-    from build_english_catalog import render as render_catalog
+    from build_english_catalog import render as render_catalog, concept_links
     (out / 'catalog.html').write_text(render_catalog(data, root))
+    (root / '_data/english_concept_links.json').write_text(json.dumps(concept_links(data, root), ensure_ascii=False, indent=2) + '\n')
     courses = json.loads((root / 'locales/en/course-updates.json').read_text())['updates']
     chapters = {c['number']: c for c in data['chapters']}
     sections = []
@@ -136,7 +143,7 @@ def main(root: Path = ROOT) -> None:
 <title>English Learning Paths | Industrial Recommender Systems</title>
 <meta name="description" content="Study industrial recommender systems through two English courses, with chapter readings, practical tasks, deliverables, and acceptance checks.">
 <link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/courses.html">
-<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./style.css?v=english-layout-2">
+<link rel="stylesheet" href="../style.css?v=english-nav-1"><link rel="stylesheet" href="./style.css?v=english-layout-3">
 <script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ Learning paths</span></a>
@@ -156,9 +163,13 @@ def main(root: Path = ROOT) -> None:
             script = script.replace(source, translated)
         if name == 'app.js':
             script = script.replace("  const chapters = new Map", "  $('translation-coverage').textContent = `${data.translationCoverage.chapters}/${data.translationCoverage.totalChapters} English reading maps · ${data.translationCoverage.concepts}/${data.translationCoverage.totalConcepts} English concept guides. Untranslated entries are labeled explicitly.`;\n  const chapters = new Map")
-        else:
-            script = script.replace('`./reader.html#ch${paper.chapter}&page=${paper.pages[0]}`',
-                                    '`../reader.html#ch${paper.chapter}&page=${paper.pages[0]}`')
+            start = script.index('      const citationChapter =')
+            end = script.index('      add(panel, actions);', start)
+            script = script[:start] + """      const citationChapter = chapters.get(c.evidence.chapter);
+      add(actions, link('Read cited English PDF ↗', `./reader.html#ch${c.evidence.chapter}&page=${c.evidence.pages[0]}`));
+      if (chapters.has(c.chapter) && c.evidence.chapter !== c.chapter)
+        add(actions, link('Chapter PDF ↗', `./reader.html#ch${c.chapter}`));
+""" + script[end:]
         (out / target).write_text('/* Generated English UI; edit locales/en/map-ui.json. */\n' + script)
     print('English interactive map generated:', data['translationCoverage'])
 

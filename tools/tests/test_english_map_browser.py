@@ -21,10 +21,23 @@ window.addEventListener('load', () => {
   check('English switch returns to Chinese map',document.querySelector('[data-language-switch]').href.includes('/knowledge-map/index.html'));
   check('English code navigation', [...document.querySelectorAll('.site-header nav a')].some(a => a.textContent === 'Code' && a.href.includes('/en/code.html')));
   check('English Agent navigation', [...document.querySelectorAll('.site-header nav a')].some(a => a.textContent === 'Local Agent' && a.href.includes('/en/agent.html')));
+  check('English navigation is one row', new Set([...document.querySelectorAll('.site-header nav a')].map(a=>Math.round(a.getBoundingClientRect().top))).size===1);
+  check('Header fits viewport', document.documentElement.scrollWidth<=innerWidth);
+  document.querySelector('[data-kind="concepts"]').click();
+  [...document.querySelectorAll('#items .item')].find(a=>a.querySelector('small')?.textContent==='simclr-views').click();
+  check('Concept opens cited English page', [...document.querySelectorAll('#detail a')].some(a=>a.href.includes('/en/reader.html#ch20&page=4')));
   document.querySelector('#graph-chapter').value='5';document.querySelector('#graph-chapter').dispatchEvent(new Event('change',{bubbles:true}));
   check('English dependencies',document.querySelectorAll('#graph-view .graph-node').length>0);
  }catch(e){checks.push({name:String(e),ok:false});}
- const marker=document.createElement('output');marker.id='browser-test-result';marker.textContent=JSON.stringify(checks);document.body.append(marker);
+ setTimeout(()=>{
+  try {
+   const simclr=[...document.querySelectorAll('g.markmap-node')].find(g=>window.d3.select(g).datum()?.payload?.paperId==='ch20-simclr-views');
+   simclr.dispatchEvent(new MouseEvent('click',{bubbles:true}));
+   check('Paper opens English PDF page', document.querySelector('#paper-detail a').href.includes('/en/reader.html#ch20&page=4'));
+   check('Paper uses English citation', document.querySelector('#paper-detail .citation').textContent.includes('English preview') && document.querySelector('#paper-detail .citation').textContent.includes('4–5'));
+  }catch(e){checks.push({name:String(e),ok:false});}
+  const marker=document.createElement('output');marker.id='browser-test-result';marker.textContent=JSON.stringify(checks);document.body.append(marker);
+ },700);
 });</script>'''
 COURSE_PROBE = r'''<script>
 window.addEventListener('load', () => {

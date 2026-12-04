@@ -224,10 +224,9 @@
       add(panel, el('h4', '', 'Definition'), el('p', 'concept-definition', c.definition || 'No definition available'), el('h4', '', 'Core judgment'), el('p', '', c.summary));
       const actions = el('div', 'detail-links'); add(actions, link('Open concept guide ↗', c.url));
       addAgentCommand(panel, c.title);
-      const citationChapter = data.chapters.filter(chapter => c.source.includes(decodeURIComponent(chapter.pdf).split('/').at(-1)))
-        .sort((a, b) => c.source.indexOf(decodeURIComponent(a.pdf).split('/').at(-1)) - c.source.indexOf(decodeURIComponent(b.pdf).split('/').at(-1)))[0];
-      if (citationChapter) add(actions, link('Read cited PDF ↗', `./reader.html#ch${citationChapter.number}`));
-      if (chapters.has(c.chapter) && citationChapter?.number !== c.chapter)
+      const citationChapter = chapters.get(c.evidence.chapter);
+      add(actions, link('Read cited English PDF ↗', `./reader.html#ch${c.evidence.chapter}&page=${c.evidence.pages[0]}`));
+      if (chapters.has(c.chapter) && c.evidence.chapter !== c.chapter)
         add(actions, link('Chapter PDF ↗', `./reader.html#ch${c.chapter}`));
       add(panel, actions);
       add(panel, el('h4', '', 'Related code explanations'));

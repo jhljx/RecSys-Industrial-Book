@@ -25,7 +25,7 @@ Use the same vectors and queries with exact search as reference. Plot recall--la
 A recall drop after switching may reflect incomplete build data, mixed versions, or readers still using an old index. Inspect the lifecycle before changing HNSW search parameters.
 
 ## Book evidence
-English preview: `ch18.pdf`, PDF pages 37–41. Original Chinese edition: `第十八章-向量检索系统.pdf`, PDF pages 42–46. [English PDF](../../../../editions/en/ch18.pdf#page=37); [Chinese PDF](../../../../ch18%20向量检索系统/第十八章-向量检索系统.pdf#page=42).
+English preview: `ch18.pdf`, PDF pages 37–41. Original Chinese edition: `第十八章-向量检索系统.pdf`, PDF pages 42–46. [English PDF](../../../../editions/en/ch18.pdf#page=37).
 
 ## Extended guidance
 Exact-search tradeoff curves are reproducible engineering guidance. Business budgets determine thresholds; no library default is universally optimal.

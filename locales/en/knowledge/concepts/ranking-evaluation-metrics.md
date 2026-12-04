@@ -20,7 +20,7 @@ Fix data splits, candidate pools, and request grouping. Report recall, AUC, NDCG
 
 ## Book evidence
 
-English preview: `ch03.pdf`, PDF pages 1–4. Original Chinese edition: `第三章-推荐系统评价体系.pdf`, PDF pages 1–4, Section 3.1. [Chinese source](../../../../ch03%20推荐系统评价体系/第三章-推荐系统评价体系.pdf#page=1); [English preview](../../../../editions/en/ch03.pdf). The two editions have independent pagination.
+English preview: `ch03.pdf`, PDF pages 1–4. Original Chinese edition: `第三章-推荐系统评价体系.pdf`, PDF pages 1–4, Section 3.1. Chinese source; [English preview](../../../../editions/en/ch03.pdf). The two editions have independent pagination.
 
 ## Extended guidance
 

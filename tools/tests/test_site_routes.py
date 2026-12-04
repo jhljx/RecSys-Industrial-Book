@@ -41,7 +41,7 @@ def destination(page, href, local):
         relative = target.relative_to(ROOT).as_posix()
         if target.is_dir():
             target = target / ("README.md" if relative in ("knowledge", "learning-paths", "docs", "templates")
-                               or relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/")) else "index.html")
+                               or relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/", "locales/en/")) else "index.html")
         elif re.match(r"^(README\.en|(?:knowledge|learning-paths|docs|templates|locales/en)/.*)\.html$", relative):
             target = target.with_suffix(".md")
     else:
@@ -61,6 +61,9 @@ class SiteRoutesTest(unittest.TestCase):
         homepage = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("[可运行项目](templates/README.md)", homepage)
         for href in ("templates/", "templates/two-tower-ann/", "templates/feature-consistency/"):
+            for local in (True, False):
+                self.assertTrue(destination(ROOT / "index.html", href, local).is_file(), (href, local))
+        for href in ("locales/en/templates/", "locales/en/templates/serving-reliability/"):
             for local in (True, False):
                 self.assertTrue(destination(ROOT / "index.html", href, local).is_file(), (href, local))
 

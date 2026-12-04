@@ -66,12 +66,12 @@ def render_source(row: dict, root: Path = ROOT) -> str:
 <title>{name} | Chapter {chapter} Teaching Code | Industrial Recommender Systems</title>
 <meta name="description" content="{escape(description, quote=True)}">
 <link rel="canonical" href="{BASE}knowledge-map/en/code/{filename}">
-<link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../code.css">
+<link rel="stylesheet" href="../../style.css?v=english-nav-1"><link rel="stylesheet" href="../../code.css">
 <script src="../../code.js?v=bilingual-code-1" defer></script><script src="../../site-links.js?v=routes-2" defer></script><script src="../../language-data.js" defer></script><script src="../../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to source</a>{header('../', 'Code', '../../code/' + filename)}
 <main id="main" class="code-page" data-source="{escape(row['path'], quote=True)}">
 <div class="overline">CH {chapter:02d} / SOURCE EXAMPLE</div><h1>{name}</h1><p class="source-path">{escape(row['path'])}</p>
-<div class="detail-links"><a href="../../../{quote(row['readme'], safe='/')}">Original chapter README ↗</a><a href="../../../{quote(row['path'], safe='/')}">Original source ↗</a><a href="../reader.html#ch{chapter}&amp;page=1">Read Chapter {chapter} PDF ↗</a></div>
+<div class="detail-links"><a href="../../../locales/en/knowledge/chapters/ch{chapter:02d}.html">Chapter reading map ↗</a><a href="../../../{quote(row['path'], safe='/')}">Original source ↗</a><a href="../reader.html#ch{chapter}&amp;page=1">Read Chapter {chapter} PDF ↗</a></div>
 <section class="code-intro" aria-labelledby="overview"><h2 id="overview">What this example covers</h2><p>{escape(row['description'])}</p>
 <p class="boundary-note">This English overview translates the public chapter-code description. Original source, identifiers, comments and docstrings are preserved below. Code examples and their README explanations do not prove a claim in the book or establish a successful run; verify the relevant PDF page and actual behavior separately.</p></section>
 <section class="code-intro" aria-labelledby="structure"><h2 id="structure">Source structure and entry points</h2>{structure}</section>

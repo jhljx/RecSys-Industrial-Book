@@ -25,7 +25,7 @@ Use the same predictions to compare ordering reversals, extreme values, and segm
 Offline correlation of fused scores may conceal harm to low-exposure segments, long-tail content, or hard constraints. Track changes by segment and at the list level.
 
 ## Book evidence
-Original Chinese edition: `第六章-精排模块.pdf`, PDF pages 5–12. English preview: `ch06.pdf`, PDF pages 4–11. [English PDF](../../../../editions/en/ch06.pdf); [Chinese PDF](../../../../ch06%20精排模块/第六章-精排模块.pdf).
+Original Chinese edition: `第六章-精排模块.pdf`, PDF pages 5–12. English preview: `ch06.pdf`, PDF pages 4–11. [English PDF](../../../../editions/en/ch06.pdf).
 
 ## Extended guidance
 Formula optimization cannot replace label and prediction-quality work. Separate model benefits from formula benefits in online experiments.

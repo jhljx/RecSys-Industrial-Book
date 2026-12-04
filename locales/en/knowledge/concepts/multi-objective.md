@@ -25,7 +25,7 @@ Hold samples and model outputs fixed to compare formula monotonicity, scale sens
 Better offline metrics for every task do not guarantee better fused business outcomes. Check label bias, calibration, extreme formula behavior, and online guardrails.
 
 ## Book evidence
-Original Chinese edition: `第六章-精排模块.pdf`, PDF page 5. English preview: `ch06.pdf`, PDF pages 4–5. [English PDF](../../../../editions/en/ch06.pdf); [Chinese PDF](../../../../ch06%20精排模块/第六章-精排模块.pdf).
+Original Chinese edition: `第六章-精排模块.pdf`, PDF page 5. English preview: `ch06.pdf`, PDF pages 4–5. [English PDF](../../../../editions/en/ch06.pdf).
 
 ## Extended guidance
 Weights affect business decisions and require experimental constraints; they are not merely model parameters.

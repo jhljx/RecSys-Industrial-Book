@@ -16,7 +16,7 @@ Pointwise prediction directly learns target probabilities, pairwise training opt
 Keep request grouping and candidate distributions consistent. Compare AUC, within-request ordering, calibration curves, and online utility together; inspect score scales and subgroup biases after combining losses.
 
 ## Book evidence
-English preview: `ch12.pdf`, PDF pages 41–47. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 55–64. [English PDF](../../../../editions/en/ch12.pdf#page=41); [Chinese PDF](../../../../ch12%20精排模型/第十二章-精排模型.pdf#page=55).
+English preview: `ch12.pdf`, PDF pages 41–47. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 55–64. [English PDF](../../../../editions/en/ch12.pdf#page=41).
 
 ## Extended guidance
 Validate loss choices with downstream fusion, thresholds, and bidding mechanisms. Improvement in one offline score does not establish that a replacement is suitable.

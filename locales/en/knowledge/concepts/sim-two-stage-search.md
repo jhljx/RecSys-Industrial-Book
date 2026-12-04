@@ -16,7 +16,7 @@ First-stage retrieval coverage constrains downstream modeling.
 With identical histories and candidates, report initial recall, ESU latency, index freshness, and cohort effects after truncation.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 24–26. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 32–35. [English PDF](../../../../editions/en/ch20.pdf#page=24); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=32).
+English preview: `ch20.pdf`, PDF pages 24–26. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 32–35. [English PDF](../../../../editions/en/ch20.pdf#page=24).
 
 ## Extended guidance
 The second stage cannot recover events discarded by the first.

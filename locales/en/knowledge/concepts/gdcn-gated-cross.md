@@ -16,7 +16,7 @@ Deeper crossing is not necessarily better. Establish layer-level evidence that g
 Compare depths and enabled versus disabled gates by data slice; monitor gradients and inference overhead.
 
 ## Book evidence
-English preview: `ch15.pdf`, PDF pages 20–21. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 26–28. [English PDF](../../../../editions/en/ch15.pdf#page=20); [Chinese PDF](../../../../ch15%20特征工程/第十五章-特征工程.pdf#page=26).
+English preview: `ch15.pdf`, PDF pages 20–21. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 26–28. [English PDF](../../../../editions/en/ch15.pdf#page=20).
 
 ## Extended guidance
 Validate gains at equal candidate budgets, with actual feature availability and online resource costs.

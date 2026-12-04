@@ -16,7 +16,7 @@ Threshold classification simplifies learning but changes the target. Absolute, p
 Check class balance, ordering, and calibration by content length, user group, and time distribution. Compare continuous targets; verify threshold drift and outlier handling.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 1–9. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 2–10. [English PDF](../../../../editions/en/ch23.pdf#page=1); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=2).
+English preview: `ch23.pdf`, PDF pages 1–9. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 2–10. [English PDF](../../../../editions/en/ch23.pdf#page=1).
 
 ## Extended guidance
 Bind online thresholds to business utility and monitoring versions rather than adjusting them solely to raise offline AUC.

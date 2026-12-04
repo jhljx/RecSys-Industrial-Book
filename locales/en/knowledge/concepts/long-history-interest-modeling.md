@@ -16,7 +16,7 @@ SIM, TWIN, MIRRN, FIM, LCN, and CAIN organize history differently; they are not 
 Compare history coverage, freshness, candidate-aware costs, and long-state update delay.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 23–41. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 31–54. [English PDF](../../../../editions/en/ch20.pdf#page=23); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=31).
+English preview: `ch20.pdf`, PDF pages 23–41. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 31–54. [English PDF](../../../../editions/en/ch20.pdf#page=23).
 
 ## Extended guidance
 This family groups long-history representations; paper nodes distinguish actual mechanisms.

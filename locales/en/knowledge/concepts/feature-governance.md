@@ -16,7 +16,7 @@ Construction alone is insufficient: definitions, lineage, reuse, versions, and t
 Record ownership, definition, source, event and availability times, update frequency, defaults, version, monitoring, and retirement conditions.
 
 ## Book evidence
-English preview: `ch15.pdf`, PDF pages 1–9, 24–29. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 1–40. [English PDF](../../../../editions/en/ch15.pdf#page=1); [Chinese PDF](../../../../ch15%20特征工程/第十五章-特征工程.pdf#page=1).
+English preview: `ch15.pdf`, PDF pages 1–9, 24–29. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 1–40. [English PDF](../../../../editions/en/ch15.pdf#page=1).
 
 ## Extended guidance
 Platforms can enforce contracts but cannot replace review of business meaning.

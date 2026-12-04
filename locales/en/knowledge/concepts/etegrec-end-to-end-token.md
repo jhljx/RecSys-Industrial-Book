@@ -18,7 +18,7 @@ Validate history compatibility after encoding updates, token utilization, recomm
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 17–20. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 17–20. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 17–20.
 
 ## Extended guidance
 Include tokenizer-version migration in the engineering cost of a single-stage approach.

@@ -16,7 +16,7 @@ Learnable order does not eliminate input-quality problems; higher-order terms ca
 Check contributions by order, numerical stability at extreme values, and generalization across time windows.
 
 ## Book evidence
-English preview: `ch15.pdf`, PDF pages 13–15. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 18–20. [English PDF](../../../../editions/en/ch15.pdf#page=13); [Chinese PDF](../../../../ch15%20特征工程/第十五章-特征工程.pdf#page=18).
+English preview: `ch15.pdf`, PDF pages 13–15. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 18–20. [English PDF](../../../../editions/en/ch15.pdf#page=13).
 
 ## Extended guidance
 Validate gains at equal candidate budgets, with actual feature availability and online resource costs.

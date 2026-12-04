@@ -22,7 +22,7 @@ Specify combination points, conflict rules, additional latency, failure isolatio
 
 English translation preview: `ch02.pdf`, PDF pages 1–2. English and Chinese pagination are independent. [English PDF](../../../../editions/en/ch02.pdf).
 
-Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 1–2. This chapter specifically discusses platform-level blending of independent business recommenders. [Chinese source](../../../../ch02%20推荐系统架构/第二章-推荐系统架构.pdf#page=1); [English preview](../../../../editions/en/ch02.pdf).
+Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 1–2. This chapter specifically discusses platform-level blending of independent business recommenders. Chinese source; [English preview](../../../../editions/en/ch02.pdf).
 
 ## Extended guidance
 

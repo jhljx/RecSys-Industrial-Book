@@ -16,7 +16,7 @@ It uses fine-ranking scores while handling list constraints, repetition, diversi
 Separate hard constraints from soft objectives and record the reason for every position change.
 
 ## Book evidence
-Original Chinese edition: `第七章-重排模块.pdf`, PDF page 1. English preview: `ch07.pdf`, PDF pages 1–2. [English PDF](../../../../editions/en/ch07.pdf); [Chinese PDF](../../../../ch07%20重排模块/第七章-重排模块.pdf).
+Original Chinese edition: `第七章-重排模块.pdf`, PDF page 1. English preview: `ch07.pdf`, PDF pages 1–2. [English PDF](../../../../editions/en/ch07.pdf).
 
 ## Extended guidance
 Evaluate reranking benefits through the experience of the whole list.

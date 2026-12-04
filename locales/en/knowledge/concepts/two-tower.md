@@ -25,7 +25,7 @@ Compare offline retrieval quality, latency, coverage, and incremental contributi
 If an offline improvement yields no online candidate gain, distinguish sampling bias, inconsistent embedding/index versions, and changed contributions after multi-route deduplication. Replacing the model without checking the retrieval pipeline cannot locate the cause.
 
 ## Book evidence
-English preview: `ch10.pdf`, PDF pages 45–49. Original Chinese edition: `第十章-召回模型.pdf`, PDF pages 58–61. [English PDF](../../../../editions/en/ch10.pdf#page=45); [Chinese PDF](../../../../ch10%20召回模型/第十章-召回模型.pdf#page=58). Pagination is independent between editions.
+English preview: `ch10.pdf`, PDF pages 45–49. Original Chinese edition: `第十章-召回模型.pdf`, PDF pages 58–61. [English PDF](../../../../editions/en/ch10.pdf#page=45). Pagination is independent between editions.
 
 ## Extended guidance
 Two-tower retrieval trades interaction expressiveness for efficiency. Verify model, embedding, and index versions as one pipeline. Equal-population comparisons and incremental attribution are engineering validation suggestions, not fixed acceptance thresholds prescribed by the book.

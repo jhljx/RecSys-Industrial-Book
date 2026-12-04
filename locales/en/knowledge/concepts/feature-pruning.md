@@ -16,7 +16,7 @@ Highly correlated features need not all remain, but low individual importance al
 Group by source, business meaning, or correlation. Compare offline quality, online cohorts, and computation, storage, and transfer costs before and after removal. Progress from small traffic to broader validation, checking long-tail items and sparse users.
 
 ## Book evidence
-English preview: `ch15.pdf`, PDF pages 25–26. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 34–35. [English PDF](../../../../editions/en/ch15.pdf#page=25); [Chinese PDF](../../../../ch15%20特征工程/第十五章-特征工程.pdf#page=34).
+English preview: `ch15.pdf`, PDF pages 25–26. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 34–35. [English PDF](../../../../editions/en/ch15.pdf#page=25).
 
 ## Extended guidance
 If features have shared consumers, inventory other models and rollback dependencies before retirement.

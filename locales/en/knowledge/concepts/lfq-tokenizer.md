@@ -18,7 +18,7 @@ Monitor bit distributions, token entropy, invalid combinations, downstream recom
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 8–10. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 8–9. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 8–9.
 
 ## Extended guidance
 Lookup-free quantization still requires evaluation of information loss.

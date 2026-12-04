@@ -16,7 +16,7 @@ Target attention extracts candidate-relevant interests, whereas self-attention m
 Align history windows, candidate counts, and latency budgets. Ablate candidate-conditioned aggregation and interactions within the history; check event order, masks, cache freshness, and P99 latency.
 
 ## Book evidence
-English preview: `ch12.pdf`, PDF pages 31–34. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 42–46. [English PDF](../../../../editions/en/ch12.pdf#page=31); [Chinese PDF](../../../../ch12%20精排模型/第十二章-精排模型.pdf#page=42).
+English preview: `ch12.pdf`, PDF pages 31–34. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 42–46. [English PDF](../../../../editions/en/ch12.pdf#page=31).
 
 ## Extended guidance
 Computing history attention separately for every candidate can multiply request cost. Measure it with realistic candidate counts and provide a fallback.

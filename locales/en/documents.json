@@ -996,6 +996,22 @@
     "knowledge/concepts/dsin-session-interest.md": {
       "path": "locales/en/knowledge/concepts/dsin-session-interest.md",
       "source_sha256": "b0b53cb70fbd1e9e8798d8bd0abf1bef7569d4fff33947e2e4c16be828d3c90c"
+    },
+    "templates/README.md": {
+      "path": "locales/en/templates/README.md",
+      "source_sha256": "6f0da49c1a28f00fea4166b6f3cf85194972209dbc062ff6bd193792c60545c8"
+    },
+    "templates/serving-reliability/README.md": {
+      "path": "locales/en/templates/serving-reliability/README.md",
+      "source_sha256": "51cb17b9346368a5179e1a298652f502bf766f1490313401e9426de64fe893cd"
+    },
+    "cases/embedding-version-mismatch.md": {
+      "path": "locales/en/cases/embedding-version-mismatch.md",
+      "source_sha256": "61123e0ee7e532933db188b1fc146fab52d47302b53cd4c2f3c35cd1686444cd"
+    },
+    "cases/multi-recall-tail-latency.md": {
+      "path": "locales/en/cases/multi-recall-tail-latency.md",
+      "source_sha256": "569243f590c0f5bb51b4015bed66963db7f8382d476d07953ad966e73edd4727"
     }
   }
 }

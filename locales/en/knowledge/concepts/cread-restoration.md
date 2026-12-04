@@ -16,7 +16,7 @@ Bucket classification helps long-tail training, but coarse restoration can lose 
 Check bin boundaries, restoration errors within bins, and long-time tail calibration.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 23–25. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 30–32. [English PDF](../../../../editions/en/ch23.pdf#page=23); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=30).
+English preview: `ch23.pdf`, PDF pages 23–25. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 30–32. [English PDF](../../../../editions/en/ch23.pdf#page=23).
 
 ## Extended guidance
 Verify gains at equal candidate budgets alongside feature availability and actual serving cost.

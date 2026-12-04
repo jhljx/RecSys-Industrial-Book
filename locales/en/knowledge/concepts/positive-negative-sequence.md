@@ -16,7 +16,7 @@ Short viewing does not universally imply dislike.
 Check exposure/feedback time boundaries, thresholds, misclassification, and shared-embedding gradients.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 8–9. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 9–11. [English PDF](../../../../editions/en/ch20.pdf#page=8); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=9).
+English preview: `ch20.pdf`, PDF pages 8–9. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 9–11. [English PDF](../../../../editions/en/ch20.pdf#page=8).
 
 ## Extended guidance
 Short watch can have causes other than dislike.

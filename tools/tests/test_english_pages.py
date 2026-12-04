@@ -28,7 +28,7 @@ class EnglishPagesTest(unittest.TestCase):
         self.assertTrue({f'ch{row["number"]}' for row in data['chapters']} <= parsed(page).ids)
         self.assertEqual(build_language_routes.routes()['knowledge-map/catalog.html']['en'],
                          'knowledge-map/en/catalog.html')
-        self.assertIn('Chinese source PDF · page', text)
+        self.assertIn('English PDF · page', text)
         self.assertIn('./code/', text)
 
     def test_reader_reuses_chinese_layout_and_controls(self):

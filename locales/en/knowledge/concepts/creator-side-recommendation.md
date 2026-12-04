@@ -22,7 +22,7 @@ Check audience matching, exposure quotas, and consumer-experience guardrails. Re
 
 English translation preview: `ch02.pdf`, PDF pages 10–11. English and Chinese pagination are independent. [English PDF](../../../../editions/en/ch02.pdf).
 
-Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 12–15, Section 2.5 and its connection to consumer-side recommendation. [Chinese source](../../../../ch02%20推荐系统架构/第二章-推荐系统架构.pdf#page=12); [English preview](../../../../editions/en/ch02.pdf).
+Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 12–15, Section 2.5 and its connection to consumer-side recommendation. Chinese source; [English preview](../../../../editions/en/ch02.pdf).
 
 ## Extended guidance
 

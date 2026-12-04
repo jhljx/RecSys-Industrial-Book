@@ -16,7 +16,7 @@ A completed offline build is not necessarily ready to serve. Mixed model, vector
 Check item counts, vector versions, sampled queries, atomic visibility, old-index retention, and incremental replay state.
 
 ## Book evidence
-English preview: `ch18.pdf`, PDF pages 39–40. Original Chinese edition: `第十八章-向量检索系统.pdf`, PDF pages 44–45. [English PDF](../../../../editions/en/ch18.pdf#page=39); [Chinese PDF](../../../../ch18%20向量检索系统/第十八章-向量检索系统.pdf#page=44).
+English preview: `ch18.pdf`, PDF pages 39–40. Original Chinese edition: `第十八章-向量检索系统.pdf`, PDF pages 44–45. [English PDF](../../../../editions/en/ch18.pdf#page=39).
 
 ## Extended guidance
 Bind model, vector snapshot, and index versions in one manifest; monitor missing-candidate rate and switch latency.

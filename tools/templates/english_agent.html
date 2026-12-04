@@ -3,7 +3,7 @@
 <title>Local Agent Setup, Search and Learning Guide | Industrial Recommender Systems</title>
 <meta name="description" content="Set up the local book Agent, search released PDFs, follow learning paths, locate teaching code, and use evidence-based engineering workflows privately.">
 <link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/agent.html">
-<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../agent.css">
+<link rel="stylesheet" href="../style.css?v=english-nav-1"><link rel="stylesheet" href="../agent.css">
 <script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ Local Agent</span></a><nav aria-label="Main navigation"><a href="./map.html">Knowledge map</a><a href="./catalog.html">Catalog</a><a href="./reader.html">Read PDFs</a><a href="./code.html">Code</a><a href="./courses.html">Learning paths</a><a href="./agent.html">Local Agent</a><a href="../agent.html" lang="zh-CN">简体中文</a></nav></header>
@@ -36,6 +36,16 @@ python3 tools/recsys_agent.py design --help
 python3 tools/recsys_agent.py review --help
 python3 tools/recsys_agent.py debug --help</code></pre>
 <p>Engineering work should state the objective, traffic and latency limits, feature scale, freshness, consistency, deployment and cost constraints. Record actual runs, failure paths and recovery checks. Teaching examples marked <code>[MOCK]</code> need real integrations before production use.</p></section>
+<section class="agent-section" id="learning" aria-labelledby="learning-title"><div class="section-heading"><div><span class="overline">LEARNING WORKFLOW</span><h2 id="learning-title">Read, practice, assess and review</h2><p>Use the current unit's readings, questions and acceptance checks. Answer independently before requesting corrections. Run both normal and failure paths for practice units; design units need a comparison method, a counterexample and acceptance evidence.</p></div></div>
+<ol><li>Run <code>course today --minutes 90</code> and read the cited PDF pages. Keep book evidence separate from your explanation and supplementary guidance.</li><li>Record the environment, commands, exit codes, key outputs, observed failure mechanism and recovery condition. Use the exact evidence section and field names returned by the CLI; these are stable schema keys.</li><li>Use <code>coach --course new-engineer --evidence /tmp/ne-01.md</code> for follow-up questions. Add <code>--no-model</code> to keep this check local. Feedback does not automatically grade, execute evidence-file commands or declare mastery.</li><li>After reviewing the deliverable, submit evidence and a score. A score below 0.8 or incomplete evidence leaves the unit assessed. Structural checks cannot establish that outputs are authentic or explanations correct.</li><li>Give specific feedback about available time, misunderstood mechanisms and observed outputs. The next <code>course today</code> includes that context.</li><li>Seven days later, review mechanism recall, an incorrect design, a parameter prediction and transfer tradeoffs. Missing evidence or low scores keep the review due.</li></ol>
+<pre><code>python3 tools/recsys_agent.py course submit --course new-engineer --unit ne-01 --evidence /tmp/ne-01.md --score 0.85 --practice-passed --failure-path
+python3 tools/recsys_agent.py course feedback --message "I need another sampling example; I have 45 minutes"
+python3 tools/recsys_agent.py course status
+python3 tools/recsys_agent.py overview
+python3 tools/recsys_agent.py course review --course new-engineer --unit ne-01 --evidence /tmp/ne-01-review.md --score 0.85
+python3 tools/recsys_agent.py self-eval</code></pre>
+<p>The flags and score are learner declarations. Unit completion does not imply mastery of all linked concepts. Progress, coach state and topic sessions stay in Git-ignored local directories; model calls use your configured service. Avoid credentials and private business data in model inputs.</p>
+<p><a href="../../locales/en/templates/">Runnable projects</a> · <a href="./courses.html">Both twelve-week courses</a></p></section>
 <section class="agent-section" aria-labelledby="install-title"><div class="section-heading"><div><span class="overline">03 / INSTALL AND BOUNDARIES</span><h2 id="install-title">Use Skills in your Agent client</h2><p>Canonical Skills live in <code>.agents/skills/</code>. Install them in a target project or invoke them naturally in a session opened in this repository.</p></div></div>
 <pre><code>python3 tools/install_skills.py --client claude --target /path/to/project
 python3 tools/install_skills.py --client agents --target /path/to/project</code></pre>

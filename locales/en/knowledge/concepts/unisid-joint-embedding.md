@@ -18,7 +18,7 @@ Check level-specific discrimination, collisions, multi-granularity contrastive o
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 20–22. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 20–22. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 20–22.
 
 ## Extended guidance
 Do not interpret direct UniSID prediction as another RQ-VAE codebook lookup.

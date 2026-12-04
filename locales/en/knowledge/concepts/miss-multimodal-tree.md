@@ -16,7 +16,7 @@ User--node interactions affect candidate coverage and hierarchical search costs.
 Check tree versions, retention per level, cold-start content, index updates, and latency.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 54–56. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 71–74. [English PDF](../../../../editions/en/ch20.pdf#page=54); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=71).
+English preview: `ch20.pdf`, PDF pages 54–56. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 71–74. [English PDF](../../../../editions/en/ch20.pdf#page=54).
 
 ## Extended guidance
 Early tree pruning losses cannot be recovered by later precise attention.

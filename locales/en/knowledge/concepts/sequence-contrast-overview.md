@@ -16,7 +16,7 @@ InfoNCE, SimCLR, MoCo, and SimSiam differ in negatives and gradient paths; augme
 Verify feedback semantics, augmentation, auxiliary gradient scope, and main-task weights.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 1–10. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 1–12. [English PDF](../../../../editions/en/ch20.pdf#page=1); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=1).
+English preview: `ch20.pdf`, PDF pages 1–10. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 1–12. [English PDF](../../../../editions/en/ch20.pdf#page=1).
 
 ## Extended guidance
 Individual method cards remain attached to paper nodes; this is family navigation.

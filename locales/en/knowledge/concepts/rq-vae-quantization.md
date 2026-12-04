@@ -18,7 +18,7 @@ Inspect codebook utilization, collisions, reconstruction error, and recommendati
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 4–7. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 4–7. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 4–7.
 
 ## Extended guidance
 Fix input representations, codebook capacity, and the downstream model when comparing with RQ-KMeans.

@@ -1147,6 +1147,14 @@
     "title": "推荐算法工程师全链路学习路线｜推荐系统工业架构与核心算法公开文档与学习实践指南",
     "description": "推荐算法工程师全链路学习路线：这是一门 12 周课程，不是章节摘录。权威正文仍是发布 PDF；完整机器可读课程、阅读页、提交物、问题和验收条件在 courses.json 的 new-engineer 中。"
   },
+  "locales/en/cases/embedding-version-mismatch.md": {
+    "title": "Model and Embedding Version Mismatch | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Model and Embedding Version Mismatch, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/cases/multi-recall-tail-latency.md": {
+    "title": "Tail-Latency Regression in Multi-Channel Retrieval | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Tail-Latency Regression in Multi-Channel Retrieval, with PDF references, decision questions, and separate engineering gu"
+  },
   "locales/en/knowledge/chapters/ch00.md": {
     "title": "Preface reading map | Recommender Systems English Guide",
     "description": "Read the English chapter reading map for Preface reading map, with PDF references, decision questions, and separate engineering guidance."
@@ -1308,8 +1316,8 @@
     "description": "Read the English concept guide for Dual-Objective Rank/Final Training, with PDF references, decision questions, and separate engineering guidance."
   },
   "locales/en/knowledge/concepts/cascade-recall-serving.md": {
-    "title": "Cascade Retrieval: Tower Reuse and Version Constraints | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Cascade Retrieval: Tower Reuse and Version Constraints, with PDF references, decision questions, and separate engineerin"
+    "title": "Cascade Retrieval — Tower Reuse and Version Constraints | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Cascade Retrieval — Tower Reuse and Version Constraints, with PDF references, decision questions, and separate engineeri"
   },
   "locales/en/knowledge/concepts/cascade-selection-bias.md": {
     "title": "Sample Selection Bias in Cascade Pre-Ranking | Recommender Systems English Guide",
@@ -2142,6 +2150,14 @@
   "locales/en/learning-paths/new-engineer.md": {
     "title": "End-to-End Learning Path for Recommendation Engineers | Recommender Systems English Guide",
     "description": "Read the English concept guide for End-to-End Learning Path for Recommendation Engineers, with PDF references, decision questions, and separate engineering"
+  },
+  "locales/en/templates/README.md": {
+    "title": "Runnable Recommendation-System Projects | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Runnable Recommendation-System Projects, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/templates/serving-reliability/README.md": {
+    "title": "Serving Reliability Practice | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Serving Reliability Practice, with PDF references, decision questions, and separate engineering guidance."
   },
   "templates/README.md": {
     "title": "可运行教学项目｜推荐系统工业架构与核心算法公开文档与学习实践指南",

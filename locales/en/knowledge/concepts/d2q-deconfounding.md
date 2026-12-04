@@ -16,7 +16,7 @@ Aggregate error improvements can hide unfair ordering between long and short vid
 Check prediction calibration, ordering, and average exposure across physical-duration buckets.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 17–19. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 22–25. [English PDF](../../../../editions/en/ch23.pdf#page=17); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=22).
+English preview: `ch23.pdf`, PDF pages 17–19. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 22–25. [English PDF](../../../../editions/en/ch23.pdf#page=17).
 
 ## Extended guidance
 Verify gains at equal candidate budgets alongside feature availability and actual serving cost.

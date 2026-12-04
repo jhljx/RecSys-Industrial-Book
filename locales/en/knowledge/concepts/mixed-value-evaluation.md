@@ -18,7 +18,7 @@ Record engagement and negative feedback, business revenue or transactions, suppl
 ## Book evidence
 English preview: `ch08.pdf`, PDF pages 12–14. [English PDF](../../../../editions/en/ch08.pdf).
 
-Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 14–16, section 8.5. [Chinese PDF](../../../../ch08%20混排模块/第八章-混排模块.pdf).
+Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 14–16, section 8.5.
 
 ## Extended guidance
 Validate long-term value proxies online; do not equate them with causal benefit. This card does not implement load/PID feedback control.

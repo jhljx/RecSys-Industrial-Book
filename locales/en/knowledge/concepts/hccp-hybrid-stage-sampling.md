@@ -16,7 +16,7 @@ Negative sources differ in difficulty and business meaning. Local supervision re
 Verify N1–N5 counts, provenance, and deduplication. Check sample masks and gradients for global ListMLE, local ListMLE/BCE, and Margin InfoNCE.
 
 ## Book evidence
-English preview: `ch22.pdf`, PDF pages 14–17. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 18–22. [English PDF](../../../../editions/en/ch22.pdf#page=14); [Chinese PDF](../../../../ch22%20链路一致性建模/第二十二章-链路一致性建模.pdf#page=18).
+English preview: `ch22.pdf`, PDF pages 14–17. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 18–22. [English PDF](../../../../editions/en/ch22.pdf#page=14).
 
 ## Extended guidance
 Real retrieval-tail and global-pool sampling need traceable data services; chapter request logs are [MOCK].

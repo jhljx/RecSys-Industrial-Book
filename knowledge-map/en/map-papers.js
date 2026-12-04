@@ -37,8 +37,8 @@
     const label = document.createElement('span'); label.className = 'overline'; label.textContent = 'Representative paper method / Book evidence'; detail.append(label);
     const title = document.createElement('h3'); title.textContent = paper.method; detail.append(title);
     const full = document.createElement('p'); full.textContent = paper.title; detail.append(full);
-    const citation = document.createElement('p'); citation.className = 'citation'; citation.textContent = `Chinese source, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}.`; detail.append(citation);
-    addLink('Read cited Chinese PDF pages ↗', `../reader.html#ch${paper.chapter}&page=${paper.pages[0]}`);
+    const citation = document.createElement('p'); citation.className = 'citation'; citation.textContent = `English preview, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}.`; detail.append(citation);
+    addLink('Read cited English PDF pages ↗', `./reader.html#ch${paper.chapter}&page=${paper.pages[0]}`);
     const related = document.createElement('p'); related.textContent = 'Related concepts: ' + paper.concepts.map(id => concepts.get(id).title).join('、'); detail.append(related);
     paper.concepts.forEach(id => addLink(`Open concept guide · ${concepts.get(id).title} ↗`, concepts.get(id).url));
     const practice = document.createElement('p'); practice.textContent = 'For design and reproduction, fix objectives, samples, and serving budgets before checking concept guides and chapter code. Paper links provide extended reading.'; detail.append(practice);

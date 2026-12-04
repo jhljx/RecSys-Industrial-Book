@@ -18,7 +18,7 @@ Evaluate collisions, invalid IDs, new-item encoding, incremental updates, codebo
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 4–10. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 4–9. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 4–9.
 
 ## Extended guidance
 Compare with a two-tower plus ANN baseline under the same budget, rather than comparing model structures alone.

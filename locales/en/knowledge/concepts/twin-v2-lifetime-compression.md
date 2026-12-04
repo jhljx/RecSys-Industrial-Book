@@ -16,7 +16,7 @@ Compression quality and update lag can affect niche long-term interests.
 Check clustering refresh, raw-history coverage, compression, lost long-tail interests, and serving capacity.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 28–30. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 38–41. [English PDF](../../../../editions/en/ch20.pdf#page=28); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=38).
+English preview: `ch20.pdf`, PDF pages 28–30. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 38–41. [English PDF](../../../../editions/en/ch20.pdf#page=28).
 
 ## Extended guidance
 Compression and stale clusters can underrepresent small interests.

@@ -16,7 +16,7 @@ Use it for mandatory exposure or compliance constraints. Deferring every soft ob
 Specify constraint priorities, insufficient-candidate behavior, position-change reasons, and the before/after list-value gap. Monitor rules that frequently override reranking.
 
 ## Book evidence
-Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 19–20, section 7.6. English preview: `ch07.pdf`, PDF pages 17–18. [English PDF](../../../../editions/en/ch07.pdf); [Chinese PDF](../../../../ch07%20重排模块/第七章-重排模块.pdf).
+Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 19–20, section 7.6. English preview: `ch07.pdf`, PDF pages 17–18. [English PDF](../../../../editions/en/ch07.pdf).
 
 ## Extended guidance
 Associate strategy versions with outputs for auditing. This card does not select diversity algorithms.

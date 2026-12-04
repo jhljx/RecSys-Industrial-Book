@@ -16,7 +16,7 @@ Short views can reflect accidental interruptions and long views autoplay; raw se
 Compare stability before and after correction by completion, content length, and abnormal Session cohorts.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 20–22. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 26–29. [English PDF](../../../../editions/en/ch23.pdf#page=20); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=26).
+English preview: `ch23.pdf`, PDF pages 20–22. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 26–29. [English PDF](../../../../editions/en/ch23.pdf#page=20).
 
 ## Extended guidance
 Verify gains at equal candidate budgets alongside feature availability and actual serving cost.

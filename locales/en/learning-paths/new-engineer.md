@@ -4,7 +4,7 @@ title: End-to-End Learning Path for Recommendation Engineers
 ---
 # End-to-End Learning Path for Recommendation Engineers
 
-This is a twelve-week course. The released PDFs remain the authoritative book text. The complete course, reading pages, deliverables, questions, and acceptance criteria are available in the [English course browser](../../../knowledge-map/en/courses.html#new-engineer). Stable IDs and runnable commands are also recorded under `new-engineer` in [`courses.json`](../../../learning-paths/courses.json).
+This is a twelve-week course. The released PDFs remain the authoritative book text. The complete course, reading pages, deliverables, questions, and acceptance criteria are available in the [English course browser](../../../knowledge-map/en/courses.html#new-engineer). Stable IDs and runnable commands are also recorded under `new-engineer` in `learning-paths/courses.json`.
 
 ## Objective
 
@@ -31,4 +31,4 @@ python3 tools/recsys_agent.py course submit \
 python3 tools/recsys_agent.py course status
 ```
 
-A score below 0.8, missing deliverables, or an unexecuted normal or failure path leaves the unit at `assessed`, rather than completing it. See the [learning-agent guide](../../../docs/learning-agent-guide.md) for the complete workflow and evidence template. That guide's English translation is still pending.
+A score below 0.8, missing deliverables, or an unexecuted normal or failure path leaves the unit at `assessed`, rather than completing it. See the [English Local Agent guide](../../../knowledge-map/en/agent.html#learning) for the complete workflow and evidence template.

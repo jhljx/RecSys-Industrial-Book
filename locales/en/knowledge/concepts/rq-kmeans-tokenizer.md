@@ -18,7 +18,7 @@ At equal codebook size, compare collisions, reconstruction error, utilization, a
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 7–8. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 8. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 8.
 
 ## Extended guidance
 The chapter uses OneRec as an application example; residual clustering alone is not the complete OneRec model.

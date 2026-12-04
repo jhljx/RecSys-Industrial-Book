@@ -22,7 +22,7 @@ Verify request, user/device, and item IDs; exposure and interaction timestamps; 
 
 English translation preview: `ch02.pdf`, PDF pages 11–14. English and Chinese pagination are independent. [English PDF](../../../../editions/en/ch02.pdf).
 
-Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 15–18, Section 2.6 and its log examples. [Chinese source](../../../../ch02%20推荐系统架构/第二章-推荐系统架构.pdf#page=15); [English preview](../../../../editions/en/ch02.pdf).
+Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 15–18, Section 2.6 and its log examples. Chinese source; [English preview](../../../../editions/en/ch02.pdf).
 
 ## Extended guidance
 

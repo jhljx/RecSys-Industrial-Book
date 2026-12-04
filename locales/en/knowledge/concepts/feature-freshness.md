@@ -25,7 +25,7 @@ Record collection, computation, write, cache, and read times from the event thro
 Fresh-looking online features can coexist with leaked future information in training and inflated offline metrics. Conversely, fast production does not help if consumers continue reading stale caches.
 
 ## Book evidence
-English preview: `ch15.pdf`, PDF pages 8–9. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 12. [English PDF](../../../../editions/en/ch15.pdf#page=8); [Chinese PDF](../../../../ch15%20特征工程/第十五章-特征工程.pdf#page=12).
+English preview: `ch15.pdf`, PDF pages 8–9. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 12. [English PDF](../../../../editions/en/ch15.pdf#page=8).
 
 ## Extended guidance
 Stage-level instrumentation and point-in-time availability checks are engineering diagnostics. The cited page does not prescribe a fixed business SLO; choose thresholds from real pipeline behavior and cost.

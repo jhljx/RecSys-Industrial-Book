@@ -25,7 +25,7 @@ Exercise one-channel timeouts, complete retrieval failure, and exhausted fallbac
 A main-path timeout without reserved fallback time can still exceed the overall deadline. A nonempty cached popularity list does not establish content safety or current eligibility; apply required filters before returning it.
 
 ## Book evidence
-English preview: `ch17.pdf`, PDF pages 2–3. Original Chinese edition: `第十七章-推荐系统在线服务.pdf`, PDF pages 3–5. [English PDF](../../../../editions/en/ch17.pdf#page=2); [Chinese PDF](../../../../ch17%20推荐系统在线服务/第十七章-推荐系统在线服务.pdf#page=3). Also see `第二章-推荐系统架构.pdf`, PDF page 10 ([Chinese PDF](../../../../ch02%20推荐系统架构/第二章-推荐系统架构.pdf#page=10)).
+English preview: `ch17.pdf`, PDF pages 2–3. Original Chinese edition: `第十七章-推荐系统在线服务.pdf`, PDF pages 3–5. [English PDF](../../../../editions/en/ch17.pdf#page=2). Also see `第二章-推荐系统架构.pdf`, PDF page 10 (Chinese PDF).
 
 ## Extended guidance
 The three failure drills and candidate inventory checks below are engineering validation suggestions. Actual fallback order and deadlines depend on pipeline dependencies and business safety rules.

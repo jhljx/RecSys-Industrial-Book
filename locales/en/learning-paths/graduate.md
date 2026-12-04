@@ -4,7 +4,7 @@ title: Graduate Learning Path for Modeling and Credible Experiments
 ---
 # Graduate Learning Path for Modeling and Credible Experiments
 
-This is a twelve-week research course. The released PDFs remain the authoritative book text. The complete course, reading pages, research deliverables, questions, and acceptance criteria are available in the [English course browser](../../../knowledge-map/en/courses.html#graduate). Stable IDs and runnable commands are also recorded under `graduate` in [`courses.json`](../../../learning-paths/courses.json).
+This is a twelve-week research course. The released PDFs remain the authoritative book text. The complete course, reading pages, research deliverables, questions, and acceptance criteria are available in the [English course browser](../../../knowledge-map/en/courses.html#graduate). Stable IDs and runnable commands are also recorded under `graduate` in `learning-paths/courses.json`.
 
 ## Objective
 
@@ -30,4 +30,4 @@ python3 tools/recsys_agent.py course submit \
 python3 tools/recsys_agent.py course status
 ```
 
-A score below 0.8 or incomplete evidence does not complete the unit. Distinguish book evidence, experimental observations, and inference in conclusions. See the [learning-agent guide](../../../docs/learning-agent-guide.md) for the full workflow. That guide's English translation is still pending.
+A score below 0.8 or incomplete evidence does not complete the unit. Distinguish book evidence, experimental observations, and inference in conclusions. See the [English Local Agent guide](../../../knowledge-map/en/agent.html#learning) for the full workflow.

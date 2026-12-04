@@ -16,7 +16,7 @@ MMoE combines shared experts with task-specific gates. CGC and PLE further disti
 With identical labels and sample windows, compare single-task models, Shared-Bottom, MMoE, and CGC/PLE. Inspect each task’s prediction metrics, sample coverage, loss scale, and gradient conflicts. Record gate distributions, expert utilization, parameter count, and online P99 to distinguish useful sharing from capacity alone.
 
 ## Book evidence
-English preview: `ch12.pdf`, PDF pages 22–29. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 30–40. [English PDF](../../../../editions/en/ch12.pdf#page=22); [Chinese PDF](../../../../ch12%20精排模型/第十二章-精排模型.pdf#page=30).
+English preview: `ch12.pdf`, PDF pages 22–29. Original Chinese edition: `第十二章-精排模型.pdf`, PDF pages 30–40. [English PDF](../../../../editions/en/ch12.pdf#page=22).
 
 ## Extended guidance
 Additional experts do not automatically disentangle tasks; establish this through ablations and task-specific diagnostics.

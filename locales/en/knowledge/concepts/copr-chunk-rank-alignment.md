@@ -16,7 +16,7 @@ Full-list alignment is costly and can be dominated by easy examples. Chunks and 
 Build chunks within the same request and downstream order. Check CTR, bid, and calibration conventions in ECPM; compare chunk counts, pair counts, ΔNDCG weights, and online latency.
 
 ## Book evidence
-English preview: `ch22.pdf`, PDF pages 7–9. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 9–12. [English PDF](../../../../editions/en/ch22.pdf#page=7); [Chinese PDF](../../../../ch22%20链路一致性建模/第二十二章-链路一致性建模.pdf#page=9).
+English preview: `ch22.pdf`, PDF pages 7–9. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 9–12. [English PDF](../../../../editions/en/ch22.pdf#page=7).
 
 ## Extended guidance
 Reassess alignment when downstream teacher ordering changes; teaching bids and feedback are [MOCK].

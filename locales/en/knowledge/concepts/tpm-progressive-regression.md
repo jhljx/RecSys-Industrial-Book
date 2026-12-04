@@ -16,7 +16,7 @@ Earlier branch errors affect later decisions; compare early-branch error rates a
 Report routing accuracy by tree level, tail sample counts, and final time error.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 25–26. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 32–35. [English PDF](../../../../editions/en/ch23.pdf#page=25); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=32).
+English preview: `ch23.pdf`, PDF pages 25–26. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 32–35. [English PDF](../../../../editions/en/ch23.pdf#page=25).
 
 ## Extended guidance
 Verify gains at equal candidate budgets alongside feature availability and actual serving cost.

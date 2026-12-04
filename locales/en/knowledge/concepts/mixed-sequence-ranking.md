@@ -18,7 +18,7 @@ Check length, position discounts, value weights, and constraint satisfaction. De
 ## Book evidence
 English preview: `ch08.pdf`, PDF pages 10–12. [English PDF](../../../../editions/en/ch08.pdf).
 
-Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 13–14, section 8.4 and sequence-length bias. [Chinese PDF](../../../../ch08%20混排模块/第八章-混排模块.pdf).
+Original Chinese edition: `第八章-混排模块.pdf`, PDF pages 13–14, section 8.4 and sequence-length bias.
 
 ## Extended guidance
 Analyze value-weight sensitivity. This card compares candidate lists; long-term metrics belong to value evaluation.

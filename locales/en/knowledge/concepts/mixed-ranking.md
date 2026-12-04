@@ -18,7 +18,7 @@ Monitor exposure, reward, negative feedback, and position distributions by sourc
 ## Book evidence
 English preview: `ch08.pdf`, PDF pages 1–2. [English PDF](../../../../editions/en/ch08.pdf).
 
-Original Chinese edition: `第八章-混排模块.pdf`, PDF page 1. [Chinese PDF](../../../../ch08%20混排模块/第八章-混排模块.pdf).
+Original Chinese edition: `第八章-混排模块.pdf`, PDF page 1.
 
 ## Extended guidance
 Cross-business scores are generally not directly comparable; use calibration or policy-level fusion.

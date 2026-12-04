@@ -18,7 +18,7 @@ Track SID validity, mapping success, candidate count after deduplication, item s
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 12–14. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 12–14. [Chinese PDF](../../../../ch09%20生成式推荐模块/第九章-生成式推荐模块.pdf).
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 12–14.
 
 ## Extended guidance
 Roll out the generator and mapping index under a shared version so valid tokens are not misclassified during migration.

@@ -16,7 +16,7 @@ Pre-ranking need not reproduce the complete ranking order. All-scenario hit rate
 Compare retention of ranking Top-K and request-level coverage; verify exposure, click, and purchase label relationships and distillation masks.
 
 ## Book evidence
-English preview: `ch22.pdf`, PDF pages 4–6. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 5–8. [English PDF](../../../../editions/en/ch22.pdf#page=4); [Chinese PDF](../../../../ch22%20链路一致性建模/第二十二章-链路一致性建模.pdf#page=5).
+English preview: `ch22.pdf`, PDF pages 4–6. Original Chinese edition: `第二十二章-链路一致性建模.pdf`, PDF pages 5–8. [English PDF](../../../../editions/en/ch22.pdf#page=4).
 
 ## Extended guidance
 ASH does not replace final business metrics; teaching teacher probabilities are [MOCK].

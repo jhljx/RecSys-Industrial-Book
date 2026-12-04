@@ -16,7 +16,7 @@ Future information can create offline gains that cannot be reproduced online.
 Use point-in-time joins and boundary tests for event time, processing time, and backfill jobs.
 
 ## Book evidence
-English preview: `ch15.pdf`, PDF pages 27–28. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 37–38. [English PDF](../../../../editions/en/ch15.pdf#page=27); [Chinese PDF](../../../../ch15%20特征工程/第十五章-特征工程.pdf#page=37).
+English preview: `ch15.pdf`, PDF pages 27–28. Original Chinese edition: `第十五章-特征工程.pdf`, PDF pages 37–38. [English PDF](../../../../editions/en/ch15.pdf#page=27).
 
 ## Extended guidance
 Random data splits cannot replace temporal leakage checks.

@@ -16,7 +16,7 @@ Hierarchical navigation offers high retrieval quality at additional memory and c
 Tune graph degree, construction search width, and query search width together.
 
 ## Book evidence
-English preview: `ch18.pdf`, PDF pages 34–38. Original Chinese edition: `第十八章-向量检索系统.pdf`, PDF pages 42. [English PDF](../../../../editions/en/ch18.pdf#page=34); [Chinese PDF](../../../../ch18%20向量检索系统/第十八章-向量检索系统.pdf#page=42).
+English preview: `ch18.pdf`, PDF pages 34–38. Original Chinese edition: `第十八章-向量检索系统.pdf`, PDF pages 42. [English PDF](../../../../editions/en/ch18.pdf#page=34).
 
 ## Extended guidance
 Measure parameter benefits on the target hardware.

@@ -22,7 +22,7 @@ Record each stage's input volume, pass rate, latency, and failure fallback rathe
 
 English translation preview: `ch02.pdf`, PDF pages 2–3. English and Chinese pagination are independent. [English PDF](../../../../editions/en/ch02.pdf).
 
-Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 3–4, Section 2.2. The original card also cites PDF page 1 for architecture context. [Chinese source](../../../../ch02%20推荐系统架构/第二章-推荐系统架构.pdf#page=3); [English preview](../../../../editions/en/ch02.pdf).
+Original Chinese edition: `第二章-推荐系统架构.pdf`, PDF pages 3–4, Section 2.2. The original card also cites PDF page 1 for architecture context. Chinese source; [English preview](../../../../editions/en/ch02.pdf).
 
 ## Extended guidance
 

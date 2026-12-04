@@ -16,7 +16,7 @@ Place complex fusion where experiments show benefits.
 Ablate ID/modality signals in GSU and ESU separately; measure missing modalities, repeated retrieval, throughput, and tails.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 56–59. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 74–77. [English PDF](../../../../editions/en/ch20.pdf#page=56); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=74).
+English preview: `ch20.pdf`, PDF pages 56–59. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 74–77. [English PDF](../../../../editions/en/ch20.pdf#page=56).
 
 ## Extended guidance
 Complexity should follow measured stage-specific benefit.

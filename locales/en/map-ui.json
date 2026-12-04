@@ -291,11 +291,11 @@
     ],
     [
       "《${chapters.get(paper.chapter).title}》，PDF 第 ${paper.pages[0]}–${paper.pages[1]} 页。",
-      "Chinese source, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}."
+      "English preview, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}."
     ],
     [
       "站内阅读对应 PDF 页 ↗",
-      "Read cited Chinese PDF pages ↗"
+      "Read cited English PDF pages ↗"
     ],
     [
       "关联concepts：",
@@ -347,7 +347,7 @@
     ],
     [
       "《${chapters.get(paper.chapter).title}》, PDF 第 ${paper.pages[0]}–${paper.pages[1]} 页。",
-      "Chinese source, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}."
+      "English preview, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}."
     ],
     [
       "选型与复现：先固定Local所比较的目标、样本和线上预算, 再查看关联concepts卡的Engineering checks与chapters代码；论文方法链接仅供延伸阅读。",

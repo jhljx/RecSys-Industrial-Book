@@ -16,7 +16,7 @@ Compare algorithms after fixing objectives and similarity. MMR incrementally bal
 Use identical candidates and relevance guardrails to compare coverage, adjacent repetition, request computation time, and parameter sensitivity. Record quality fluctuations from approximation.
 
 ## Book evidence
-Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 10–18, sections 7.5.1–7.5.3. English preview: `ch07.pdf`, PDF pages 9–17. [English PDF](../../../../editions/en/ch07.pdf); [Chinese PDF](../../../../ch07%20重排模块/第七章-重排模块.pdf).
+Original Chinese edition: `第七章-重排模块.pdf`, PDF pages 10–18, sections 7.5.1–7.5.3. English preview: `ch07.pdf`, PDF pages 9–17. [English PDF](../../../../editions/en/ch07.pdf).
 
 ## Extended guidance
 Establish benefits against a simple diversification baseline, then use actual P99 and candidate counts to decide whether a more expensive algorithm is justified.

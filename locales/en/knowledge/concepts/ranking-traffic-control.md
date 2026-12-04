@@ -16,7 +16,7 @@ Fused scores do not automatically satisfy new-content, commercial, or supply-sid
 Distinguish soft weighting, candidate-pool quotas, and hard insertion. Check actual channel exposure, violation rates, segment experience, ranking monotonicity, and fallback under conflicts.
 
 ## Book evidence
-Original Chinese edition: `第六章-精排模块.pdf`, PDF pages 13–18, section 6.5. English preview: `ch06.pdf`, PDF pages 11–17. [English PDF](../../../../editions/en/ch06.pdf); [Chinese PDF](../../../../ch06%20精排模块/第六章-精排模块.pdf).
+Original Chinese edition: `第六章-精排模块.pdf`, PDF pages 13–18, section 6.5. English preview: `ch06.pdf`, PDF pages 11–17. [English PDF](../../../../editions/en/ch06.pdf).
 
 ## Extended guidance
 When strategies overlap, specify execution order and observable override reasons so that the control layer does not obscure model benefits.

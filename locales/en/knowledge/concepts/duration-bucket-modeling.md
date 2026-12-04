@@ -16,7 +16,7 @@ Buckets retain intensity between direct regression and binary targets. Boundarie
 Compare fixed, quantile, and adaptive bins in occupancy, boundary drift, cohort calibration, and inference cost; handle empty bins and extreme times.
 
 ## Book evidence
-English preview: `ch23.pdf`, PDF pages 13–17. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 16–21. [English PDF](../../../../editions/en/ch23.pdf#page=13); [Chinese PDF](../../../../ch23%20时长预估建模/第二十三章-时长预估建模.pdf#page=16).
+English preview: `ch23.pdf`, PDF pages 13–17. Original Chinese edition: `第二十三章-时长预估建模.pdf`, PDF pages 16–21. [English PDF](../../../../editions/en/ch23.pdf#page=13).
 
 ## Extended guidance
 Bin definitions are a versioned training/serving contract. Update decoding and monitoring together.

@@ -15,3 +15,10 @@
 /* Local Agent command stays readable on narrow detail panels. */
 .agent-command { margin: 1rem 0; padding: .9rem; border: 1px solid currentColor; border-radius: 6px; }
 .agent-command code { display: block; overflow-wrap: anywhere; white-space: normal; margin: .5rem 0; }
+/* English labels stay on one line; narrow viewports scroll the navigation. */
+html[lang="en"] .site-header{max-width:1280px;gap:18px;padding:22px 36px;flex-direction:row}
+html[lang="en"] .site-header .brand{flex-shrink:0;white-space:nowrap}
+html[lang="en"] .site-header>nav{min-width:0;flex-wrap:nowrap;gap:clamp(10px,1.1vw,18px);overflow-x:auto;padding:4px 2px;scrollbar-width:thin}
+html[lang="en"] .site-header>nav>a{flex-shrink:0;white-space:nowrap;font-size:13px}
+@media(max-width:1000px){html[lang="en"] .site-header .brand span{display:none}}
+@media(max-width:700px){html[lang="en"] .site-header{padding:16px 20px;gap:14px;align-items:center}}

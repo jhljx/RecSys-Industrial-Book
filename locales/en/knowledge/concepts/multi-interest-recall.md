@@ -16,7 +16,7 @@ One vector can collapse distinct interests. Gains should appear as additional un
 Compare coverage and downstream retention by behavior richness; bound interest count, duplicate candidates, index requests, and tail latency.
 
 ## Book evidence
-English preview: `ch10.pdf`, PDF pages 80–88. Original Chinese edition: `第十章-召回模型.pdf`, PDF pages 100–108. [English PDF](../../../../editions/en/ch10.pdf#page=80); [Chinese PDF](../../../../ch10%20召回模型/第十章-召回模型.pdf#page=100). Pagination is independent between editions.
+English preview: `ch10.pdf`, PDF pages 80–88. Original Chinese edition: `第十章-召回模型.pdf`, PDF pages 100–108. [English PDF](../../../../editions/en/ch10.pdf#page=80). Pagination is independent between editions.
 
 ## Extended guidance
 A simple fallback for low-activity users and monitoring of interest collapse are additional serving conditions that require validation.

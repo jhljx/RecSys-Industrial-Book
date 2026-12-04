@@ -12,6 +12,19 @@ from recsys_navigation import NavigationIndex
 BASE = 'https://jhljx.github.io/RecSys-Industrial-Book/'
 
 
+def concept_links(data: dict, root: Path) -> dict:
+    navigation = NavigationIndex(root)
+    entries = {}
+    for concept in data['concepts']:
+        evidence = concept['evidence']
+        candidates = navigation._code(concept['id'], [p for p in navigation.papers if concept['id'] in p['concepts']])
+        code = next((path for path in candidates if (root / 'knowledge-map/en/code' / page_name(path)).is_file()), None)
+        entries[concept['id']] = {'chapter': evidence['chapter'], 'pdf': '/' + evidence['pdf'],
+            'page': evidence['pages'][0], 'chapter_map': f"/locales/en/knowledge/chapters/ch{evidence['chapter']:02d}.html",
+            'code': '/knowledge-map/en/code/' + page_name(code) if code else '', 'summary': concept['summary']}
+    return entries
+
+
 def link(path: str, label: str) -> str:
     target, separator, query = path.partition('?')
     path = target.replace('.md', '.html') + separator + query
@@ -24,14 +37,13 @@ def render(data: dict, root: Path) -> str:
     for concept in data['concepts']:
         by_chapter[concept['chapter']].append(concept)
     def concept_item(concept: dict) -> str:
-        source = navigation.concepts[concept['id']]
-        chapter = navigation.chapters[source['evidence_chapter']]
-        evidence = '../../' + quote(chapter['pdf'], safe='/') + '#page=' + str(source['pdf_page']) + '&view=FitH'
+        source = concept['evidence']
+        evidence = '../../' + quote(source['pdf'], safe='/') + '#page=' + str(source['pages'][0]) + '&view=FitH'
         candidates = navigation._code(concept['id'], [p for p in navigation.papers if concept['id'] in p['concepts']])
         code = next((path for path in candidates if (root / 'knowledge-map/en/code' / page_name(path)).is_file()), None)
         code_link = ' · ' + link('./code/' + page_name(code), 'Related teaching code') if code else ''
         return ('<li data-concept="' + escape(concept['id'], quote=True) + '">' + link(concept['url'], concept['title'])
-                + ' · ' + link(evidence, f"Chinese source PDF · page {source['pdf_page']}") + code_link + '</li>')
+                + ' · ' + link(evidence, f"English PDF · page {source['pages'][0]}") + code_link + '</li>')
     sections = []
     for chapter in data['chapters']:
         n = chapter['number']
@@ -57,13 +69,13 @@ def render(data: dict, root: Path) -> str:
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chapter and Concept Index with PDF Evidence | Industrial Recommender Systems</title>
 <meta name="description" content="Browse English chapter maps, curated concept cards, source PDF page citations and teaching-code links in the static industrial recommender-system index.">
-<link rel="canonical" href="{BASE}knowledge-map/en/catalog.html"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../document.css">
+<link rel="canonical" href="{BASE}knowledge-map/en/catalog.html"><link rel="stylesheet" href="../style.css?v=english-nav-1"><link rel="stylesheet" href="../document.css">
 <script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to index</a>{header('./', 'Reading and practice', '../catalog.html')}
 <main id="main" class="document catalog-page"><h1>Chapter and concept index</h1>
 <p>Browse the same published chapters, independently written concept cards and teaching-code candidates as the Chinese index. Released PDFs are the authoritative book text; concept cards and code pages help with navigation and practice.</p>
 <p>The index covers retrieval and ANN, pre-ranking, ranking, multi-task learning, features and offline or online services. Separate book evidence from supplementary explanations and code demonstrations. Candidate code does not prove that a paper or book claim has been implemented.</p>
-<p>Source evidence links name the Chinese PDF and its file page position. English chapter PDFs have independent pagination; open the English reading map or reader to locate the corresponding English passage.</p>
+<p>Evidence links open the English PDF at the page cited by its English concept card. English and Chinese chapter files have independent pagination.</p>
 <p>{link('./index.html', 'English edition availability')} · {link('./code.html', 'Complete code catalog')} · {link('./agent.html', 'Local Agent guide')}</p>
 <section aria-labelledby="focus-questions"><h2 id="focus-questions">Find evidence for engineering questions</h2><ul>{focus_links}</ul><p>Check the released PDF pages cited by each card; teaching code is a separate implementation reference.</p></section>
 <nav aria-label="Chapter shortcuts"><h2>Released chapters</h2><ul>{chapter_links}</ul></nav>

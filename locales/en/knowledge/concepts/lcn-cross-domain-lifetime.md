@@ -16,7 +16,7 @@ Disjoint source and target items require aligned representations before selectin
 Check user identity alignment, source-domain permissions and event times, representation gaps, negative transfer, and serving costs.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 36–38. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 48–51. [English PDF](../../../../editions/en/ch20.pdf#page=36); [Chinese PDF](../../../../ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf#page=48).
+English preview: `ch20.pdf`, PDF pages 36–38. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 48–51. [English PDF](../../../../editions/en/ch20.pdf#page=36).
 
 ## Extended guidance
 Shared users do not ensure aligned item semantics; separately rule out negative transfer.

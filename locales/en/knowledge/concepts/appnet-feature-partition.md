@@ -16,7 +16,7 @@ Both branches retain full forward features; masks control gradients. Bit-wise al
 Compare manual priors, field-wise AFP, and bit-wise AFP. Monitor mask density, STE gradients, gate saturation, cohort CTR/joint-conversion calibration, and tail latency.
 
 ## Book evidence
-English preview: `ch24.pdf`, PDF pages 13–14, 14–15, 15. Original Chinese edition: `第二十四章-个性化网络参数.pdf`, PDF pages 14–16, 16–17, 16–17. [English PDF](../../../../editions/en/ch24.pdf#page=13); [Chinese PDF](../../../../ch24%20个性化网络参数/第二十四章-个性化网络参数.pdf#page=14).
+English preview: `ch24.pdf`, PDF pages 13–14, 14–15, 15. Original Chinese edition: `第二十四章-个性化网络参数.pdf`, PDF pages 14–16, 16–17, 16–17. [English PDF](../../../../editions/en/ch24.pdf#page=13).
 
 ## Extended guidance
 Check stability of thresholds and binary approximations. A zero joint label does not imply an observed post-click CVR outcome.
