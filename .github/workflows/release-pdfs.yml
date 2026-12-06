@@ -1,4 +1,4 @@
-name: Release chapter PDFs
+name: Release bilingual chapter PDFs
 
 on:
   workflow_dispatch:
@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths:
       - "ch*/*.pdf"
+      - "editions/en/*.pdf"
+      - "editions/manifest.json"
+      - "tools/build_release_pdfs.py"
+      - ".github/workflows/release-pdfs.yml"
 
 permissions:
   contents: write
@@ -20,6 +24,9 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
       - name: Require public validation for this commit
         env:
@@ -41,22 +48,7 @@ jobs:
       - name: Build assets
         run: |
           pip install -q pypdf
-          mkdir -p dist
-          python3 - <<'EOF'
-          import glob, os, re, shutil
-          from pypdf import PdfWriter
-          w = PdfWriter()
-          notes = []
-          for f in sorted(glob.glob("ch*/*.pdf")):
-              n = re.match(r"ch(\d+)", f).group(1)
-              shutil.copy(f, f"dist/ch{n}.pdf")
-              title = os.path.basename(f)[:-4]
-              w.append(f, outline_item=title)
-              notes.append(f"- `ch{n}.pdf`：{title}")
-          w.write("dist/RecSys-Industrial-Book-all-chapters.pdf")
-          with open("dist/notes.md", "w") as fh:
-              fh.write("已发布章节 PDF 汇总（不含 draft）。\n\n- `RecSys-Industrial-Book-all-chapters.pdf`：全部章节合订本\n" + "\n".join(notes) + "\n")
-          EOF
+          python3 tools/build_release_pdfs.py --output dist
 
       - name: Publish release
         env:
@@ -64,6 +56,7 @@ jobs:
         run: |
           tag="pdfs-$(date -u +%Y%m%d-%H%M%S)"
           # 保留旧 Release 以累计下载次数
-          gh release create "$tag" dist/*.pdf \
-            --title "已发布章节 PDF ($(date -u +%F))" \
+          gh release create "$tag" dist/*.pdf dist/SHA256SUMS.txt \
+            --target "$GITHUB_SHA" \
+            --title "中英文 PDF / Chinese & English ($(date -u +%F))" \
             --notes-file dist/notes.md --latest

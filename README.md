@@ -1,158 +1,151 @@
+<div align="center" markdown="1">
+
+![推荐系统：工业架构与核心算法——漫画风开源书稿与 AI-native 学习工作台](image/readme-banner-comic-04.jpg)
+
+# 推荐系统：工业架构与核心算法
+
+**Recommender Systems: Industrial Architecture and Core Algorithms**
+
+**开源书稿 + AI-native 学习工作台 · 本地优先的 AI Agent toolkit**
+
+**简体中文** · [English](README.en.md)
+
+[在线阅读](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html) · [English edition](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/) · [下载 PDF](https://github.com/jhljx/RecSys-Industrial-Book/releases/latest) · [知识地图](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/) · [章节代码](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/code.html)
+
 [![GitHub issues](https://badgen.net/github/issues/jhljx/RecSys-Industrial-Book)](https://github.com/jhljx/RecSys-Industrial-Book/issues)
 [![GitHub stars](https://img.shields.io/github/stars/jhljx/RecSys-Industrial-Book?style=flat-square)](https://github.com/jhljx/RecSys-Industrial-Book/stargazers)
 [![GitHub forks](https://badgen.net/github/forks/jhljx/RecSys-Industrial-Book)](https://github.com/jhljx/RecSys-Industrial-Book/network/members)
 [![Clones](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjhljx%2FRecSys-Industrial-Book%2Ftraffic-stats%2Fclones-badge.json&style=flat-square)](https://github.com/jhljx/RecSys-Industrial-Book/actions/workflows/traffic-stats.yml)
 [![PDF downloads](https://img.shields.io/github/downloads/jhljx/RecSys-Industrial-Book/total?style=flat-square&label=PDF%20downloads)](https://github.com/jhljx/RecSys-Industrial-Book/releases)
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey" /></a>
+[![Checks](https://github.com/jhljx/RecSys-Industrial-Book/actions/workflows/validate.yml/badge.svg)](https://github.com/jhljx/RecSys-Industrial-Book/actions/workflows/validate.yml)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey?style=flat-square)](LICENSE)
 
-# RecSys-Industrial-Book
+</div>
 
-**中文说明** · [English edition](knowledge-map/en/index.html) · [English overview](README.en.md) · [静态章节与概念索引](knowledge-map/catalog.html)
+**《推荐系统：工业架构与核心算法》开源书稿 + AI-native 学习工作台**，由刘京欣编写。
 
+本书从工业推荐系统的整体架构出发，结合核心算法与工程实践，介绍一套推荐系统如何从目标设计、效果评估走向实际运行。内容沿着召回与过滤、粗排、精排、重排和混排展开，既讲解各阶段的模型与方法，也讨论它们如何协同工作，以及背后的特征工程、离线计算、在线服务和向量检索。
 
-**《推荐系统：工业架构与核心算法》开源书稿 + AI-native 学习工作台**
+随着阅读深入，读者还会接触到推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化网络参数和多任务融合等专题，以及生成式推荐和强化学习在推荐场景中的应用。这些内容都围绕实际系统中的问题展开，帮助读者理解不同方法的适用条件，以及推荐效果、计算成本、服务延迟和数据时效性之间的取舍。
 
-把已发布章节 PDF 作为权威知识源，通过本地优先的 AI Agent 将书稿连接到检索引用、课程学习、复习评估和可运行的推荐系统实践。知识地图帮助定位内容，Agent 帮助读者把内容学会、用起来。
+为了让阅读更容易转化为理解和实践，仓库还提供了以已发布章节 PDF 为权威知识源、以本地工具为基础的 **AI Agent toolkit**。读者可以借助知识地图找到相关内容，让 Agent 检索原书并给出页码引用、讲解概念和回答追问，再结合课程任务与教学代码动手练习，通过提交学习成果、获得反馈和定期复习巩固所学。
 
-> 面向具备机器学习或推荐基础的研究生、推荐/算法工程师、架构师和技术研究者。零基础读者建议先补机器学习与深度学习基础。[英文预览入口](knowledge-map/en/index.html)已覆盖全部 24 份已发布 PDF（含前言）、223 张概念卡及 24 个课程单元，待作者与技术审阅；中文 PDF 仍为参考版本，代码说明与 Agent 文档的英文化仍在推进。
+本书适合具备机器学习或推荐系统基础的研究生、推荐与算法工程师、架构师和技术研究者阅读。如果此前尚未接触相关领域，建议先学习机器学习与深度学习的基础知识，再结合本书逐步了解工业推荐系统。
 
-**搜索与传播**：英文项目介绍见 [English overview](README.en.md)；不依赖 JS 的[章节／概念静态索引](knowledge-map/catalog.html)可逐项进入章节 PDF、概念卡和相关教学代码。站外引用入口、sitemap 提交及实际收录检查见[可发现性与引用指南](docs/discoverability.md)。
+> **版本说明**：英文预览覆盖全部 24 份已发布 PDF（含前言）、223 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
 
-**按工程问题直达原书依据**：如何选双塔召回？看[双塔召回的效率与采样取舍](knowledge/concepts/two-tower.md)；ANN 为什么检索质量下降？看[索引选择与版本切换](knowledge/concepts/ann-index.md)；实时特征为何线上仍滞后？看[特征时效性](knowledge/concepts/feature-freshness.md)；依赖超时如何保持可用？看[降级与兜底](knowledge/concepts/fallback.md)。每张卡都区分书中 PDF 页码与额外的工程验证建议，完整章节入口见[静态索引](knowledge-map/catalog.html)。
+## 从这里开始
 
-📖 [站内 PDF 阅读器](knowledge-map/reader.html) · 🗺️ [全书知识地图](knowledge-map/) · 💻 [章节代码讲解](knowledge-map/code.html) · 🤖 [Agent 五分钟开始](knowledge-map/agent.html#start) · 🎓 [12 周课程](learning-paths/new-engineer.md) · 🧭 [章节地图](knowledge/chapters/README.md) · 🧪 [可运行项目](templates/README.md)
+| 你的目标 | 推荐入口 |
+|---|---|
+| 系统阅读这本书 | [中文阅读器](knowledge-map/reader.html) · [English reader](knowledge-map/en/reader.html) |
+| 下载离线阅读资料 | [中英文 PDF 下载](https://github.com/jhljx/RecSys-Industrial-Book/releases/latest) |
+| 按问题查找概念与论文 | [知识地图](knowledge-map/) · [静态章节与概念索引](knowledge-map/catalog.html) |
+| 从代码理解方法 | [章节代码讲解](knowledge-map/code.html) · [可运行项目](templates/README.md) |
+| 安排系统学习 | [新人 12 周课程](learning-paths/new-engineer.md) · [研究生路线](learning-paths/graduate.md) |
+| 用 Agent 查书、练习与复习 | [五分钟开始](knowledge-map/agent.html#start) · [完整使用指南](docs/agent-guide.md) |
 
-**书稿**：持续更新的上下册电子书稿，聚焦工业推荐系统的全链路架构、算法、工程实践与业务权衡；只发布已审阅的章节 PDF，不公开 LaTeX 或正文等价 Markdown。
+## PDF 下载与版本
 
-**AI Agent**：直接基于发布 PDF 建立本地检索索引，提供页码引用、学习路径、练习与工程工作流；无需 MCP 或云端知识库，索引和个人进度保存在本机。
+[GitHub Releases](https://github.com/jhljx/RecSys-Industrial-Book/releases/latest) 提供以下资产，文件名中的 `NN` 是两位章节编号：
 
-**授权**：个人学习非商用；转载或引用请注明出处。
-
-贡献勘误请阅读[贡献指南](CONTRIBUTING.md)；引用仓库或已发布章节时，请同时核对 [CITATION.cff](CITATION.cff) 与 PDF 文件、页码。教学代码沿用仓库现有许可，商业或生产复用须自行确认授权及实现边界。
-
-
-## AI Agent 学习工作台：让电子书可检索、可学习、可实践
-
-发布 PDF 是唯一权威正文。Agent 从本地 PDF 索引检索并引用页码；`knowledge/` 提供独立撰写的章节地图、概念卡和前置图谱；`learning-paths/` 提供按证据和反馈运行的课程；`.agents/skills/` 可安装到 Claude Code 等兼容客户端；`templates/` 提供可运行的工业推荐系统练习。无需 MCP 或云端知识库，索引和个人进度都保存在本机且被 Git 忽略。
-
-### 你可以直接做什么
-
-| 能力 | 读者获得什么 | 入口 |
+| 资料 | 中文 | English |
 |---|---|---|
-| 直接问书与继续追问 | 针对发布 PDF 生成简明回答、页码依据和适用边界；会话保存在本机 | `ask --session`、`navigate` |
-| 学习陪练 | 对单元提交物给出具体追问、实践建议与下一步任务，不冒充自动评分 | `coach` |
-| 查书与可靠引用 | 检索 24 章发布 PDF，读取命中页并引用 PDF 页码 | `search`、`page`、`eval` |
-| 12 周学习课程 | 新人全链路或研究生可信实验路线，按反馈和时间预算生成今日任务 | `course start/today/feedback/status` |
-| 证据化掌握 | 用提交物、实际命令输出、主路径、失败路径和测验分数验收；不接受口头“学会了” | `course submit`、`complete` |
-| 自适应复习 | 前置满足后推荐下一主题，低分补救，七天后安排回忆、纠错和迁移 | `next`、`course review` |
-| 知识图谱与自测 | 输出课程 Mermaid 依赖图，检查检索、引用、学习和复习状态 | `graph`、`self-eval` |
-| 工程工作台 | 生成设计契约，评审推荐代码，按证据树排查故障 | `design`、`review`、`debug` |
-| 章节代码知识库 | 从各章 `code/README.md` 和真实源码定位方法示例，用于概念讲解或新代码参考；不把代码当 PDF 证据 | `code`、`navigate` |
-| 可运行项目 | 演练多路召回、双塔版本契约、特征时序一致性、过载与降级 | [项目目录](templates/README.md) |
-| 多客户端 Skills | 安装标准 Agent Skills 到 Claude Code 或其他兼容 Agent | `tools/install_skills.py` |
+| 已发布章节合订本 | [下载 PDF](https://github.com/jhljx/RecSys-Industrial-Book/releases/latest/download/RecSys-Industrial-Book-all-chapters.pdf) | [Download PDF](https://github.com/jhljx/RecSys-Industrial-Book/releases/latest/download/RecSys-Industrial-Book-all-chapters.en.pdf) |
+| 分章 PDF | `chNN.pdf` | `chNN.en.pdf` |
+| 仓库内直接阅读 | [章节目录](knowledge-map/reader.html) | [English catalog](knowledge-map/en/index.html) |
 
-### 五分钟开始
+合订本按已发布章节拼接，并带章节书签。引用时请标明语言、**分章 PDF 文件名及该文件内页码**；合订本页码与分章页码不同。Release 内提供 `SHA256SUMS.txt`，可核对下载文件完整性。
+
+## 全书内容与阅读主线
+
+可以按“**建立系统全貌 → 理解推荐链路 → 深入模型方法 → 掌握数据与服务 → 研究进阶问题**”的顺序阅读，也可以通过知识地图按具体工程问题进入对应章节。下表汇总当前已发布内容；后续规划见文末完整目录，具体发布状态以章节 PDF 为准。
+
+| 主题 | 已发布内容 |
+|---|---|
+| 系统与评估 | 推荐系统概述、全链路架构、评价体系 |
+| 推荐链路 | 召回与过滤、粗排、精排、重排、混排、生成式推荐模块 |
+| 核心模型 | 召回模型、粗排模型、精排模型 |
+| 数据与服务 | 特征工程、离线服务、在线服务、向量检索 |
+| 进阶专题 | 推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化参数、多任务融合、强化学习场景 |
+
+知识地图连接 **24 章、223 张概念卡、249 条前置依赖**，并整理 **134 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
+
+## AI Agent toolkit：检索、学习、复习与实践
+
+这套 AI-native 改造将 PDF、概念图谱、课程和代码接入同一套本地 Agent 工作流。`ask` 支持基于原书证据的问答与连续追问，`coach` 提供学习陪练，课程工具组织任务、提交物与复习，`design`、`review`、`debug` 支持约束驱动的工程练习。标准 Agent Skills 可安装到兼容客户端；索引和个人学习记录保存在本机，模型调用使用所配置的提供方。
+
+无需部署网站即可阅读；需要检索和问答时，再安装本地工具。准备 Python 3.10+ 和 Poppler 的 `pdftotext`（macOS：`brew install poppler`；Ubuntu：`sudo apt-get install poppler-utils`）。
 
 ```bash
-# 首次使用或 PDF 更新后
+git clone https://github.com/jhljx/RecSys-Industrial-Book.git
+cd RecSys-Industrial-Book
 python3 tools/recsys_agent.py index
 python3 tools/recsys_agent.py doctor
-python3 tools/recsys_agent.py search "Embedding Server 版本一致性"
-
-# 直接问书，续问同一主题，并查看相关概念、代码和代表论文
-python3 tools/recsys_agent.py ask "双塔召回的负采样为什么有偏差，书中如何修正？" --session two-tower
-python3 tools/recsys_agent.py ask "这种修正有什么适用边界？" --session two-tower
-python3 tools/recsys_agent.py navigate --session two-tower
-# 定位任意已发布章节 code/ 的示例，供 Agent 读取、讲解或作为新代码参考
-python3 tools/recsys_agent.py code "负采样偏差" --chapter 10
+python3 tools/recsys_agent.py search "双塔召回 负采样"
 python3 tools/recsys_agent.py code "HNSW"
-# 若本机 Claude CLI 默认模型不可用，ask 可加 --model <可用模型ID>
+```
 
-# 启动一条会根据时间与反馈调整的完整课程
-python3 tools/recsys_agent.py course list
-python3 tools/recsys_agent.py course start new-engineer  # 或 graduate
-python3 tools/recsys_agent.py course today --minutes 90
-python3 tools/recsys_agent.py course feedback --message "负采样校正仍不清楚，本周只有 45 分钟"
+`search`、`page`、`code` 用于定位 PDF 和实际源码；`ask`、`coach` 可调用已配置的模型。问答索引使用中文参考版，英文阅读器使用英文版页码；英文界面不代表 CLI 的检索源已切换为英文。
 
-# 自由主题学习、知识图谱和本地自测
-python3 tools/recsys_agent.py learn "双塔召回" --level beginner --minutes 45
-python3 tools/recsys_agent.py graph --course new-engineer --output /tmp/recsys-course.mmd
+<details>
+<summary><strong>展开：问答、课程与工程工作流</strong></summary>
+
+```bash
+python3 tools/recsys_agent.py ask "双塔召回的负采样为什么有偏差？" --session two-tower
+python3 tools/recsys_agent.py navigate --session two-tower
+python3 tools/recsys_agent.py course start new-engineer
+python3 tools/recsys_agent.py course today --minutes 45
 python3 tools/recsys_agent.py self-eval
-
-# 设计、评审与故障诊断
-python3 tools/recsys_agent.py design "在线推荐服务" objective=watch_time qps=10000 p99=200ms items=1e8 freshness=5m availability=99.99% cost=bounded
 python3 tools/recsys_agent.py review templates/recommendation-pipeline/app.py
-python3 tools/recsys_agent.py debug "精排 CTR 突降"
-
-# 安装 canonical Skills（也支持 --client agents|all --target <repo>）
 python3 tools/install_skills.py --client claude
 ```
 
-项目入口：[`knowledge/chapters/`](knowledge/chapters/README.md) 的章节阅读地图、[`knowledge/`](knowledge/README.md) 的概念卡与前置图谱、[`learning-paths/new-engineer.md`](learning-paths/new-engineer.md) 的新人课程、[`learning-paths/graduate.md`](learning-paths/graduate.md) 的研究生课程，以及[四个可运行项目](templates/README.md)。完整命令和引用规则见 [`docs/agent-guide.md`](docs/agent-guide.md)；课程提示词、证据模板、反馈与隐私边界见 [`docs/learning-agent-guide.md`](docs/learning-agent-guide.md)；评测协议见 [`evals/usability.md`](evals/usability.md)。
+完整命令与模型配置见 [Agent 指南](docs/agent-guide.md)；证据提交、反馈和复习见 [学习指南](docs/learning-agent-guide.md)。索引与个人学习记录保存在本机，并被 Git 忽略。模型调用的数据处理取决于所配置的提供方。
 
-本地 Agent 可用 `ask --session <名称>` 连续提问，`session-clear` 清理会话，`course today` 按单元提供小任务，`overview` 汇总本地学习状态。知识地图的概念详情提供可复制提问命令；向量索引换代的[教学验证案例](cases/ann-release-checklist.md)演示版本契约与故障拒绝。课程与问答保留原有 CLI 用法；命令细节见 Agent 指南。
+</details>
 
-### 可视化知识地图
-
-论文导图的人工归属写在 [`knowledge/paper-hierarchy.json`](knowledge/paper-hierarchy.json)：每篇论文在本章只出现一次，归入一个汇总概念；专属方法卡收在论文详情里。新增章节尚未策划层级时，构建器按论文的第一个本章概念生成临时归属，后续应审阅并补入该文件。论文关联的概念卡及 PDF 页码仍以 [`knowledge/paper-map.json`](knowledge/paper-map.json) 为准。
-
-[`knowledge-map/index.html`](knowledge-map/index.html) 是可直接本地打开的静态知识蓝图：五个知识板块汇总 24 章、223 张概念卡、249 条前置依赖，并以独立图谱展示 134 个代表论文方法，连接两条 12 周课程路线。页面只使用仓库公开导航元数据，不发布 PDF 提取文本或个人学习记录。GitHub Pages 当前从 `main` 根目录发布，合并到 `main` 后可访问 [`/RecSys-Industrial-Book/knowledge-map/`](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/)；未合并前请使用本地文件入口。
-
-[`knowledge-map/reader.html`](knowledge-map/reader.html) 是无需构建工具的站内章节 PDF 阅读器，可本地以 `file://` 打开，也可通过 [GitHub Pages](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html) 使用；左侧选择已发布章节、上一章/下一章和 PDF 页码跳转均保持在阅读器内。链接如 `reader.html#ch10&page=60` 可直达第 10 章 PDF 第 60 页。阅读器会向浏览器 PDF 查看器请求默认“适应宽度”（`view=FitH`），并让阅读区域铺满可用列；查看器是否采纳缩放参数取决于浏览器。若浏览器禁用内嵌 PDF 或本地文件预览，可使用页面底部的直接打开/下载链接。
-
-网页中的概念目录可直接使用[知识地图的概念筛选](knowledge-map/#catalog)，完整[本地 Agent 指南](docs/agent-guide.md)在 Pages 上采用与知识地图一致的文档页样式；目录型 README 在 Pages 上使用目录 URL（例如 `/knowledge/`），不要链接不存在的 `README.html`。
-
-知识内容更新后运行 `python3 tools/build_knowledge_map.py` 重建 `knowledge-map/data.js`；新增或修改章节 `code/` 后运行 `python3 tools/build_code_pages.py`，重建 `knowledge-map/code-data.js` 和共用模板渲染的源码 HTML。再运行 `python3 tools/build_search_pages.py`，更新不依赖 JS 的 `knowledge-map/catalog.html`、概念卡 PDF/代码链接及 `sitemap.xml`；运行 `python3 tools/build_readme_status.py` 更新公开发布统计。生成后运行 `python3 -m unittest discover -s tools/tests -v`，并检查公开边界。知识地图在本地 `file://` 将 Jekyll 生成的文档 `.html` 链接切换到仓库中的 `.md` 原文件（浏览器显示 Markdown 原文），Pages 使用排版后的 `.html`。如需在本地预览 Pages 文档排版，见[本地预览说明](docs/local-preview.md)。网页没有服务端、账号或在线 Agent；全文检索和个人进度仍通过本地 CLI。
-
-## 章节源码也是 Agent 的知识来源（但不是正文证据）
-
-四个 `templates/` 提供跨章节端到端项目；已发布章节的 `code/` 提供算法、策略和工程细节的独立示例。Agent 可用 `python3 tools/recsys_agent.py code "<主题>" [--chapter N]` 找到章节 README 与实际源码，再结合 `navigate` 的概念卡和 PDF 页做教学或参考实现；结果的 `page` 是[站内代码讲解页](knowledge-map/code.html)相对地址，页面包括章节说明、源码结构入口和完整源码。`explain` 和 `learn` 也返回相关代码候选。匹配不到时会返回 `not_found`，不会臆造示例。检索仅定位文件、不运行脚本；先检查 README 的依赖与成本，再读实际代码。代码演示、书中 PDF 论断和工程扩展应分别标注。完整流程见 [章节代码 Agent 用法](docs/agent-guide.md#6-让章节-code-成为-agent-的教学与代码参考)。
-
-## Star 趋势
-
-[![Star History Chart](https://api.star-history.com/chart?repos=jhljx/RecSys-Industrial-Book&type=date&legend=top-left)](https://www.star-history.com/?repos=jhljx%2FRecSys-Industrial-Book&type=date&legend=top-left)
-
-### 内容更新不会漏掉课程
-
-新章节在私有写作仓库完成 LaTeX 和审阅 PDF 后，发布工作流要求同时提交章节地图、经策划的概念卡以及新人/研究生两条课程的单元更新；深入讲解论文方法的章节还应提供论文方法索引。发布器会拒绝缺失课程更新、未知 concept、未覆盖新章节或仍有待定 PDF 页码的发布，再确定性重建知识目录与图谱。因此 `knowledge/`、`knowledge/paper-map.json` 和 `learning-paths/courses.json` 与新章节一同演进，而不是靠事后手工补齐。
-
+[四个可运行项目](templates/README.md)覆盖多路召回、向量版本契约、特征时序一致性、服务过载与降级。章节 `code/` 提供独立算法示例。运行前先读对应 README 的依赖与成本；`[MOCK]` 是教学替代实现，生产接入仍需验证真实依赖、容量、可观测性与回滚。
 
 ## 📚 已发布章节 PDF 阅读入口
+
 > 点击下方章节名称即可快速跳转至对应内容。第 12 章《精排模型》已发布；第 13～14 章尚未发布，不在此表中。
 
-| 章节         | 章节名称                     | 快捷链接      |
+| 章节         | 章节名称                     | 中文 / English |
 | :--------- | :----------------------- | :-------- |
-| **第 0 章**  | 前言            | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch0&page=1) |
-| **第 1 章**  | 推荐系统概述                   | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch1&page=1) |
-| **第 2 章**  | 推荐系统架构              | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch2&page=1) |
-| **第 3 章**  | 推荐系统评价体系            | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch3&page=1) |
-| **第 4 章**  | 召回与过滤模块           | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch4&page=1) |
-| **第 5 章**  | 粗排模块           | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch5&page=1) |
-| **第 6 章**  | 精排模块          | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch6&page=1) |
-| **第 7 章**  | 重排模块               | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch7&page=1) |
-| **第 8 章**  | 混排模块               | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch8&page=1) |
-| **第 9 章**  | 生成式推荐模块        | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch9&page=1) |
-| **第 10 章** | 召回模型          | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch10&page=1) |
-| **第 11 章** | 粗排模型       | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch11&page=1) |
-| **第 12 章** | 精排模型 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch12&page=1) |
-| **第 15 章** | 特征工程       | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch15&page=1) |
-| **第 16 章** | 推荐系统离线服务      | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch16&page=1) |
-| **第 17 章** | 推荐系统在线服务      | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch17&page=1) |
-| **第 18 章** | 向量检索系统 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch18&page=1) |
-| **第 19 章** | 推荐系统偏差问题 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch19&page=1) |
-| **第 20 章** | 用户兴趣与序列建模 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch20&page=1) |
-| **第 22 章** | 链路一致性建模 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch22&page=1) |
-| **第 23 章** | 时长预估建模 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch23&page=1) |
-| **第 24 章** | 个性化网络参数 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch24&page=1) |
-| **第 25 章** | 多任务融合 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch25&page=1) |
-| **第 28 章** | 强化学习推荐场景 | [阅读本章](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch28&page=1) |
+| **第 0 章**  | 前言            | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch0&page=1) · [English](knowledge-map/en/reader.html#ch0&page=1) |
+| **第 1 章**  | 推荐系统概述                   | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch1&page=1) · [English](knowledge-map/en/reader.html#ch1&page=1) |
+| **第 2 章**  | 推荐系统架构              | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch2&page=1) · [English](knowledge-map/en/reader.html#ch2&page=1) |
+| **第 3 章**  | 推荐系统评价体系            | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch3&page=1) · [English](knowledge-map/en/reader.html#ch3&page=1) |
+| **第 4 章**  | 召回与过滤模块           | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch4&page=1) · [English](knowledge-map/en/reader.html#ch4&page=1) |
+| **第 5 章**  | 粗排模块           | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch5&page=1) · [English](knowledge-map/en/reader.html#ch5&page=1) |
+| **第 6 章**  | 精排模块          | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch6&page=1) · [English](knowledge-map/en/reader.html#ch6&page=1) |
+| **第 7 章**  | 重排模块               | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch7&page=1) · [English](knowledge-map/en/reader.html#ch7&page=1) |
+| **第 8 章**  | 混排模块               | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch8&page=1) · [English](knowledge-map/en/reader.html#ch8&page=1) |
+| **第 9 章**  | 生成式推荐模块        | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch9&page=1) · [English](knowledge-map/en/reader.html#ch9&page=1) |
+| **第 10 章** | 召回模型          | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch10&page=1) · [English](knowledge-map/en/reader.html#ch10&page=1) |
+| **第 11 章** | 粗排模型       | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch11&page=1) · [English](knowledge-map/en/reader.html#ch11&page=1) |
+| **第 12 章** | 精排模型 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch12&page=1) · [English](knowledge-map/en/reader.html#ch12&page=1) |
+| **第 15 章** | 特征工程       | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch15&page=1) · [English](knowledge-map/en/reader.html#ch15&page=1) |
+| **第 16 章** | 推荐系统离线服务      | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch16&page=1) · [English](knowledge-map/en/reader.html#ch16&page=1) |
+| **第 17 章** | 推荐系统在线服务      | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch17&page=1) · [English](knowledge-map/en/reader.html#ch17&page=1) |
+| **第 18 章** | 向量检索系统 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch18&page=1) · [English](knowledge-map/en/reader.html#ch18&page=1) |
+| **第 19 章** | 推荐系统偏差问题 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch19&page=1) · [English](knowledge-map/en/reader.html#ch19&page=1) |
+| **第 20 章** | 用户兴趣与序列建模 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch20&page=1) · [English](knowledge-map/en/reader.html#ch20&page=1) |
+| **第 22 章** | 链路一致性建模 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch22&page=1) · [English](knowledge-map/en/reader.html#ch22&page=1) |
+| **第 23 章** | 时长预估建模 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch23&page=1) · [English](knowledge-map/en/reader.html#ch23&page=1) |
+| **第 24 章** | 个性化网络参数 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch24&page=1) · [English](knowledge-map/en/reader.html#ch24&page=1) |
+| **第 25 章** | 多任务融合 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch25&page=1) · [English](knowledge-map/en/reader.html#ch25&page=1) |
+| **第 28 章** | 强化学习推荐场景 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch28&page=1) · [English](knowledge-map/en/reader.html#ch28&page=1) |
 
----
-
-> 📌 **说明**：本书《推荐系统：工业架构与核心算法》持续更新中，后续章节将陆续开放，包括经典推荐问题、强化学习推荐、LLM 与 Agent 推荐、生成式推荐等前沿方向。
-
+<!-- released-status:start -->
+**公开发布快照**：24 份章节 PDF（含前言），共 860 个 PDF 页。已发布章节编号：0–12、15–20、22–25、28。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
+<!-- released-status:end -->
 
 ## ✍️ 当前写作进度
+
+<details>
+<summary>展开已发布与规划中章节的状态</summary>
 
 > 以下按公开仓库中已发布的章节 PDF 标注；第 13～14 章仍在写作中。
 
@@ -165,6 +158,7 @@ python3 tools/install_skills.py --client claude
 | **第 13 ~ 14 章** | Learning to Rank模型、重排/混排模型 | 🚧 **写作中** |
 | **第 15 ~ 18 章** | 上册其余部分（特征工程、推荐系统离线服务、推荐系统在线服务、向量检索系统） | ✅ **已完成** |
 | **第 19 章** | 推荐系统偏差问题（样本选择偏差、用户群体偏差、混淆偏差、曝光位置偏差、Duration偏差等） | ✅ **已完成** |
+| **第 20 章** | 用户兴趣与序列建模（[已发布 PDF](ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf)） | ✅ **已发布** |
 | **第 21 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 | **第 22 章** | 链路一致性建模 | ✅ **已完成** |
 | **第 23 章** | 时长预估建模（基于加权二分类的时长建模、基于离散化分桶的时长建模、经典时长预估建模方法、生成式时长建模） | ✅ **已完成** |
@@ -174,10 +168,7 @@ python3 tools/install_skills.py --client claude
 | **第 28 章** | 强化学习推荐场景 | ✅ **已发布** |
 | **第 29 ~ 38 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 
-<!-- released-status:start -->
-**公开发布快照**：24 份章节 PDF（含前言），共 860 个 PDF 页。已发布章节编号：0–12、15–20、22–25、28。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
-<!-- released-status:end -->
-
+</details>
 
 ## 全书章节目录
 
@@ -968,8 +959,20 @@ python3 tools/install_skills.py --client claude
         - 38.2 核心研究方向
         - 38.3 前沿展望
 
+## 贡献、引用与许可
+
+欢迎通过 [Issues](https://github.com/jhljx/RecSys-Industrial-Book/issues) 提交勘误、翻译问题和建议。请附语言版本、PDF 文件名、页码及具体修改依据；参与方式见 [贡献指南](CONTRIBUTING.md)。引用格式见 [CITATION.cff](CITATION.cff)。
+
+本仓库采用 [CC BY-NC-SA 4.0](LICENSE)，使用时请同时核对各 PDF 内的版权声明。公开内容包括发布 PDF、独立策划的导航、教学代码与 Agent 工具；不包含私有写作源文件或正文等价 Markdown。概念卡区分「本书依据」与「扩展说明」，教学代码不作为原书论断的证据。
+
 ## 作者与联系
 
-欢迎关注小红书账号：
+作者：**刘京欣（Jingxin Liu）**。
 
-![小红书账号](/image/social_media.JPG)
+欢迎关注作者的小红书账号：
+
+![小红书账号](image/social_media.JPG)
+
+## Star 趋势
+
+[![Star History Chart](https://api.star-history.com/chart?repos=jhljx/RecSys-Industrial-Book&type=date&legend=top-left)](https://www.star-history.com/?repos=jhljx%2FRecSys-Industrial-Book&type=date&legend=top-left)

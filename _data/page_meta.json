@@ -16,11 +16,11 @@
     "description": "贡献与勘误：感谢提交可复核的错误报告、概念导航改进和教学代码修复。请先核对已发布章节目录和原始 PDF；未发布章节、作者私稿和本地学习状态不属于公开贡献范围。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
   },
   "README.en.md": {
-    "title": "Industrial Recommender Systems Book and Learning Toolkit",
-    "description": "Explore industrial recommender systems: Chinese chapter PDFs, an English preface preview, a bilingual chapter catalog, teaching code, and local learning to"
+    "title": "Industrial Recommender Systems Book and AI Agent Toolkit",
+    "description": "An open recommender-systems book and AI-native learning workspace: PDF citations, guided courses, review and runnable practice with a local-first AI Agent "
   },
   "README.md": {
-    "title": "RecSys-Industrial-Book｜推荐系统：工业架构与核心算法",
+    "title": "推荐系统：工业架构与核心算法｜AI-native 学习工作台与 Agent 工具包",
     "description": "《推荐系统：工业架构与核心算法》开源书稿与本地 AI 学习工作台。浏览已发布章节 PDF、概念知识地图、教学代码和课程，按 PDF 页码核对书中依据。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
   },
   "cases/README.md": {

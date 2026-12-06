@@ -20,7 +20,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install PDF extraction tool
-        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils
+          pip install -q pypdf
       - name: Check published metadata, boundaries, and Skills
         run: |
           python3 tools/check_knowledge.py

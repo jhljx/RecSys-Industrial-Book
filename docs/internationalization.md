@@ -40,7 +40,21 @@ The pilot translates every paragraph of the released preface and retains its cop
 
 These choices are provisional. Preserve model names and mathematical notation; clarify context-dependent terminology rather than translating identifiers. In particular, watch time describes content consumption; service latency and session duration need different wording.
 
-## Rebuild and verify
+## GitHub Release downloads
+
+The repository uses separate Chinese (`README.md`) and English (`README.en.md`) entry points with a language switch at the top. Both link to the same bilingual GitHub Release.
+
+`.github/workflows/release-pdfs.yml` watches Chinese PDFs, English PDFs, the edition manifest and the packaging code. It waits for public validation of the exact commit before publication. `tools/build_release_pdfs.py` validates the manifest and source hashes, then packages only the listed public chapter PDFs:
+
+- `chNN.pdf` and `RecSys-Industrial-Book-all-chapters.pdf`: existing Chinese asset names remain stable.
+- `chNN.en.pdf` and `RecSys-Industrial-Book-all-chapters.en.pdf`: English chapters and their collected edition.
+- `SHA256SUMS.txt`: SHA-256 checksums for every PDF asset.
+
+Release notes include each chapter's translation status. Collected editions concatenate the published chapter files and add chapter bookmarks; they do not reproduce the private full-volume layout. Cite chapter files and their own page positions. Preview status remains unchanged by packaging or publication.
+
+To build assets locally, install `pypdf` in a Python environment and run `python3 tools/build_release_pdfs.py --output /tmp/recsys-pdf-release` with an empty output directory. Building does not publish a release.
+
+## Site verification
 
 ```bash
 python3 tools/build_english_pages.py

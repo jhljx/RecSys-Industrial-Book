@@ -203,8 +203,10 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
         if len(description) < 90:
             description += " 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
         if relative == "README.en.md":
-            title = "Industrial Recommender Systems Book and Learning Toolkit"
-            description = "Explore industrial recommender systems: Chinese chapter PDFs, an English preface preview, a bilingual chapter catalog, teaching code, and local learning tools."
+            title = "Industrial Recommender Systems Book and AI Agent Toolkit"
+            description = "An open recommender-systems book and AI-native learning workspace: PDF citations, guided courses, review and runnable practice with a local-first AI Agent toolkit."
+        elif relative == "README.md":
+            title = "推荐系统：工业架构与核心算法｜AI-native 学习工作台与 Agent 工具包"
         elif relative == "docs/internationalization.md":
             title = "English Edition Roadmap and Multilingual Publication Workflow"
             description = "Follow the English translation roadmap, terminology choices, PDF review requirements, and multilingual publication workflow for the recommender systems book."
