@@ -22,7 +22,7 @@ jobs:
       - name: Install PDF extraction tool
         run: |
           sudo apt-get update && sudo apt-get install -y poppler-utils
-          pip install -q pypdf
+          pip install -q pypdf websocket-client
       - name: Check published metadata, boundaries, and Skills
         run: |
           python3 tools/check_knowledge.py

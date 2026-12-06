@@ -73,8 +73,9 @@
       else anchor.removeAttribute('aria-current');
     });
     // Avoid reloading a chapter when a user merely revisits its current hash.
-    if (activeNumber !== chapter.number || activePage !== page) {
-      $('pdf-frame').src = pdfHref(chapter, page);
+    if (window.RECSYS_PDF_VIEWER || activeNumber !== chapter.number || activePage !== page) {
+      if (window.RECSYS_PDF_VIEWER) window.RECSYS_PDF_VIEWER.open(pdfHref(chapter, page), page);
+      else $('pdf-frame').src = pdfHref(chapter, page);
       activeNumber = chapter.number;
       activePage = page;
     }

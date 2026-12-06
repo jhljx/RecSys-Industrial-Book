@@ -66,7 +66,7 @@ def render_source(row: dict, root: Path = ROOT) -> str:
 <title>{name} | Chapter {chapter} Teaching Code | Industrial Recommender Systems</title>
 <meta name="description" content="{escape(description, quote=True)}">
 <link rel="canonical" href="{BASE}knowledge-map/en/code/{filename}">
-<link rel="stylesheet" href="../../style.css?v=english-nav-1"><link rel="stylesheet" href="../../code.css">
+<link rel="stylesheet" href="../../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="../../code.css">
 <script src="../../code.js?v=bilingual-code-1" defer></script><script src="../../site-links.js?v=routes-2" defer></script><script src="../../language-data.js" defer></script><script src="../../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to source</a>{header('../', 'Code', '../../code/' + filename)}
 <main id="main" class="code-page" data-source="{escape(row['path'], quote=True)}">

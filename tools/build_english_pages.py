@@ -76,7 +76,7 @@ def render(root: Path = ROOT) -> str:
 <link rel="canonical" href="{BASE}knowledge-map/en/">
 <link rel="alternate" hreflang="en" href="{BASE}knowledge-map/en/">
 <link rel="alternate" hreflang="zh-CN" href="{BASE}knowledge-map/">
-<link rel="stylesheet" href="../style.css?v=english-nav-1"><link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="./style.css">
 <script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English edition</span></a>
@@ -109,7 +109,7 @@ def render_preface(root: Path = ROOT) -> str:
 <title>English Preface Preview | Recommender Systems: Industrial Architecture and Core Algorithms</title>
 <meta name="description" content="Read the complete English preface translation preview, compare it with the released Chinese source PDF, and check the edition status before citing.">
 <link rel="canonical" href="{BASE}knowledge-map/en/preface.html">
-<link rel="stylesheet" href="../style.css?v=english-nav-1"><link rel="stylesheet" href="./style.css"><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
+<link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="./style.css"><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English preface</span></a><nav aria-label="Reader navigation"><a href="./index.html#chapters">All chapters</a><a href="../reader.html#ch0&amp;page=1" lang="zh-CN">简体中文</a></nav></header>
 <main id="main" class="pdf-reader"><h1>Preface — English translation preview</h1><p>Complete translation of the released Chinese preface, including its original copyright notice. Awaiting author review; pagination differs from the source.</p>
 <p><a href="{url}">Open or download the English PDF</a></p>
@@ -137,8 +137,8 @@ def render_reader() -> str:
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English Edition PDF Reader | Industrial Recommender Systems Book</title>
 <meta name="description" content="Read English chapter translations with their own PDF pagination, browse all released chapters, and use explicitly labeled Chinese fallbacks when needed.">
-<link rel="canonical" href="{BASE}knowledge-map/en/reader.html"><link rel="stylesheet" href="../reader.css?v=fit-1">
-<script src="./editions.js" defer></script><script src="../language-data.js" defer></script><script src="./reader.js?v=edition-reader-3" defer></script>
+<link rel="canonical" href="{BASE}knowledge-map/en/reader.html"><link rel="stylesheet" href="../reader.css?v=mobile-pdf-2">
+<script src="./editions.js" defer></script><script src="../language-data.js" defer></script><script src="../mobile-pdf.js?v=mobile-pdf-1" defer></script><script src="./reader.js?v=mobile-pdf-2" defer></script>
 <script src="../site-links.js?v=routes-2" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#reader">Skip to PDF reader</a>
 <header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ PDF reader</span></a><nav aria-label="Reader navigation"><a href="./map.html">Knowledge map</a><a href="./index.html">Book home</a><a href="../reader.html" lang="zh-CN">简体中文</a></nav></header>

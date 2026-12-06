@@ -39,7 +39,7 @@ class EnglishPagesTest(unittest.TestCase):
                      'direct-pdf', 'chapter-map'):
             self.assertIn(name, parsed(chinese).ids)
             self.assertIn(name, parsed(page).ids)
-        self.assertIn('href="../reader.css?v=fit-1"', page.read_text())
+        self.assertIn('href="../reader.css?v=mobile-pdf-2"', page.read_text())
         self.assertNotIn('edition-reader-layout', page.read_text())
 
     def test_english_navigation_keeps_code_and_agent_destinations(self):

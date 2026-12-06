@@ -21,7 +21,7 @@ window.addEventListener('load', () => {
   check('English switch returns to Chinese map',document.querySelector('[data-language-switch]').href.includes('/knowledge-map/index.html'));
   check('English code navigation', [...document.querySelectorAll('.site-header nav a')].some(a => a.textContent === 'Code' && a.href.includes('/en/code.html')));
   check('English Agent navigation', [...document.querySelectorAll('.site-header nav a')].some(a => a.textContent === 'Local Agent' && a.href.includes('/en/agent.html')));
-  check('English navigation is one row', new Set([...document.querySelectorAll('.site-header nav a')].map(a=>Math.round(a.getBoundingClientRect().top))).size===1);
+  check('English navigation fits without horizontal scrolling', document.querySelector('.site-header nav').scrollWidth <= document.querySelector('.site-header nav').clientWidth);
   check('Header fits viewport', document.documentElement.scrollWidth<=innerWidth);
   document.querySelector('[data-kind="concepts"]').click();
   [...document.querySelectorAll('#items .item')].find(a=>a.querySelector('small')?.textContent==='simclr-views').click();

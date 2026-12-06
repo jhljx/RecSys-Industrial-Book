@@ -69,7 +69,7 @@ def render(data: dict, root: Path) -> str:
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chapter and Concept Index with PDF Evidence | Industrial Recommender Systems</title>
 <meta name="description" content="Browse English chapter maps, curated concept cards, source PDF page citations and teaching-code links in the static industrial recommender-system index.">
-<link rel="canonical" href="{BASE}knowledge-map/en/catalog.html"><link rel="stylesheet" href="../style.css?v=english-nav-1"><link rel="stylesheet" href="../document.css">
+<link rel="canonical" href="{BASE}knowledge-map/en/catalog.html"><link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="../document.css">
 <script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to index</a>{header('./', 'Reading and practice', '../catalog.html')}
 <main id="main" class="document catalog-page"><h1>Chapter and concept index</h1>

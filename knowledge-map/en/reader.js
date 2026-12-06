@@ -29,7 +29,8 @@
       ? `${row.status === 'reviewed' ? 'Reviewed English translation' : 'English translation preview awaiting author review'} · PDF page ${page}`
       : `English translation not yet available. Displaying the original Chinese PDF · page ${page}.`;
     const href = link(row.pdf || row.source_pdf, page);
-    if ($('pdf-frame').getAttribute('src') !== href) $('pdf-frame').src = href;
+    if (window.RECSYS_PDF_VIEWER) window.RECSYS_PDF_VIEWER.open(href, page);
+    else if ($('pdf-frame').getAttribute('src') !== href) $('pdf-frame').src = href;
     $('pdf-frame').title = `${row.pdf ? 'English' : 'Chinese'} PDF: ${row.title}`;
     $('direct-pdf').href = href; $('direct-pdf').textContent = `Open ${row.pdf ? 'English' : 'Chinese'} PDF`;
     $('page-number').value = String(page);
@@ -49,7 +50,9 @@
   $('page-form').addEventListener('submit', event => {
     event.preventDefault(); const page = Number($('page-number').value);
     if (!Number.isSafeInteger(page) || page < 1) return;
-    location.hash = `ch${selection().row.number}&page=${page}`;
+    const target = `#ch${selection().row.number}&page=${page}`;
+    if (location.hash === target) render();
+    else location.hash = target;
   });
   window.addEventListener('hashchange', render); render();
 })();
