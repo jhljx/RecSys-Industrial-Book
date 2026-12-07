@@ -2,7 +2,7 @@
 
 > 《推荐系统：工业架构与核心算法》 / Recommender Systems: Industrial Architecture and Core Algorithms, by 刘京欣 (Jingxin Liu).
 
-Released chapter PDFs are the authoritative book content. English PDFs are translation previews awaiting author and technical review; English and Chinese pagination differs. Concept cards and selective question guides are independently written navigation, not replacement chapters. Cite the language, released PDF filename and PDF page for book claims. Separate extended engineering guidance from book evidence.
+Released chapter PDFs are the authoritative book content. English PDFs are translation previews awaiting author and technical review; English and Chinese pagination differs; chapter PDFs and collected volumes also use independent page numbers. Concept cards and selective question guides are independently written navigation, not replacement chapters. Cite the language, released PDF filename and PDF page for book claims. Separate extended engineering guidance from book evidence.
 
 ## Chinese entry points
 
@@ -25,6 +25,20 @@ Released chapter PDFs are the authoritative book content. English PDFs are trans
 - [Local Agent guide](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/agent.html): local search and engineering workflow.
 - [Citation metadata](https://github.com/jhljx/RecSys-Industrial-Book/blob/main/CITATION.cff): project citation; specific claims still require PDF pages.
 - [Sitemap](https://jhljx.github.io/RecSys-Industrial-Book/sitemap.xml): public pages and released PDFs.
-- [Additional navigation and question index](https://jhljx.github.io/RecSys-Industrial-Book/llms-full.txt): local workflows and selective question links, not extracted book text.
+- [Additional navigation and question index](https://jhljx.github.io/RecSys-Industrial-Book/llms-full.txt): complete bilingual index entry points, released chapter PDFs, citation rules, selective questions and local workflows; not extracted book text.
 
 These discovery files do not guarantee crawler use, search ranking or AI citation.
+
+<!-- GEO English concepts -->
+## Selected English concepts with PDF evidence
+- [Choosing an ANN Index](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/ann-index.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch18.pdf#page=37)
+- [Consistency Modeling across Recommendation Stages](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/consistency-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=1)
+- [COPR Chunk Sampling and Rank Alignment](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/copr-chunk-rank-alignment.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=7)
+- [Watch-Time Bucket Modeling](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/duration-bucket-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=13)
+- [Watch-Time Prediction](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/duration-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=1)
+- [ECMM Entire-Chain Cross-Domain Modeling](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/ecmm-entire-chain-domains.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=3)
+- [Degradation and Fallback](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/fallback.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch17.pdf#page=2)
+- [Feature Freshness](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/feature-freshness.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch15.pdf#page=8)
+- [Two-Tower Retrieval](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/two-tower.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch10.pdf#page=45)
+- [Weighted LR Watch-Time Recovery](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/weighted-lr-duration.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=9)
+<!-- /GEO English concepts -->

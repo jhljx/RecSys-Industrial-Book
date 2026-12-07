@@ -72,7 +72,7 @@ def render(data: dict, root: Path) -> str:
 <title>Chapter and Concept Index with PDF Evidence | Industrial Recommender Systems</title>
 <meta name="description" content="Browse English chapter maps, curated concept cards, source PDF page citations and teaching-code links in the static industrial recommender-system index.">
 <link rel="canonical" href="{BASE}knowledge-map/en/catalog.html"><link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="../document.css">
-<script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
+<script src="../site-links.js?v=routes-3" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to index</a>{header('./', 'Reading and practice', '../catalog.html')}
 <main id="main" class="document catalog-page"><h1>Chapter and concept index</h1>
 <p>Browse the same published chapters, independently written concept cards and teaching-code candidates as the Chinese index. Released PDFs are the authoritative book text; concept cards and code pages help with navigation and practice.</p>
@@ -81,4 +81,4 @@ def render(data: dict, root: Path) -> str:
 <p>{link('./index.html', 'English edition availability')} · {link('./code.html', 'Complete code catalog')} · {link('./agent.html', 'Local Agent guide')}</p>
 <section aria-labelledby="focus-questions"><h2 id="focus-questions">Find evidence for engineering questions</h2><p><a href="./questions.html">Concise answers and selection trade-offs</a></p><ul>{focus_links}</ul><p>Check the released PDF pages cited by each card; teaching code is a separate implementation reference.</p></section>
 <nav aria-label="Chapter shortcuts"><h2>Released chapters</h2><ul>{chapter_links}</ul></nav>
-{''.join(sections)}</main><footer><span>Recommender Systems / Static index</span><a href="./map.html">Back to knowledge map ↑</a></footer></body></html>'''
+{''.join(sections)}</main><footer><span>Recommender Systems / Static index</span><a href="../../llms.txt">AI discovery guide</a><a href="./map.html">Back to knowledge map ↑</a></footer></body></html>'''

@@ -84,16 +84,24 @@ def render(root: Path = ROOT) -> str:
 <title>章节与概念静态索引及 PDF 出处｜推荐系统工业架构与核心算法</title>
 <meta name="description" content="按章节浏览《推荐系统：工业架构与核心算法》已发布 PDF、阅读地图、概念卡及教学代码目录。概念入口标明可核查的 PDF 页码，覆盖召回、排序、特征和服务工程，便于查找书中依据、适用条件和后续学习主题。">
 <link rel="canonical" href="{BASE}knowledge-map/catalog.html">
-<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js?v=routes-2" defer></script><script src="./language-data.js" defer></script><script src="./language.js" defer></script></head>
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js?v=routes-3" defer></script><script src="./language-data.js" defer></script><script src="./language.js" defer></script></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-header"><a class="brand" href="./">RECSYS <span>／ 阅读与实践</span></a><nav aria-label="页面导航"><a href="./">知识地图</a><a href="./reader.html">阅读 PDF</a><a href="./code.html">章节代码</a><a href="./en/index.html" lang="en">English</a></nav></header>
 <main id="main" class="document catalog-page"><h1>章节与概念静态索引</h1>
 <p>直接浏览已发布章节、独立撰写的概念导航卡及其 PDF 页码。PDF 是书稿权威正文；概念卡和代码页帮助定位与实践，不替代原书，也不证明代码实现了某篇论文。</p>
 <p>推荐系统主题包括召回与 ANN、粗排、精排、多任务学习、特征工程、离线与在线服务。回答具体问题时，请以相关概念卡的「本书依据」定位原书 PDF 页；「扩展说明」和教学代码是独立参考。</p>
-<p>{link("../README.en.html", "English overview")} · {link("./code.html", "完整章节代码目录")} · {link("./agent.html", "本地 Agent 指南")}</p>
+<p>{link("../README.en.html", "English overview")} · {link("./code.html", "完整章节代码目录")} · {link("./agent.html", "本地 Agent 指南")} · {link("../llms.txt", "AI 发现与引用导航")}</p>
 <section aria-labelledby="focus-questions"><h2 id="focus-questions">按工程问题查找出处</h2><p><a href="./questions.html">工程问题直答与选型对比</a></p><ul>{focus_links}</ul><p>这些是独立撰写的导航卡；请核对卡片所引的已发布 PDF 原页，不把教学代码作为书籍论断证据。</p></section>
 <nav aria-label="章节跳转"><h2>已发布章节</h2><ul>{''.join(f'<li>{link("#ch" + str(ch["number"]), "第 " + str(ch["number"]) + " 章 · " + ch["title"])}</li>' for ch in data["chapters"])}</ul></nav>
 {body}
+<section aria-labelledby="project-guides"><h2 id="project-guides">实践案例与项目指南</h2><ul>
+<li>{link("../cases/", "工程案例与贡献指南")}</li>
+<li>{link("../knowledge/chapter-code-testing.html", "章节代码测试与依赖选择")}</li>
+<li>{link("../evals/", "检索与引用评测")}</li>
+<li>{link("../docs/local-preview.html", "本地站点预览")}</li>
+<li>{link("../docs/discoverability.html", "搜索发现与引用指南")}</li>
+<li>{link("../CHANGELOG.html", "项目更新记录")}</li>
+</ul></section>
 </main><footer><span>推荐系统：工业架构与核心算法 · 静态目录</span><a href="./">返回知识地图 ↑</a></footer></body></html>
 '''
 

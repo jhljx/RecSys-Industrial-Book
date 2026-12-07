@@ -7,11 +7,12 @@
   <title>{{ seo.title | default: page.title | default: site.title | escape }}</title>
   <meta name="description" content="{{ seo.description | default: page.description | default: site.data.concept_links[page.id].summary | default: site.description | strip_html | truncate: 155 | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  {% assign geo = site.data.geo[page.path] %}{% if geo.alternates %}
-  <link rel="alternate" hreflang="zh-Hans" href="{{ geo.alternates.zh | escape }}">
-  <link rel="alternate" hreflang="en" href="{{ geo.alternates.en | escape }}">
-  <link rel="alternate" hreflang="x-default" href="{{ geo.alternates.zh | escape }}">{% endif %}
-  {% if geo.jsonld %}<script type="application/ld+json">{{ geo.jsonld }}</script>{% endif %}
+  {% if page.path contains 'README.en.md' or page.path contains 'locales/en/' or page.lang == 'en' %}{% assign geo = site.data.geo_en[page.path] %}{% else %}{% assign geo = site.data.geo_zh[page.path] %}{% endif %}
+  {% assign geo_pair = site.data.geo_pairs[geo.pair] %}{% if geo_pair %}
+  <link rel="alternate" hreflang="zh-Hans" href="{{ geo_pair.zh | escape }}">
+  <link rel="alternate" hreflang="en" href="{{ geo_pair.en | escape }}">
+  <link rel="alternate" hreflang="x-default" href="{{ geo_pair.zh | escape }}">{% endif %}
+  {% if geo.jsonld %}<script type="application/ld+json">{{ geo.jsonld | jsonify | replace: '<', '\u003c' | replace: '>', '\u003e' | replace: '&', '\u0026' }}</script>{% endif %}
   <link rel="stylesheet" href="{{ '/knowledge-map/style.css' | relative_url }}?v=english-nav-1">
   <link rel="stylesheet" href="{{ '/knowledge-map/document.css' | relative_url }}">
 </head>
@@ -20,7 +21,7 @@
   <a class="skip" href="#main">{% if english %}Skip to content{% else %}跳到主要内容{% endif %}</a>
   {% if english %}<header class="site-header"><a class="brand" href="{{ '/knowledge-map/en/index.html' | relative_url }}">RECSYS <span>/ English edition</span></a><nav aria-label="Main navigation"><a href="{{ '/knowledge-map/en/index.html' | relative_url }}">English catalog</a><a href="{{ '/knowledge-map/en/reader.html' | relative_url }}">Read PDFs</a><a href="{{ '/knowledge-map/en/code.html' | relative_url }}">Code</a><a href="{{ '/knowledge-map/en/agent.html' | relative_url }}">Local Agent</a><a href="{{ '/knowledge-map/' | relative_url }}" lang="zh-CN">简体中文</a></nav></header>{% else %}  <header class="site-header"><a class="brand" href="{{ '/knowledge-map/' | relative_url }}">RECSYS <span>／ 阅读与实践</span></a><nav aria-label="页面导航"><a href="{{ '/knowledge-map/' | relative_url }}">知识地图</a><a href="{{ '/knowledge-map/reader.html' | relative_url }}">阅读 PDF</a><a href="{{ '/knowledge-map/agent.html' | relative_url }}">本地 Agent</a><a href="{{ '/knowledge-map/#courses' | relative_url }}">学习路径</a><a href="{{ '/knowledge-map/en/index.html' | relative_url }}" lang="en">English</a></nav></header>{% endif %}
   <main id="main" class="document">{% if page.path contains 'knowledge/concepts/' %}{% if english %}{% assign concept_links = site.data.english_concept_links[page.id] %}{% else %}{% assign concept_links = site.data.concept_links[page.id] %}{% endif %}
-    <header class="concept-hero">
+    <header class="concept-hero" id="term">
       <p class="concept-eyebrow">{% if english %}CORE CONCEPT <span aria-hidden="true">/</span> Chapter {{ page.chapter }}{% else %}核心概念 <span aria-hidden="true">／</span> 第 {{ page.chapter }} 章{% endif %}</p>
       <h1>{{ page.title | escape }}</h1>
       <p class="concept-id">{{ page.id | escape }}</p>
@@ -35,7 +36,7 @@
       {% endif %}{% endif %}</div>
     </header>{% endif %}
     {{ content }}</main>
-  {% if english %}<footer><span>Recommender Systems / Documentation</span><a href="{{ '/knowledge-map/en/index.html' | relative_url }}">English catalog ↑</a></footer>{% else %}<footer><span>推荐系统：工业架构与核心算法 · 文档</span><a href="{{ '/knowledge-map/' | relative_url }}">返回知识地图 ↑</a></footer>{% endif %}
+  {% if english %}<footer><span>Recommender Systems / Documentation</span><a href="{{ '/llms.txt' | relative_url }}">AI discovery guide</a><a href="{{ '/knowledge-map/en/index.html' | relative_url }}">English catalog ↑</a></footer>{% else %}<footer><span>推荐系统：工业架构与核心算法 · 文档</span><a href="{{ '/llms.txt' | relative_url }}">AI 发现导航</a><a href="{{ '/knowledge-map/' | relative_url }}">返回知识地图 ↑</a></footer>{% endif %}
   <script src="{{ '/knowledge-map/document.js' | relative_url }}?v=readme-1" defer></script>
   <script src="{{ '/knowledge-map/language-data.js' | relative_url }}" defer></script>
   <script src="{{ '/knowledge-map/language.js' | relative_url }}?v=readme-1" defer></script>

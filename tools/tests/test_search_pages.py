@@ -38,7 +38,7 @@ class SearchPagesTest(unittest.TestCase):
     def test_static_catalog_has_real_links_and_pdf_evidence(self):
         generated = build_search_pages.render()
         self.assertEqual(generated, (ROOT / "knowledge-map/catalog.html").read_text(encoding="utf-8"))
-        self.assertIn('<script src="./site-links.js?v=routes-2" defer></script>', generated)
+        self.assertRegex(generated, r'<script src="\./site-links\.js\?v=[^" ]+" defer></script>')
         self.assertNotIn('window.KNOWLEDGE_MAP', generated)
         self.assertIn("双塔召回", generated)
         self.assertIn("PDF 第 60 页", generated)
@@ -53,6 +53,8 @@ class SearchPagesTest(unittest.TestCase):
             if split.scheme or split.path.startswith("/") or split.path in ("", "./", "../"):
                 continue
             path = (ROOT / "knowledge-map" / unquote(split.path)).resolve()
+            if path.is_dir():
+                path = path / ("index.html" if (path / "index.html").is_file() else "README.md")
             if path.suffix == ".html" and not path.is_file():
                 path = path.with_suffix(".md")
             self.assertTrue(path.is_file(), href)

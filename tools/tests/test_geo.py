@@ -39,12 +39,14 @@ class GeoTest(unittest.TestCase):
         cls.rows = geo.metadata()
 
     def test_generated_metadata_is_current_and_terms_have_real_sources(self):
-        self.assertEqual(self.rows, json.loads((ROOT / '_data/geo.json').read_text()))
+        self.assertFalse((ROOT / '_data/geo.json').exists())
+        for name, expected in geo.partition(self.rows).items():
+            self.assertEqual(expected, json.loads((ROOT / '_data' / (name + '.json')).read_text()))
         for language, prefix in [('zh', 'knowledge/concepts/'), ('en', 'locales/en/knowledge/concepts/')]:
             cards = {p: v for p, v in self.rows.items() if p.startswith(prefix) and p.endswith('.md')}
             self.assertEqual(223, len(cards))
             for source, row in cards.items():
-                graph = json.loads(row['jsonld'])['@graph']
+                graph = row['jsonld']['@graph']
                 term, article = graph
                 self.assertEqual('DefinedTerm', term['@type'])
                 self.assertEqual('TechArticle', article['@type'])
@@ -91,7 +93,7 @@ class GeoTest(unittest.TestCase):
             self.assertNotIn('window.KNOWLEDGE_MAP', source)
 
     def test_book_preview_and_released_chapters_are_not_fabricated(self):
-        graph = json.loads(self.rows['knowledge-map/en/catalog.html']['jsonld'])['@graph']
+        graph = self.rows['knowledge-map/en/catalog.html']['jsonld']['@graph']
         book = graph[0]
         self.assertEqual('Book', book['@type'])
         self.assertIn('preview', book['description'])
@@ -99,9 +101,56 @@ class GeoTest(unittest.TestCase):
         self.assertNotIn('datePublished', book)
         self.assertNotIn('dateModified', book)
         self.assertNotIn('isbn', book)
-        terms = [row for row in graph if row['@type'] == 'DefinedTerm']
-        self.assertEqual(223, len(terms))
+        term_set = next(row for row in graph if row['@type'] == 'DefinedTermSet')
+        expected = {row['jsonld']['@graph'][0]['@id'] for path, row in self.rows.items()
+                    if path.startswith('locales/en/knowledge/concepts/') and path.endswith('.md')}
+        self.assertEqual(expected, {term['@id'] for term in term_set['hasDefinedTerm']})
         self.assertEqual(len(book['hasPart']), graph[1]['numberOfItems'])
+
+    def test_native_graph_canonical_and_citation_agree_with_reader_metadata(self):
+        for prefix, filename in [('knowledge/concepts/', 'concept_links.json'),
+                                 ('locales/en/knowledge/concepts/', 'english_concept_links.json')]:
+            links = json.loads((ROOT / '_data' / filename).read_text())
+            for path, row in self.rows.items():
+                if not path.startswith(prefix) or not path.endswith('.md'):
+                    continue
+                ident = Path(path).stem
+                term, article = row['jsonld']['@graph']
+                self.assertEqual(geo.absolute(path), row['canonical'])
+                self.assertEqual(row['canonical'], article['url'])
+                self.assertEqual(row['canonical'] + '#term', term['@id'])
+                self.assertEqual(geo.absolute(links[ident]['pdf']) + '#page=' + str(links[ident]['page']), row['citation']['url'])
+                self.assertEqual(row['citation']['url'], article['citation'])
+                self.assertEqual('RecSys-Industrial-Book contributors', article['author']['name'])
+                self.assertNotIn('dateModified', article)
+
+    def test_course_entities_describe_visible_units_and_translation_links(self):
+        graph = self.rows['knowledge-map/en/courses.html']['jsonld']['@graph']
+        self.assertEqual(2, len(graph))
+        page = (ROOT / 'knowledge-map/en/courses.html').read_text()
+        for course in graph:
+            self.assertEqual('Course', course['@type'])
+            self.assertEqual('P12W', course['timeRequired'])
+            self.assertEqual(12, len(course['hasPart']))
+            self.assertIn('id="' + course['url'].split('#')[1] + '"', page)
+            self.assertEqual(course['translationOfWork']['@id'], self.rows[course['translationOfWork']['@id'].removeprefix(geo.BASE).replace('.html', '.md')]['jsonld']['@graph'][0]['@id'])
+            for unit in course['hasPart']:
+                self.assertIn('id="' + unit['url'].split('#')[1] + '"', page)
+                from html import escape
+                self.assertIn(escape(unit['name']), page)
+
+    def test_llms_selected_english_links_use_canonical_cards_and_pdf_pages(self):
+        concise = (ROOT / 'llms.txt').read_text()
+        full = (ROOT / 'llms-full.txt').read_text()
+        selected = {ident for question in geo.questions() for ident in [question['concept'], *question.get('related', [])]}
+        for ident in selected:
+            for prefix in ['knowledge/concepts/', 'locales/en/knowledge/concepts/']:
+                row = self.rows[prefix + ident + '.md']
+                self.assertIn(row['canonical'], full)
+                self.assertIn(row['citation']['url'], full)
+                if prefix.startswith('locales/'):
+                    self.assertIn(row['canonical'], concise)
+                    self.assertIn(row['citation']['url'], concise)
 
     def test_script_serialization_cannot_inject_html_and_annotation_is_idempotent(self):
         encoded = geo.json_script({'name': '</script><script>alert(1)</script>'})

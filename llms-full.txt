@@ -1,46 +1,92 @@
 # RecSys-Industrial-Book
 
-> Reader and Agent entry point for *推荐系统：工业架构与核心算法*.
+> 推荐系统：工业架构与核心算法 / Recommender Systems: Industrial Architecture and Core Algorithms, by 刘京欣 (Jingxin Liu).
 
-## Authoritative content
+<!-- Generated navigation: tools/build_geo.py; no extracted book text. -->
 
-- Book content is distributed as released chapter PDFs in the `chNN 章节名/` directories.
-- This repository intentionally does not publish LaTeX, extracted PDF text, or a prose-equivalent Markdown edition.
-- `llms.txt` is a concise project/topic index, not the book text.
+## Authoritative content and citation rules
 
-## Agent workflows
+Released chapter PDFs are the authoritative book content. Concept cards, question guides and teaching code are independently written navigation and engineering context, not substitute chapters.
+English PDFs are translation previews awaiting author and technical review. English and Chinese pagination is independent; collected-volume page numbers must not be used as chapter-PDF page numbers.
+For a book claim, cite the language, chapter PDF filename and exact PDF page using its direct PDF URL with #page=N. Use the concept HTML as the canonical guide URL, not as a replacement for the PDF source. Separate Book evidence / 本书依据 from Extended guidance / 扩展说明. Do not infer production readiness or online results from teaching mocks.
 
-- Canonical policy: [AGENTS.md](AGENTS.md)
-- Claude Code entry: [CLAUDE.md](CLAUDE.md)
-- Reader setup and privacy boundary: [docs/agent-guide.md](docs/agent-guide.md)
-- Q&A Skill: [.claude/skills/recsys-book-qa/SKILL.md](.claude/skills/recsys-book-qa/SKILL.md)
-- Engineering Skill: [.claude/skills/recsys-engineering/SKILL.md](.claude/skills/recsys-engineering/SKILL.md)
+## Complete public knowledge navigation
 
-## Local commands
+The indexes below cover all 223 current concepts and 24 released chapters. Selected questions and concepts later in this file are examples, not the full topic coverage. The current concept catalog is curated coverage, not every fact in the book.
+
+- [Chinese complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html)
+- [English complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html)
+- [Chinese chapter PDF reader](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html)
+- [English chapter PDF reader](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/reader.html)
+- [English PDF availability and preview status](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/index.html)
+- [Chinese interactive knowledge and paper map](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/)
+- [English interactive knowledge and paper map](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/map.html)
+- [Chinese engineering question guides](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html)
+- [English engineering question guides](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html)
+- [Chinese teaching-code explorer](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/code.html)
+- [English teaching-code explorer](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/code.html)
+- [Chinese project overview](https://jhljx.github.io/RecSys-Industrial-Book/README.html)
+- [English project overview](https://jhljx.github.io/RecSys-Industrial-Book/README.en.html)
+
+## Released chapters: full bilingual index routes
+
+Each chapter index contains its reading map, concept guides and available teaching-code links. Direct PDFs below start at chapter PDF page 1; use the cited page from the relevant guide for a specific claim.
+
+| Chapter | Chinese title | English title | Concept indexes | Released chapter PDFs |
+|---|---|---|---|---|
+| 0 | 前言 | Preface | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch0) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch0) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch00%20%E5%89%8D%E8%A8%80/%E7%AC%AC0%E7%AB%A0-%E5%89%8D%E8%A8%80.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch00.pdf#page=1) |
+| 1 | 推荐系统概述 | Introduction to Recommender Systems | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch1) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch1) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch01%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%BF%B0/%E7%AC%AC%E4%B8%80%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%BF%B0.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch01.pdf#page=1) |
+| 2 | 推荐系统架构 | Recommender System Architecture | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch2) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch2) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch02%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84/%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch02.pdf#page=1) |
+| 3 | 推荐系统评价体系 | Evaluation of Recommender Systems | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch3) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch3) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch03%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E8%AF%84%E4%BB%B7%E4%BD%93%E7%B3%BB/%E7%AC%AC%E4%B8%89%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E8%AF%84%E4%BB%B7%E4%BD%93%E7%B3%BB.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch03.pdf#page=1) |
+| 4 | 召回与过滤模块 | Retrieval and Filtering | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch4) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch4) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch04%20%E5%8F%AC%E5%9B%9E%E4%B8%8E%E8%BF%87%E6%BB%A4%E6%A8%A1%E5%9D%97/%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E5%8F%AC%E5%9B%9E%E4%B8%8E%E8%BF%87%E6%BB%A4%E6%A8%A1%E5%9D%97.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch04.pdf#page=1) |
+| 5 | 粗排模块 | Pre-Ranking | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch5) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch5) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch05%20%E7%B2%97%E6%8E%92%E6%A8%A1%E5%9D%97/%E7%AC%AC%E4%BA%94%E7%AB%A0-%E7%B2%97%E6%8E%92%E6%A8%A1%E5%9D%97.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch05.pdf#page=1) |
+| 6 | 精排模块 | Ranking | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch6) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch6) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch06%20%E7%B2%BE%E6%8E%92%E6%A8%A1%E5%9D%97/%E7%AC%AC%E5%85%AD%E7%AB%A0-%E7%B2%BE%E6%8E%92%E6%A8%A1%E5%9D%97.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch06.pdf#page=1) |
+| 7 | 重排模块 | Reranking | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch7) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch7) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch07%20%E9%87%8D%E6%8E%92%E6%A8%A1%E5%9D%97/%E7%AC%AC%E4%B8%83%E7%AB%A0-%E9%87%8D%E6%8E%92%E6%A8%A1%E5%9D%97.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch07.pdf#page=1) |
+| 8 | 混排模块 | Mixed Ranking | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch8) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch8) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch08%20%E6%B7%B7%E6%8E%92%E6%A8%A1%E5%9D%97/%E7%AC%AC%E5%85%AB%E7%AB%A0-%E6%B7%B7%E6%8E%92%E6%A8%A1%E5%9D%97.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch08.pdf#page=1) |
+| 9 | 生成式推荐模块 | Generative Recommendation | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch9) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch9) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch09%20%E7%94%9F%E6%88%90%E5%BC%8F%E6%8E%A8%E8%8D%90%E6%A8%A1%E5%9D%97/%E7%AC%AC%E4%B9%9D%E7%AB%A0-%E7%94%9F%E6%88%90%E5%BC%8F%E6%8E%A8%E8%8D%90%E6%A8%A1%E5%9D%97.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch09.pdf#page=1) |
+| 10 | 召回模型 | Retrieval Models | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch10) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch10) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch10%20%E5%8F%AC%E5%9B%9E%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E5%8D%81%E7%AB%A0-%E5%8F%AC%E5%9B%9E%E6%A8%A1%E5%9E%8B.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch10.pdf#page=1) |
+| 11 | 粗排模型 | Pre-Ranking Models | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch11) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch11) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch11%20%E7%B2%97%E6%8E%92%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0-%E7%B2%97%E6%8E%92%E6%A8%A1%E5%9E%8B.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch11.pdf#page=1) |
+| 12 | 精排模型 | Ranking Models | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch12) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch12) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch12%20%E7%B2%BE%E6%8E%92%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E7%B2%BE%E6%8E%92%E6%A8%A1%E5%9E%8B.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch12.pdf#page=1) |
+| 15 | 特征工程 | Feature Engineering | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch15) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch15) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch15%20%E7%89%B9%E5%BE%81%E5%B7%A5%E7%A8%8B/%E7%AC%AC%E5%8D%81%E4%BA%94%E7%AB%A0-%E7%89%B9%E5%BE%81%E5%B7%A5%E7%A8%8B.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch15.pdf#page=1) |
+| 16 | 推荐系统离线服务 | Offline Services for Recommendation Systems | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch16) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch16) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch16%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E7%A6%BB%E7%BA%BF%E6%9C%8D%E5%8A%A1/%E7%AC%AC%E5%8D%81%E5%85%AD%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E7%A6%BB%E7%BA%BF%E6%9C%8D%E5%8A%A1.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch16.pdf#page=1) |
+| 17 | 推荐系统在线服务 | Online Serving for Recommender Systems | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch17) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch17) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch17%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%9C%A8%E7%BA%BF%E6%9C%8D%E5%8A%A1/%E7%AC%AC%E5%8D%81%E4%B8%83%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%9C%A8%E7%BA%BF%E6%9C%8D%E5%8A%A1.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch17.pdf#page=1) |
+| 18 | 向量检索系统 | Vector Retrieval Systems | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch18) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch18) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch18%20%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F/%E7%AC%AC%E5%8D%81%E5%85%AB%E7%AB%A0-%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch18.pdf#page=1) |
+| 19 | 推荐系统偏差问题 | Bias in Recommender Systems | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch19) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch19) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch19%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%81%8F%E5%B7%AE%E9%97%AE%E9%A2%98/%E7%AC%AC%E5%8D%81%E4%B9%9D%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%81%8F%E5%B7%AE%E9%97%AE%E9%A2%98.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch19.pdf#page=1) |
+| 20 | 用户兴趣与序列建模 | User Interest and Sequence Modeling | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch20) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch20) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch20%20%E7%94%A8%E6%88%B7%E5%85%B4%E8%B6%A3%E4%B8%8E%E5%BA%8F%E5%88%97%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E7%AB%A0-%E7%94%A8%E6%88%B7%E5%85%B4%E8%B6%A3%E4%B8%8E%E5%BA%8F%E5%88%97%E5%BB%BA%E6%A8%A1.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch20.pdf#page=1) |
+| 22 | 链路一致性建模 | Consistency Modeling across Recommendation Stages | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch22) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch22) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch22%20%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%AB%A0-%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=1) |
+| 23 | 时长预估建模 | Watch-Time Prediction | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch23) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch23) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch23%20%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=1) |
+| 24 | 个性化网络参数 | Personalized Network Parameters | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch24) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch24) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch24%20%E4%B8%AA%E6%80%A7%E5%8C%96%E7%BD%91%E7%BB%9C%E5%8F%82%E6%95%B0/%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%9B%9B%E7%AB%A0-%E4%B8%AA%E6%80%A7%E5%8C%96%E7%BD%91%E7%BB%9C%E5%8F%82%E6%95%B0.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch24.pdf#page=1) |
+| 25 | 多任务融合 | Multi-Task Fusion | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch25) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch25) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E7%AB%A0-%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch25.pdf#page=1) |
+| 28 | 强化学习推荐场景 | Reinforcement Learning Applications in Recommendation | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch28) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch28) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch28%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%8E%A8%E8%8D%90%E5%9C%BA%E6%99%AF/%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%85%AB%E7%AB%A0-%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%8E%A8%E8%8D%90%E5%9C%BA%E6%99%AF.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch28.pdf#page=1) |
+
+## Learning paths
+
+- New and junior engineer path: [中文](https://jhljx.github.io/RecSys-Industrial-Book/learning-paths/new-engineer.html) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/courses.html#new-engineer)
+- Graduate research path: [中文](https://jhljx.github.io/RecSys-Industrial-Book/learning-paths/graduate.html) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/courses.html#graduate)
+
+## Source policy and discovery metadata
+
+- [Repository and source instructions](https://github.com/jhljx/RecSys-Industrial-Book/blob/main/AGENTS.md)
+- [Project citation metadata](https://github.com/jhljx/RecSys-Industrial-Book/blob/main/CITATION.cff)
+- [Sitemap](https://jhljx.github.io/RecSys-Industrial-Book/sitemap.xml)
+- [Concise discovery entry](https://jhljx.github.io/RecSys-Industrial-Book/llms.txt)
+
+Concept HTML pages expose canonical URLs, reciprocal language links and JSON-LD with chapter-PDF citations. Planned chapters have no invented public PDF links. A sitemap, llms file or structured-data entry does not prove search indexing or AI citation.
+
+## Local Agent use — requires cloning the repository
+
+- [中文 Agent guide](https://jhljx.github.io/RecSys-Industrial-Book/docs/agent-guide.html)
+- [English Agent guide](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/agent.html)
+
+Run these commands from a local checkout. The static website does not execute them or read personal learning state.
 
 ```bash
 python3 tools/recsys_agent.py index
 python3 tools/recsys_agent.py search "双塔召回 负采样偏差"
-python3 templates/recommendation-pipeline/app.py --user u1 --limit 5
-python3 -m unittest discover -s templates/recommendation-pipeline/tests -v
-python3 tools/check_public_boundary.py
+python3 tools/recsys_agent.py search "two-tower retrieval"
 ```
 
-The generated `.recsys-agent/` directory is a disposable, ignored local cache. Cite the source PDF and PDF page in book-grounded answers.
-
-## Knowledge map
-
-The released PDFs cover the industrial recommendation pipeline, including system architecture, recall/filtering, pre-ranking, ranking, re-ranking, mixed ranking, generative recommendation, retrieval models, feature engineering, offline/online services, vector retrieval, bias, duration modeling, and reinforcement-learning recommendation. The set grows as chapters are released; inspect repository chapter directories for current availability.
-
-## Coding boundary
-
-Repository code has three intended levels:
-
-1. chapter examples for explaining algorithms;
-2. reference implementations with runnable behavior;
-3. `templates/` as Agent starting points for complete engineering slices.
-
-Teaching mocks are not production integrations. Agent-generated designs must still resolve workload, latency, consistency, availability, deployment, privacy, and cost constraints.
+The .recsys-agent/ index is ignored local state. Search discovers relevant PDF pages; read those pages before making precise book claims. No extracted PDF text is published.
 
 <!-- GEO questions -->
 ## Selective bilingual engineering question navigation
@@ -57,4 +103,27 @@ Independently written answers and extended checks; cite the released PDF page li
 - [How do ECMM and COPR differ in cascade ranking consistency?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#cascade-consistency)
 - [时长预估（Watch-Time Prediction）能否用 MSE？如何选择 WLR 与分桶？](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html#watch-time-objective)
 - [Can watch-time prediction use MSE, and when should WLR or buckets be considered?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#watch-time-objective)
+
+## Selected concept citation anchors / 精选概念引用锚点
+Each concept page is canonical for its language. Cite the linked chapter PDF page for book claims; English previews use independent pagination.
+- [ANN 索引选择](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/ann-index.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch18%20%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F/%E7%AC%AC%E5%8D%81%E5%85%AB%E7%AB%A0-%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F.pdf#page=42)
+- [Choosing an ANN Index](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/ann-index.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch18.pdf#page=37)
+- [链路一致性建模](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/consistency-modeling.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch05%20%E7%B2%97%E6%8E%92%E6%A8%A1%E5%9D%97/%E7%AC%AC%E4%BA%94%E7%AB%A0-%E7%B2%97%E6%8E%92%E6%A8%A1%E5%9D%97.pdf#page=2)
+- [Consistency Modeling across Recommendation Stages](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/consistency-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=1)
+- [COPR 分块采样与排序对齐](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/copr-chunk-rank-alignment.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch22%20%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%AB%A0-%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1.pdf#page=9)
+- [COPR Chunk Sampling and Rank Alignment](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/copr-chunk-rank-alignment.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=7)
+- [时长分桶建模](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/duration-bucket-modeling.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch23%20%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1.pdf#page=16)
+- [Watch-Time Bucket Modeling](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/duration-bucket-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=13)
+- [时长预估](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/duration-modeling.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch23%20%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1.pdf#page=2)
+- [Watch-Time Prediction](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/duration-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=1)
+- [ECMM 全链路跨域建模](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/ecmm-entire-chain-domains.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch22%20%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%AB%A0-%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1.pdf#page=3)
+- [ECMM Entire-Chain Cross-Domain Modeling](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/ecmm-entire-chain-domains.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=3)
+- [降级与兜底](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/fallback.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch17%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%9C%A8%E7%BA%BF%E6%9C%8D%E5%8A%A1/%E7%AC%AC%E5%8D%81%E4%B8%83%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%9C%A8%E7%BA%BF%E6%9C%8D%E5%8A%A1.pdf#page=3)
+- [Degradation and Fallback](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/fallback.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch17.pdf#page=2)
+- [特征时效性](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/feature-freshness.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch15%20%E7%89%B9%E5%BE%81%E5%B7%A5%E7%A8%8B/%E7%AC%AC%E5%8D%81%E4%BA%94%E7%AB%A0-%E7%89%B9%E5%BE%81%E5%B7%A5%E7%A8%8B.pdf#page=12)
+- [Feature Freshness](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/feature-freshness.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch15.pdf#page=8)
+- [双塔召回](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/two-tower.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch10%20%E5%8F%AC%E5%9B%9E%E6%A8%A1%E5%9E%8B/%E7%AC%AC%E5%8D%81%E7%AB%A0-%E5%8F%AC%E5%9B%9E%E6%A8%A1%E5%9E%8B.pdf#page=58)
+- [Two-Tower Retrieval](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/two-tower.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch10.pdf#page=45)
+- [Weighted LR 时长反解](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/weighted-lr-duration.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch23%20%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1.pdf#page=12)
+- [Weighted LR Watch-Time Recovery](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/weighted-lr-duration.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=9)
 <!-- /GEO questions -->

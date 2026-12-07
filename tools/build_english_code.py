@@ -67,7 +67,7 @@ def render_source(row: dict, root: Path = ROOT) -> str:
 <meta name="description" content="{escape(description, quote=True)}">
 <link rel="canonical" href="{BASE}knowledge-map/en/code/{filename}">
 <link rel="stylesheet" href="../../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="../../code.css">
-<script src="../../code.js?v=bilingual-code-1" defer></script><script src="../../site-links.js?v=routes-2" defer></script><script src="../../language-data.js" defer></script><script src="../../language.js" defer></script></head><body>
+<script src="../../code.js?v=bilingual-code-1" defer></script><script src="../../site-links.js?v=routes-3" defer></script><script src="../../language-data.js" defer></script><script src="../../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to source</a>{header('../', 'Code', '../../code/' + filename)}
 <main id="main" class="code-page" data-source="{escape(row['path'], quote=True)}">
 <div class="overline">CH {chapter:02d} / SOURCE EXAMPLE</div><h1>{name}</h1><p class="source-path">{escape(row['path'])}</p>

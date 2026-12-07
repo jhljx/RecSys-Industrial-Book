@@ -80,7 +80,7 @@ def render(root: Path = ROOT) -> str:
 <link rel="alternate" hreflang="en" href="{BASE}knowledge-map/en/">
 <link rel="alternate" hreflang="zh-CN" href="{BASE}knowledge-map/">
 <link rel="stylesheet" href="../style.css?v=hero-actions-3"><link rel="stylesheet" href="./style.css">
-<script src="../site-links.js?v=routes-2&amp;readme=1" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
+<script src="../site-links.js?v=routes-3&amp;readme=1" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English edition</span></a>
 <nav aria-label="Main navigation"><a href="./catalog.html">Catalog</a><a href="./map.html">Knowledge map</a><a href="./reader.html">Read PDFs</a><a href="./code.html">Code</a><a href="./courses.html">Learning paths</a><a href="./agent.html">Local Agent</a><a href="../../README.en.html">Project guide</a><a href="../catalog.html" lang="zh-CN">简体中文</a></nav></header>
@@ -146,7 +146,7 @@ def render_reader() -> str:
 <meta name="description" content="Read English chapter translations with their own PDF pagination, browse all released chapters, and use explicitly labeled Chinese fallbacks when needed.">
 <link rel="canonical" href="{BASE}knowledge-map/en/reader.html"><link rel="stylesheet" href="../reader.css?v=mobile-pdf-2">
 <script src="./editions.js" defer></script><script src="../language-data.js" defer></script><script src="../mobile-pdf.js?v=mobile-pdf-1" defer></script><script src="./reader.js?v=mobile-pdf-2" defer></script>
-<script src="../site-links.js?v=routes-2" defer></script><script src="../language.js" defer></script></head><body>
+<script src="../site-links.js?v=routes-3" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#reader">Skip to PDF reader</a>
 <header class="site-header"><a class="brand" href="./map.html">RECSYS <span>/ PDF reader</span></a><nav aria-label="Reader navigation"><a href="./map.html">Knowledge map</a><a href="./index.html">Book home</a><a href="../reader.html" lang="zh-CN">简体中文</a></nav></header>
 <main id="reader" class="reader-layout" tabindex="-1">

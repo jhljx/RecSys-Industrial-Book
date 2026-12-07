@@ -40,9 +40,9 @@ def destination(page, href, local):
     if local:
         relative = target.relative_to(ROOT).as_posix()
         if target.is_dir():
-            target = target / ("README.md" if relative in ("knowledge", "learning-paths", "docs", "templates")
-                               or relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/", "locales/en/")) else "index.html")
-        elif re.match(r"^(README(?:\.en)?|(?:knowledge|learning-paths|docs|templates|locales/en)/.*)\.html$", relative):
+            target = target / ("README.md" if relative in ("knowledge", "learning-paths", "docs", "templates", "cases", "evals")
+                               or relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/", "cases/", "evals/", "locales/en/")) else "index.html")
+        elif re.match(r"^(README(?:\.en)?|CHANGELOG|CONTRIBUTING|(?:knowledge|learning-paths|docs|templates|cases|evals|locales/en)/.*)\.html$", relative):
             target = target.with_suffix(".md")
     else:
         if target.name == "README.md":
@@ -112,7 +112,7 @@ class SiteRoutesTest(unittest.TestCase):
             links = parsed(page)
             if page.name == "catalog.html" or page.name == "agent.html":
                 relative = '../' if page.parent == ROOT / 'knowledge-map/en' else './'
-                self.assertIn(f'src="{relative}site-links.js?v=routes-2"', page.read_text(encoding="utf-8"))
+                self.assertRegex(page.read_text(encoding="utf-8"), re.escape(f'src="{relative}site-links.js') + r'\?v=[^" ]+"')
             for href in links.targets:
                 if href.startswith("#"):
                     if href[1:] and page.parent == ROOT / "knowledge-map":

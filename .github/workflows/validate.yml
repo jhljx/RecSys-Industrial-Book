@@ -58,8 +58,11 @@ jobs:
       - name: Check generated GEO semantics and question pages
         run: |
           python3 tools/build_geo.py
-          git diff --exit-code -- _data/geo.json knowledge-map/questions.html knowledge-map/en/questions.html llms-full.txt
-          test -z "$(git ls-files --others --exclude-standard _data/geo.json knowledge-map/questions.html knowledge-map/en/questions.html)"
+          git diff --exit-code -- _data/geo_zh.json _data/geo_en.json _data/geo_pairs.json knowledge-map/questions.html knowledge-map/en/questions.html llms.txt llms-full.txt
+          test -z "$(git ls-files --others --exclude-standard _data/geo_zh.json _data/geo_en.json _data/geo_pairs.json knowledge-map/questions.html knowledge-map/en/questions.html)"
+          test ! -f _data/geo.json
+          python3 tools/check_geo_discovery.py
+          python3 tools/check_site_reachability.py
       - name: Check README released status
         run: |
           python3 tools/build_readme_status.py

@@ -5,6 +5,7 @@
 ## 外部文章可引用的稳定链接
 
 - 项目总览（中文）：https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/
+- 项目说明（中文）：https://jhljx.github.io/RecSys-Industrial-Book/README.html
 - 项目说明（英文）：https://jhljx.github.io/RecSys-Industrial-Book/README.en.html
 - 不依赖 JavaScript 的章节／概念目录：https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html
 - PDF 阅读器：https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html
@@ -51,10 +52,22 @@
 
 ## GEO 构建与内容维护
 
-- `python3 tools/build_geo.py` 从公开概念卡、`editions/manifest.json` 与精选问题元数据生成 `_data/geo.json`、中英文问题页及静态 HTML 的 JSON-LD / hreflang；不读取 PDF 提取文本，不生成整章摘要。`build_search_pages.py` 与 `build_english_pages.py` 已接入此步骤。更新后运行完整仓库测试、公开边界及 SEO 检查。
+- `python3 tools/build_geo.py` 从公开概念卡、`editions/manifest.json` 与精选问题元数据生成 `_data/geo_zh.json`、`_data/geo_en.json` 和共享双语链接表 `_data/geo_pairs.json`、中英文问题页及静态 HTML 的 JSON-LD / hreflang；不读取 PDF 提取文本，不生成整章摘要。`build_search_pages.py` 与 `build_english_pages.py` 已接入此步骤。更新后运行完整仓库测试、公开边界及 SEO 检查。
 - 六个精选主题覆盖召回、索引、特征、服务、链路一致性和时长建模。问题入口：[中文问题页](../knowledge-map/questions.html)、[English questions](../knowledge-map/en/questions.html)。`knowledge/geo-questions.json` 使用稳定问题 ID、关联概念 ID 和中英文独立撰写内容；保留问题标题、直接结论、本书依据、可选对比表与工程检查。对比表和检查明确标为扩展说明。新增问题须核对 PDF 原页，不能直接复制模型给出的技术断言或任意量化延迟。
 - 个别术语卡生成 `DefinedTerm` 与 `TechArticle`；静态目录生成 `DefinedTermSet`。书籍入口标记 `Book`、已发布 `Chapter` 与 `ItemList`，英文 Book 关联 `translationOfWork`。不虚构 ISBN、出版社、发布日期或审阅状态；当前没有统一可追溯修改日期，因此不使用生成当天作为 `dateModified`。
-- 真实翻译对应页面在 HTML 源码和 sitemap 中互设 `zh-Hans`、`en` 与 `x-default`；无译文、课程跳转和页码片段不冒充对应译页。静态标记供抓取使用，现有语言切换仍负责本地浏览。`llms.txt` 区分语言入口；`llms-full.txt` 只增加精选问题链接，不批量拼接概念正文。
+- 真实翻译对应页面在 HTML 源码和 sitemap 中互设 `zh-Hans`、`en` 与 `x-default`；无译文、课程跳转和页码片段不冒充对应译页。静态标记供抓取使用，现有语言切换仍负责本地浏览。`llms.txt` 区分语言入口；`llms.txt` 提供精选英文概念的规范 HTML 与英文分章 PDF 页链接；`llms-full.txt` 提供对应的中英文引用锚点，不批量拼接概念正文。
 - `FAQPage` 的问题与回答必须可见且与页面一致。JSON-LD 描述内容语义，不意味着会获得富结果或优先引用；Google 的 FAQ 富结果资格受限，参见 [FAQPage 文档](https://developers.google.com/search/docs/appearance/structured-data/faqpage) 和 [AI 搜索功能说明](https://developers.google.com/search/docs/appearance/ai-features)。不要把结构化标记数量当作引用效果。
 - 域名根路径 `/robots.txt` 才能控制爬虫。`OAI-SearchBot` 与训练用途爬虫不是同一种权限；`Google-Extended` 也不是 Google Search 抓取开关。若要调整，先查看根站点的实际规则和各平台文档：[OpenAI crawlers](https://platform.openai.com/docs/bots)、[Google crawlers](https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers)。本项目不创建无效的项目级 robots，也不替维护者扩大训练抓取授权。
 - 上线后记录中英文测试问题、查询日期、引擎、实际引用 URL、PDF 页码与回答准确性。对比多次观测及站长工具数据；本地检查通过、IndexNow 接收、搜索收录与 AI 引用是不同结果。
+
+GEO 数据使用原生 JSON-LD 对象，Liquid 通过 `jsonify` 并转义 HTML 脚本边界字符输出。语言拆分便于维护，共享链接与仅保留真实源文件路由减少重复；Jekyll 仍加载所有 `_data`，不以拆分本身声称构建加速。术语目录引用各概念页的 `#term` 实体，不再重复内嵌全部定义。课程页使用 `Course`，英文课程的 `LearningResource` 链接只指向页面可见的单元。
+
+`llms-full.txt` 的导航头与精选段落均由 `tools/build_geo.py` 生成。完整章节和概念索引使用公网绝对 URL，逐章入口由已发布章节元数据生成；它不重复展开全部概念正文。本地 Agent 命令单独说明需克隆仓库后运行。`python3 tools/check_geo_discovery.py` 校验两个 llms 文件的本地对应资产、章节锚点和真实 PDF 页码范围；此检查已接入 validate，保证生成后的链接可追溯，但不能代替上线后的抓取与引用观察。
+
+概念引用表的 `canonical` 是对应语言的概念 HTML；`citation.pdf`、`citation.page` 和 `citation.url` 使用分章 PDF 的实际坐标，并与阅读器元数据一致。合订本与分章、中文与英文页码不得互换。概念卡的作者采用 `CITATION.cff` 已声明的 RecSys-Industrial-Book contributors；书籍作者保留原书署名，不推断出版社。没有统一可靠的内容更新时间，不填生成时间、文件 mtime 或未经审阅的 `dateModified`。
+
+## 页面入口与孤立页检查
+
+页面不必全部出现在首页，但读者应能从网站入口沿导航链接到达。静态章节与概念索引也提供案例、评测、代码依赖、本地预览、搜索发现指南和更新记录的入口；英文课程页链接到各路径的说明页。
+
+运行 `python3 tools/check_site_reachability.py` 检查公开阅读页面的完整可达性，包括没有入链的页面和相互链接但与网站入口断开的页面组。检查覆盖 Pages 与本地文件路由，识别代码目录和语言切换脚本生成的导航链接；canonical、hreflang、sitemap 和 llms 清单不算读者导航入口。机器指令、Skills、构建模板与测试文件不属于阅读页面范围。此项检查已加入 validate，不依赖字体、屏幕宽度或网络请求；它验证本地导航结构，线上结果仍须等部署后核对。
