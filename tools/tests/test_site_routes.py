@@ -42,7 +42,7 @@ def destination(page, href, local):
         if target.is_dir():
             target = target / ("README.md" if relative in ("knowledge", "learning-paths", "docs", "templates")
                                or relative.startswith(("knowledge/", "learning-paths/", "docs/", "templates/", "locales/en/")) else "index.html")
-        elif re.match(r"^(README\.en|(?:knowledge|learning-paths|docs|templates|locales/en)/.*)\.html$", relative):
+        elif re.match(r"^(README(?:\.en)?|(?:knowledge|learning-paths|docs|templates|locales/en)/.*)\.html$", relative):
             target = target.with_suffix(".md")
     else:
         if target.name == "README.md":
@@ -57,6 +57,23 @@ def destination(page, href, local):
 
 
 class SiteRoutesTest(unittest.TestCase):
+    def test_homepages_offer_both_readme_languages(self) -> None:
+        for route in ("index.html", "en/index.html", "en/map.html"):
+            page = ROOT / "knowledge-map" / route
+            text = page.read_text(encoding="utf-8")
+            hero = re.search(r'<section class="hero".*?</section>', text, re.S).group(0)
+            links = Links()
+            links.feed(hero)
+            for filename in ("README.html", "README.en.html"):
+                href = next(target for target in links.targets if target.endswith("/" + filename))
+                for local in (True, False):
+                    self.assertEqual(destination(page, href, local), ROOT / filename.replace(".html", ".md"))
+        # Root README needs an explicit permalink: a root index disables the
+        # readme-index plugin's implicit page creation.
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertTrue(readme.startswith("---\n"))
+        self.assertIn("permalink: /README.html", readme.split("---", 2)[1])
+
     def test_template_directory_routes_have_real_readmes(self) -> None:
         homepage = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("[可运行项目](templates/README.md)", homepage)

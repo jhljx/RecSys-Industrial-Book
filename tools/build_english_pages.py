@@ -80,7 +80,7 @@ def render(root: Path = ROOT) -> str:
 <link rel="alternate" hreflang="en" href="{BASE}knowledge-map/en/">
 <link rel="alternate" hreflang="zh-CN" href="{BASE}knowledge-map/">
 <link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="./style.css">
-<script src="../site-links.js?v=routes-2" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
+<script src="../site-links.js?v=routes-2&amp;readme=1" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English edition</span></a>
 <nav aria-label="Main navigation"><a href="./catalog.html">Catalog</a><a href="./map.html">Knowledge map</a><a href="./reader.html">Read PDFs</a><a href="./code.html">Code</a><a href="./courses.html">Learning paths</a><a href="./agent.html">Local Agent</a><a href="../../README.en.html">Project guide</a><a href="../catalog.html" lang="zh-CN">简体中文</a></nav></header>
@@ -89,6 +89,7 @@ def render(root: Path = ROOT) -> str:
 <p>By Jingxin Liu. Learn how retrieval, ranking, models, data, and serving fit together in industrial recommender systems.</p>
 <p>See each chapter below for PDF language and review status. English reading maps, concept guides, learning paths, and interactive navigation accompany the available previews. English code descriptions and the local Agent guide cover the same public examples and workflows as the Chinese site.</p>
 <div class="hero-actions"><a class="button primary" href="./preface.html">Read the English preface</a><a class="button secondary" href="#chapters">Browse all chapters</a></div>
+<div class="hero-actions readme-links" role="group" aria-label="Project overview"><a class="button secondary" href="../../README.en.html" lang="en">English project overview (README)</a><a class="button secondary" href="../../README.html" lang="zh-CN">中文 README</a></div>
 <p class="edition-status">{len(rows)} released Chinese chapters · {count} English PDFs · {previews} translation previews · {reviewed} reviewed translations</p></section>
 <section id="chapters"><div class="section-heading"><div><span class="overline">CHAPTER CATALOG</span><h2>Choose a chapter</h2>
 <p>English titles help you navigate. Each PDF link names its language and translation status. Missing English translations always have an explicit Chinese source link.</p></div></div>

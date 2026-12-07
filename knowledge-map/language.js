@@ -7,7 +7,7 @@
   const siteURL = path => {
     const target = new URL(path, root);
     if (!local && target.pathname.endsWith('.md')) {
-      target.pathname = target.pathname.endsWith('/README.md')
+      target.pathname = path !== 'README.md' && target.pathname.endsWith('/README.md')
         ? target.pathname.replace(/README\.md$/, '') : target.pathname.replace(/\.md$/, '.html');
     }
     return target;
