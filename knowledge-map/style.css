@@ -18,3 +18,8 @@
 /* Both languages share the same wrapping navigation and mobile header. */
 .site-header>nav{min-width:0;max-width:100%}
 .site-header>nav>a{white-space:nowrap}
+
+/* Separate reading actions from project-overview links, including wrapped rows. */
+.hero>.readme-links{margin-top:24px;gap:12px}
+.hero>.readme-links .button{font-size:13px;padding:10px 16px}
+@media(max-width:540px){.hero>.hero-actions{flex-direction:column;align-items:stretch}.hero>.hero-actions .button{justify-content:center;text-align:center}.hero>.readme-links{margin-top:24px}}

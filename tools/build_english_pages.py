@@ -79,7 +79,7 @@ def render(root: Path = ROOT) -> str:
 <link rel="canonical" href="{BASE}knowledge-map/en/">
 <link rel="alternate" hreflang="en" href="{BASE}knowledge-map/en/">
 <link rel="alternate" hreflang="zh-CN" href="{BASE}knowledge-map/">
-<link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="../style.css?v=hero-actions-3"><link rel="stylesheet" href="./style.css">
 <script src="../site-links.js?v=routes-2&amp;readme=1" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English edition</span></a>
@@ -113,7 +113,7 @@ def render_preface(root: Path = ROOT) -> str:
 <title>English Preface Preview | Recommender Systems: Industrial Architecture and Core Algorithms</title>
 <meta name="description" content="Read the complete English preface translation preview, compare it with the released Chinese source PDF, and check the edition status before citing.">
 <link rel="canonical" href="{BASE}knowledge-map/en/preface.html">
-<link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="./style.css"><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
+<link rel="stylesheet" href="../style.css?v=hero-actions-3"><link rel="stylesheet" href="./style.css"><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English preface</span></a><nav aria-label="Reader navigation"><a href="./index.html#chapters">All chapters</a><a href="../reader.html#ch0&amp;page=1" lang="zh-CN">简体中文</a></nav></header>
 <main id="main" class="pdf-reader"><h1>Preface — English translation preview</h1><p>Complete translation of the released Chinese preface, including its original copyright notice. Awaiting author review; pagination differs from the source.</p>
 <p><a href="{url}">Open or download the English PDF</a></p>
