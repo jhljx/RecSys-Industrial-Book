@@ -280,6 +280,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 3.3.4 A/B Experiment Iteration Workflow
     - 3.4 Monitoring Recommender Systems
     - 3.5 Chapter Summary
+
 ### Part 2. Recommendation Pipeline Modules
 
 - [**Chapter 4. Retrieval and Filtering**](knowledge-map/en/reader.html#ch4&page=1)
@@ -398,6 +399,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 9.8 Discussion of Generative Recommendation
     - 9.9 Chapter Summary
     - 9.10 References
+
 ### Part 3. Core Recommendation Algorithms
 
 - [**Chapter 10. Retrieval Models**](knowledge-map/en/reader.html#ch10&page=1)
@@ -600,6 +602,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 14.2 Sequence Evaluation Models
     - 14.3 Chapter Summary
     - 14.4 References
+
 ### Part 4. Engineering Practice
 
 - [**Chapter 15. Feature Engineering**](knowledge-map/en/reader.html#ch15&page=1)
@@ -750,6 +753,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 18.7 Vector Retrieval System Architecture
     - 18.8 Chapter Summary
     - 18.9 References
+
 ### Part 5. Advanced Topics in Recommendation
 
 - [**Chapter 19. Bias in Recommender Systems**](knowledge-map/en/reader.html#ch19&page=1)
@@ -946,6 +950,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 27.8.2 MACR
     - 27.9 Uplift Model
     - 27.10 Chapter Summary
+
 ### Part 6. Reinforcement Learning for Recommendation
 
 - [**Chapter 28. Reinforcement Learning Applications in Recommendation**](knowledge-map/en/reader.html#ch28&page=1)
@@ -1005,6 +1010,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 33.5 Contextual Bandit
     - 33.6 Exploration Strategies in Industry
     - 33.7 Chapter Summary
+
 ### Part 7. Multimodal and Generative Recommendation
 
 - **Chapter 34. Multimodal Recommendation** — Not released
@@ -1030,6 +1036,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 35.4 Generative Watch-Time Prediction
     - 35.5 Chapter Summary
     - 35.6 References
+
 ### Part 8. Emerging Directions in Recommender Systems
 
 - **Chapter 36. Large Models for Recommendation** — Not released
