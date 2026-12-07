@@ -15,6 +15,21 @@ sys.path.insert(0, str(ROOT / "tools"))
 import build_knowledge_map  # noqa: E402
 
 
+def readme_chapter_numbers(readme: str, number: int) -> tuple[list[str], list[str]]:
+    """Read numbered content within one chapter, independently of list indentation."""
+    headings = list(re.finditer(r"(?m)^[ \t]*-[ \t]+(?:\[)?\*\*第[ \t]+(\d+)[ \t]+章[ \t]+", readme))
+    matches = [index for index, heading in enumerate(headings) if int(heading[1]) == number]
+    if len(matches) != 1:
+        raise ValueError(f"README must contain chapter {number} exactly once")
+    index = matches[0]
+    end = headings[index + 1].start() if index + 1 < len(headings) else len(readme)
+    chapter = readme[headings[index].end():end]
+    prefix = re.escape(str(number))
+    sections = re.findall(rf"(?m)^[ \t]*-[ \t]+({prefix}\.\d+)[ \t]+", chapter)
+    subsections = re.findall(rf"(?m)^[ \t]*-[ \t]+({prefix}\.\d+\.\d+)[ \t]+", chapter)
+    return sections, subsections
+
+
 class KnowledgeMapTest(unittest.TestCase):
     def test_chapter_24_has_overview_four_methods_and_cross_chapter_dependencies(self) -> None:
         data = build_knowledge_map.build()
@@ -96,15 +111,28 @@ class KnowledgeMapTest(unittest.TestCase):
 
     def test_chapter_20_readme_lists_every_subsection(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        chapter = readme.split("- [**第 20 章 用户兴趣与序列建模**]", 1)[1].split("- **第 21 章", 1)[0]
-        sections = re.findall(r"(?m)^        - (20\.\d+) ", chapter)
-        subsections = re.findall(r"(?m)^            - (20\.\d+\.\d+) ", chapter)
+        sections, subsections = readme_chapter_numbers(readme, 20)
         self.assertEqual([f"20.{n}" for n in range(1, 9)], sections)
         self.assertEqual([6, 6, 2, 7, 3, 4, 2, 0],
                          [sum(part.startswith(f"20.{n}.") for part in subsections) for n in range(1, 9)])
         for n in range(1, 9):
             self.assertEqual([f"20.{n}.{j}" for j in range(1, sum(x.startswith(f"20.{n}.") for x in subsections) + 1)],
                              [x for x in subsections if x.startswith(f"20.{n}.")])
+
+    def test_readme_number_check_accepts_layout_changes(self) -> None:
+        for indent in ("  ", "    ", "        ", "\t"):
+            for title in ("原章节标题", "更新后的章节标题"):
+                with self.subTest(indent=repr(indent), title=title):
+                    readme = (f"### 第五部分\n\n- [**第 20 章 {title}**](reader.html#ch20)\n\n"
+                              f"{indent}- 20.1 节标题\n{indent * 2}- 20.1.1 小节标题\n"
+                              "- **第 21 章 下一章**\n    - 20.2 错放在下一章的内容\n")
+                    self.assertEqual((["20.1"], ["20.1.1"]), readme_chapter_numbers(readme, 20))
+
+    def test_readme_number_check_preserves_missing_and_duplicate_content(self) -> None:
+        readme = "- **第 20 章 标题**\n    - 20.1 节\n    - 20.3 节\n    - 20.3 重复节\n"
+        self.assertEqual((["20.1", "20.3", "20.3"], []), readme_chapter_numbers(readme, 20))
+        with self.assertRaisesRegex(ValueError, "chapter 20 exactly once"):
+            readme_chapter_numbers("- **第 21 章 标题**\n    - 20.1 错章内容\n", 20)
 
     def test_data_covers_released_book_and_valid_links(self) -> None:
         data = build_knowledge_map.build()
