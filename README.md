@@ -1,9 +1,3 @@
----
-layout: default
-permalink: /README.html
-lang: zh-CN
----
-
 <div align="center" markdown="1">
 
 ![推荐系统：工业架构与核心算法——漫画风开源书稿与 AI-native 学习工作台](image/readme-banner-comic-04.jpg)

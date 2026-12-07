@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% assign seo = site.data.page_meta[page.path] %}
+  {% assign metadata_path = page.source_path | default: page.path %}
+  {% assign seo = site.data.page_meta[metadata_path] %}
   <title>{{ seo.title | default: page.title | default: site.title | escape }}</title>
   <meta name="description" content="{{ seo.description | default: page.description | default: site.data.concept_links[page.id].summary | default: site.description | strip_html | truncate: 155 | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  {% if page.path contains 'README.en.md' or page.path contains 'locales/en/' or page.lang == 'en' %}{% assign geo = site.data.geo_en[page.path] %}{% else %}{% assign geo = site.data.geo_zh[page.path] %}{% endif %}
+  {% if page.path contains 'README.en.md' or page.path contains 'locales/en/' or page.lang == 'en' %}{% assign geo = site.data.geo_en[metadata_path] %}{% else %}{% assign geo = site.data.geo_zh[metadata_path] %}{% endif %}
   {% assign geo_pair = site.data.geo_pairs[geo.pair] %}{% if geo_pair %}
   <link rel="alternate" hreflang="zh-Hans" href="{{ geo_pair.zh | escape }}">
   <link rel="alternate" hreflang="en" href="{{ geo_pair.en | escape }}">

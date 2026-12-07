@@ -62,7 +62,12 @@ class GeoTest(unittest.TestCase):
             if path.endswith('.md'):
                 self.assertEqual(pair, self.rows[path]['alternates'])
             if path.endswith('.html') and (ROOT / path).is_file():
-                parsed = Head(); parsed.feed((ROOT / path).read_text())
+                source = (ROOT / path).read_text()
+                if source.startswith('---\n'):
+                    self.assertIn('source_path: README.md', source)
+                    self.assertEqual(pair, self.rows['README.md']['alternates'])
+                    continue  # The shared Jekyll layout emits these alternates.
+                parsed = Head(); parsed.feed(source)
                 self.assertEqual({'zh-Hans': pair['zh'], 'en': pair['en'], 'x-default': pair['zh']}, parsed.alternates, path)
         xml = ET.fromstring(build_search_pages.sitemap())
         ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'x': 'http://www.w3.org/1999/xhtml'}

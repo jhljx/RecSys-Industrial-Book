@@ -178,7 +178,7 @@ def metadata(root: Path = ROOT) -> dict:
         result[path] = {'canonical': absolute(path), 'alternates': language_pairs.get(path), 'jsonld': {'@context': 'https://schema.org',
                         '@graph': course_graph(root, '/en/' in path, course_id)}}
     for path, value in language_pairs.items():
-        if (root / path).is_file():
+        if (root / path).is_file() and not (path.endswith('.html') and (root / path).read_text().startswith('---\n')):
             result.setdefault(path, {'alternates': value})
     return result
 

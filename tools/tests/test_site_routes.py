@@ -67,12 +67,17 @@ class SiteRoutesTest(unittest.TestCase):
             for filename in ("README.html", "README.en.html"):
                 href = next(target for target in links.targets if target.endswith("/" + filename))
                 for local in (True, False):
-                    self.assertEqual(destination(page, href, local), ROOT / filename.replace(".html", ".md"))
-        # Root README needs an explicit permalink: a root index disables the
-        # readme-index plugin's implicit page creation.
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertTrue(readme.startswith("---\n"))
-        self.assertIn("permalink: /README.html", readme.split("---", 2)[1])
+                    expected = filename if filename == "README.html" and not local else filename.replace(".html", ".md")
+                    self.assertEqual(destination(page, href, local), ROOT / expected)
+        # Keep Jekyll metadata out of GitHub's README rendering. A dedicated
+        # page preserves the route even when a root index exists.
+        for filename in ("README.md", "README.en.md"):
+            readme = (ROOT / filename).read_text(encoding="utf-8")
+            self.assertFalse(readme.startswith("---\n"), filename)
+        page = (ROOT / "README.html").read_text(encoding="utf-8")
+        self.assertIn("permalink: /README.html", page.split("---", 2)[1])
+        self.assertIn("include_relative README.md", page)
+        self.assertIn("{{ readme | markdownify }}", page)
 
     def test_template_directory_routes_have_real_readmes(self) -> None:
         homepage = (ROOT / "README.md").read_text(encoding="utf-8")

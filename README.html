@@ -1,0 +1,8 @@
+---
+layout: default
+permalink: /README.html
+lang: zh-CN
+source_path: README.md
+---
+{% capture readme %}{% include_relative README.md %}{% endcapture %}
+{{ readme | markdownify }}

@@ -54,6 +54,11 @@ def check(root: Path = ROOT) -> tuple[int, list[str]]:
         if any(part.startswith(".") or part.startswith("_") for part in relative.parts):
             continue
         source = path.read_text(encoding="utf-8")
+        if source.startswith("---\n") and "source_path:" in source.split("---", 2)[1]:
+            source_path = next(line.split(":", 1)[1].strip() for line in source.split("---", 2)[1].splitlines() if line.startswith("source_path:"))
+            if source_path not in metadata or not (root / source_path).is_file():
+                failures.append(f"{relative}: layout-backed source has no metadata")
+            continue  # The shared layout emits the source document's head tags.
         if path.parent == root and source.strip() == f"google-site-verification: {path.name}":
             continue  # Ownership verification tokens are not reader pages.
         parsed = HeadMetadata()
