@@ -1,186 +1,30 @@
 # RecSys-Industrial-Book
 
-## Overview
+> 《推荐系统：工业架构与核心算法》 / Recommender Systems: Industrial Architecture and Core Algorithms, by 刘京欣 (Jingxin Liu).
 
-RecSys-Industrial-Book pairs an open-source Chinese e-book on industrial recommender systems with a local-first, AI-native learning toolkit.
+Released chapter PDFs are the authoritative book content. English PDFs are translation previews awaiting author and technical review; English and Chinese pagination differs. Concept cards and selective question guides are independently written navigation, not replacement chapters. Cite the language, released PDF filename and PDF page for book claims. Separate extended engineering guidance from book evidence.
 
-Released chapter PDFs are the authoritative book content. The Agent indexes those PDFs locally to support grounded Q&A with PDF-page citations, adaptive learning paths, review, self-evaluation, and runnable recommender-system engineering exercises.
+## Chinese entry points
 
-The repository does not publish LaTeX sources or a prose-equivalent Markdown edition. Curated knowledge maps and learning paths are navigation and practice aids, not substitutes for the book.
+- [Knowledge map](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/): chapters, concepts, papers and learning paths.
+- [Static chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html): crawlable links and PDF page evidence.
+- [Engineering questions](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html): two-tower sampling bias, ANN selection, feature freshness, degradation/fallback, ECMM vs COPR and watch-time objectives.
+- [PDF reader](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html): released Chinese chapter PDFs.
 
-The primary audience is graduate students, recommender-system and machine-learning engineers, architects, and researchers with basic ML/recommendation knowledge. The book and learning materials are primarily in Chinese.
+## English entry points
 
-## AI-native learning toolkit
+- [English edition availability](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/index.html): translation preview status and chapter PDFs.
+- [English knowledge map](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/map.html): translated concept and paper navigation.
+- [English static concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html): English cards with English PDF page citations.
+- [English engineering questions](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html): concise answers and explicitly labeled extended guidance.
+- [English PDF reader](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/reader.html): independent English pagination.
 
-The local CLI and compatible Agent Skills turn the book into an interactive learning workflow:
+## Code, citation and Agent use
 
-* Search released PDFs and cite the source chapter and PDF page.
-* Follow 12-week engineering or graduate learning paths with feedback, evidence-based completion, and delayed review.
-* Explore chapter maps and concept prerequisites, then generate self-evaluations.
-* Practice industrial recommendation design, code review, debugging, and runnable templates.
+- [Teaching code](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/code.html): examples, including teaching mocks; not evidence of a book claim or production readiness.
+- [Local Agent guide](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/agent.html): local search and engineering workflow.
+- [Citation metadata](https://github.com/jhljx/RecSys-Industrial-Book/blob/main/CITATION.cff): project citation; specific claims still require PDF pages.
+- [Sitemap](https://jhljx.github.io/RecSys-Industrial-Book/sitemap.xml): public pages and released PDFs.
+- [Additional navigation and question index](https://jhljx.github.io/RecSys-Industrial-Book/llms-full.txt): local workflows and selective question links, not extracted book text.
 
-Start with [docs/agent-guide.md](docs/agent-guide.md), [AGENTS.md](AGENTS.md), or run `python3 tools/recsys_agent.py --help`. The PDF index and personal progress stay local in the ignored `.recsys-agent/` directory; no MCP or hosted knowledge base is required.
-
-## Main Topics
-
-This repository covers:
-
-* Industrial recommender system architecture
-* Large-scale recommendation systems
-* Multi-stage recommendation pipelines
-* Candidate retrieval and matching
-* Pre-ranking systems
-* Ranking models
-* Re-ranking strategies
-* Recommendation system engineering
-* Feature engineering
-* CTR and CVR prediction
-* Deep learning recommendation models
-* Multi-task learning for recommendation
-* Reinforcement learning recommendation
-* Decision Transformer based recommendation
-* Generative recommendation
-* Semantic ID based recommendation
-* LLM-based recommendation systems
-
-## Recommendation Pipeline
-
-The book explains the complete industrial recommendation workflow:
-
-User Behavior Data
-
-→ Data Processing and Feature Engineering
-
-→ Candidate Retrieval / Recall
-
-→ Pre-ranking
-
-→ Ranking
-
-→ Re-ranking
-
-→ Online Recommendation Serving
-
-## Core Knowledge Areas
-
-### Recommendation System Architecture
-
-Topics include:
-
-* Offline recommendation architecture
-* Online recommendation architecture
-* Recommendation system infrastructure
-* Real-time recommendation systems
-* Industrial system scalability
-* Latency optimization
-
-### Retrieval and Matching
-
-Topics include:
-
-* Collaborative filtering
-* Matrix factorization
-* Graph-based retrieval
-* Embedding retrieval
-* Two-tower models
-* DSSM
-* Sequential retrieval
-* Multi-interest retrieval
-* Approximate nearest neighbor search
-* Vector databases
-
-### Ranking Models
-
-Topics include:
-
-* CTR prediction
-* CVR prediction
-* Feature interaction models
-* Deep neural recommendation models
-* Multi-task recommendation models
-* Ranking optimization methods
-
-### Reinforcement Learning Recommendation
-
-Topics include:
-
-* Markov Decision Process
-* Offline reinforcement learning
-* Long-term user value optimization
-* Multi-objective recommendation
-* Decision Transformer
-* Reinforcement learning based ranking
-
-### Generative Recommendation
-
-Topics include:
-
-* Generative recommendation models
-* Semantic IDs
-* Vector quantization
-* RQ-VAE
-* Generative retrieval
-* LLM recommendation systems
-
-## Target Users
-
-This book is suitable for:
-
-* Recommendation system engineers
-* Machine learning engineers
-* AI engineers
-* Researchers in recommender systems
-* Graduate students studying recommendation algorithms
-
-## Frequently Asked Questions
-
-### What is RecSys-Industrial-Book?
-
-It is an open-source technical book about industrial recommender systems, covering recommendation architecture, algorithms, and engineering implementation.
-
-### What recommendation system stages are covered?
-
-The book covers the complete industrial recommendation pipeline:
-
-* Recall
-* Pre-ranking
-* Ranking
-* Re-ranking
-
-### Does this book focus only on algorithms?
-
-No.
-
-Unlike traditional recommendation tutorials that mainly introduce algorithms, this book emphasizes practical industrial systems, engineering trade-offs, scalability, and production deployment.
-
-## Keywords
-
-industrial recommendation system
-
-large-scale recommender system
-
-recommendation system architecture
-
-recommendation algorithm
-
-recommendation engineering
-
-candidate retrieval
-
-ranking model
-
-CTR prediction
-
-CVR prediction
-
-deep learning recommendation
-
-reinforcement learning recommendation
-
-Decision Transformer recommendation
-
-generative recommendation
-
-LLM recommendation
-
-AI recommendation system
+These discovery files do not guarantee crawler use, search ranking or AI citation.

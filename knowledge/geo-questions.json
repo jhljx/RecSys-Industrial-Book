@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "two-tower-sampling",
+      "concept": "two-tower",
+      "zh": {
+        "question": "双塔召回（Two-Tower Retrieval）的 Batch 内负采样为什么有偏差？",
+        "answer": "Batch 内负样本来自训练样本的物品分布，并非均匀覆盖全库。热门物品更常进入 Batch，也更常被用作负样本，使训练目标偏离全库 Softmax。可在训练 Logit 中按物品采样概率做 LogQ 修正；效果依赖概率估计与采样机制，仍需验证离线召回和线上增量。",
+        "basis": "第 10 章 PDF 第 59–60 页讨论 Batch 内采样偏差与 LogQ 修正；第 58 页提供双塔工程背景。",
+        "checks": [
+          "确认负样本来源和采样概率估计口径，避免把不同采样器混用。",
+          "固定模型、物品向量与 ANN 索引版本，区分训练收益和检索链路异常。",
+          "对比热门与长尾覆盖、离线 Recall 和线上各路召回增量，勿只看训练损失。"
+        ]
+      },
+      "en": {
+        "question": "Why is in-batch negative sampling biased in two-tower retrieval?",
+        "answer": "In-batch negatives follow the training item distribution rather than a uniform catalog distribution. Popular items appear more often as negatives, so the sampled objective differs from full-catalog softmax. Training logits can use LogQ correction based on item sampling probabilities. Its value depends on the estimator and sampler; validate retrieval quality and online incremental contribution.",
+        "basis": "Chapter 10 discusses in-batch sampling bias and LogQ correction. The concept guide cites English PDF pages 45–49 and Chinese PDF pages 58–61.",
+        "checks": [
+          "Specify the negative sampler and probability estimator before applying a correction.",
+          "Keep model, item embeddings and ANN index versions compatible.",
+          "Compare head and tail coverage, offline recall and online channel contributions, not loss alone."
+        ]
+      },
+      "pdf_page": {
+        "zh": 59,
+        "en": 47
+      }
+    },
+    {
+      "id": "ann-selection",
+      "concept": "ann-index",
+      "zh": {
+        "question": "ANN 索引如何权衡召回率、P99 延迟与内存？",
+        "answer": "ANN 选型要同时看检索质量、查询延迟、内存和索引生命周期。HNSW 扩大搜索范围通常能改善召回，但会增加查询开销；压缩向量可节省内存，却需要评估量化误差。用同一向量集和业务查询分布比较取舍曲线，再检查构建、更新和切换成本，才能判断方案是否满足预算。",
+        "basis": "第 18 章 PDF 第 42–46 页讨论 HNSW 参数、索引实现与在线索引构建及切换。",
+        "columns": [
+          "方案",
+          "主要机制",
+          "主要代价",
+          "何时考虑"
+        ],
+        "rows": [
+          [
+            "精确检索基线",
+            "遍历计算距离",
+            "查询成本随库规模增长",
+            "小库或构造近邻参照"
+          ],
+          [
+            "HNSW 原始向量",
+            "图搜索与原始向量距离",
+            "图结构和向量内存、构建成本",
+            "内存充足且关注高召回"
+          ],
+          [
+            "压缩或倒排方案",
+            "量化、分区或组合索引",
+            "量化误差和搜索范围取舍",
+            "内存紧张或库规模较大"
+          ]
+        ],
+        "checks": [
+          "以精确检索结果作参照，固定向量、距离度量和查询集。",
+          "记录 Recall@K、P99、内存、构建及更新开销；不承诺某方案固定毫秒数。",
+          "演练索引切换与回滚，并检查查询向量是否匹配索引版本。"
+        ]
+      },
+      "en": {
+        "question": "How should ANN indexes trade recall against P99 latency and memory?",
+        "answer": "Index selection combines retrieval quality, latency, memory and lifecycle costs. Wider HNSW searches usually improve recall at additional query cost. Vector compression saves memory but requires measuring quantization error. Compare configurations on the same vectors and representative queries, then evaluate build, update and switching costs against the actual budget.",
+        "basis": "Chapter 18 covers HNSW parameters and index deployment. The concept guide cites English PDF pages 37–41 and Chinese PDF pages 42–46.",
+        "columns": [
+          "Option",
+          "Mechanism",
+          "Main cost",
+          "When to consider"
+        ],
+        "rows": [
+          [
+            "Exact-search baseline",
+            "Evaluate vector distances exhaustively",
+            "Query cost grows with catalog size",
+            "Small catalogs or ground-truth neighbors"
+          ],
+          [
+            "HNSW with raw vectors",
+            "Graph search and raw-vector distances",
+            "Graph and vector memory; construction",
+            "Recall matters and memory is available"
+          ],
+          [
+            "Compressed or inverted indexes",
+            "Quantization, partitioning or hybrid search",
+            "Quantization error and search scope",
+            "Memory constraints or large catalogs"
+          ]
+        ],
+        "checks": [
+          "Fix vectors, distance metric and queries; use exact neighbors as a reference.",
+          "Measure Recall@K, P99, memory, build and update costs rather than assuming a universal latency.",
+          "Exercise switching and rollback with compatible query embeddings and index versions."
+        ]
+      }
+    },
+    {
+      "id": "feature-freshness",
+      "concept": "feature-freshness",
+      "zh": {
+        "question": "实时特征（Feature Freshness）更新很快，为什么线上仍读到旧值？",
+        "answer": "生产端计算快并不意味着推荐请求已看到新特征；采集、计算、写入、缓存和读取都可能引入延迟。时效性应按事件发生到在线可用的全程衡量，并按特征用途设置目标。同时核对训练时刻可见性，避免离线使用未来才更新的值，造成训练与线上偏差。",
+        "basis": "第 15 章 PDF 第 12 页讨论实时特征、时效性成本与 Training-Serving Skew；分段打点是扩展排查方法。",
+        "checks": [
+          "分段记录事件、计算、写入与请求读取时间，检查消费端缓存。",
+          "按长期、短期和 Session 特征分别设置时效性目标。",
+          "重放训练样本时核对当时可见的特征值，防止未来信息泄漏。"
+        ]
+      },
+      "en": {
+        "question": "Why can quickly updated real-time features still be stale online?",
+        "answer": "Fast computation does not establish request-time availability. Collection, processing, writes, caches and reads can all add delay. Measure freshness from the event to online availability, with targets that reflect feature purpose. Check historical visibility during training as well: using later updates in old examples creates training-serving skew.",
+        "basis": "Chapter 15 discusses real-time features, cost and training-serving skew. The concept guide cites English PDF pages 8–9 and Chinese PDF page 12. Stage-level timestamps are extended diagnostic guidance.",
+        "checks": [
+          "Timestamp events, computation, writes and request reads; inspect consumer caches.",
+          "Set separate freshness targets for long-term, short-term and session features.",
+          "Replay training examples using values visible at that time, preventing future-information leakage."
+        ]
+      }
+    },
+    {
+      "id": "service-fallback",
+      "concept": "fallback",
+      "zh": {
+        "question": "推荐链路超时后，降级（Degradation）与兜底（Fallback）如何选择？",
+        "answer": "降级是在资源或延迟受限时缩减计算，尽量保留个性化；兜底是在主链路无法及时产出有效结果时返回预备候选。应从整请求预算中给故障处理留出时间，并让兜底依赖独立、稳定的资源。热门列表也需过滤不可推荐物品、更新库存并验证恢复行为。",
+        "basis": "第 17 章 PDF 第 3–5 页讨论降级、兜底及超时预算；固定故障演练属于工程验证建议。",
+        "columns": [
+          "路径",
+          "触发条件",
+          "保留能力",
+          "关键检查"
+        ],
+        "rows": [
+          [
+            "降级",
+            "部分计算不可用或预算不足",
+            "较轻的个性化或已有结果",
+            "剩余预算与质量损失"
+          ],
+          [
+            "兜底",
+            "主链路无法产出有效结果",
+            "预备的合法可展示候选",
+            "故障隔离、库存与新鲜度"
+          ]
+        ],
+        "checks": [
+          "演练单通道超时、整体召回故障和兜底候选耗尽。",
+          "为兜底预留时间和资源，避免再调用已经故障的依赖。",
+          "检查内容过滤、非空结果、候选新鲜度及逐步恢复。"
+        ]
+      },
+      "en": {
+        "question": "When should recommendation services degrade or use fallback after a timeout?",
+        "answer": "Degradation reduces computation while preserving available personalization under resource or latency constraints. Fallback supplies prepared candidates when the primary path cannot produce a valid result in time. Reserve request budget for recovery and isolate fallback from failing dependencies. Popular candidates still require eligibility filtering, refresh and recovery checks.",
+        "basis": "Chapter 17 covers degradation, fallback and deadline budgeting. The concept guide cites English PDF pages 2–3 and Chinese PDF pages 3–5. Specific fault drills are engineering validation guidance.",
+        "columns": [
+          "Path",
+          "Trigger",
+          "Retained capability",
+          "Key check"
+        ],
+        "rows": [
+          [
+            "Degradation",
+            "Partial unavailability or insufficient budget",
+            "Lighter personalization or available results",
+            "Remaining deadline and quality loss"
+          ],
+          [
+            "Fallback",
+            "Primary path cannot produce valid results",
+            "Prepared eligible candidates",
+            "Isolation, inventory and freshness"
+          ]
+        ],
+        "checks": [
+          "Exercise one-channel timeouts, total retrieval failure and exhausted fallback inventory.",
+          "Reserve time and resources for fallback without calling the failed dependency again.",
+          "Validate eligibility filtering, nonempty results, freshness and gradual recovery."
+        ]
+      }
+    },
+    {
+      "id": "cascade-consistency",
+      "concept": "consistency-modeling",
+      "related": [
+        "ecmm-entire-chain-domains",
+        "copr-chunk-rank-alignment"
+      ],
+      "zh": {
+        "question": "粗排与精排链路一致性：ECMM 和 COPR 的核心差异是什么？",
+        "answer": "级联阶段使用的样本、特征和目标不同，上游可能提前丢失下游偏好的候选。ECMM 侧重跨阶段候选分布与相关事件的多任务建模；COPR 在在线广告场景中侧重精排 ECPM 次序的分块采样和排序对齐。两者针对不同问题，不能把跨域建模与教师排序对齐视为同一解法。",
+        "basis": "第 22 章 PDF 第 3–5 页介绍 ECMM，第 9–12 页介绍 COPR；第 5 章 PDF 第 2–4 页提供链路背景。相关概念卡列出各方法独立出处。",
+        "columns": [
+          "方法",
+          "对齐对象",
+          "关键机制",
+          "需要核对"
+        ],
+        "rows": [
+          [
+            "ECMM",
+            "跨阶段候选与事件分布",
+            "跨域样本与多任务多塔建模",
+            "阶段日志覆盖、标签可观测边界"
+          ],
+          [
+            "COPR",
+            "精排 ECPM 排序",
+            "分块采样、排序对齐与 ΔNDCG 权重",
+            "同请求排序、出价与教师版本"
+          ]
+        ],
+        "checks": [
+          "不要将未曝光样本自动标为未点击；先定义阶段事件与可观测标签。",
+          "学生只使用粗排时刻可得的特征，并固定教师排序口径。",
+          "同时检查候选保留、下游排序覆盖和实际服务开销；不预设零延迟增量。"
+        ]
+      },
+      "en": {
+        "question": "How do ECMM and COPR differ in cascade ranking consistency?",
+        "answer": "Cascade stages use different samples, features and objectives, so upstream filtering can discard downstream-preferred candidates. ECMM focuses on cross-stage candidate distributions and related events through multi-task modeling. COPR focuses on chunk-based sampling and alignment with downstream ECPM ordering in online advertising. Cross-domain modeling and teacher-order alignment address different problems.",
+        "basis": "Chapter 22 presents ECMM and COPR separately. Each linked concept guide provides its own English PDF evidence; Chinese source pages are 3–5 and 9–12 respectively. Chapter 5 supplies cascade background.",
+        "columns": [
+          "Method",
+          "Alignment target",
+          "Mechanism",
+          "Check"
+        ],
+        "rows": [
+          [
+            "ECMM",
+            "Cross-stage candidates and events",
+            "Cross-domain samples and multi-task towers",
+            "Log coverage and observable labels"
+          ],
+          [
+            "COPR",
+            "Downstream ECPM ordering",
+            "Chunk sampling, rank alignment and ΔNDCG weights",
+            "Request-local ordering, bids and teacher version"
+          ]
+        ],
+        "checks": [
+          "Do not label every unexposed item as unclicked; define observable stage events.",
+          "Use features available at pre-ranking time and a consistent teacher-order definition.",
+          "Measure candidate retention, downstream coverage and serving cost without assuming zero added latency."
+        ]
+      }
+    },
+    {
+      "id": "watch-time-objective",
+      "concept": "duration-modeling",
+      "related": [
+        "weighted-lr-duration",
+        "duration-bucket-modeling"
+      ],
+      "zh": {
+        "question": "时长预估（Watch-Time Prediction）能否用 MSE？如何选择 WLR 与分桶？",
+        "answer": "MSE 可以作为时长预测基线；不能仅因长尾分布就断言它不可用。MSE 与原始时长加权的 WLR 在理想条件下都指向条件期望，但样本梯度、零时长处理和输出解码不同。分桶则用概率保留时长强度信息。选型需检查长尾、截断、校准和多任务损失尺度，最终验证排序及业务收益。",
+        "basis": "第 23 章 PDF 第 14 页明确对比 MSE 与 WLR 的条件期望及优化差异；第 12–16 页讨论 WLR，第 16–21 页讨论离散分桶。",
+        "columns": [
+          "路线",
+          "训练与输出",
+          "主要取舍",
+          "关键检查"
+        ],
+        "rows": [
+          [
+            "MSE",
+            "连续回归，直接输出时长",
+            "含义直接，极端误差影响大",
+            "长尾处理与多任务损失尺度"
+          ],
+          [
+            "WLR",
+            "时长加权二分类，再由 Odds 解码",
+            "复用分类框架，权重影响目标",
+            "权重与解码一致性"
+          ],
+          [
+            "分桶",
+            "预测互斥桶概率，再还原统计量",
+            "分辨率受桶边界影响",
+            "桶占比、边界漂移与校准"
+          ]
+        ],
+        "checks": [
+          "明确有效观看、零时长与截断规则，不把不同标签路线混为一个流程。",
+          "变更时长权重或桶边界时，同步版本化训练与推理解码。",
+          "按内容长度和用户群检查误差、校准及排序，再验证线上消费与满意度。"
+        ]
+      },
+      "en": {
+        "question": "Can watch-time prediction use MSE, and when should WLR or buckets be considered?",
+        "answer": "MSE is a valid watch-time baseline; a long-tailed distribution alone does not make it unusable. Under ideal conditions, MSE and WLR weighted by raw watch time target the conditional mean, but differ in gradients, zero-duration handling and decoding. Bucket probabilities preserve duration intensity at limited resolution. Evaluate tails, censoring, calibration and multi-task loss scales before validating ranking and business outcomes.",
+        "basis": "Chapter 23 explicitly compares MSE and WLR and separately describes bucket modeling. Chinese PDF page 14 covers the comparison; the linked English concept guides provide independent English pagination.",
+        "columns": [
+          "Route",
+          "Training and output",
+          "Trade-off",
+          "Check"
+        ],
+        "rows": [
+          [
+            "MSE",
+            "Continuous regression and direct duration output",
+            "Simple interpretation; sensitive to extreme errors",
+            "Tail treatment and multi-task loss scales"
+          ],
+          [
+            "WLR",
+            "Duration-weighted classification with odds decoding",
+            "Reuses classification; weights affect the target",
+            "Consistent weighting and decoding"
+          ],
+          [
+            "Buckets",
+            "Mutually exclusive probabilities and decoded statistics",
+            "Resolution depends on boundaries",
+            "Occupancy, boundary drift and calibration"
+          ]
+        ],
+        "checks": [
+          "Define valid watching, zero-duration and censoring rules; keep label routes distinct.",
+          "Version weights or bucket boundaries together with training and inference decoding.",
+          "Evaluate error, calibration and ranking by content length and user group, then online consumption and satisfaction."
+        ]
+      },
+      "pdf_page": {
+        "zh": 14,
+        "en": 11
+      }
+    }
+  ]
+}

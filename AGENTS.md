@@ -82,3 +82,9 @@ For book answers, distinguish `本书依据` and `扩展说明`. For engineering
 - 课程单元 ID 与原 CLI 命令保持稳定；有 `practice` 的单元检查真实主路径和失败路径，方案单元用 `方案验证` 记录检验方法、反例和验收依据。`overview` 仅显示本地进度，不将单元完成推断为逐概念掌握。
 - 知识地图的概念/章节详情提供可复制本地 `ask` 命令；静态网页不运行模型，不读写个人学习状态。修改 `app.js` 时更新 HTML 缓存键并核对本地及 Pages 路由。
 - 工程 CLI 的 `--project` 只发现目标项目入口候选，`--domain` 与 `--evidence` 检查用户提供的本地 JSON 契约样本；不得将这些样本当作线上事实或将目标项目资料写入公开仓库。结论仍须追溯目标代码路径和实际运行证据。
+
+## GEO and bilingual discovery
+
+- `knowledge/geo-questions.json` contains selective, independently written bilingual question navigation. Verify exact PDF pages before changing answers; keep book evidence separate from extended comparisons and engineering checks. Do not copy unverified model-generated claims or expand it into chapter-equivalent summaries.
+- `python3 tools/build_geo.py` generates question pages, `_data/geo.json`, static JSON-LD / hreflang and selective links in `llms-full.txt`. Never hand-edit these generated blocks. `build_search_pages.py` and `build_english_pages.py` integrate this step; regenerate the sitemap and language routes after adding question pages or translations.
+- JSON-LD and reciprocal hreflang describe actual public content and language pairs. Preserve preview status and independent English pagination. Do not fabricate dates, publishers, ISBNs or claim search indexing / AI citation from local validation. A project-path robots file is not the domain-root policy.

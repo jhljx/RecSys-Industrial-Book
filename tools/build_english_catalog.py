@@ -5,6 +5,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
+from build_geo import geo_page
 from build_english_code import header
 from recsys_code import page_name
 from recsys_navigation import NavigationIndex
@@ -31,6 +32,7 @@ def link(path: str, label: str) -> str:
     return f'<a href="{escape(path, quote=True)}">{escape(label)}</a>'
 
 
+@geo_page("knowledge-map/en/catalog.html")
 def render(data: dict, root: Path) -> str:
     navigation = NavigationIndex(root)
     by_chapter = defaultdict(list)
@@ -77,6 +79,6 @@ def render(data: dict, root: Path) -> str:
 <p>The index covers retrieval and ANN, pre-ranking, ranking, multi-task learning, features and offline or online services. Separate book evidence from supplementary explanations and code demonstrations. Candidate code does not prove that a paper or book claim has been implemented.</p>
 <p>Evidence links open the English PDF at the page cited by its English concept card. English and Chinese chapter files have independent pagination.</p>
 <p>{link('./index.html', 'English edition availability')} · {link('./code.html', 'Complete code catalog')} · {link('./agent.html', 'Local Agent guide')}</p>
-<section aria-labelledby="focus-questions"><h2 id="focus-questions">Find evidence for engineering questions</h2><ul>{focus_links}</ul><p>Check the released PDF pages cited by each card; teaching code is a separate implementation reference.</p></section>
+<section aria-labelledby="focus-questions"><h2 id="focus-questions">Find evidence for engineering questions</h2><p><a href="./questions.html">Concise answers and selection trade-offs</a></p><ul>{focus_links}</ul><p>Check the released PDF pages cited by each card; teaching code is a separate implementation reference.</p></section>
 <nav aria-label="Chapter shortcuts"><h2>Released chapters</h2><ul>{chapter_links}</ul></nav>
 {''.join(sections)}</main><footer><span>Recommender Systems / Static index</span><a href="./map.html">Back to knowledge map ↑</a></footer></body></html>'''

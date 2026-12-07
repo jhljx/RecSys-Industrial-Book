@@ -2,6 +2,8 @@
 """Generate English navigation from editorial metadata, never extracted prose."""
 from __future__ import annotations
 
+from build_geo import geo_page
+
 import hashlib
 import json
 from html import escape
@@ -53,6 +55,7 @@ def link(path: str, label: str) -> str:
     return f'<a href="../../{quote(path, safe="/-._~")}#page=1&amp;view=FitH">{escape(label)}</a>'
 
 
+@geo_page("knowledge-map/en/index.html")
 def render(root: Path = ROOT) -> str:
     rows = load_editions(root)
     registry_file = root / "locales/en/documents.json"
@@ -130,9 +133,12 @@ def main() -> None:
     build_code(ROOT)
     from build_english_map import main as build_map
     build_map(ROOT)
+    from build_geo import main as build_geo
+    build_geo(ROOT)
     print("English catalog and preface reader generated")
 
 
+@geo_page("knowledge-map/en/reader.html")
 def render_reader() -> str:
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English Edition PDF Reader | Industrial Recommender Systems Book</title>

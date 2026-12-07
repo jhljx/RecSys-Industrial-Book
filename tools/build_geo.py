@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+"""Generate cited question navigation and machine-readable public semantics.
+
+Only curated cards and edition metadata are consumed; never extracted PDF text.
+"""
+from __future__ import annotations
+
+from functools import wraps
+from html import escape
+import json
+from pathlib import Path
+import re
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = 'https://jhljx.github.io/RecSys-Industrial-Book/'
+START, END = '<!-- GEO: generated -->', '<!-- /GEO -->'
+STATIC_PAIRS = [
+    ('knowledge-map/index.html', 'knowledge-map/en/map.html'),
+    ('knowledge-map/catalog.html', 'knowledge-map/en/catalog.html'),
+    ('knowledge-map/reader.html', 'knowledge-map/en/reader.html'),
+    ('knowledge-map/questions.html', 'knowledge-map/en/questions.html'),
+    ('README.md', 'README.en.md'),
+]
+
+
+def public_path(path: str) -> str:
+    if path == 'knowledge-map/index.html':
+        return 'knowledge-map/'
+    if path.endswith('README.md') and '/' in path:
+        return path.removesuffix('README.md')
+    return path.removesuffix('.md') + '.html' if path.endswith('.md') else path
+
+
+def absolute(path: str) -> str:
+    return BASE + quote(public_path(path).lstrip('/'), safe='/-._~#=&')
+
+
+def pairs(root: Path = ROOT) -> dict:
+    registry = json.loads((root / 'locales/en/documents.json').read_text())['documents']
+    rows = [(source, row['path']) for source, row in registry.items()] + STATIC_PAIRS
+    result = {}
+    for zh, en in rows:
+        # Only actual counterparts, never translation-pending or course redirects.
+        if (root / zh).is_file() and (root / en).is_file():
+            value = {'zh': absolute(zh), 'en': absolute(en)}
+            for source in (zh, en):
+                result[source] = value
+                result[public_path(source)] = value
+    return result
+
+
+def json_script(value: dict) -> str:
+    # A translated title must never terminate a script element.
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+
+
+def book_graph(root: Path, english: bool) -> list:
+    editions = json.loads((root / 'editions/manifest.json').read_text())['chapters']
+    lang = 'en' if english else 'zh-Hans'
+    ident = BASE + '#book-' + lang
+    author = {'@type': 'Person', 'name': '刘京欣', 'alternateName': 'Jingxin Liu'}
+    book = {'@type': 'Book', '@id': ident, 'name': 'Recommender Systems: Industrial Architecture and Core Algorithms' if english else '推荐系统：工业架构与核心算法',
+            'inLanguage': lang, 'author': author, 'url': absolute('knowledge-map/en/index.html' if english else 'knowledge-map/'),
+            'hasPart': []}
+    if english:
+        book['translationOfWork'] = {'@id': BASE + '#book-zh-Hans'}
+        book['description'] = 'English translation preview of the released chapters; awaiting author and technical review. Pagination differs from Chinese.'
+    else:
+        book['workTranslation'] = {'@id': BASE + '#book-en'}
+    chapters = []
+    for row in editions:
+        pdf = row['pdf'] if english else row['source_pdf']
+        if not pdf:
+            continue
+        chapter = {'@type': 'Chapter', '@id': absolute(pdf), 'url': absolute(pdf), 'position': row['number'],
+                   'name': row['title'] if english else Path(pdf).stem, 'inLanguage': lang, 'isPartOf': {'@id': ident}}
+        chapters.append(chapter)
+        book['hasPart'].append({'@id': chapter['@id']})
+    listing = {'@type': 'ItemList', 'name': 'Released chapter PDFs' if english else '已发布章节 PDF',
+               'numberOfItems': len(chapters), 'itemListElement': [
+                   {'@type': 'ListItem', 'position': n, 'item': {'@id': ch['@id']}} for n, ch in enumerate(chapters, 1)]}
+    return [book, listing, *chapters]
+
+
+def metadata(root: Path = ROOT) -> dict:
+    from build_knowledge_map import build, frontmatter, section
+    from build_english_evidence import concept_evidence
+    from recsys_navigation import NavigationIndex
+    data = build(root)
+    navigation = NavigationIndex(root)
+    registry = json.loads((root / 'locales/en/documents.json').read_text())['documents']
+    editions = {r['number']: r for r in json.loads((root / 'editions/manifest.json').read_text())['chapters']}
+    language_pairs = pairs(root)
+    result = {}
+    sets = {'zh': [], 'en': []}
+    for concept in data['concepts']:
+        source = f"knowledge/concepts/{concept['id']}.md"
+        original = navigation.concepts[concept['id']]
+        chapter = navigation.chapters[original['evidence_chapter']]
+        english_text = (root / registry[source]['path']).read_text()
+        english_title = frontmatter(english_text)['title']
+        english_evidence = concept_evidence(english_text, editions)
+        english_summary = section(english_text, 'Core judgment') or section(english_text, 'Key judgment')
+        for lang, path in [('zh', source), ('en', registry[source]['path'])]:
+            title = english_title if lang == 'en' else concept['title']
+            evidence = {'pdf': english_evidence['pdf'], 'page': english_evidence['pages'][0], 'summary': english_summary} if lang == 'en' else {'pdf': '/' + chapter['pdf'], 'page': original['pdf_page']}
+            page = absolute(path)
+            description = evidence.get('summary', concept['summary'])
+            alternate = concept['title'] if lang == 'en' else english_title
+            term = {'@type': 'DefinedTerm', '@id': page + '#term', 'name': title, 'alternateName': alternate,
+                    'description': section(english_text, 'Definition') if lang == 'en' else concept['definition'], 'termCode': concept['id'], 'url': page,
+                    'inDefinedTermSet': absolute('knowledge-map/en/catalog.html' if lang == 'en' else 'knowledge-map/catalog.html') + '#terms'}
+            article = {'@type': 'TechArticle', '@id': page, 'url': page, 'headline': title,
+                       'description': description, 'inLanguage': 'en' if lang == 'en' else 'zh-Hans',
+                       'about': {'@id': term['@id']}, 'citation': absolute(evidence['pdf']) + '#page=' + str(evidence['page']),
+                       'isBasedOn': {'@id': BASE + '#book-' + ('en' if lang == 'en' else 'zh-Hans')}}
+            graph = {'@context': 'https://schema.org', '@graph': [term, article]}
+            result[path] = {'alternates': language_pairs.get(path), 'jsonld': json_script(graph)}
+            sets[lang].append(term)
+    for path in ['knowledge-map/index.html', 'knowledge-map/en/map.html', 'knowledge-map/en/index.html',
+                 'knowledge-map/catalog.html', 'knowledge-map/en/catalog.html', 'knowledge-map/reader.html',
+                 'knowledge-map/en/reader.html', 'README.md', 'README.en.md']:
+        english = '/en/' in path or path == 'README.en.md'
+        graph = book_graph(root, english)
+        if path.endswith('catalog.html'):
+            terms = sets['en' if english else 'zh']
+            graph.extend([{'@type': 'DefinedTermSet', '@id': absolute(path) + '#terms', 'name': 'Concept navigation terms' if english else '概念导航术语',
+                           'url': absolute(path), 'hasDefinedTerm': [{'@id': t['@id']} for t in terms]}, *terms])
+        result[path] = {'alternates': language_pairs.get(path), 'jsonld': json_script({'@context': 'https://schema.org', '@graph': graph})}
+    for path, value in language_pairs.items():
+        result.setdefault(path, {'alternates': value})
+    return result
+
+
+def head(row: dict) -> str:
+    tags = []
+    if row.get('alternates'):
+        pair = row['alternates']
+        for lang, url in [('zh-Hans', pair['zh']), ('en', pair['en']), ('x-default', pair['zh'])]:
+            tags.append(f'<link rel="alternate" hreflang="{lang}" href="{escape(url, quote=True)}">')
+    if row.get('jsonld'):
+        tags.append('<script type="application/ld+json">' + row['jsonld'] + '</script>')
+    return START + '\n' + '\n'.join(tags) + '\n' + END
+
+
+def annotate(source: str, path: str, root: Path = ROOT) -> str:
+    row = metadata(root).get(path)
+    if not row:
+        return source
+    source = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', source, flags=re.S)
+    source = re.sub(r'\s*<link\b[^>]*hreflang=[^>]*>', '', source)
+    return source.replace('</head>', head(row) + '\n</head>', 1)
+
+
+def geo_page(path: str):
+    def decorate(render):
+        @wraps(render)
+        def wrapped(*args, **kwargs):
+            root = kwargs.get('root', next((a for a in args if isinstance(a, Path)), ROOT))
+            return annotate(render(*args, **kwargs), path, root)
+        return wrapped
+    return decorate
+
+
+def questions(root: Path = ROOT) -> list:
+    return json.loads((root / 'knowledge/geo-questions.json').read_text())['questions']
+
+
+def render_questions(english: bool = False, root: Path = ROOT) -> str:
+    lang = 'en' if english else 'zh'
+    prefix = '../../' if english else '../'
+    citations = json.loads((root / ('_data/english_concept_links.json' if english else '_data/concept_links.json')).read_text())
+    sections, entities = [], []
+    for row in questions(root):
+        text = row[lang]
+        evidence = dict(citations[row['concept']])
+        evidence['page'] = row.get('pdf_page', {}).get(lang, evidence['page'])
+        pdf = prefix + quote(evidence['pdf'].lstrip('/'), safe='/') + '#page=' + str(evidence['page'])
+        card = prefix + ('locales/en/' if english else '') + 'knowledge/concepts/' + row['concept'] + '.html'
+        table = ''
+        if text.get('rows'):
+            table = '<h3>' + ('Selection trade-offs — extended guidance' if english else '选型取舍（扩展说明）') + '</h3><table><caption>' + escape(text['question']) + '</caption><thead><tr>' + ''.join('<th scope="col">' + escape(h) + '</th>' for h in text['columns']) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join('<td>' + escape(c) + '</td>' for c in cells) + '</tr>' for cells in text['rows']) + '</tbody></table>'
+        related = []
+        for ident in row.get('related', []):
+            item = citations[ident]
+            related.append('<a href="' + prefix + ('locales/en/' if english else '') + 'knowledge/concepts/' + ident + '.html">' + escape(ident) + '</a> · <a href="' + prefix + quote(item['pdf'].lstrip('/'), safe='/') + '#page=' + str(item['page']) + '">' + escape(Path(item['pdf']).name) + ' · PDF ' + str(item['page']) + '</a>')
+        extra = '<p>' + ' · '.join(related) + '</p>' if related else ''
+        checks = ''.join('<li>' + escape(c) + '</li>' for c in text['checks'])
+        sections.append(f'<article id="{row["id"]}"><h2>{escape(text["question"])}</h2><p>{escape(text["answer"])}</p><h3>{"Book evidence" if english else "本书依据"}</h3><p>{escape(text["basis"])} <a href="{pdf}">{escape(Path(evidence["pdf"]).name)} · {"PDF page" if english else "PDF 第"} {evidence["page"]}</a> · <a href="{card}">{"Concept guide" if english else "概念卡与完整出处"}</a></p>{extra}{table}<h3>{"Engineering checks — extended guidance" if english else "工程检查（扩展说明）"}</h3><ul>{checks}</ul></article>')
+        entities.append({'@type': 'Question', 'name': text['question'], 'url': absolute('knowledge-map/en/questions.html' if english else 'knowledge-map/questions.html') + '#' + row['id'],
+                         'acceptedAnswer': {'@type': 'Answer', 'text': text['answer']}})
+    title = 'Engineering Questions and Cited Answers | Industrial Recommender Systems' if english else '推荐系统工程常见问题与选型取舍｜已发布 PDF 出处及概念导航'
+    description = 'Explore retrieval bias, ANN, freshness, fallback, cascade alignment and watch-time modeling, with cited PDF pages and separate engineering guidance.' if english else '围绕双塔负采样、ANN 选型、实时特征、降级兜底、ECMM 与 COPR 对比及 MSE/WLR 时长建模，提供答案前置的精炼问题导航、取舍对比与工程检查。每个问题关联已发布 PDF 页码与概念卡，并明确区分本书依据和扩展说明，便于核查技术论断。'
+    path = 'knowledge-map/en/questions.html' if english else 'knowledge-map/questions.html'
+    counterpart = '../questions.html' if english else './en/questions.html'
+    assets = '../' if english else './'
+    content = f'''<!doctype html><html lang="{'en' if english else 'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{description}"><link rel="canonical" href="{absolute(path)}">
+<link rel="stylesheet" href="{assets}style.css"><link rel="stylesheet" href="{assets}document.css"><script src="{assets}site-links.js?v=routes-2" defer></script></head><body>
+<header class="site-header"><a class="brand" href="./catalog.html">RECSYS</a><nav aria-label="Navigation"><a href="./catalog.html">{'Concept index' if english else '概念索引'}</a><a href="./reader.html">{'Read PDFs' if english else '阅读 PDF'}</a><a href="{counterpart}" lang="{'zh-CN' if english else 'en'}">{'简体中文' if english else 'English'}</a></nav></header>
+<main id="main" class="document"><h1>{'Engineering questions and cited answers' if english else '工程问题与出处导航'}</h1><p>{'Independently written, selective navigation. Released PDFs are authoritative; engineering checks and comparison tables are extended guidance. English PDFs are translation previews with independent pagination.' if english else '以下是独立撰写的精选问题导航。已发布 PDF 是正文权威；工程检查与对比表属于扩展说明，须结合业务验证。这里不覆盖整章，也不替代原书。'}</p>
+<nav aria-label="Questions"><ul>{''.join('<li><a href="#' + r['id'] + '">' + escape(r[lang]['question']) + '</a></li>' for r in questions(root))}</ul></nav>{''.join(sections)}</main></body></html>'''
+    value = {'alternates': {'zh': absolute('knowledge-map/questions.html'), 'en': absolute('knowledge-map/en/questions.html')},
+             'jsonld': json_script({'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'en' if english else 'zh-Hans', 'mainEntity': entities})}
+    return content.replace('</head>', head(value) + '\n</head>')
+
+
+def main(root: Path = ROOT) -> None:
+    for english in (False, True):
+        path = root / ('knowledge-map/en/questions.html' if english else 'knowledge-map/questions.html')
+        path.write_text(render_questions(english, root))
+    rows = metadata(root)
+    (root / '_data/geo.json').write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n')
+    for path in rows:
+        target = root / path
+        if path.endswith('.html') and target.is_file() and not path.startswith('locales/') and not path.endswith('questions.html'):
+            source = target.read_text()
+            source = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', source, flags=re.S)
+            source = re.sub(r'\s*<link\b[^>]*hreflang=[^>]*>', '', source)
+            target.write_text(source.replace('</head>', head(rows[path]) + '\n</head>', 1))
+    full = root / 'llms-full.txt'
+    source = full.read_text()
+    start, end = '<!-- GEO questions -->', '<!-- /GEO questions -->'
+    source = re.sub(re.escape(start) + r'.*?' + re.escape(end) + r'\n?', '', source, flags=re.S).rstrip()
+    lines = [start, '## Selective bilingual engineering question navigation',
+             'Independently written answers and extended checks; cite the released PDF page linked by each guide.']
+    for row in questions(root):
+        for lang, path in [('zh', 'knowledge-map/questions.html'), ('en', 'knowledge-map/en/questions.html')]:
+            lines.append('- [' + row[lang]['question'] + '](' + absolute(path) + '#' + row['id'] + ')')
+    lines.append(end)
+    full.write_text(source + '\n\n' + '\n'.join(lines) + '\n')
+    print(f'GEO: {len(questions(root))} bilingual questions; {len(rows)} page metadata entries')
+
+
+if __name__ == '__main__':
+    main()

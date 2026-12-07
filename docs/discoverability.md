@@ -1,11 +1,11 @@
 # 可引用的公开入口与搜索收录
 
-本仓库发布的是中文书稿《推荐系统：工业架构与核心算法》。PDF 是正文权威；概念卡、代码页和 Agent 工具用于导航、练习和工程参考，不是英文版正文或生产级实现。
+本仓库发布《推荐系统：工业架构与核心算法》的中文已发布 PDF 与英文翻译预览。英文 PDF 尚待作者与技术审阅，两种语言页码独立。PDF 是正文权威；概念卡、精选问题页、代码页和 Agent 工具用于导航、练习和工程参考。
 
 ## 外部文章可引用的稳定链接
 
 - 项目总览（中文）：https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/
-- 项目总览（英文，书稿仍为中文）：https://jhljx.github.io/RecSys-Industrial-Book/README.en.html
+- 项目说明（英文）：https://jhljx.github.io/RecSys-Industrial-Book/README.en.html
 - 不依赖 JavaScript 的章节／概念目录：https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html
 - PDF 阅读器：https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html
 - 章节代码目录：https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/code.html
@@ -21,7 +21,7 @@
 
 可按实际使用情况改写以下引用文字：
 
-> 推荐系统全链路的进一步阅读可参考《推荐系统：工业架构与核心算法》的[公开章节与概念目录](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html)。书稿为中文；概念卡提供已发布 PDF 页码，教学代码帮助理解实现与适用条件。
+> 推荐系统全链路的进一步阅读可参考《推荐系统：工业架构与核心算法》的[公开章节与概念目录](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html)。中文为翻译核对参考版本，英文为翻译预览；概念卡提供对应语言的已发布 PDF 页码，教学代码帮助理解实现与适用条件。
 
 > 关于双塔召回的阅读入口，可查看[双塔召回概念卡](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/two-tower.html)，再沿卡片所引的第 10 章 PDF 页码核对原书论断；代码示例作为实践参考。
 
@@ -44,7 +44,17 @@
 ## Bing / Copilot 与 IndexNow
 
 - Bing Webmaster Tools 中验证本项目站点后提交完整地址 `https://jhljx.github.io/RecSys-Industrial-Book/sitemap.xml`，用 URL Inspection 抽查知识地图、静态目录和代表性概念页；AI Performance（若账户可用）用于观察引用趋势，而非保证 Copilot 引用。可用中英文问题分别核查 AI 引用是否指向概念卡、章节地图和准确 PDF 页码。
-- Copilot 引用优化先看 **AI Performance → Pages / Grounding Queries**：记录被引用的具体页面及查询主题。若暂时无数据，先用 URL Inspection 判断是否可索引；引用数据有处理延迟且与搜索点击不同，不把短期变化归因于单次改动。按真实问题抽样，例如“双塔召回如何控制采样偏差”“ANN 索引如何权衡延迟与召回”“特征更新快但线上仍滞后怎么办”“推荐链路超时如何降级”。检查回答是否引用准确概念卡和 PDF 页、是否误将教学代码当原书论断。只针对表现薄弱且有已发布书稿依据的页面深化内容，不批量扩写 97 张卡。参见 [Bing AI Performance 官方说明](https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c)。
+- Copilot 引用优化先看 **AI Performance → Pages / Grounding Queries**：记录被引用的具体页面及查询主题。若暂时无数据，先用 URL Inspection 判断是否可索引；引用数据有处理延迟且与搜索点击不同，不把短期变化归因于单次改动。按真实问题抽样，例如“双塔召回如何控制采样偏差”“ANN 索引如何权衡延迟与召回”“特征更新快但线上仍滞后怎么办”“推荐链路超时如何降级”。检查回答是否引用准确概念卡和 PDF 页、是否误将教学代码当原书论断。只针对表现薄弱且有已发布书稿依据的页面深化内容，不批量扩写概念卡。参见 [Bing AI Performance 官方说明](https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c)。
 - IndexNow 的公开密钥文件位于项目根目录 `9d4390e1830e48f0b4d52fb03d1a4b2c.txt`；因本站在 GitHub Pages 项目子路径下，通知必须携带 `keyLocation=https://jhljx.github.io/RecSys-Industrial-Book/9d4390e1830e48f0b4d52fb03d1a4b2c.txt`，只用于本项目路径内的 URL。密钥用于公开所有权验证，不是保密 API 凭据；不要借它通知同域名下别的项目。
 - `.github/workflows/indexnow.yml` 在成功的 legacy Pages 构建事件后读取相邻的成功构建提交，`tools/notify_indexnow.py` 只通知 sitemap 中新增、更新或删除的公开 URL；先核对线上密钥和完整 sitemap 与构建提交一致，再向 Bing 的 IndexNow 接口发送。不会在本地生成、PR 或仅推送未部署的文件时通知。异常与非 200/202 状态要查看 Actions 日志；202 表示密钥验证待完成，200/202 都不是收录承诺。
 - 手工预览本次相邻构建差异：`python3 tools/notify_indexnow.py --before <上一成功构建SHA> --after <当前成功构建SHA>`。初次启用没有前一次成功构建记录时不会批量推送旧 URL；继续依赖 sitemap 与内链。手动重跑 workflow 只用于构建已成功、自动事件漏报的情况，不要对未更新内容反复发送。
+
+## GEO 构建与内容维护
+
+- `python3 tools/build_geo.py` 从公开概念卡、`editions/manifest.json` 与精选问题元数据生成 `_data/geo.json`、中英文问题页及静态 HTML 的 JSON-LD / hreflang；不读取 PDF 提取文本，不生成整章摘要。`build_search_pages.py` 与 `build_english_pages.py` 已接入此步骤。更新后运行完整仓库测试、公开边界及 SEO 检查。
+- 六个精选主题覆盖召回、索引、特征、服务、链路一致性和时长建模。问题入口：[中文问题页](../knowledge-map/questions.html)、[English questions](../knowledge-map/en/questions.html)。`knowledge/geo-questions.json` 使用稳定问题 ID、关联概念 ID 和中英文独立撰写内容；保留问题标题、直接结论、本书依据、可选对比表与工程检查。对比表和检查明确标为扩展说明。新增问题须核对 PDF 原页，不能直接复制模型给出的技术断言或任意量化延迟。
+- 个别术语卡生成 `DefinedTerm` 与 `TechArticle`；静态目录生成 `DefinedTermSet`。书籍入口标记 `Book`、已发布 `Chapter` 与 `ItemList`，英文 Book 关联 `translationOfWork`。不虚构 ISBN、出版社、发布日期或审阅状态；当前没有统一可追溯修改日期，因此不使用生成当天作为 `dateModified`。
+- 真实翻译对应页面在 HTML 源码和 sitemap 中互设 `zh-Hans`、`en` 与 `x-default`；无译文、课程跳转和页码片段不冒充对应译页。静态标记供抓取使用，现有语言切换仍负责本地浏览。`llms.txt` 区分语言入口；`llms-full.txt` 只增加精选问题链接，不批量拼接概念正文。
+- `FAQPage` 的问题与回答必须可见且与页面一致。JSON-LD 描述内容语义，不意味着会获得富结果或优先引用；Google 的 FAQ 富结果资格受限，参见 [FAQPage 文档](https://developers.google.com/search/docs/appearance/structured-data/faqpage) 和 [AI 搜索功能说明](https://developers.google.com/search/docs/appearance/ai-features)。不要把结构化标记数量当作引用效果。
+- 域名根路径 `/robots.txt` 才能控制爬虫。`OAI-SearchBot` 与训练用途爬虫不是同一种权限；`Google-Extended` 也不是 Google Search 抓取开关。若要调整，先查看根站点的实际规则和各平台文档：[OpenAI crawlers](https://platform.openai.com/docs/bots)、[Google crawlers](https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers)。本项目不创建无效的项目级 robots，也不替维护者扩大训练抓取授权。
+- 上线后记录中英文测试问题、查询日期、引擎、实际引用 URL、PDF 页码与回答准确性。对比多次观测及站长工具数据；本地检查通过、IndexNow 接收、搜索收录与 AI 引用是不同结果。

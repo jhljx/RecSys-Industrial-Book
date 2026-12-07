@@ -51,6 +51,8 @@ def routes(root: Path = ROOT) -> dict:
             target = "knowledge-map/en/map.html"
         elif source == "index.html":
             target = "knowledge-map/en/index.html"
+        elif source == "knowledge-map/questions.html":
+            target = "knowledge-map/en/questions.html"
         elif source == "knowledge-map/catalog.html":
             target = "knowledge-map/en/catalog.html"
         elif source == "README.md":

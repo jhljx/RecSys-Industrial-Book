@@ -41,3 +41,20 @@ Repository code has three intended levels:
 3. `templates/` as Agent starting points for complete engineering slices.
 
 Teaching mocks are not production integrations. Agent-generated designs must still resolve workload, latency, consistency, availability, deployment, privacy, and cost constraints.
+
+<!-- GEO questions -->
+## Selective bilingual engineering question navigation
+Independently written answers and extended checks; cite the released PDF page linked by each guide.
+- [双塔召回（Two-Tower Retrieval）的 Batch 内负采样为什么有偏差？](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html#two-tower-sampling)
+- [Why is in-batch negative sampling biased in two-tower retrieval?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#two-tower-sampling)
+- [ANN 索引如何权衡召回率、P99 延迟与内存？](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html#ann-selection)
+- [How should ANN indexes trade recall against P99 latency and memory?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#ann-selection)
+- [实时特征（Feature Freshness）更新很快，为什么线上仍读到旧值？](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html#feature-freshness)
+- [Why can quickly updated real-time features still be stale online?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#feature-freshness)
+- [推荐链路超时后，降级（Degradation）与兜底（Fallback）如何选择？](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html#service-fallback)
+- [When should recommendation services degrade or use fallback after a timeout?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#service-fallback)
+- [粗排与精排链路一致性：ECMM 和 COPR 的核心差异是什么？](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html#cascade-consistency)
+- [How do ECMM and COPR differ in cascade ranking consistency?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#cascade-consistency)
+- [时长预估（Watch-Time Prediction）能否用 MSE？如何选择 WLR 与分桶？](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/questions.html#watch-time-objective)
+- [Can watch-time prediction use MSE, and when should WLR or buckets be considered?](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/questions.html#watch-time-objective)
+<!-- /GEO questions -->

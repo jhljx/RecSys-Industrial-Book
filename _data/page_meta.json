@@ -117,7 +117,7 @@
   },
   "docs/discoverability.md": {
     "title": "可引用的公开入口与搜索收录｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "可引用的公开入口与搜索收录：本仓库发布的是中文书稿《推荐系统：工业架构与核心算法》。PDF 是正文权威；概念卡、代码页和 Agent 工具用于导航、练习和工程参考，不是英文版正文或生产级实现。"
+    "description": "可引用的公开入口与搜索收录：本仓库发布《推荐系统：工业架构与核心算法》的中文已发布 PDF 与英文翻译预览。英文 PDF 尚待作者与技术审阅，两种语言页码独立。PDF 是正文权威；概念卡、精选问题页、代码页和 Agent 工具用于导航、练"
   },
   "docs/internationalization.md": {
     "title": "English Edition Roadmap and Multilingual Publication Workflow",

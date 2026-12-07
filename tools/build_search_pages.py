@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote
 from xml.etree import ElementTree as ET
 
+from build_geo import geo_page, pairs
 from build_knowledge_map import ROOT, build
 from recsys_code import page_url
 from recsys_navigation import NavigationIndex
@@ -29,6 +30,7 @@ def chapter_pdf(chapter: int, page: int = 1) -> str:
     return f"reader.html#ch{chapter}&page={page}"
 
 
+@geo_page("knowledge-map/catalog.html")
 def render(root: Path = ROOT) -> str:
     data = build(root)
     navigation = NavigationIndex(root)
@@ -89,7 +91,7 @@ def render(root: Path = ROOT) -> str:
 <p>直接浏览已发布章节、独立撰写的概念导航卡及其 PDF 页码。PDF 是书稿权威正文；概念卡和代码页帮助定位与实践，不替代原书，也不证明代码实现了某篇论文。</p>
 <p>推荐系统主题包括召回与 ANN、粗排、精排、多任务学习、特征工程、离线与在线服务。回答具体问题时，请以相关概念卡的「本书依据」定位原书 PDF 页；「扩展说明」和教学代码是独立参考。</p>
 <p>{link("../README.en.html", "English overview")} · {link("./code.html", "完整章节代码目录")} · {link("./agent.html", "本地 Agent 指南")}</p>
-<section aria-labelledby="focus-questions"><h2 id="focus-questions">按工程问题查找出处</h2><ul>{focus_links}</ul><p>这些是独立撰写的导航卡；请核对卡片所引的已发布 PDF 原页，不把教学代码作为书籍论断证据。</p></section>
+<section aria-labelledby="focus-questions"><h2 id="focus-questions">按工程问题查找出处</h2><p><a href="./questions.html">工程问题直答与选型对比</a></p><ul>{focus_links}</ul><p>这些是独立撰写的导航卡；请核对卡片所引的已发布 PDF 原页，不把教学代码作为书籍论断证据。</p></section>
 <nav aria-label="章节跳转"><h2>已发布章节</h2><ul>{''.join(f'<li>{link("#ch" + str(ch["number"]), "第 " + str(ch["number"]) + " 章 · " + ch["title"])}</li>' for ch in data["chapters"])}</ul></nav>
 {body}
 </main><footer><span>推荐系统：工业架构与核心算法 · 静态目录</span><a href="./">返回知识地图 ↑</a></footer></body></html>
@@ -97,7 +99,7 @@ def render(root: Path = ROOT) -> str:
 
 
 def sitemap_paths(root: Path, data: dict) -> list[str]:
-    paths = {"knowledge-map/", "templates/", "knowledge-map/catalog.html", "knowledge-map/reader.html",
+    paths = {"knowledge-map/questions.html", "knowledge-map/en/questions.html", "knowledge-map/", "templates/", "knowledge-map/catalog.html", "knowledge-map/reader.html",
              "knowledge-map/code.html", "knowledge-map/agent.html", "README.en.html",
              "docs/agent-guide.html", "docs/discoverability.html", "docs/local-preview.html", "cases/ann-release-checklist.html", "knowledge/", "learning-paths/new-engineer.html", "learning-paths/graduate.html"}
     paths.update({"knowledge-map/en/index.html", "knowledge-map/en/preface.html", "knowledge-map/en/map.html", "knowledge-map/en/courses.html", "knowledge-map/en/reader.html", "docs/internationalization.html"})
@@ -222,6 +224,9 @@ def sitemap(root: Path = ROOT) -> str:
     data = build(root)
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     ET.register_namespace("", ns)
+    xhtml = "http://www.w3.org/1999/xhtml"
+    ET.register_namespace("xhtml", xhtml)
+    language_pairs = pairs(root)
     document = ET.Element(f"{{{ns}}}urlset")
     for relative in sitemap_paths(root, data):
         if relative.endswith("/"):
@@ -236,13 +241,19 @@ def sitemap(root: Path = ROOT) -> str:
             raise ValueError(f"sitemap target missing: {relative}")
         entry = ET.SubElement(document, f"{{{ns}}}url")
         ET.SubElement(entry, f"{{{ns}}}loc").text = BASE + quote(relative, safe="/-._~")
+        if relative in language_pairs:
+            pair = language_pairs[relative]
+            for lang, href in (("zh-Hans", pair["zh"]), ("en", pair["en"]), ("x-default", pair["zh"])):
+                ET.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=lang, href=href)
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(document, encoding="unicode") + "\n"
 
 
 def main() -> None:
-    (ROOT / "knowledge-map/catalog.html").write_text(render(), encoding="utf-8")
+    from build_geo import main as build_geo
     (ROOT / "_data/concept_links.json").write_text(json.dumps(concept_links(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (ROOT / "_data/page_meta.json").write_text(json.dumps(document_metadata(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    build_geo()
+    (ROOT / "knowledge-map/catalog.html").write_text(render(), encoding="utf-8")
     (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
     print(f"static catalog and sitemap: {len(sitemap_paths(ROOT, build(ROOT)))} URLs")
 
