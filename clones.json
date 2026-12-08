@@ -187,8 +187,12 @@
   "2026-12-06": {
    "count": 76,
    "uniques": 30
+  },
+  "2026-12-07": {
+   "count": 125,
+   "uniques": 51
   }
  },
- "total": 1498,
- "uniques_sum": 727
+ "total": 1623,
+ "uniques_sum": 778
 }
