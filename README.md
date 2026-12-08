@@ -6,7 +6,9 @@
 
 **Recommender Systems: Industrial Architecture and Core Algorithms**
 
-**开源书稿 + AI-native 学习工作台 · 本地优先的 AI Agent toolkit**
+**开源书稿 · 工业推荐系统教程 · AI-Native 学习工作台**
+
+**Open Book & Recommender System Tutorial · AI Agent Toolkit**
 
 **简体中文** · [English](README.en.md)
 
@@ -21,6 +23,8 @@
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey?style=flat-square)](LICENSE)
 
 </div>
+
+**An open book and hands-on tutorial on industrial recommender systems** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 24 chapter PDFs (860 pages), a 223-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
 
 **《推荐系统：工业架构与核心算法》开源书稿 + AI-native 学习工作台**，由刘京欣编写。
 
