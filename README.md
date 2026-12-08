@@ -26,7 +26,7 @@
 
 **An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 24 chapter PDFs (860 pages), a 223-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
 
-**《推荐系统：工业架构与核心算法》开源书稿 + AI-native 学习工作台**，由刘京欣编写。
+**《推荐系统：工业架构与核心算法》开源书稿 + 工业推荐系统教程 + AI-native 学习工作台**，由刘京欣编写。
 
 本书从工业推荐系统的整体架构出发，结合核心算法与工程实践，介绍一套推荐系统如何从目标设计、效果评估走向实际运行。内容沿着召回与过滤、粗排、精排、重排和混排展开，既讲解各阶段的模型与方法，也讨论它们如何协同工作，以及背后的特征工程、离线计算、在线服务和向量检索。
 
