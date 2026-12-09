@@ -4,7 +4,8 @@
 
 # Recommender Systems: Industrial Architecture and Core Algorithms
 
-**An open book + an AI-native learning workspace · A local-first AI Agent toolkit**
+**Open Book & Recommender System Tutorial · AI-Native Learning Workspace · AI Agent toolkit**
+
 
 [简体中文](README.md) · **English**
 
@@ -20,7 +21,7 @@
 
 </div>
 
-**Recommender Systems: Industrial Architecture and Core Algorithms** is an evolving open book and an **AI-native learning workspace**, by **Jingxin Liu (刘京欣)**.
+Recommender Systems: Industrial Architecture and Core Algorithmsis an **open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)**, by **Jingxin Liu (刘京欣)**.
 
 The book starts with the overall architecture of an industrial recommender system and brings together core algorithms and engineering practice to explain how recommendation goals and evaluation translate into a working system. It follows the pipeline through retrieval and filtering, pre-ranking, ranking, reranking and mixed ranking, explaining both the methods used at each stage and how the stages work together. Feature engineering, offline computation, online serving and vector retrieval provide the infrastructure behind that pipeline.
 
