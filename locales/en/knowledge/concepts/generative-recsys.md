@@ -18,7 +18,7 @@ Validate token and semantic-ID stability, decoding constraints, candidate validi
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 1–4, 24–26. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 20.
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 20. [Chinese PDF](../../../../editions/en/ch09.pdf#page=1).
 
 ## Extended guidance
 Retain the traditional pipeline during controlled rollout and as a failure fallback.

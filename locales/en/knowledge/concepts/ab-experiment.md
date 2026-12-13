@@ -20,7 +20,7 @@ Specify the experimental unit, allocation, sample size, guardrails, mutual exclu
 
 ## Book evidence
 
-English preview: `ch03.pdf`, PDF pages 6–7. Original Chinese edition: `第三章-推荐系统评价体系.pdf`, PDF pages 6–7. Chinese source; [English preview](../../../../editions/en/ch03.pdf). These page coordinates are for the
+English preview: `ch03.pdf`, PDF pages 6–7. Original Chinese edition: `第三章-推荐系统评价体系.pdf`, PDF pages 6–7. [Chinese source](../../../../editions/en/ch03.pdf#page=6); [English preview](../../../../editions/en/ch03.pdf). These page coordinates are for the Chinese PDF.
 
 ## Extended guidance
 

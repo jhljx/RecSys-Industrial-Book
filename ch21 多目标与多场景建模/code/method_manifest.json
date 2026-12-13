@@ -1,0 +1,589 @@
+{
+  "chapter": 21,
+  "pdf": {
+    "title": "第二十一章-多目标与多场景建模.pdf",
+    "pages": 111,
+    "page_basis": "final Chinese standalone PDF, one-based page sequence; not book printed pages or English PDF pages",
+    "status": "proofread final PDF; chapter not publicly released at code authoring",
+    "sha256": "27f96959c44b2e5a6ed097067e8b85b9f374132a67fe97aeb18345be5355c812"
+  },
+  "data_boundary": "[MOCK] fixed-seed synthetic tensors only; no network/service/real logs",
+  "methods": [
+    {
+      "method": "SNR",
+      "section": "21.1.1",
+      "pdf_pages": [
+        2,
+        5
+      ],
+      "file": "ch01_multitask/snr.py",
+      "experiments": [
+        "snr_trans",
+        "snr_aver"
+      ],
+      "critical_math": "Hard Concrete重参数化、非零连接概率L0、Trans逐连接矩阵/Aver非归一化和",
+      "simplification": "仅一组底层模块到任务塔的路由层；无实际稀疏矩阵剪枝",
+      "boundary": "强L0可能断开共享；确定性推理不采样"
+    },
+    {
+      "method": "ESMM",
+      "section": "21.1.2",
+      "pdf_pages": [
+        5,
+        7
+      ],
+      "file": "ch01_multitask/esmm.py",
+      "experiments": [
+        "esmm"
+      ],
+      "critical_math": "共享输入映射、CTR×CVR、曝光空间CTR/CTCVR损失",
+      "simplification": "稠密映射代替生产稀疏Embedding；不含延迟反馈",
+      "boundary": "低CTR使CVR梯度弱；不保证无偏"
+    },
+    {
+      "method": "ESCM2",
+      "section": "21.1.3",
+      "pdf_pages": [
+        7,
+        12
+      ],
+      "file": "ch01_multitask/escm2.py",
+      "experiments": [
+        "escm2_ips",
+        "escm2_dr"
+      ],
+      "critical_math": "曝光分母IPS、DR插补加加权残差、插补平方辅助",
+      "simplification": "倾向分数默认停止梯度；DR按预测/插补职责分别停止梯度；倾向裁剪0.02",
+      "boundary": "裁剪引入偏差；因果可识别性和正值性不是网络自动保证"
+    },
+    {
+      "method": "DCMT",
+      "section": "21.1.4",
+      "pdf_pages": [
+        12,
+        18
+      ],
+      "file": "ch01_multitask/dcmt.py",
+      "experiments": [
+        "dcmt"
+      ],
+      "critical_math": "宽深事实/镜像双塔、双空间SNIPS、L1互补约束、CTR×事实CVR",
+      "simplification": "镜像标签是模型先验；空空间贡献零；统一小批次归一化",
+      "boundary": "非点击伪标签不是真实反事实；互补约束可降低预测质量"
+    },
+    {
+      "method": "AdaTT",
+      "section": "21.1.5",
+      "pdf_pages": [
+        18,
+        21
+      ],
+      "file": "ch01_multitask/adatt.py",
+      "experiments": [
+        "adatt_sp",
+        "adatt"
+      ],
+      "critical_math": "两层任务本地线性融合加所有专家动态门控、可选共享融合单元",
+      "simplification": "每组两个专家，固定小宽度；最终共享融合输出不参与预测",
+      "boundary": "共享程度过大可负迁移；本地线性系数不受概率约束"
+    },
+    {
+      "method": "STEM",
+      "section": "21.1.6",
+      "pdf_pages": [
+        21,
+        24
+      ],
+      "file": "ch01_multitask/stem.py",
+      "experiments": [
+        "stem"
+      ],
+      "critical_math": "共享/专属Embedding表、全前向/任务专属反向、专属加共享门控输入",
+      "simplification": "64合成ID、三个字段、每组两个专家、单层融合",
+      "boundary": "其他任务专属输出detach；共享表仍接收全部任务梯度"
+    },
+    {
+      "method": "HoME",
+      "section": "21.1.7",
+      "pdf_pages": [
+        24,
+        28
+      ],
+      "file": "ch01_multitask/home.py",
+      "experiments": [
+        "home"
+      ],
+      "critical_math": "类别/全局元表示、层次访问掩码、独立BN+Swish、FeaLoRA门控、Self-gate残差",
+      "simplification": "两个人工任务类别；一层元专家/一层任务专家；小批次BN",
+      "boundary": "训练批次少于2拒绝；稀疏任务或BN统计不稳需独立验证"
+    },
+    {
+      "method": "DMT",
+      "section": "21.2.1",
+      "pdf_pages": [
+        28,
+        32
+      ],
+      "file": "ch02_task_relations/dmt.py",
+      "experiments": [
+        "dmt"
+      ],
+      "critical_math": "三路独立Transformer encoder/target decoder、MMoE、训练偏置Logit与排序效用分离",
+      "simplification": "每路6位置、一个Encoder层；偏置输入为三个合成数值",
+      "boundary": "Bias分离不证明可识别；空历史返回零兴趣；无真实偏差日志"
+    },
+    {
+      "method": "AITM",
+      "section": "21.2.2",
+      "pdf_pages": [
+        32,
+        35
+      ],
+      "file": "ch02_task_relations/aitm.py",
+      "experiments": [
+        "aitm"
+      ],
+      "critical_math": "递归前序融合表示、各输入自身Q/K评分、两路Value融合、概率单侧校准",
+      "simplification": "稠密输入替代Embedding、三个端到端嵌套任务",
+      "boundary": "软校准不保证严格单调；非嵌套业务目标不应套用"
+    },
+    {
+      "method": "ResFlow",
+      "section": "21.2.3",
+      "pdf_pages": [
+        35,
+        37
+      ],
+      "file": "ch02_task_relations/resflow.py",
+      "experiments": [
+        "resflow",
+        "resflow_monotonic"
+      ],
+      "critical_math": "逐对应层有向残差、可选最终非正残差Logit",
+      "simplification": "统一三层MLP、固定任务链路；无自动学习边连接",
+      "boundary": "仅最终Logit约束单调；中间特征不截断；不适合任意任务顺序"
+    },
+    {
+      "method": "TaskAttention",
+      "section": "21.2.4",
+      "pdf_pages": [
+        37,
+        38
+      ],
+      "file": "ch02_task_relations/task_attention.py",
+      "experiments": [
+        "task_attention"
+      ],
+      "critical_math": "MMoE任务塔Token、三头任务轴自注意力、任务专属Logit残差",
+      "simplification": "小模型、无额外辅助损失；残差输出零初始化",
+      "boundary": "零初始化首步Attention梯度为零、次步唤醒；不保证概率单调"
+    },
+    {
+      "method": "HMoE",
+      "section": "21.3.1",
+      "pdf_pages": [
+        40,
+        43
+      ],
+      "file": "ch03_multiscenario/hmoe.py",
+      "experiments": [
+        "hmoe"
+      ],
+      "critical_math": "IMMoE共享专家、场景塔概率堆叠、外域塔停止梯度",
+      "simplification": "只演示CTR，未额外组合CTR/CVR链路",
+      "boundary": "概率混合与Logit混合不同；外域前向仍影响当前预测"
+    },
+    {
+      "method": "STAR",
+      "section": "21.3.2",
+      "pdf_pages": [
+        43,
+        47
+      ],
+      "file": "ch03_multiscenario/star.py",
+      "experiments": [
+        "star"
+      ],
+      "critical_math": "PN共享×专属gamma/共享+专属beta、独立域统计、星形逐层参数、辅助Logit",
+      "simplification": "混合批次分域计算；单样本域使用运行统计；无稀疏Embedding",
+      "boundary": "新域无统计回退初始0/1；禁止非法域ID；稀疏域须校准"
+    },
+    {
+      "method": "AFT",
+      "section": "21.3.3",
+      "pdf_pages": [
+        47,
+        52
+      ],
+      "file": "ch03_multiscenario/aft.py",
+      "experiments": [
+        "aft"
+      ],
+      "critical_math": "目标域掩码、跨域Transformer、双级ConvE、离散负例排重、策略奖励、负MMD",
+      "simplification": "16固定合成候选；精确TopK替代FAISS；归一化Categorical REINFORCE与章节展示式两种模式；有限核MMD平方",
+      "boundary": "生成器对抗波动；不得反向穿过TopK；MMD平方与原式L1差异明确"
+    },
+    {
+      "method": "SASS",
+      "section": "21.3.4",
+      "pdf_pages": [
+        52,
+        57
+      ],
+      "file": "ch03_multiscenario/sass.py",
+      "experiments": [
+        "sass"
+      ],
+      "critical_math": "双侧ML-SAT reset/update门、场景偏置融合、跨场景NT-Xent预训练、场景/全局成对微调",
+      "simplification": "已聚合稠密用户/物品输入替代行为池化；两层门控；本地相似度替代ANN",
+      "boundary": "保留log1p(sigmoid差值)；对比批次至少2实体；无物品库版本管理"
+    },
+    {
+      "method": "HierRec",
+      "section": "21.3.5",
+      "pdf_pages": [
+        57,
+        60
+      ],
+      "file": "ch03_multiscenario/hierrec.py",
+      "experiments": [
+        "hierrec"
+      ],
+      "critical_math": "显式条件生成全矩阵、场景生成字段多头权重、加权拼接隐式条件、显式后隐式变换",
+      "simplification": "三个等宽稠密字段；一层条件生成线性变换，省略条件网络BN/Dropout",
+      "boundary": "不是传统QKV字段注意力；动态参数O(d²)；过拟合可明显"
+    },
+    {
+      "method": "MLoRA",
+      "section": "21.3.6",
+      "pdf_pages": [
+        60,
+        64
+      ],
+      "file": "ch03_multiscenario/mlora.py",
+      "experiments": [
+        "mlora"
+      ],
+      "critical_math": "共享主干预训练后冻结、逐层BA低秩增量、B零/A高斯初始化",
+      "simplification": "两层稠密主干，无Embedding层；rank=floor(out/temperature)，最终层rank1",
+      "boundary": "初始A梯度为零/B非零；低秩容量限制；无在线适配器版本协议"
+    },
+    {
+      "method": "MultiLoRA",
+      "section": "21.3.7",
+      "pdf_pages": [
+        64,
+        68
+      ],
+      "file": "ch03_multiscenario/multilora.py",
+      "experiments": [
+        "multilora"
+      ],
+      "critical_math": "两划分缩放/偏置低秩、Query主干/Key低维/Value恒等、组合域DomNorm、阶段冻结",
+      "simplification": "两层MLP交互，辅助域二分；分别训练自然/辅助分支后冻结并融合",
+      "boundary": "零增量等价只在归一化前成立；组合域统计稀疏；不修改输出层"
+    },
+    {
+      "method": "ADS",
+      "section": "21.3.8",
+      "pdf_pages": [
+        68,
+        73
+      ],
+      "file": "ch03_multiscenario/ads.py",
+      "experiments": [
+        "ads"
+      ],
+      "critical_math": "PSRG共享矩阵×私有Sigmoid、PCRG chunk私有查询加共享目标、多头对应位置QK/dA",
+      "simplification": "6位置/3块，等长分块、3头；稠密显隐条件",
+      "boundary": "不同长度需配置；空历史零兴趣；分块内查询相同；不是L×L注意力"
+    },
+    {
+      "method": "M2M",
+      "section": "21.4.1",
+      "pdf_pages": [
+        73,
+        78
+      ],
+      "file": "ch04_joint_modeling/m2m.py",
+      "experiments": [
+        "m2m"
+      ],
+      "critical_math": "两序列Transformer、专家视角/任务锚点、场景知识生成元注意力/残差塔参数、Poisson正率",
+      "simplification": "稠密合成序列替代数值离散化；固定6时间步、两层元塔",
+      "boundary": "Poisson拟合非负量；连续消耗只作拟似然；不演示MAML内循环"
+    },
+    {
+      "method": "AESM2",
+      "section": "21.4.2",
+      "pdf_pages": [
+        78,
+        83
+      ],
+      "file": "ch04_joint_modeling/aesm2.py",
+      "experiments": [
+        "aesm2"
+      ],
+      "critical_math": "场景后任务专家层、跨身份Softmax、onehot/uniform KL选择、TopK并集、辅助KL",
+      "simplification": "一个场景层、两个共享参数任务层；4专家、K1、小高斯噪声",
+      "boundary": "TopK离散；并集允许重叠；无多级业务场景树"
+    },
+    {
+      "method": "HiNet",
+      "section": "21.4.3",
+      "pdf_pages": [
+        83,
+        87
+      ],
+      "file": "ch04_joint_modeling/hinet.py",
+      "experiments": [
+        "hinet"
+      ],
+      "critical_math": "共享/专属SEI、由当前场景身份生成SAN、[全局,本域,外域]拼接、域内独立CGC",
+      "simplification": "三个场景三个任务；每组两个子专家；单场景SAN零回退",
+      "boundary": "任务层不跨域共享；损失按1/p场景权重；跨域关系非样本QKV"
+    },
+    {
+      "method": "M3oE",
+      "section": "21.4.4",
+      "pdf_pages": [
+        87,
+        91
+      ],
+      "file": "ch04_joint_modeling/m3oe.py",
+      "experiments": [
+        "m3oe"
+      ],
+      "critical_math": "域Hadamard变换+无关分支、共享/域/任务专家、beta自身与外部平均、alpha二级融合、交替权重优化",
+      "simplification": "一次模型更新阶段后一次融合标量阶段，无超梯度/验证集外层",
+      "boundary": "不是精确双层最优解；单域/单任务去掉D-1/T-1分母"
+    },
+    {
+      "method": "MMFI",
+      "section": "21.4.5",
+      "pdf_pages": [
+        91,
+        94
+      ],
+      "file": "ch04_joint_modeling/mmfi.py",
+      "experiments": [
+        "mmfi",
+        "mmfi_hard"
+      ],
+      "critical_math": "字段交互强度、场景任务乘积、full/partial/specific三级注意力、一阶二阶共同加权、硬/软稀疏",
+      "simplification": "三个已归一化等宽稠密字段代替原始类别/数值预处理",
+      "boundary": "硬稀疏全零时仍由一阶/偏置预测；softmax低温不是严格稀疏"
+    },
+    {
+      "method": "Uncertainty",
+      "section": "21.5.1.1",
+      "pdf_pages": [
+        95,
+        97
+      ],
+      "file": "ch05_optimization/uncertainty.py",
+      "experiments": [
+        "uncertainty"
+      ],
+      "critical_math": "分类exp(-s)L+0.5s、回归0.5exp(-s)L+0.5s",
+      "simplification": "两个分类和一个合成连续任务；分类似然使用章节近似",
+      "boundary": "不是输入相关不确定性；分类近似非精确温度似然；零损失可使s漂移"
+    },
+    {
+      "method": "GradNorm",
+      "section": "21.5.1.2",
+      "pdf_pages": [
+        97,
+        99
+      ],
+      "file": "ch05_optimization/gradnorm.py",
+      "experiments": [
+        "gradnorm"
+      ],
+      "critical_math": "共享层任务梯度范数、初始损失比例/逆速度、固定目标L1、仅更新权重、sum(w)=T",
+      "simplification": "参考整个小共享MLP；权重负值保护1e-6",
+      "boundary": "真实大模型应选最后共享层；空任务不应参与初值校准"
+    },
+    {
+      "method": "FAMO",
+      "section": "21.5.1.3",
+      "pdf_pages": [
+        99,
+        102
+      ],
+      "file": "ch05_optimization/famo.py",
+      "experiments": [
+        "famo"
+      ],
+      "critical_math": "xi Softmax、正损失归一化z/L、同批更新前后log差、Softmax Jacobian更新与xi衰减",
+      "simplification": "已知下界0加epsilon；固定同批测量；不构造每任务梯度",
+      "boundary": "负损失需声明下界平移；跨批次噪声会污染改善率"
+    },
+    {
+      "method": "MGDA",
+      "section": "21.5.2.1",
+      "pdf_pages": [
+        102,
+        106
+      ],
+      "file": "ch05_optimization/mgda.py",
+      "experiments": [
+        "mgda",
+        "mgda_ub"
+      ],
+      "critical_math": "两任务解析式/多任务Gram成对修正Frank-Wolfe、表示空间UB、共享协调而任务头原始梯度",
+      "simplification": "CPU双精度有限迭代；UB不等价参数空间；报告FW gap",
+      "boundary": "驻点不等于Pareto最优；缺失任务应移出优化集"
+    },
+    {
+      "method": "PCGrad",
+      "section": "21.5.2.2",
+      "pdf_pages": [
+        106,
+        107
+      ],
+      "file": "ch05_optimization/pcgrad.py",
+      "experiments": [
+        "pcgrad"
+      ],
+      "critical_math": "随机顺序、当前修正梯度对其他原始梯度投影、共享平均/任务头独立",
+      "simplification": "固定种子21，CPU梯度矩阵，无分布式聚合",
+      "boundary": "多任务连续投影不保证最终两两无冲突；零梯度跳过"
+    },
+    {
+      "method": "CAGrad",
+      "section": "21.5.2.3",
+      "pdf_pages": [
+        107,
+        108
+      ],
+      "file": "ch05_optimization/cagrad.py",
+      "experiments": [
+        "cagrad"
+      ],
+      "critical_math": "平均梯度信赖球、凸任务单纯形对偶、平均加半径方向修正、c=0退化",
+      "simplification": "双精度投影梯度/回溯、1e-12范数平滑、有限迭代/原对偶gap",
+      "boundary": "c必须[0,1)；非精确求解不保证每任务下降；无子集采样"
+    }
+  ],
+  "subsection_coverage": {
+    "21.1.1": [
+      "SNR"
+    ],
+    "21.1.2": [
+      "ESMM"
+    ],
+    "21.1.3": [
+      "ESCM2"
+    ],
+    "21.1.4": [
+      "DCMT"
+    ],
+    "21.1.5": [
+      "AdaTT"
+    ],
+    "21.1.6": [
+      "STEM"
+    ],
+    "21.1.7": [
+      "HoME"
+    ],
+    "21.2.1": [
+      "DMT"
+    ],
+    "21.2.2": [
+      "AITM"
+    ],
+    "21.2.3": [
+      "ResFlow"
+    ],
+    "21.2.4": [
+      "TaskAttention"
+    ],
+    "21.3.1": [
+      "HMoE"
+    ],
+    "21.3.2": [
+      "STAR"
+    ],
+    "21.3.3": [
+      "AFT"
+    ],
+    "21.3.4": [
+      "SASS"
+    ],
+    "21.3.5": [
+      "HierRec"
+    ],
+    "21.3.6": [
+      "MLoRA"
+    ],
+    "21.3.7": [
+      "MultiLoRA"
+    ],
+    "21.3.8": [
+      "ADS"
+    ],
+    "21.4.1": [
+      "M2M"
+    ],
+    "21.4.2": [
+      "AESM2"
+    ],
+    "21.4.3": [
+      "HiNet"
+    ],
+    "21.4.4": [
+      "M3oE"
+    ],
+    "21.4.5": [
+      "MMFI"
+    ],
+    "21.5.1.1": [
+      "Uncertainty"
+    ],
+    "21.5.1.2": [
+      "GradNorm"
+    ],
+    "21.5.1.3": [
+      "FAMO"
+    ],
+    "21.5.2.1": [
+      "MGDA"
+    ],
+    "21.5.2.2": [
+      "PCGrad"
+    ],
+    "21.5.2.3": [
+      "CAGrad"
+    ],
+    "21.3.8.1": [
+      "ADS"
+    ],
+    "21.3.8.2": [
+      "ADS"
+    ],
+    "21.3.8.3": [
+      "ADS"
+    ],
+    "21.5.1": [
+      "Uncertainty",
+      "GradNorm",
+      "FAMO"
+    ],
+    "21.5.2": [
+      "MGDA",
+      "PCGrad",
+      "CAGrad"
+    ]
+  },
+  "non_method_sections": {
+    "21.1": "multitask and conversion mechanisms",
+    "21.2": "relations mechanisms",
+    "21.3": "scenarios, transfer and lora mechanisms",
+    "21.4": "joint mechanisms",
+    "21.5": "balancing and gradients mechanisms",
+    "21.6": "method comparison and limits in README",
+    "21.7": "bibliography; this manifest indexes modeled methods rather than claiming full paper reproduction"
+  }
+}

@@ -1144,6 +1144,150 @@
     "ch25 多任务融合/code/verify_all.py": {
       "description": "Method-specific mechanism checks for seven groups.",
       "source_description_sha256": "84fcde7ac9125ad7e6c411197c967af474c325457e41d1fea631ec3b685fdacf"
+    },
+    "ch21 多目标与多场景建模/code/ch01_multitask/adatt.py": {
+      "description": "Task-local fusion and expert gating with task-specific and shared fusion variants.",
+      "source_description_sha256": "c8488937a5b3cdb1f106c36d665c894c6826adaa782427ef8b49d697005261ad"
+    },
+    "ch21 多目标与多场景建模/code/ch01_multitask/dcmt.py": {
+      "description": "Factual and counterfactual towers with dual-space SNIPS and complement regularization.",
+      "source_description_sha256": "7381a54de5e1bfa241fca9acf23b7659fa4f15b25134d1dfe486777bb37f7bd4"
+    },
+    "ch21 多目标与多场景建模/code/ch01_multitask/escm2.py": {
+      "description": "IPS and doubly robust CVR risk, explicit propensity clipping and imputation losses.",
+      "source_description_sha256": "7656da215ca2e33388b676277e449ecdcd4145bf6886de141f6b2d56dbc25802"
+    },
+    "ch21 多目标与多场景建模/code/ch01_multitask/esmm.py": {
+      "description": "Entire-space CTR and CTCVR training with CTCVR equal to CTR times CVR.",
+      "source_description_sha256": "7289edfef809061b6e0d56680319c61f0234e5ef0b31307d51f6d4b55cee1a12"
+    },
+    "ch21 多目标与多场景建模/code/ch01_multitask/home.py": {
+      "description": "Hierarchical meta-experts with feature gates, category access masks and self-gate residuals.",
+      "source_description_sha256": "83352ed872b1f313871152599999ed0cc627e1f282911e3de647db11a4a7c90e"
+    },
+    "ch21 多目标与多场景建模/code/ch01_multitask/snr.py": {
+      "description": "Hard Concrete sparse routing with Trans and Aver variants and expected L0 regularization.",
+      "source_description_sha256": "d4cd3cdde737b1b907848502cc9e742d2d0eec0b1c7e08e51c6cfef47d2f7c68"
+    },
+    "ch21 多目标与多场景建模/code/ch01_multitask/stem.py": {
+      "description": "Shared and task-specific embeddings with cross-task forward sharing and gradient isolation.",
+      "source_description_sha256": "3a3a7fc8a8bf446a5b2cd1dd8c0d1929724ad0ee281c723477e14125082394f1"
+    },
+    "ch21 多目标与多场景建模/code/ch02_task_relations/aitm.py": {
+      "description": "Sequential task information transfer with attention fusion and one-sided probability calibration.",
+      "source_description_sha256": "6a48b0a1b45c49572760f05334f3c59d4e85ac0f845449507b2e22c63dc1d95a"
+    },
+    "ch21 多目标与多场景建模/code/ch02_task_relations/dmt.py": {
+      "description": "Behavior-specific encoders and target decoders, separating training bias from ranking utility.",
+      "source_description_sha256": "395bfa37b623498bd026616a2fa3e9e59a4f4ef02cfe38b8f1f1d3f8f069f135"
+    },
+    "ch21 多目标与多场景建模/code/ch02_task_relations/resflow.py": {
+      "description": "Directed residual connections across task towers and an optional monotonic logit variant.",
+      "source_description_sha256": "7afec4244ecbfa5478fe17a80307be968bd95090425c3b9d9ff3bbf0ad287636"
+    },
+    "ch21 多目标与多场景建模/code/ch02_task_relations/task_attention.py": {
+      "description": "Task-token multi-head self-attention with task-specific logit residuals added to baseline logits.",
+      "source_description_sha256": "e464194e5742519f0f167e1a2deaf95bbe99d7615b6152688f6e73ecc7a72069"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/ads.py": {
+      "description": "Shared/private representation generation, chunkwise contextual queries and target-conditioned attention.",
+      "source_description_sha256": "ebe67b35243fc94660beb90e024c92b2d65fa166d395dac88dd6d5bbfe80f427"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/aft.py": {
+      "description": "Finite-catalog adversarial cross-domain transfer with ConvE, REINFORCE and an explicit MMD objective.",
+      "source_description_sha256": "beb58057beb57d5c4a133e30422060b13ead639bdc56003887013e46aa0ff075"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/hierrec.py": {
+      "description": "Explicit and implicit scenario conditions generating field attention and transformation parameters.",
+      "source_description_sha256": "097e469dbbd53da38821b9512c146a654276e7dcf318c1eb5b2958f5d810dc77"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/hmoe.py": {
+      "description": "Shared experts and scenario-specific probability transfer with isolated external-scenario gradients.",
+      "source_description_sha256": "b848238b6b60262f6d069ee0e5fc5ebd2b0da8128eb3870a806394b251bc8678"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/mlora.py": {
+      "description": "Frozen pretrained backbone with layerwise low-rank scenario adapters and zero-initialized residuals.",
+      "source_description_sha256": "2b89199fc3c2223f81b2db8d338c00f652b747af407383b0faac0f708a56d7de"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/multilora.py": {
+      "description": "Multiple domain partitions, low-rank scale/bias adapters, attention fusion and staged training.",
+      "source_description_sha256": "3bc6faed3082550b13b6c206f27881229ae57ec17469cb9b50cacef6dda788ed"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/sass.py": {
+      "description": "Scenario-adaptive transfer gates, contrastive pretraining and paired scenario/global fine-tuning.",
+      "source_description_sha256": "52151401f5e2d0b2a06aa419ba4c9282330802181e88ea1bdd4ceda6913043b8"
+    },
+    "ch21 多目标与多场景建模/code/ch03_multiscenario/star.py": {
+      "description": "Scenario normalization and multiplicative shared/private parameters with auxiliary logits.",
+      "source_description_sha256": "81459cb67a6a32bdb635a0d9ca90149695a4a76ca6540f199bcbc025c22ac0bd"
+    },
+    "ch21 多目标与多场景建模/code/ch04_joint_modeling/aesm2.py": {
+      "description": "Scenario/task expert selection with identity-normalized weights, KL targets and TopK union masks.",
+      "source_description_sha256": "b3084a974dec39f90ebeae9bc0acd69886a87bbdb1690b791aacb84b0ecb3adb"
+    },
+    "ch21 多目标与多场景建模/code/ch04_joint_modeling/hinet.py": {
+      "description": "Scenario-specific extraction, scenario attention and task gates with isolated scenario objectives.",
+      "source_description_sha256": "d11f1ff007ca024ab06ab0bd576e799b162a83ec001dc29618e9759318460485"
+    },
+    "ch21 多目标与多场景建模/code/ch04_joint_modeling/m2m.py": {
+      "description": "Meta-attention and scenario-generated task towers with sequence features and positive Poisson rates.",
+      "source_description_sha256": "8ef53db1eb810460f788a97132f67b7020c71d9557930331c6d5d5122fce782a"
+    },
+    "ch21 多目标与多场景建模/code/ch04_joint_modeling/m3oe.py": {
+      "description": "Domain/task experts with own/other fusion and alternating updates of model and fusion weights.",
+      "source_description_sha256": "6d39f5238a42c86a32dd977964d13032b09043376bb23968bdd6e58ae4d2a0c9"
+    },
+    "ch21 多目标与多场景建模/code/ch04_joint_modeling/mmfi.py": {
+      "description": "Scenario/task interaction strengths with full, partial and specific attention and soft/hard sparsity.",
+      "source_description_sha256": "5713a1998a8346bfc639c4f4f1839791c7c3da82517eb6a1933dd528773a8fa6"
+    },
+    "ch21 多目标与多场景建模/code/ch05_optimization/cagrad.py": {
+      "description": "Conflict-averse shared-gradient optimization in a mean-gradient trust region with a reported duality gap.",
+      "source_description_sha256": "0edd67c7f485eec6f5d9a070420669c3ba8ffc9b36b544c2b6299d3018d3bb1a"
+    },
+    "ch21 多目标与多场景建模/code/ch05_optimization/famo.py": {
+      "description": "Fast adaptive multitask optimization using positive losses, log progress and softmax-Jacobian updates.",
+      "source_description_sha256": "bd35225e95e2e53b38b3cfa5e3e76acd5340c3f6684c20b610cf86c3717f3a07"
+    },
+    "ch21 多目标与多场景建模/code/ch05_optimization/gradnorm.py": {
+      "description": "Gradient-norm balancing using relative training rates and normalized trainable task weights.",
+      "source_description_sha256": "beb93ea3e37885b0b3f33a22bfce76154b44a2729276bd63fccfc8466c22ba03"
+    },
+    "ch21 多目标与多场景建模/code/ch05_optimization/mgda.py": {
+      "description": "Minimum-norm task-gradient combination with exact two-task and iterative multi-task solutions plus MGDA-UB.",
+      "source_description_sha256": "641010546a8080ba1b19ae27264598ae2f7e73ef5b222fb8fadfe5cb2d119017"
+    },
+    "ch21 多目标与多场景建模/code/ch05_optimization/pcgrad.py": {
+      "description": "Random-order projection of conflicting shared gradients while retaining independent task-head gradients.",
+      "source_description_sha256": "09404587af0a6886ab9b767b34c74f6e5ec59035636b622976e435cc6f697305"
+    },
+    "ch21 多目标与多场景建模/code/ch05_optimization/uncertainty.py": {
+      "description": "Learned uncertainty weights for classification and regression losses with explicit regularization.",
+      "source_description_sha256": "273b2ff26c3983e5a01c02c52e4bce6a96e1877b705bb7de3b0fc259251a7b15"
+    },
+    "ch21 多目标与多场景建模/code/gradient_utils.py": {
+      "description": "Task-gradient matrices, parameter assignment and shared-gradient coordination utilities.",
+      "source_description_sha256": "fe62c15ea3653c85009f91c33f7664d72d938de52ba4f0c07d01244c160a41d8"
+    },
+    "ch21 多目标与多场景建模/code/model_utils.py": {
+      "description": "Reusable network layers, masked losses, scenario normalization and low-rank adapter building blocks.",
+      "source_description_sha256": "ec973dd109ab222d2410eecbeed5fe9ddb687553b5310cb2ce5082a29b60d466"
+    },
+    "ch21 多目标与多场景建模/code/synthetic_data.py": {
+      "description": "Fixed-seed synthetic CPU batches, scenario IDs, behavior masks and observed conversion labels.",
+      "source_description_sha256": "0c017e7b1f2081ef67be31bb501f5c10eef44a145ada165873d470590b1c81dd"
+    },
+    "ch21 多目标与多场景建模/code/test_mechanisms.py": {
+      "description": "Regression checks for model identities, gradient isolation, staged freezing and optimization mathematics.",
+      "source_description_sha256": "c39abbc6a5d4d38c3491c7d444c5d2711c51bb1f435ff0a6ad7f3b2856e702f0"
+    },
+    "ch21 多目标与多场景建模/code/train_examples.py": {
+      "description": "CPU training and inference helpers, held-out observations and explicit multistage training routines.",
+      "source_description_sha256": "62f20ef3ad59d6cf32bc8c25d1a2bb068cd384f7ad2befe031fa1e0ef558b3bf"
+    },
+    "ch21 多目标与多场景建模/code/verify_all.py": {
+      "description": "Independent subprocess verification of all 30 method scripts and 36 variants.",
+      "source_description_sha256": "87ccefed5740bd38734bfe45e78488e7168bd648872ee98208a2860aa3116fac"
     }
   },
   "page_sources": {

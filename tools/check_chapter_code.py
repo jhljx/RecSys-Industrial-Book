@@ -30,4 +30,4 @@ def check(root: Path) -> tuple[int, int]:
 
 if __name__ == "__main__":
     total, parsed = check(Path(__file__).resolve().parents[1])
-    print(f"chapter code: {total} catalogued, {parsed} Python syntax parsed; three CI smoke sources are checked separately")
+    print(f"chapter code: {total} catalogued, {parsed} Python syntax parsed; {len(CI_SMOKE_SOURCES)} CI smoke sources are checked separately")

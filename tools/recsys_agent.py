@@ -344,11 +344,36 @@ def cosine(left: Counter[int], right: Counter[int]) -> float:
     return numerator / denominator if denominator else 0.0
 
 
+def named_method_pointers(root: Path, query: str) -> set[tuple[str, int]]:
+    """Use one explicitly named, unambiguous method's curated evidence span.
+
+    Comparison queries retain normal ranking. Acronyms require token boundaries,
+    so a substring of another model name cannot force a method's PDF pages.
+    """
+    catalog = root / "knowledge/paper-map.json"
+    if not catalog.is_file():
+        return set()
+    matched = [row for row in json.loads(catalog.read_text(encoding="utf-8"))["papers"]
+               if re.fullmatch(r"[A-Za-z][A-Za-z0-9_.+-]*", row.get("method", ""))
+               and alias_in_query(row["method"], query)]
+    if len(matched) != 1:
+        return set()
+    method = matched[0]
+    chapter_map = root / "knowledge/chapters" / f"ch{method['chapter']:02d}.md"
+    if not chapter_map.is_file():
+        return set()
+    source = re.search(r"(?m)^pdf:\s*(.+?)\s*$", chapter_map.read_text(encoding="utf-8"))
+    if not source or Path(source[1]).suffix.lower() != ".pdf":
+        return set()
+    return {(Path(source[1]).name, page)
+            for page in range(method["pages"][0], method["pages"][1] + 1)}
+
+
 def rank(root: Path, query: str, chapter: int | None = None) -> list[tuple[float, Chunk]]:
     chunks = [chunk for chunk in load(root) if chapter is None or chunk.chapter == chapter]
     # A bare concept title is a navigational query. Prefer its curated, released
     # PDF pointer while keeping longer contextual questions on the normal ranker.
-    exact_pointers: set[tuple[str, int]] = set()
+    exact_pointers: set[tuple[str, int]] = named_method_pointers(root, query)
     if len(query.strip()) <= 32 and (root / "knowledge/concepts").is_dir():
         from check_knowledge import citation_pointers
         for card in (root / "knowledge/concepts").glob("*.md"):

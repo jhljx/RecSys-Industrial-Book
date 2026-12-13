@@ -1012,6 +1012,138 @@
     "cases/multi-recall-tail-latency.md": {
       "path": "locales/en/cases/multi-recall-tail-latency.md",
       "source_sha256": "569243f590c0f5bb51b4015bed66963db7f8382d476d07953ad966e73edd4727"
+    },
+    "knowledge/chapters/ch21.md": {
+      "path": "locales/en/knowledge/chapters/ch21.md",
+      "source_sha256": "4c62d7f68a25ab1921c9b2c878a43b77742c629bb692ea1c85dbb58742901173"
+    },
+    "knowledge/concepts/ch21-adatt-local-fusion.md": {
+      "path": "locales/en/knowledge/concepts/ch21-adatt-local-fusion.md",
+      "source_sha256": "e0222ee6ba1b8078a4c78396dc739c66f7acec2e749a23d54330d819feb9ebc4"
+    },
+    "knowledge/concepts/ch21-ads-aligned-attention.md": {
+      "path": "locales/en/knowledge/concepts/ch21-ads-aligned-attention.md",
+      "source_sha256": "3d6c1bb438eda9466adfd1fd8e33f69a819540cc7297b684402eb7e4357468e4"
+    },
+    "knowledge/concepts/ch21-ads-chunk-query.md": {
+      "path": "locales/en/knowledge/concepts/ch21-ads-chunk-query.md",
+      "source_sha256": "6a368f5224d7d34a3ed861e052491c188420280e4bb8139845302729617f0e5e"
+    },
+    "knowledge/concepts/ch21-ads-sequence-transform.md": {
+      "path": "locales/en/knowledge/concepts/ch21-ads-sequence-transform.md",
+      "source_sha256": "0bb44c0a3dc750b53b097a9b1e2eaf8b2e053e1056946baf53c6b8cbf74c852c"
+    },
+    "knowledge/concepts/ch21-aesm2-expert-selection.md": {
+      "path": "locales/en/knowledge/concepts/ch21-aesm2-expert-selection.md",
+      "source_sha256": "6f433d71221607c2d0111161861b16abe91e7abfe4ac879b7b9f6d5022d2c075"
+    },
+    "knowledge/concepts/ch21-aft-adversarial-transfer.md": {
+      "path": "locales/en/knowledge/concepts/ch21-aft-adversarial-transfer.md",
+      "source_sha256": "474d9dc439070e942222e8e1856edcdd0337f777bc61b2be094a41b12346fe1d"
+    },
+    "knowledge/concepts/ch21-aitm-stage-transfer.md": {
+      "path": "locales/en/knowledge/concepts/ch21-aitm-stage-transfer.md",
+      "source_sha256": "d7472c430c9aab44a7718ac3a2b1a868c91cac2625cff96b0b9bd56faaf5669d"
+    },
+    "knowledge/concepts/ch21-cagrad-average-trust-region.md": {
+      "path": "locales/en/knowledge/concepts/ch21-cagrad-average-trust-region.md",
+      "source_sha256": "04daa206e6628aa3c9a0dc582e786140256e6445a19fb7cbb723da721ead1a19"
+    },
+    "knowledge/concepts/ch21-dcmt-mirror-prior.md": {
+      "path": "locales/en/knowledge/concepts/ch21-dcmt-mirror-prior.md",
+      "source_sha256": "56733f1398e6e0a124c875349d6e2cb16ace3834150395a16b18c07def187b34"
+    },
+    "knowledge/concepts/ch21-dmt-utility-bias.md": {
+      "path": "locales/en/knowledge/concepts/ch21-dmt-utility-bias.md",
+      "source_sha256": "283e4a1f96404d20faa0b51065fe1c7bc30ec3a8a0afa03741ab914ebc587c48"
+    },
+    "knowledge/concepts/ch21-escm2-risk-correction.md": {
+      "path": "locales/en/knowledge/concepts/ch21-escm2-risk-correction.md",
+      "source_sha256": "01c2f363c5db809781cf4619e0ee34a50391bef13863fcbf2f7fc227ec90235a"
+    },
+    "knowledge/concepts/ch21-esmm-product-supervision.md": {
+      "path": "locales/en/knowledge/concepts/ch21-esmm-product-supervision.md",
+      "source_sha256": "688bc8ce0e3abd0520868b0c67d5b31ecebb05e02e2985abb258d50671a016f1"
+    },
+    "knowledge/concepts/ch21-famo-relative-improvement.md": {
+      "path": "locales/en/knowledge/concepts/ch21-famo-relative-improvement.md",
+      "source_sha256": "7c20b51e3867106fa3a06ab2a55dbc706ee525e09dd140385b41be99eb19f2a1"
+    },
+    "knowledge/concepts/ch21-gradnorm-training-rate.md": {
+      "path": "locales/en/knowledge/concepts/ch21-gradnorm-training-rate.md",
+      "source_sha256": "a07642efe364cd448555637393611f6c4a77c573bf7f506703a857ef5d18f559"
+    },
+    "knowledge/concepts/ch21-hierrec-implicit-scenario.md": {
+      "path": "locales/en/knowledge/concepts/ch21-hierrec-implicit-scenario.md",
+      "source_sha256": "e0c6f6d4b500b743eb169ec0203aa1fbbc083d701f5dd1afd6e2c2d1e9641c1a"
+    },
+    "knowledge/concepts/ch21-hinet-hierarchical-extraction.md": {
+      "path": "locales/en/knowledge/concepts/ch21-hinet-hierarchical-extraction.md",
+      "source_sha256": "d91d4cbf099cb1a47a8d23c8b814485cad090c69e0cb49f1ba9e2c57f677286e"
+    },
+    "knowledge/concepts/ch21-hmoe-label-space.md": {
+      "path": "locales/en/knowledge/concepts/ch21-hmoe-label-space.md",
+      "source_sha256": "3b1e63775a78520ff2000f6bd59b930e00994b14afe95daaaee3da372316e14d"
+    },
+    "knowledge/concepts/ch21-home-hierarchical-experts.md": {
+      "path": "locales/en/knowledge/concepts/ch21-home-hierarchical-experts.md",
+      "source_sha256": "28e9ef38f89c72f3ce40ae37fbedd7501e9b53d7dde66abfa9f723431d287ef4"
+    },
+    "knowledge/concepts/ch21-m2m-scenario-meta.md": {
+      "path": "locales/en/knowledge/concepts/ch21-m2m-scenario-meta.md",
+      "source_sha256": "67f066059befa621590da6d3ad07f09eb4ccc5e144f348eb382ccad120391409"
+    },
+    "knowledge/concepts/ch21-m3oe-three-views.md": {
+      "path": "locales/en/knowledge/concepts/ch21-m3oe-three-views.md",
+      "source_sha256": "a80ef7cbc6acd1765137a07e5b49651031274edd3f5986ae791ffe38afc30839"
+    },
+    "knowledge/concepts/ch21-mgda-common-descent.md": {
+      "path": "locales/en/knowledge/concepts/ch21-mgda-common-descent.md",
+      "source_sha256": "882ddfc38c913ab36757b55318f35bd451153b7c6128360cf1ab3ce46f0d45d7"
+    },
+    "knowledge/concepts/ch21-mlora-frozen-backbone.md": {
+      "path": "locales/en/knowledge/concepts/ch21-mlora-frozen-backbone.md",
+      "source_sha256": "5e88bb874a1954aad22e4287665967cd64adb216f3f6b6a9e02c55842387e2cd"
+    },
+    "knowledge/concepts/ch21-mmfi-interaction-attention.md": {
+      "path": "locales/en/knowledge/concepts/ch21-mmfi-interaction-attention.md",
+      "source_sha256": "0d86d13c88732187cbebfd2629496f46e9017d33a7a718e7db8db28960369fb8"
+    },
+    "knowledge/concepts/ch21-multilora-partition-fusion.md": {
+      "path": "locales/en/knowledge/concepts/ch21-multilora-partition-fusion.md",
+      "source_sha256": "0646ef7cfbfd3cb518355efcc0f6f4b7dde3e00246f37b5a2a204d1e58175daa"
+    },
+    "knowledge/concepts/ch21-pcgrad-pairwise-projection.md": {
+      "path": "locales/en/knowledge/concepts/ch21-pcgrad-pairwise-projection.md",
+      "source_sha256": "ebaa657c3b62bffa4b06b4cf47777a0c4561cd128392d4cdbdb0a134d34240b3"
+    },
+    "knowledge/concepts/ch21-resflow-directed-residual.md": {
+      "path": "locales/en/knowledge/concepts/ch21-resflow-directed-residual.md",
+      "source_sha256": "12a4561e20fafcb13f07ba607023caa1ac2fe364edacb3cc25f3c703be06869a"
+    },
+    "knowledge/concepts/ch21-sass-scenario-vectors.md": {
+      "path": "locales/en/knowledge/concepts/ch21-sass-scenario-vectors.md",
+      "source_sha256": "5b7dc1245e0be0b43265f8afca28d690cb1d858dd1a8ab21d0f8bb629e86b721"
+    },
+    "knowledge/concepts/ch21-snr-routing.md": {
+      "path": "locales/en/knowledge/concepts/ch21-snr-routing.md",
+      "source_sha256": "d30d402632fa1239599c12cc9da2a934d78aa9ad5e0847b7c5ea052612dffce6"
+    },
+    "knowledge/concepts/ch21-star-domain-state.md": {
+      "path": "locales/en/knowledge/concepts/ch21-star-domain-state.md",
+      "source_sha256": "aa2fef1c7cb381ee55a8f9cbcaea40e8a1bb6dbb242e269a07d575f5b4992e07"
+    },
+    "knowledge/concepts/ch21-stem-forward-backward.md": {
+      "path": "locales/en/knowledge/concepts/ch21-stem-forward-backward.md",
+      "source_sha256": "b474dd271d5d760c547f708dd3c1f98e26f679a6072727124906cb51525a0489"
+    },
+    "knowledge/concepts/ch21-task-token-attention.md": {
+      "path": "locales/en/knowledge/concepts/ch21-task-token-attention.md",
+      "source_sha256": "02485dfcb12fa3e3e658d430d42d50b717d50ea2dabf203ade91f63461714c64"
+    },
+    "knowledge/concepts/ch21-uncertainty-loss-weight.md": {
+      "path": "locales/en/knowledge/concepts/ch21-uncertainty-loss-weight.md",
+      "source_sha256": "a39c834803df8d4bdf4dd1fdf91a25c2b1e2538aa891191d1926c5720ffc77e3"
     }
   }
 }

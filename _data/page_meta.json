@@ -95,6 +95,18 @@
     "title": "ch18 向量检索系统 — 代码示例｜推荐系统：工业架构与核心算法",
     "description": "ch18 向量检索系统 — 代码示例：本目录对应教材第 18 章，按正文六节组织：ANN 成本直觉、树结构（KD / 球树 / 随机投影树）、局部敏感哈希（MinHash / SimHash / Banding）、乘积量化（PQ / IVFADC）"
   },
+  "ch21 多目标与多场景建模/code/METHODS.md": {
+    "title": "第21章方法机制与实现边界｜推荐系统工业架构与核心算法公开文档与学习实践指南",
+    "description": "第21章方法机制与实现边界：所有数据、输入预处理、场景与候选均为 MOCK。以下说明是代码导航，不是正文摘录；页码为已校对的 111 页中文独立 PDF 页序，不适用于全书印刷页码或英文 PDF。每个脚本直接定义对应模型或算法；不声称完整"
+  },
+  "ch21 多目标与多场景建模/code/README.md": {
+    "title": "ch21 多目标与多场景建模 — 代码示例｜推荐系统：工业架构与核心算法",
+    "description": "ch21 多目标与多场景建模 — 代码示例：本目录按第 21 章的五个大节组织，包含 30 个方法脚本、36 个方法/变体。各方法的模型类或算法函数在同名脚本中直接定义；根目录共用合成数据、通用层、训练和验证工具。所有特征、ID、场景、行为、候选集与标签"
+  },
+  "ch21 多目标与多场景建模/code/VERIFICATION.md": {
+    "title": "第21章代码验证｜推荐系统工业架构与核心算法公开文档与学习实践指南",
+    "description": "第21章代码验证：本记录对应五个小节目录中的30个独立方法脚本、36个变体。全部使用固定种子、CPU及 MOCK 合成数据；不代表论文复现或线上收益。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
+  },
   "ch22 链路一致性建模/code/README.md": {
     "title": "ch22 链路一致性建模 — 代码示例｜推荐系统：工业架构与核心算法",
     "description": "ch22 链路一致性建模 — 代码示例：本目录按第 22 章的方法与工业实践组织，包含 8 个论文方法脚本、1 个工业实践脚本和统一训练/验证入口。各模型采用小型 PyTorch 计算图和结构化合成级联日志，展示正文强调的机制；MOCK 表示日志、教"
@@ -133,7 +145,7 @@
   },
   "evals/README.md": {
     "title": "检索与引用评测｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "检索与引用评测：retrieval.jsonl 当前含 89 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文。"
+    "description": "检索与引用评测：retrieval.jsonl 当前含 97 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文。"
   },
   "evals/usability.md": {
     "title": "AI-native 可用性评测｜推荐系统：工业架构与核心算法",
@@ -149,7 +161,7 @@
   },
   "knowledge/chapters/README.md": {
     "title": "章节知识地图｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "章节知识地图：这里按发布的 24 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
+    "description": "章节知识地图：这里按发布的 25 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。"
   },
   "knowledge/chapters/ch00.md": {
     "title": "第 0 章前言阅读地图与学习要点｜推荐系统工业架构与核心算法",
@@ -226,6 +238,10 @@
   "knowledge/chapters/ch20.md": {
     "title": "第 20 章用户兴趣与序列建模阅读地图与学习要点｜推荐系统工业架构与核心算法",
     "description": "第 20 章《用户兴趣与序列建模》阅读地图：20.1 对比学习、20.2 Attention、20.3 Memory 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。"
+  },
+  "knowledge/chapters/ch21.md": {
+    "title": "第 21 章多目标与多场景建模阅读地图与学习要点｜推荐系统工业架构与核心算法",
+    "description": "第 21 章《多目标与多场景建模》阅读地图：21.1 多目标建模、21.2 多目标感知与任务关系建模、21.3 多场景建模 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。"
   },
   "knowledge/chapters/ch22.md": {
     "title": "第 22 章链路一致性建模阅读地图与学习要点｜推荐系统工业架构与核心算法",
@@ -318,6 +334,134 @@
   "knowledge/concepts/cascade-selection-bias.md": {
     "title": "级联粗排的样本选择偏差｜第 22 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
     "description": "级联粗排的样本选择偏差：前序阶段既要识别用户反馈，也要保留下游可能偏好的物品；下游未选中不等于已观测到负反馈。 阅读第 22 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-adatt-local-fusion.md": {
+    "title": "AdaTT跨任务融合与本地专家路径｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "AdaTT跨任务融合与本地专家路径：本地专家路径给任务保留独立信息来源，但跨任务前向和联合梯度仍可能引入干扰。门控融合权重与本地线性权重相加后不应误当成单一归一化概率分布。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-ads-aligned-attention.md": {
+    "title": "ADS逐位置匹配与CTR监督｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "ADS逐位置匹配与CTR监督：这里形成T个位置分数，不能误实现成全T×T自注意力；表示生成模块通过CTR监督训练，无需把私有查询当独立标签。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-ads-chunk-query.md": {
+    "title": "ADS的PCRG多查询与分块预算｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "ADS的PCRG多查询与分块预算：分块把输出规模由T×d_Q降为G×d_Q，节约生成成本也牺牲位置差异。候选相关查询不能当成请求无关的历史预计算。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-ads-sequence-transform.md": {
+    "title": "ADS的PSRG场景序列变换｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "ADS的PSRG场景序列变换：一个请求内各行为位置复用同一变换，不代表物品可离线得到唯一场景向量；隐式场景统计改变时，该变换也会改变。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-aesm2-expert-selection.md": {
+    "title": "AESM²专属与共享专家自动选择｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "AESM²专属与共享专家自动选择：专属和共享使用不同目标，不能把两者都改成均匀负载约束；专家分布归一化轴与最终门控归一化轴也不同。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-aft-adversarial-transfer.md": {
+    "title": "AFT跨域偏好转换与对抗负样本｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "AFT跨域偏好转换与对抗负样本：生成器Top-K主要服务训练负样本构造，不能直接等同线上最终推荐。MMD项的符号决定是在拉近还是扩大生成集合与点击集合的距离。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-aitm-stage-transfer.md": {
+    "title": "AITM阶段向量传递与预期校准｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "AITM阶段向量传递与预期校准：端到端阶段概率应随链路推进非递增，条件转化率不共享这一约束。校准惩罚也不等于结构上严格保证所有样本单调。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-cagrad-average-trust-region.md": {
+    "title": "CAGrad平均梯度附近的冲突规避｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "CAGrad平均梯度附近的冲突规避：约束半径控制偏离平均梯度的程度。最差一阶改善的优化不构成所有任务每步都改善的保证；参数范围关系到收敛结论。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-dcmt-mirror-prior.md": {
+    "title": "DCMT镜像反事实与互补先验｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "DCMT镜像反事实与互补先验：镜像标签来自模型先验，不能当成真实反事实观测。互补约束、倾向估计和两侧权重稳定性共同决定能否可靠利用非点击空间。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-dmt-utility-bias.md": {
+    "title": "DMT多行为兴趣与效用偏差分离｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "DMT多行为兴趣与效用偏差分离：训练使用效用Logit与偏差分量，在线排序使用效用分支。把训练时的展示偏差一起输出，会破坏这种分离；训练损失权重和业务融合权重也不能混用。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-escm2-risk-correction.md": {
+    "title": "ESCM²的IPS与DR风险校正｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "ESCM²的IPS与DR风险校正：DR插补网络预测的是损失，不是未点击样本的真实转化标签。IPS或DR的无偏结论依赖识别与估计条件，增加反事实损失不能代替这些条件。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-esmm-product-supervision.md": {
+    "title": "ESMM乘积监督与CVR标签边界｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "ESMM乘积监督与CVR标签边界：未点击样本的CTCVR标签可以为零，但其点击后转化结果没有被观测。将这些样本直接作为CVR负例会改变目标；全空间训练也不自动证明CVR无偏。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-famo-relative-improvement.md": {
+    "title": "FAMO相对损失改善与低成本权重更新｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "FAMO相对损失改善与低成本权重更新：对数损失要求正值，Softmax组合权重与最终损失系数不是同一数值；方法节省完整任务梯度存储，但仍需可靠的损失变化测量。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-gradnorm-training-rate.md": {
+    "title": "GradNorm梯度规模与训练速度平衡｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "GradNorm梯度规模与训练速度平衡：测量层与初始损失基准会影响权重解释；目标范数应按常量处理，权重平衡损失不应反过来任意重塑网络参数。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-hierrec-implicit-scenario.md": {
+    "title": "HierRec显式与隐式场景参数生成｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "HierRec显式与隐式场景参数生成：隐式场景分支提供额外分布视角，不等于自动发现稳定业务分群；增益需要排除参数容量和条件特征泄露。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-hinet-hierarchical-extraction.md": {
+    "title": "HiNet先场景后任务的信息提取｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "HiNet先场景后任务的信息提取：跨场景交互与场景内多任务学习发生在不同层。把任务专家直接全场景共用，会改变原有隔离边界。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-hmoe-label-space.md": {
+    "title": "HMoE标签空间融合与场景梯度约束｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "HMoE标签空间融合与场景梯度约束：当前场景样本可读取其他场景塔输出，但不应经这些输出直接更新其他场景专属塔；共享专家仍由各场景自身路径联合训练。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-home-hierarchical-experts.md": {
+    "title": "HoME任务层次与专家有效训练｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "HoME任务层次与专家有效训练：任务分组决定可访问的知识范围，专家输出稳定性决定这些路径是否真正被训练。层次掩码与两种门控应分别检验，避免把多模块收益归因于单一结构。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-m2m-scenario-meta.md": {
+    "title": "M2M场景元参数与广告主目标｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "M2M场景元参数与广告主目标：广告主未来窗口的计量目标与逐曝光CTR不是同一数据口径。元参数生成解决场景适配，泊松损失的适用性仍需按目标分布核验。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-m3oe-three-views.md": {
+    "title": "M³oE共享域任务三视角融合｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "M³oE共享域任务三视角融合：域专家与任务专家提供不同信息源，第二级权重控制视角贡献。不能把视角系数与业务目标权重混为一谈。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-mgda-common-descent.md": {
+    "title": "MGDA最小范数梯度组合｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "MGDA最小范数梯度组合：零组合对应Pareto驻点条件，不等于每项业务指标达到全局最优。MGDA-UB在共享表示空间求权重，仍需核对映射回参数更新的假设。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-mlora-frozen-backbone.md": {
+    "title": "MLoRA冻结共享主干与域低秩增量｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "MLoRA冻结共享主干与域低秩增量：秩决定适配容量，冻结边界决定共享知识是否保持。参数节约只计算适配器还不够，域数量和运行分支管理也影响总成本。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-mmfi-interaction-attention.md": {
+    "title": "MMFI场景任务感知特征交互｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "MMFI场景任务感知特征交互：基础字段交互强度与条件注意力承担不同职责；扩大交互组合数可能增加过拟合与成本，应区分交互建模和额外容量收益。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-multilora-partition-fusion.md": {
+    "title": "MultiLoRA自然域与辅助域融合｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "MultiLoRA自然域与辅助域融合：辅助域要提高划分内一致性，同时保留足够样本。增加域数或融合分支不能替代对划分有效性的验证。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-pcgrad-pairwise-projection.md": {
+    "title": "PCGrad负内积梯度投影｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "PCGrad负内积梯度投影：投影顺序与参考梯度选择影响结果；处理负内积不保证多个任务最终都下降，也不代替损失尺度诊断。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-resflow-directed-residual.md": {
+    "title": "ResFlow有向残差与Logit单调约束｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "ResFlow有向残差与Logit单调约束：层级和维度对应是加法成立的前提；方向需由任务关系支持。最终残差非正可约束链式端到端概率，中间表示无需统一非正。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-sass-scenario-vectors.md": {
+    "title": "SASS跨场景对比与专属向量库｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "SASS跨场景对比与专属向量库：预训练对齐实体不等于抹平场景差异；线上检索使用场景专属向量，全局输出主要提供训练辅助监督。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-snr-routing.md": {
+    "title": "SNR稀疏子网络路由｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "SNR稀疏子网络路由：连接数下降是否转化为部署成本下降，取决于连接中是否含独立变换矩阵。SNR-Trans可删除连接矩阵，SNR-Aver往往需要整个子网络失去有效连接才有明显收益。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-star-domain-state.md": {
+    "title": "STAR参数组合与分区归一化｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "STAR参数组合与分区归一化：域适配不仅是选择权重，还包括选择归一化统计量。只同步主干而漏掉域状态，会让同一请求在训练与服务中使用不同变换。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-stem-forward-backward.md": {
+    "title": "STEM前向共享与反向隔离｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "STEM前向共享与反向隔离：允许信息进入当前预测与允许当前损失改写信息源，是两个不同权限。Stop Gradient隔离后者，共享专家仍接受各任务监督。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-task-token-attention.md": {
+    "title": "任务Token注意力与预测残差｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "任务Token注意力与预测残差：注意力轴是任务而非历史位置。权重可以非对称，也不证明任务因果关系；残差映射必须保留各任务分数空间和输出类型。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-uncertainty-loss-weight.md": {
+    "title": "同方差不确定性任务权重｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "同方差不确定性任务权重：学习到的权重反映任务噪声假设与损失形式，不是业务价值。分类与回归推导不同，不应一套系数无差别套用。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
   },
   "knowledge/concepts/cofars-context-prototype-search.md": {
     "title": "CoFARS 上下文原型筛选｜第 20 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -1231,6 +1375,10 @@
     "title": "User Interest and Sequence Modeling | Recommender Systems English Guide",
     "description": "Read the English chapter reading map for User Interest and Sequence Modeling, with PDF references, decision questions, and separate engineering guidance."
   },
+  "locales/en/knowledge/chapters/ch21.md": {
+    "title": "Multi-Objective and Multi-Scenario Modeling | Recommender Systems English Guide",
+    "description": "Read the English chapter reading map for Multi-Objective and Multi-Scenario Modeling, with PDF references, decision questions, and separate engineering gui"
+  },
   "locales/en/knowledge/chapters/ch22.md": {
     "title": "Consistency Modeling across Recommendation Stages | Recommender Systems English Guide",
     "description": "Read the English chapter reading map for Consistency Modeling across Recommendation Stages, with PDF references, decision questions, and separate engineeri"
@@ -1316,12 +1464,140 @@
     "description": "Read the English concept guide for Dual-Objective Rank/Final Training, with PDF references, decision questions, and separate engineering guidance."
   },
   "locales/en/knowledge/concepts/cascade-recall-serving.md": {
-    "title": "Cascade Retrieval — Tower Reuse and Version Constraints | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Cascade Retrieval — Tower Reuse and Version Constraints, with PDF references, decision questions, and separate engineeri"
+    "title": "Cascade Retrieval: Tower Reuse and Version Constraints | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Cascade Retrieval: Tower Reuse and Version Constraints, with PDF references, decision questions, and separate engineerin"
   },
   "locales/en/knowledge/concepts/cascade-selection-bias.md": {
     "title": "Sample Selection Bias in Cascade Pre-Ranking | Recommender Systems English Guide",
     "description": "Read the English concept guide for Sample Selection Bias in Cascade Pre-Ranking, with PDF references, decision questions, and separate engineering guidance"
+  },
+  "locales/en/knowledge/concepts/ch21-adatt-local-fusion.md": {
+    "title": "AdaTT cross-task fusion and local expert paths | Recommender Systems English Guide",
+    "description": "Read the English concept guide for AdaTT cross-task fusion and local expert paths, with PDF references, decision questions, and separate engineering guidan"
+  },
+  "locales/en/knowledge/concepts/ch21-ads-aligned-attention.md": {
+    "title": "ADS position-aligned matching and CTR supervision | Recommender Systems English Guide",
+    "description": "Read the English concept guide for ADS position-aligned matching and CTR supervision, with PDF references, decision questions, and separate engineering gui"
+  },
+  "locales/en/knowledge/concepts/ch21-ads-chunk-query.md": {
+    "title": "ADS PCRG multiple queries and chunk budgets | Recommender Systems English Guide",
+    "description": "Read the English concept guide for ADS PCRG multiple queries and chunk budgets, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-ads-sequence-transform.md": {
+    "title": "ADS PSRG scenario-conditioned sequence transformation | Recommender Systems English Guide",
+    "description": "Read the English concept guide for ADS PSRG scenario-conditioned sequence transformation, with PDF references, decision questions, and separate engineering"
+  },
+  "locales/en/knowledge/concepts/ch21-aesm2-expert-selection.md": {
+    "title": "AESM² automatic selection of specific and shared experts | Recommender Systems English Guide",
+    "description": "Read the English concept guide for AESM² automatic selection of specific and shared experts, with PDF references, decision questions, and separate engineer"
+  },
+  "locales/en/knowledge/concepts/ch21-aft-adversarial-transfer.md": {
+    "title": "AFT cross-domain preference transfer and adversarial negatives | Recommender Systems English Guide",
+    "description": "Read the English concept guide for AFT cross-domain preference transfer and adversarial negatives, with PDF references, decision questions, and separate en"
+  },
+  "locales/en/knowledge/concepts/ch21-aitm-stage-transfer.md": {
+    "title": "AITM stage-vector transfer and expectation calibration | Recommender Systems English Guide",
+    "description": "Read the English concept guide for AITM stage-vector transfer and expectation calibration, with PDF references, decision questions, and separate engineerin"
+  },
+  "locales/en/knowledge/concepts/ch21-cagrad-average-trust-region.md": {
+    "title": "CAGrad conflict avoidance around the average gradient | Recommender Systems English Guide",
+    "description": "Read the English concept guide for CAGrad conflict avoidance around the average gradient, with PDF references, decision questions, and separate engineering"
+  },
+  "locales/en/knowledge/concepts/ch21-dcmt-mirror-prior.md": {
+    "title": "DCMT mirrored counterfactuals and the complementary prior | Recommender Systems English Guide",
+    "description": "Read the English concept guide for DCMT mirrored counterfactuals and the complementary prior, with PDF references, decision questions, and separate enginee"
+  },
+  "locales/en/knowledge/concepts/ch21-dmt-utility-bias.md": {
+    "title": "DMT multiple-behavior interests and utility–bias separation | Recommender Systems English Guide",
+    "description": "Read the English concept guide for DMT multiple-behavior interests and utility–bias separation, with PDF references, decision questions, and separate engin"
+  },
+  "locales/en/knowledge/concepts/ch21-escm2-risk-correction.md": {
+    "title": "ESCM² IPS and DR risk correction | Recommender Systems English Guide",
+    "description": "Read the English concept guide for ESCM² IPS and DR risk correction, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-esmm-product-supervision.md": {
+    "title": "ESMM product supervision and CVR label boundaries | Recommender Systems English Guide",
+    "description": "Read the English concept guide for ESMM product supervision and CVR label boundaries, with PDF references, decision questions, and separate engineering gui"
+  },
+  "locales/en/knowledge/concepts/ch21-famo-relative-improvement.md": {
+    "title": "FAMO relative loss improvement and inexpensive weight updates | Recommender Systems English Guide",
+    "description": "Read the English concept guide for FAMO relative loss improvement and inexpensive weight updates, with PDF references, decision questions, and separate eng"
+  },
+  "locales/en/knowledge/concepts/ch21-gradnorm-training-rate.md": {
+    "title": "GradNorm gradient magnitude and training-rate balancing | Recommender Systems English Guide",
+    "description": "Read the English concept guide for GradNorm gradient magnitude and training-rate balancing, with PDF references, decision questions, and separate engineeri"
+  },
+  "locales/en/knowledge/concepts/ch21-hierrec-implicit-scenario.md": {
+    "title": "HierRec explicit and implicit scenario parameter generation | Recommender Systems English Guide",
+    "description": "Read the English concept guide for HierRec explicit and implicit scenario parameter generation, with PDF references, decision questions, and separate engin"
+  },
+  "locales/en/knowledge/concepts/ch21-hinet-hierarchical-extraction.md": {
+    "title": "HiNet information extraction across scenarios before tasks | Recommender Systems English Guide",
+    "description": "Read the English concept guide for HiNet information extraction across scenarios before tasks, with PDF references, decision questions, and separate engine"
+  },
+  "locales/en/knowledge/concepts/ch21-hmoe-label-space.md": {
+    "title": "HMoE label-space fusion and scenario gradient constraints | Recommender Systems English Guide",
+    "description": "Read the English concept guide for HMoE label-space fusion and scenario gradient constraints, with PDF references, decision questions, and separate enginee"
+  },
+  "locales/en/knowledge/concepts/ch21-home-hierarchical-experts.md": {
+    "title": "HoME task hierarchies and effective expert training | Recommender Systems English Guide",
+    "description": "Read the English concept guide for HoME task hierarchies and effective expert training, with PDF references, decision questions, and separate engineering g"
+  },
+  "locales/en/knowledge/concepts/ch21-m2m-scenario-meta.md": {
+    "title": "M2M scenario meta-parameters and advertiser objectives | Recommender Systems English Guide",
+    "description": "Read the English concept guide for M2M scenario meta-parameters and advertiser objectives, with PDF references, decision questions, and separate engineerin"
+  },
+  "locales/en/knowledge/concepts/ch21-m3oe-three-views.md": {
+    "title": "M³oE fusion of shared, domain, and task views | Recommender Systems English Guide",
+    "description": "Read the English concept guide for M³oE fusion of shared, domain, and task views, with PDF references, decision questions, and separate engineering guidanc"
+  },
+  "locales/en/knowledge/concepts/ch21-mgda-common-descent.md": {
+    "title": "MGDA minimum-norm gradient combination | Recommender Systems English Guide",
+    "description": "Read the English concept guide for MGDA minimum-norm gradient combination, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-mlora-frozen-backbone.md": {
+    "title": "MLoRA frozen shared backbone and domain low-rank increments | Recommender Systems English Guide",
+    "description": "Read the English concept guide for MLoRA frozen shared backbone and domain low-rank increments, with PDF references, decision questions, and separate engin"
+  },
+  "locales/en/knowledge/concepts/ch21-mmfi-interaction-attention.md": {
+    "title": "MMFI scenario- and task-aware feature interactions | Recommender Systems English Guide",
+    "description": "Read the English concept guide for MMFI scenario- and task-aware feature interactions, with PDF references, decision questions, and separate engineering gu"
+  },
+  "locales/en/knowledge/concepts/ch21-multilora-partition-fusion.md": {
+    "title": "MultiLoRA natural- and auxiliary-domain fusion | Recommender Systems English Guide",
+    "description": "Read the English concept guide for MultiLoRA natural- and auxiliary-domain fusion, with PDF references, decision questions, and separate engineering guidan"
+  },
+  "locales/en/knowledge/concepts/ch21-pcgrad-pairwise-projection.md": {
+    "title": "PCGrad projection of gradients with negative inner products | Recommender Systems English Guide",
+    "description": "Read the English concept guide for PCGrad projection of gradients with negative inner products, with PDF references, decision questions, and separate engin"
+  },
+  "locales/en/knowledge/concepts/ch21-resflow-directed-residual.md": {
+    "title": "ResFlow directed residuals and logit monotonicity constraints | Recommender Systems English Guide",
+    "description": "Read the English concept guide for ResFlow directed residuals and logit monotonicity constraints, with PDF references, decision questions, and separate eng"
+  },
+  "locales/en/knowledge/concepts/ch21-sass-scenario-vectors.md": {
+    "title": "SASS cross-scenario contrast and scenario-specific vector stores | Recommender Systems English Guide",
+    "description": "Read the English concept guide for SASS cross-scenario contrast and scenario-specific vector stores, with PDF references, decision questions, and separate "
+  },
+  "locales/en/knowledge/concepts/ch21-snr-routing.md": {
+    "title": "SNR sparse subnetwork routing | Recommender Systems English Guide",
+    "description": "Read the English concept guide for SNR sparse subnetwork routing, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-star-domain-state.md": {
+    "title": "STAR parameter composition and partitioned normalization | Recommender Systems English Guide",
+    "description": "Read the English concept guide for STAR parameter composition and partitioned normalization, with PDF references, decision questions, and separate engineer"
+  },
+  "locales/en/knowledge/concepts/ch21-stem-forward-backward.md": {
+    "title": "STEM forward sharing and backward isolation | Recommender Systems English Guide",
+    "description": "Read the English concept guide for STEM forward sharing and backward isolation, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-task-token-attention.md": {
+    "title": "Task-token attention and prediction residuals | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Task-token attention and prediction residuals, with PDF references, decision questions, and separate engineering guidanc"
+  },
+  "locales/en/knowledge/concepts/ch21-uncertainty-loss-weight.md": {
+    "title": "Homoscedastic-uncertainty task weights | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Homoscedastic-uncertainty task weights, with PDF references, decision questions, and separate engineering guidance."
   },
   "locales/en/knowledge/concepts/cofars-context-prototype-search.md": {
     "title": "CoFARS Context-Prototype Selection | Recommender Systems English Guide",

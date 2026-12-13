@@ -1797,6 +1797,385 @@
       "concepts": [
         "unirec-cross-stage-preference"
       ]
+    },
+    {
+      "id": "ch21-snr",
+      "method": "SNR",
+      "title": "Snr: Sub-network routing for flexible parameter sharing in multi-task learning",
+      "chapter": 21,
+      "pages": [
+        2,
+        5
+      ],
+      "concepts": [
+        "ch21-snr-routing"
+      ]
+    },
+    {
+      "id": "ch21-esmm",
+      "method": "ESMM",
+      "title": "Entire space multi-task model: An effective approach for estimating post-click conversion rate",
+      "chapter": 21,
+      "pages": [
+        5,
+        7
+      ],
+      "concepts": [
+        "ch21-esmm-product-supervision"
+      ]
+    },
+    {
+      "id": "ch21-escm2",
+      "method": "ESCM²",
+      "title": "ESCM2: Entire space counterfactual multi-task model for post-click conversion rate estimation",
+      "chapter": 21,
+      "pages": [
+        7,
+        12
+      ],
+      "concepts": [
+        "ch21-escm2-risk-correction"
+      ]
+    },
+    {
+      "id": "ch21-dcmt",
+      "method": "DCMT",
+      "title": "Dcmt: a direct entire-space causal multi-task framework for post-click conversion estimation",
+      "chapter": 21,
+      "pages": [
+        12,
+        18
+      ],
+      "concepts": [
+        "ch21-dcmt-mirror-prior"
+      ]
+    },
+    {
+      "id": "ch21-adatt-local-fusion",
+      "method": "AdaTT",
+      "title": "Adatt: Adaptive task-to-task fusion network for multitask learning in recommendations",
+      "chapter": 21,
+      "pages": [
+        18,
+        21
+      ],
+      "concepts": [
+        "ch21-adatt-local-fusion"
+      ]
+    },
+    {
+      "id": "ch21-stem-forward-backward",
+      "method": "STEM",
+      "title": "STEM: unleashing the power of embeddings for multi-task recommendation",
+      "chapter": 21,
+      "pages": [
+        21,
+        24
+      ],
+      "concepts": [
+        "ch21-stem-forward-backward"
+      ]
+    },
+    {
+      "id": "ch21-home-hierarchical-experts",
+      "method": "HoME",
+      "title": "Home: Hierarchy of multi-gate experts for multi-task learning at kuaishou",
+      "chapter": 21,
+      "pages": [
+        24,
+        27
+      ],
+      "concepts": [
+        "ch21-home-hierarchical-experts"
+      ]
+    },
+    {
+      "id": "ch21-dmt-utility-bias",
+      "method": "DMT",
+      "title": "Deep multifaceted transformers for multi-objective ranking in large-scale e-commerce recommender systems",
+      "chapter": 21,
+      "pages": [
+        28,
+        32
+      ],
+      "concepts": [
+        "ch21-dmt-utility-bias"
+      ]
+    },
+    {
+      "id": "ch21-aitm-stage-transfer",
+      "method": "AITM",
+      "title": "Modeling the sequential dependence among audience multi-step conversions with multi-task learning in targeted display advertising",
+      "chapter": 21,
+      "pages": [
+        32,
+        35
+      ],
+      "concepts": [
+        "ch21-aitm-stage-transfer"
+      ]
+    },
+    {
+      "id": "ch21-resflow-directed-residual",
+      "method": "ResFlow",
+      "title": "Residual multi-task learner for applied ranking",
+      "chapter": 21,
+      "pages": [
+        35,
+        37
+      ],
+      "concepts": [
+        "ch21-resflow-directed-residual"
+      ]
+    },
+    {
+      "id": "ch21-hmoe-label-space",
+      "method": "HMoE",
+      "title": "Improving multi-scenario learning to rank in e-commerce by exploiting task relationships in the label space",
+      "chapter": 21,
+      "pages": [
+        40,
+        43
+      ],
+      "concepts": [
+        "ch21-hmoe-label-space"
+      ]
+    },
+    {
+      "id": "ch21-star-domain-state",
+      "method": "STAR",
+      "title": "One model to serve all: Star topology adaptive recommender for multi-domain ctr prediction",
+      "chapter": 21,
+      "pages": [
+        43,
+        47
+      ],
+      "concepts": [
+        "ch21-star-domain-state"
+      ]
+    },
+    {
+      "id": "ch21-aft-adversarial-transfer",
+      "method": "AFT",
+      "title": "Adversarial feature translation for multi-domain recommendation",
+      "chapter": 21,
+      "pages": [
+        47,
+        52
+      ],
+      "concepts": [
+        "ch21-aft-adversarial-transfer"
+      ]
+    },
+    {
+      "id": "ch21-sass-scenario-vectors",
+      "method": "SASS",
+      "title": "Scenario-adaptive and self-supervised model for multi-scenario personalized recommendation",
+      "chapter": 21,
+      "pages": [
+        52,
+        57
+      ],
+      "concepts": [
+        "ch21-sass-scenario-vectors"
+      ]
+    },
+    {
+      "id": "ch21-hierrec-implicit-scenario",
+      "method": "HierRec",
+      "title": "Hierrec: Scenario-aware hierarchical modeling for multi-scenario recommendations",
+      "chapter": 21,
+      "pages": [
+        57,
+        60
+      ],
+      "concepts": [
+        "ch21-hierrec-implicit-scenario"
+      ]
+    },
+    {
+      "id": "ch21-mlora-frozen-backbone",
+      "method": "MLoRA",
+      "title": "Mlora: Multi-domain low-rank adaptive network for ctr prediction",
+      "chapter": 21,
+      "pages": [
+        60,
+        64
+      ],
+      "concepts": [
+        "ch21-mlora-frozen-backbone"
+      ]
+    },
+    {
+      "id": "ch21-multilora-partition-fusion",
+      "method": "MultiLoRA",
+      "title": "MultiLoRA: Multi-directional low rank adaptation for multi-domain recommendation",
+      "chapter": 21,
+      "pages": [
+        64,
+        68
+      ],
+      "concepts": [
+        "ch21-multilora-partition-fusion"
+      ]
+    },
+    {
+      "id": "ch21-ads",
+      "method": "ADS",
+      "title": "Adaptive Domain Scaling for Personalized Sequential Modeling in Recommenders",
+      "chapter": 21,
+      "pages": [
+        68,
+        72
+      ],
+      "concepts": [
+        "ch21-ads-sequence-transform",
+        "ch21-ads-chunk-query",
+        "ch21-ads-aligned-attention"
+      ]
+    },
+    {
+      "id": "ch21-m2m-scenario-meta",
+      "method": "M2M",
+      "title": "Leaving no one behind: A multi-scenario multi-task meta learning approach for advertiser modeling",
+      "chapter": 21,
+      "pages": [
+        73,
+        78
+      ],
+      "concepts": [
+        "ch21-m2m-scenario-meta"
+      ]
+    },
+    {
+      "id": "ch21-aesm2-expert-selection",
+      "method": "AESM²",
+      "title": "Automatic expert selection for multi-scenario and multi-task search",
+      "chapter": 21,
+      "pages": [
+        78,
+        83
+      ],
+      "concepts": [
+        "ch21-aesm2-expert-selection"
+      ]
+    },
+    {
+      "id": "ch21-hinet-hierarchical-extraction",
+      "method": "HiNet",
+      "title": "Hinet: Novel multi-scenario & multi-task learning with hierarchical information extraction",
+      "chapter": 21,
+      "pages": [
+        83,
+        87
+      ],
+      "concepts": [
+        "ch21-hinet-hierarchical-extraction"
+      ]
+    },
+    {
+      "id": "ch21-m3oe-three-views",
+      "method": "M³oE",
+      "title": "M3oe: Multi-domain multi-task mixture-of experts recommendation framework",
+      "chapter": 21,
+      "pages": [
+        87,
+        91
+      ],
+      "concepts": [
+        "ch21-m3oe-three-views"
+      ]
+    },
+    {
+      "id": "ch21-mmfi-interaction-attention",
+      "method": "MMFI",
+      "title": "Multi-scenario and multi-task aware feature interaction for recommendation system",
+      "chapter": 21,
+      "pages": [
+        91,
+        94
+      ],
+      "concepts": [
+        "ch21-mmfi-interaction-attention"
+      ]
+    },
+    {
+      "id": "ch21-uncertainty-loss-weight",
+      "method": "Uncertainty Weighting",
+      "title": "Multi-task learning using uncertainty to weigh losses for scene geometry and semantics",
+      "chapter": 21,
+      "pages": [
+        95,
+        97
+      ],
+      "concepts": [
+        "ch21-uncertainty-loss-weight"
+      ]
+    },
+    {
+      "id": "ch21-gradnorm-training-rate",
+      "method": "GradNorm",
+      "title": "Gradnorm: Gradient normalization for adaptive loss balancing in deep multitask networks",
+      "chapter": 21,
+      "pages": [
+        97,
+        99
+      ],
+      "concepts": [
+        "ch21-gradnorm-training-rate"
+      ]
+    },
+    {
+      "id": "ch21-famo-relative-improvement",
+      "method": "FAMO",
+      "title": "Famo: Fast adaptive multitask optimization",
+      "chapter": 21,
+      "pages": [
+        99,
+        102
+      ],
+      "concepts": [
+        "ch21-famo-relative-improvement"
+      ]
+    },
+    {
+      "id": "ch21-mgda-common-descent",
+      "method": "MGDA",
+      "title": "Multi-task learning as multi-objective optimization",
+      "chapter": 21,
+      "pages": [
+        102,
+        106
+      ],
+      "concepts": [
+        "ch21-mgda-common-descent"
+      ]
+    },
+    {
+      "id": "ch21-pcgrad-pairwise-projection",
+      "method": "PCGrad",
+      "title": "Gradient surgery for multi-task learning",
+      "chapter": 21,
+      "pages": [
+        106,
+        107
+      ],
+      "concepts": [
+        "ch21-pcgrad-pairwise-projection"
+      ]
+    },
+    {
+      "id": "ch21-cagrad-average-trust-region",
+      "method": "CAGrad",
+      "title": "Conflict-averse gradient descent for multi-task learning",
+      "chapter": 21,
+      "pages": [
+        107,
+        108
+      ],
+      "concepts": [
+        "ch21-cagrad-average-trust-region"
+      ]
     }
   ]
 }

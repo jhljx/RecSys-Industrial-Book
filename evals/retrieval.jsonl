@@ -87,3 +87,11 @@
 {"query": "时长分桶边界漂移分位点和校准", "expected_chapters": [23]}
 {"query": "混排 Load 流量控制 PID 积分限幅与调节震荡", "expected_chapters": [8]}
 {"query": "LHUC如何通过隐藏单元贡献实现个性化，并与PEPNet有什么关联？", "expected_chapters": [15, 24]}
+{"query": "第二十一章已发布 PDF 的第 1 页", "expected_chapters": [21]}
+{"query": "多目标感知Attention建模 Logit残差", "expected_chapters": [21]}
+{"query": "AdaTT任务自适应融合", "expected_chapters": [21]}
+{"query": "STEM多任务梯度阻断", "expected_chapters": [21]}
+{"query": "AESM2自动专家选择多场景多任务", "expected_chapters": [21]}
+{"query": "PCGrad梯度冲突投影", "expected_chapters": [21]}
+{"query": "CAGrad冲突规避梯度优化", "expected_chapters": [21]}
+{"query": "MultiLoRA场景低秩参数融合", "expected_chapters": [21]}

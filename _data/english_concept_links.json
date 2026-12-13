@@ -143,6 +143,262 @@
     "code": "/knowledge-map/en/code/d7bc9bab7b9de002c256.html",
     "summary": "Earlier stages should identify user feedback and retain downstream-preferred candidates. Downstream rejection is not observed negative feedback."
   },
+  "ch21-adatt-local-fusion": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 19,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/32243111c76cfde73f9f.html",
+    "summary": "The local expert path preserves an independent information source for each task, but cross-task forward computation and joint gradients can still introduce interference. Adding gated fusion weights to local linear weights does not yield a single normalized probability distribution."
+  },
+  "ch21-ads-aligned-attention": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 78,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/064dd8dd67b19701bc31.html",
+    "summary": "This produces T position scores and must not be implemented as full T×T self-attention. The representation generators are trained through CTR supervision; private queries do not require separate labels."
+  },
+  "ch21-ads-chunk-query": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 76,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/064dd8dd67b19701bc31.html",
+    "summary": "Chunking reduces the output size from T×d_Q to G×d_Q, saving generation cost at the expense of position differences. Candidate-dependent queries cannot be treated as request-independent historical precomputation."
+  },
+  "ch21-ads-sequence-transform": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 75,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/064dd8dd67b19701bc31.html",
+    "summary": "Reusing one transformation across behavior positions within a request does not imply that an item has a unique scenario vector computable offline. The transformation also changes when implicit scenario statistics change."
+  },
+  "ch21-aesm2-expert-selection": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 85,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/19aae5a82323a6c4f65d.html",
+    "summary": "Specific and shared experts use different targets; replacing both with a uniform load constraint changes the method. The normalization axis for expert distributions also differs from that of the final gate."
+  },
+  "ch21-aft-adversarial-transfer": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 50,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/9c538161704ae60d0f06.html",
+    "summary": "The generator's Top-K primarily constructs training negatives and must not be equated with final online recommendations. The sign of the MMD term determines whether the generated and clicked sets are pulled together or pushed apart."
+  },
+  "ch21-aitm-stage-transfer": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 33,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/614f3a579c7841d4b6b2.html",
+    "summary": "End-to-end stage probabilities should be nonincreasing along the chain; conditional conversion rates do not share this constraint. A calibration penalty does not structurally guarantee monotonicity for every sample."
+  },
+  "ch21-cagrad-average-trust-region": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 118,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/18106f0ca8889aca524b.html",
+    "summary": "The constraint radius controls deviation from the average gradient. Optimizing the worst first-order improvement does not guarantee that every task improves at every step; the parameter range affects convergence conclusions."
+  },
+  "ch21-dcmt-mirror-prior": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 12,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/451b2a1016facd744529.html",
+    "summary": "Mirrored labels come from a model prior and are not real counterfactual observations. The complementarity constraint, propensity estimation, and weight stability on both sides jointly determine whether the nonclick space can be used reliably."
+  },
+  "ch21-dmt-utility-bias": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 29,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/95fb2412734f10daff24.html",
+    "summary": "Training uses the utility logit and bias components, while online ranking uses the utility branch. Outputting display bias at serving time breaks this separation. Training-loss weights must also be distinguished from business fusion weights."
+  },
+  "ch21-escm2-risk-correction": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/a5b341556fc5c67a5448.html",
+    "summary": "The DR imputation network predicts losses, not the true conversion labels of unclicked samples. Unbiasedness claims for IPS or DR depend on identification and estimation conditions; adding a counterfactual loss does not replace those conditions."
+  },
+  "ch21-esmm-product-supervision": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/ce5df0935e38eb90786d.html",
+    "summary": "An unclicked sample can have a zero CTCVR label, but its post-click conversion outcome is unobserved. Using such samples directly as CVR negatives changes the target; training over the entire space does not automatically establish unbiased CVR."
+  },
+  "ch21-famo-relative-improvement": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 109,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/a48842408910bb7f5237.html",
+    "summary": "Losses passed to the logarithm must be positive. Softmax combination weights and the final loss coefficients are not the same values. The method saves storage of complete task gradients but still requires reliable measurement of loss changes."
+  },
+  "ch21-gradnorm-training-rate": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 107,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/42ba0fcb3d2b688f5c05.html",
+    "summary": "The measurement layer and initial-loss baseline affect weight interpretation. Treat target norms as constants; the weight-balancing loss should not arbitrarily reshape network parameters in return."
+  },
+  "ch21-hierrec-implicit-scenario": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 61,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/2f88656f1f8d232a7734.html",
+    "summary": "The implicit-scenario branch adds a distributional view; it does not automatically discover stable business segments. Rule out gains from parameter capacity and leakage in conditioning features."
+  },
+  "ch21-hinet-hierarchical-extraction": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 91,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/e1ef3af277d85f6d2064.html",
+    "summary": "Cross-scenario interaction and within-scenario multitask learning occur at different layers. Sharing task experts directly across all scenarios changes the original isolation boundary."
+  },
+  "ch21-hmoe-label-space": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 42,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/693fd6262be0603d974f.html",
+    "summary": "Samples from the current scenario can read other scenario towers' outputs, but must not directly update those scenario-specific towers through those outputs. Shared experts are still trained jointly through each scenario's own path."
+  },
+  "ch21-home-hierarchical-experts": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/f593f7ceb7124031a036.html",
+    "summary": "Task grouping determines accessible knowledge, while expert-output stability determines whether these paths are effectively trained. Test hierarchical masks and the two gates separately rather than attributing gains from multiple modules to one structure."
+  },
+  "ch21-m2m-scenario-meta": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 80,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/d34c59ea74dbb424c492.html",
+    "summary": "Advertiser metrics over a future window and per-impression CTR have different data semantics. Meta-parameter generation addresses scenario adaptation, while the suitability of a Poisson loss still requires validation against each target distribution."
+  },
+  "ch21-m3oe-three-views": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 95,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/693fd6262be0603d974f.html",
+    "summary": "Domain and task experts provide different information sources, and second-level weights control view contributions. View coefficients are not business-objective weights."
+  },
+  "ch21-mgda-common-descent": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 113,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/25107cc60bb97dfc8980.html",
+    "summary": "A zero combination corresponds to a Pareto-stationarity condition, not a global optimum for every business metric. MGDA-UB solves for weights in shared-representation space; check the assumptions for mapping them back to parameter updates."
+  },
+  "ch21-mlora-frozen-backbone": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 65,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/ed2c4480b41916b2f474.html",
+    "summary": "Rank determines adaptation capacity, and the freezing boundary determines whether shared knowledge is preserved. Counting only adapters is insufficient to quantify parameter savings; domain count and runtime branch management also affect total cost."
+  },
+  "ch21-mmfi-interaction-attention": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 99,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/67e163d78c834a957bd5.html",
+    "summary": "Base field-interaction strength and conditional attention serve different roles. More interaction combinations may increase overfitting and cost; distinguish interaction modeling from gains due to extra capacity."
+  },
+  "ch21-multilora-partition-fusion": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 69,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/4a3d4bdeac8c1a55af47.html",
+    "summary": "Auxiliary domains should improve within-partition consistency while retaining sufficient samples. More domains or fusion branches do not replace validation of partition effectiveness."
+  },
+  "ch21-pcgrad-pairwise-projection": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 116,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/4bdeabd4fe9419fb1840.html",
+    "summary": "Projection order and the choice of reference gradients affect the result. Handling negative inner products does not guarantee eventual descent for multiple tasks and does not replace loss-scale diagnosis."
+  },
+  "ch21-resflow-directed-residual": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 36,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/99aa1a944d530e54ccec.html",
+    "summary": "Corresponding layers and dimensions are prerequisites for addition, and task relationships must support the direction. A nonpositive final residual can constrain end-to-end probabilities along a chain; intermediate representations need not all be nonpositive."
+  },
+  "ch21-sass-scenario-vectors": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 55,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/c396e4791851cd72da5d.html",
+    "summary": "Aligning entities in pretraining does not erase scenario differences. Online retrieval uses scenario-specific vectors; the global output primarily supplies auxiliary training supervision."
+  },
+  "ch21-snr-routing": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/878583d1cbc29c42ca07.html",
+    "summary": "Whether fewer connections reduce deployment cost depends on whether each connection contains an independent transformation matrix. SNR-Trans can remove connection matrices; SNR-Aver often needs an entire subnetwork to lose its effective connections before substantial savings occur."
+  },
+  "ch21-star-domain-state": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 45,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/cfff5c618d148467e1b2.html",
+    "summary": "Domain adaptation selects normalization statistics as well as weights. Synchronizing only the backbone while omitting domain state causes the same request to undergo different transformations in training and serving."
+  },
+  "ch21-stem-forward-backward": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 21,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/279eccd4e1fde7a823d6.html",
+    "summary": "Allowing information into the current prediction and allowing the current loss to rewrite its source are two distinct permissions. Stop Gradient isolates the latter, while shared experts still receive supervision from all tasks."
+  },
+  "ch21-task-token-attention": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 39,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/32243111c76cfde73f9f.html",
+    "summary": "The attention axis is tasks rather than historical positions. Weights can be asymmetric and do not prove task causality. Residual mappings must preserve each task's score space and output type."
+  },
+  "ch21-uncertainty-loss-weight": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 105,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/ecb1ad2b9ef81156b4f3.html",
+    "summary": "Learned weights reflect task-noise assumptions and loss forms, not business value. Classification and regression have different derivations; do not apply one coefficient formula indiscriminately."
+  },
   "cofars-context-prototype-search": {
     "chapter": 20,
     "pdf": "/editions/en/ch20.pdf",

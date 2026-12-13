@@ -89,6 +89,7 @@ def build(root: Path = ROOT) -> list[dict[str, object]]:
         relative = "../"
         pdf_link = f'{relative}reader.html#ch{chapter}'
         readme_link = "../../" + quote(str(row["readme"]), safe="/")
+        chapter_map_link = f'../../knowledge/chapters/ch{chapter:02d}.html'
         source_link = "../../" + quote(str(row["path"]), safe="/")
         seo_title, seo_description = search_metadata(path, chapter, str(row["description"]), summary, root)
         target.write_text(f'''<!doctype html>
@@ -103,7 +104,7 @@ def build(root: Path = ROOT) -> list[dict[str, object]]:
 <main id="main" class="code-page" data-source="{html.escape(str(row['path']), quote=True)}">
 <div class="overline">CH {chapter:02d} / SOURCE EXAMPLE</div><h1>{html.escape(path.name)}</h1>
 <p class="source-path">{html.escape(str(row['path']))}</p>
-<div class="detail-links"><a href="{readme_link}">章节代码说明 ↗</a><a href="{source_link}">原始源码 ↗</a><a href="{pdf_link}">阅读第 {chapter} 章 PDF ↗</a></div>
+<div class="detail-links"><a href="{chapter_map_link}">章节阅读地图 ↗</a><a href="{readme_link}">章节代码说明 ↗</a><a href="{source_link}">原始源码 ↗</a><a href="{pdf_link}">阅读第 {chapter} 章 PDF ↗</a></div>
 <section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>{description}</p>{overview_text}
 <p class="boundary-note">上面来自章节 README 或源码自身的说明，不是自动验证的运行结果，也不能代替 PDF 的书中论断。讲解时请结合实际代码、输入输出与原书页码。</p></section>
 <section class="code-intro" aria-labelledby="structure"><h2 id="structure">源码结构与阅读入口</h2>{structure}</section>

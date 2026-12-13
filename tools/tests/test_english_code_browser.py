@@ -12,6 +12,7 @@ import test_browser_navigation as browser
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools'))
 import build_english_code
+import build_english_map
 CATALOG = r'''<script>window.addEventListener('load', () => {
  const checks=[]; const check=(name,ok)=>checks.push({name,ok:!!ok});
  check('no horizontal page overflow', document.documentElement.scrollWidth <= innerWidth);
@@ -48,7 +49,7 @@ AGENT = r'''<script>window.addEventListener('load', () => {
 
 CATALOG_INDEX = r'''<script>window.addEventListener('load', () => {
  const a=document.querySelector('[data-concept] a');
- const checks=[{name:'all English concepts',ok:document.querySelectorAll('[data-concept]').length===223},
+ const checks=[{name:'all English concepts',ok:document.querySelectorAll('[data-concept]').length===Object.keys(window.TEST_ENGLISH_CONCEPT_IDS).length},
  {name:'local Markdown and Pages HTML links',ok:a.href.endsWith(location.protocol==='file:'?'.md':'.html')},
  {name:'matching Chinese catalog',ok:document.querySelector('[data-language-switch]').href.endsWith('/knowledge-map/catalog.html')}];
  const o=document.createElement('output');o.id='browser-test-result';o.textContent=JSON.stringify(checks);document.body.append(o);
@@ -64,7 +65,10 @@ class EnglishCodeBrowserTests(unittest.TestCase):
             targets=[('code.html',CATALOG),('code/'+Path(row['url']).name,SOURCE),('agent.html',AGENT),('catalog.html',CATALOG_INDEX)]
             for name,probe in targets:
                 page=root/'knowledge-map/en'/name
-                page.write_text(page.read_text().replace('</body>',probe+'</body>'))
+                concept_ids = {row['id']: True for row in build_english_map.dataset()['concepts']}
+                import json
+                bootstrap = '<script>window.TEST_ENGLISH_CONCEPT_IDS=' + json.dumps(concept_ids) + ';</script>'
+                page.write_text(page.read_text().replace('</body>',bootstrap+probe+'</body>'))
             server=ThreadingHTTPServer(('127.0.0.1',0),partial(browser.PagesHandler,directory=str(root)))
             thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
             try:

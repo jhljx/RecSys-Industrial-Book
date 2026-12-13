@@ -1,27 +1,145 @@
 {
-  "推荐漏斗": ["级联式推荐系统", "多阶段推荐链路", "召回粗排精排重排", "召回、粗排、精排、重排", "召回→粗排→精排→重排"],
-  "粗排": ["pre-ranking", "pre-ranking 模型", "pre-rank", "粗排模型"],
-  "精排": ["ranking", "精排模型"],
-  "过滤": ["filtering", "候选过滤", "过滤限流模块"],
-  "协同过滤召回": ["协同过滤", "ItemCF", "UserCF", "collaborative filtering"],
-  "重排": ["re-ranking", "rerank", "重排模型"],
-  "双塔": ["two-tower", "dual encoder", "双塔召回"],
-  "粗排双塔与交互取舍": ["粗排双塔"],
-  "多路召回": ["多个召回通道", "多通道召回", "multi-recall"],
-  "向量检索": ["向量召回索引", "ANN", "approximate nearest neighbor", "近似最近邻"],
-  "冷启动": ["cold start", "新用户", "新物品"],
-  "离在线一致性": ["training-serving consistency", "链路一致性"],
-  "特征时效性": ["feature freshness", "特征新鲜度"],
-  "样本穿越": ["data leakage", "label leakage", "特征穿越"],
-  "在线服务": ["online serving", "serving"],
-  "降级": ["degradation", "fallback", "兜底"],
-  "熔断": ["circuit breaker"],
-  "限流": ["rate limiting", "overload"],
-  "嵌入服务": ["Embedding Server", "embedding service", "向量参数服务"],
-  "模型与数据版本一致性": ["模型版本一致性", "模型索引版本一致性"],
-  "多目标建模": ["多目标融合", "multi-objective", "多任务"],
-  "多样性": ["diversity", "MMR"],
-  "时长预估": ["时长建模", "watch time prediction", "duration modeling"],
-  "偏差": ["bias", "推荐偏差"],
-  "强化学习": ["reinforcement learning", "RL"]
+  "推荐漏斗": [
+    "级联式推荐系统",
+    "多阶段推荐链路",
+    "召回粗排精排重排",
+    "召回、粗排、精排、重排",
+    "召回→粗排→精排→重排"
+  ],
+  "粗排": [
+    "pre-ranking",
+    "pre-ranking 模型",
+    "pre-rank",
+    "粗排模型"
+  ],
+  "精排": [
+    "ranking",
+    "精排模型"
+  ],
+  "过滤": [
+    "filtering",
+    "候选过滤",
+    "过滤限流模块"
+  ],
+  "协同过滤召回": [
+    "协同过滤",
+    "ItemCF",
+    "UserCF",
+    "collaborative filtering"
+  ],
+  "重排": [
+    "re-ranking",
+    "rerank",
+    "重排模型"
+  ],
+  "双塔": [
+    "two-tower",
+    "dual encoder",
+    "双塔召回"
+  ],
+  "粗排双塔与交互取舍": [
+    "粗排双塔"
+  ],
+  "多路召回": [
+    "多个召回通道",
+    "多通道召回",
+    "multi-recall"
+  ],
+  "向量检索": [
+    "向量召回索引",
+    "ANN",
+    "approximate nearest neighbor",
+    "近似最近邻"
+  ],
+  "冷启动": [
+    "cold start",
+    "新用户",
+    "新物品"
+  ],
+  "离在线一致性": [
+    "training-serving consistency",
+    "链路一致性"
+  ],
+  "特征时效性": [
+    "feature freshness",
+    "特征新鲜度"
+  ],
+  "样本穿越": [
+    "data leakage",
+    "label leakage",
+    "特征穿越"
+  ],
+  "在线服务": [
+    "online serving",
+    "serving"
+  ],
+  "降级": [
+    "degradation",
+    "fallback",
+    "兜底"
+  ],
+  "熔断": [
+    "circuit breaker"
+  ],
+  "限流": [
+    "rate limiting",
+    "overload"
+  ],
+  "嵌入服务": [
+    "Embedding Server",
+    "embedding service",
+    "向量参数服务"
+  ],
+  "模型与数据版本一致性": [
+    "模型版本一致性",
+    "模型索引版本一致性"
+  ],
+  "多目标建模": [
+    "多目标融合",
+    "multi-objective",
+    "多任务"
+  ],
+  "多样性": [
+    "diversity",
+    "MMR"
+  ],
+  "时长预估": [
+    "时长建模",
+    "watch time prediction",
+    "duration modeling"
+  ],
+  "偏差": [
+    "bias",
+    "推荐偏差"
+  ],
+  "强化学习": [
+    "reinforcement learning",
+    "RL"
+  ],
+  "多目标感知Attention建模": [
+    "task self-attention",
+    "task attention",
+    "跨任务自注意力",
+    "任务Token注意力"
+  ],
+  "多场景建模": [
+    "multi-scenario modeling",
+    "multi-domain multi-task",
+    "多域多任务"
+  ],
+  "梯度冲突优化": [
+    "gradient conflict",
+    "gradient surgery",
+    "梯度冲突"
+  ],
+  "STEM前向共享与反向隔离": [
+    "STEM",
+    "All Forward Task-specific Backward",
+    "STEM梯度阻断"
+  ],
+  "CAGrad平均梯度附近的冲突规避": [
+    "CAGrad",
+    "conflict-averse gradient descent",
+    "平均梯度信赖域"
+  ]
 }

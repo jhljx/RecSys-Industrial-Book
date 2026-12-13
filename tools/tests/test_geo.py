@@ -44,7 +44,7 @@ class GeoTest(unittest.TestCase):
             self.assertEqual(expected, json.loads((ROOT / '_data' / (name + '.json')).read_text()))
         for language, prefix in [('zh', 'knowledge/concepts/'), ('en', 'locales/en/knowledge/concepts/')]:
             cards = {p: v for p, v in self.rows.items() if p.startswith(prefix) and p.endswith('.md')}
-            self.assertEqual(223, len(cards))
+            self.assertEqual({p.relative_to(ROOT).as_posix() for p in (ROOT / prefix).glob("*.md")}, set(cards))
             for source, row in cards.items():
                 graph = row['jsonld']['@graph']
                 term, article = graph

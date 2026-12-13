@@ -182,6 +182,38 @@
 | tin-temporal-correlation | TIN 语义时间相关 | 20 | din-local-activation |
 | twin-search-consistency | TWIN 两阶段一致性 | 20 | sim-two-stage-search |
 | twin-v2-lifetime-compression | TWIN-V2 终身压缩 | 20 | twin-search-consistency |
+| ch21-adatt-local-fusion | AdaTT跨任务融合与本地专家路径 | 21 | multi-task-experts |
+| ch21-ads-aligned-attention | ADS逐位置匹配与CTR监督 | 21 | ch21-ads-chunk-query |
+| ch21-ads-chunk-query | ADS的PCRG多查询与分块预算 | 21 | ch21-ads-sequence-transform |
+| ch21-ads-sequence-transform | ADS的PSRG场景序列变换 | 21 | target-attention-ranking |
+| ch21-aesm2-expert-selection | AESM²专属与共享专家自动选择 | 21 | multi-task-experts |
+| ch21-aft-adversarial-transfer | AFT跨域偏好转换与对抗负样本 | 21 | target-attention-ranking |
+| ch21-aitm-stage-transfer | AITM阶段向量传递与预期校准 | 21 | multi-task-experts |
+| ch21-cagrad-average-trust-region | CAGrad平均梯度附近的冲突规避 | 21 | ch21-mgda-common-descent |
+| ch21-dcmt-mirror-prior | DCMT镜像反事实与互补先验 | 21 | ch21-escm2-risk-correction |
+| ch21-dmt-utility-bias | DMT多行为兴趣与效用偏差分离 | 21 | target-attention-ranking |
+| ch21-escm2-risk-correction | ESCM²的IPS与DR风险校正 | 21 | ch21-esmm-product-supervision |
+| ch21-esmm-product-supervision | ESMM乘积监督与CVR标签边界 | 21 | multi-task-experts |
+| ch21-famo-relative-improvement | FAMO相对损失改善与低成本权重更新 | 21 | multi-objective |
+| ch21-gradnorm-training-rate | GradNorm梯度规模与训练速度平衡 | 21 | multi-objective |
+| ch21-hierrec-implicit-scenario | HierRec显式与隐式场景参数生成 | 21 | feature-crossing-deep-ranking |
+| ch21-hinet-hierarchical-extraction | HiNet先场景后任务的信息提取 | 21 | multi-task-experts |
+| ch21-hmoe-label-space | HMoE标签空间融合与场景梯度约束 | 21 | multi-task-experts |
+| ch21-home-hierarchical-experts | HoME任务层次与专家有效训练 | 21 | multi-task-experts |
+| ch21-m2m-scenario-meta | M2M场景元参数与广告主目标 | 21 | multi-task-experts |
+| ch21-m3oe-three-views | M³oE共享域任务三视角融合 | 21 | multi-task-experts |
+| ch21-mgda-common-descent | MGDA最小范数梯度组合 | 21 | multi-objective |
+| ch21-mlora-frozen-backbone | MLoRA冻结共享主干与域低秩增量 | 21 | feature-crossing-deep-ranking |
+| ch21-mmfi-interaction-attention | MMFI场景任务感知特征交互 | 21 | feature-crossing-deep-ranking |
+| ch21-multilora-partition-fusion | MultiLoRA自然域与辅助域融合 | 21 | ch21-mlora-frozen-backbone |
+| ch21-pcgrad-pairwise-projection | PCGrad负内积梯度投影 | 21 | multi-objective |
+| ch21-resflow-directed-residual | ResFlow有向残差与Logit单调约束 | 21 | ch21-aitm-stage-transfer |
+| ch21-sass-scenario-vectors | SASS跨场景对比与专属向量库 | 21 | two-tower |
+| ch21-snr-routing | SNR稀疏子网络路由 | 21 | multi-task-experts |
+| ch21-star-domain-state | STAR参数组合与分区归一化 | 21 | multi-task-experts |
+| ch21-stem-forward-backward | STEM前向共享与反向隔离 | 21 | multi-task-experts |
+| ch21-task-token-attention | 任务Token注意力与预测残差 | 21 | multi-task-experts |
+| ch21-uncertainty-loss-weight | 同方差不确定性任务权重 | 21 | multi-objective |
 | asmol-all-scenario-learning | ASMOL 全场景目标与选择性蒸馏 | 22 | cascade-selection-bias |
 | cascade-rank-final-training | 粗排 Rank/Final 双目标训练 | 22 | cascade-selection-bias, pre-ranking-chain-consistency |
 | cascade-recall-serving | 级联召回的双塔复用与版本约束 | 22 | cascade-rank-final-training, vector-retrieval, version-consistency |

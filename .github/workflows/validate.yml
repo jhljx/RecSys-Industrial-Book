@@ -10,6 +10,32 @@ permissions:
   contents: read
 
 jobs:
+  chapter-21-cpu:
+    name: Chapter 21 model and gradient checks (CPU)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU teaching dependencies
+        run: |
+          pip install 'numpy>=1.26,<3'
+          pip install 'torch>=2.7,<3' --index-url https://download.pytorch.org/whl/cpu
+      - name: Run chapter model and boundary tests
+        working-directory: ch21 多目标与多场景建模/code
+        env:
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: python3 -m unittest discover -s . -p 'test*.py' -v
+      - name: Run the complete synthetic-data smoke path
+        working-directory: ch21 多目标与多场景建模/code
+        env:
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: python3 verify_all.py --smoke
+
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 25
@@ -66,7 +92,9 @@ jobs:
       - name: Check README released status
         run: |
           python3 tools/build_readme_status.py
-          git diff --exit-code -- README.md
+          git diff --exit-code -- README.md README.en.md
+      - name: Check site coverage for every released chapter
+        run: python3 tools/check_chapter_site.py --all-released
       - name: Build local PDF index and enforce retrieval quality (index is required by repository tests)
         run: |
           python3 tools/recsys_agent.py index

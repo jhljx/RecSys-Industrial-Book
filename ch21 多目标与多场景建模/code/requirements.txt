@@ -1,0 +1,2 @@
+# Python >=3.10; no datasets, network calls, CUDA or third-party solver required.
+torch>=2.7,<3

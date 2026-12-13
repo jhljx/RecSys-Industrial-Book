@@ -1,0 +1,1605 @@
+{
+  "chapter": 21,
+  "status": "verified independent CPU teaching paths",
+  "environment": {
+    "python": "3.12.7",
+    "torch": "2.7.1",
+    "device": "CPU",
+    "threads": 1
+  },
+  "mechanism_tests": 34,
+  "python_sources": 36,
+  "independent_scripts": 30,
+  "variants": 36,
+  "smoke_steps_per_stage": 4,
+  "training_steps_per_stage": 20,
+  "invalid_steps_exit_code": 2,
+  "smoke": [
+    {
+      "method": "snr_trans",
+      "first_objective": 2.061946,
+      "last_objective": 1.839816,
+      "updated_tensors": 34,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.62025,
+      "heldout_task_bce": [
+        0.70723,
+        0.59258,
+        0.56094
+      ],
+      "heldout_scene_bce": {
+        "0": 0.59759,
+        "1": 0.65327,
+        "2": 0.60989
+      },
+      "entry": "ch01_multitask/snr.py"
+    },
+    {
+      "method": "snr_aver",
+      "first_objective": 2.174294,
+      "last_objective": 1.899872,
+      "updated_tensors": 25,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.62598,
+      "heldout_task_bce": [
+        0.69028,
+        0.61052,
+        0.57715
+      ],
+      "heldout_scene_bce": {
+        "0": 0.6106,
+        "1": 0.64855,
+        "2": 0.6188
+      },
+      "entry": "ch01_multitask/snr.py"
+    },
+    {
+      "method": "adatt_sp",
+      "first_objective": 2.138767,
+      "last_objective": 1.675152,
+      "updated_tensors": 74,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.56379,
+      "heldout_task_bce": [
+        0.68775,
+        0.57251,
+        0.43112
+      ],
+      "heldout_scene_bce": {
+        "0": 0.5034,
+        "1": 0.63705,
+        "2": 0.55093
+      },
+      "entry": "ch01_multitask/adatt.py"
+    },
+    {
+      "method": "adatt",
+      "first_objective": 2.122345,
+      "last_objective": 1.750597,
+      "updated_tensors": 92,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.62318,
+      "heldout_task_bce": [
+        0.70256,
+        0.61997,
+        0.54701
+      ],
+      "heldout_scene_bce": {
+        "0": 0.55415,
+        "1": 0.73155,
+        "2": 0.58384
+      },
+      "entry": "ch01_multitask/adatt.py"
+    },
+    {
+      "method": "stem",
+      "first_objective": 2.112505,
+      "last_objective": 1.889532,
+      "updated_tensors": 54,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.62216,
+      "heldout_task_bce": [
+        0.68325,
+        0.62428,
+        0.55895
+      ],
+      "heldout_scene_bce": {
+        "0": 0.61429,
+        "1": 0.63621,
+        "2": 0.61597
+      },
+      "entry": "ch01_multitask/stem.py"
+    },
+    {
+      "method": "home",
+      "first_objective": 2.062175,
+      "last_objective": 1.538562,
+      "updated_tensors": 156,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.62591,
+      "heldout_task_bce": [
+        0.68537,
+        0.60378,
+        0.58857
+      ],
+      "heldout_scene_bce": {
+        "0": 0.61782,
+        "1": 0.64568,
+        "2": 0.61422
+      },
+      "entry": "ch01_multitask/home.py"
+    },
+    {
+      "method": "esmm",
+      "first_objective": 1.195394,
+      "last_objective": 1.12567,
+      "updated_tensors": 10,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 0.67983,
+      "heldout_bce": 0.65639,
+      "heldout_task_bce": [
+        0.71733,
+        0.67982,
+        0.572
+      ],
+      "heldout_scene_bce": {
+        "0": 0.60115,
+        "1": 0.74027,
+        "2": 0.62774
+      },
+      "entry": "ch01_multitask/esmm.py"
+    },
+    {
+      "method": "escm2_ips",
+      "first_objective": 1.842692,
+      "last_objective": 1.78991,
+      "updated_tensors": 10,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 0.6874,
+      "heldout_bce": 0.65533,
+      "heldout_task_bce": [
+        0.71428,
+        0.6874,
+        0.5643
+      ],
+      "heldout_scene_bce": {
+        "0": 0.6002,
+        "1": 0.74,
+        "2": 0.62578
+      },
+      "entry": "ch01_multitask/escm2.py"
+    },
+    {
+      "method": "escm2_dr",
+      "first_objective": 1.9209,
+      "last_objective": 1.803632,
+      "updated_tensors": 14,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 0.684,
+      "heldout_bce": 0.65314,
+      "heldout_task_bce": [
+        0.71341,
+        0.684,
+        0.56202
+      ],
+      "heldout_scene_bce": {
+        "0": 0.59641,
+        "1": 0.73775,
+        "2": 0.62526
+      },
+      "entry": "ch01_multitask/escm2.py"
+    },
+    {
+      "method": "dcmt",
+      "first_objective": 2.848182,
+      "last_objective": 2.448556,
+      "updated_tensors": 17,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 0.79887,
+      "heldout_bce": 0.70982,
+      "heldout_task_bce": [
+        0.711,
+        0.79887,
+        0.6196
+      ],
+      "heldout_scene_bce": {
+        "0": 0.61673,
+        "1": 0.86026,
+        "2": 0.65249
+      },
+      "complement_error": 0.10498,
+      "entry": "ch01_multitask/dcmt.py"
+    },
+    {
+      "method": "dmt",
+      "first_objective": 1.936548,
+      "last_objective": 1.51944,
+      "updated_tensors": 95,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.57258,
+      "heldout_task_bce": [
+        0.6716,
+        0.57831,
+        0.46782
+      ],
+      "heldout_scene_bce": {
+        "0": 0.46311,
+        "1": 0.67857,
+        "2": 0.57605
+      },
+      "entry": "ch02_task_relations/dmt.py"
+    },
+    {
+      "method": "aitm",
+      "first_objective": 2.248891,
+      "last_objective": 1.836688,
+      "updated_tensors": 38,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.61303,
+      "heldout_task_bce": [
+        0.7327,
+        0.55185,
+        0.55456
+      ],
+      "heldout_scene_bce": {
+        "0": 0.58589,
+        "1": 0.64684,
+        "2": 0.60637
+      },
+      "entry": "ch02_task_relations/aitm.py"
+    },
+    {
+      "method": "resflow",
+      "first_objective": 1.932402,
+      "last_objective": 1.543225,
+      "updated_tensors": 18,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.61659,
+      "heldout_task_bce": [
+        0.69155,
+        0.6001,
+        0.55813
+      ],
+      "heldout_scene_bce": {
+        "0": 0.51459,
+        "1": 0.72228,
+        "2": 0.61291
+      },
+      "entry": "ch02_task_relations/resflow.py"
+    },
+    {
+      "method": "resflow_monotonic",
+      "first_objective": 1.931733,
+      "last_objective": 1.542966,
+      "updated_tensors": 18,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.61608,
+      "heldout_task_bce": [
+        0.69136,
+        0.5997,
+        0.55718
+      ],
+      "heldout_scene_bce": {
+        "0": 0.51407,
+        "1": 0.72264,
+        "2": 0.61153
+      },
+      "entry": "ch02_task_relations/resflow.py"
+    },
+    {
+      "method": "task_attention",
+      "first_objective": 2.272977,
+      "last_objective": 1.891636,
+      "updated_tensors": 50,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.61018,
+      "heldout_task_bce": [
+        0.69809,
+        0.59638,
+        0.53606
+      ],
+      "heldout_scene_bce": {
+        "0": 0.58908,
+        "1": 0.64036,
+        "2": 0.60109
+      },
+      "residual_norm": 2.58216,
+      "entry": "ch02_task_relations/task_attention.py"
+    },
+    {
+      "method": "hmoe",
+      "first_objective": 0.687326,
+      "last_objective": 0.669611,
+      "updated_tensors": 32,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 0.74441,
+      "heldout_task_bce": [
+        0.74441
+      ],
+      "heldout_scene_bce": {
+        "0": 0.71908,
+        "1": 0.75098,
+        "2": 0.76317
+      },
+      "entry": "ch03_multiscenario/hmoe.py"
+    },
+    {
+      "method": "star",
+      "first_objective": 0.687531,
+      "last_objective": 0.586515,
+      "updated_tensors": 17,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 0.77009,
+      "heldout_task_bce": [
+        0.77009
+      ],
+      "heldout_scene_bce": {
+        "0": 0.74019,
+        "1": 0.81376,
+        "2": 0.75631
+      },
+      "entry": "ch03_multiscenario/star.py"
+    },
+    {
+      "method": "hierrec",
+      "first_objective": 0.690462,
+      "last_objective": 0.583019,
+      "updated_tensors": 19,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 1.06873,
+      "heldout_task_bce": [
+        1.06873
+      ],
+      "heldout_scene_bce": {
+        "0": 1.29848,
+        "1": 1.03169,
+        "2": 0.87603
+      },
+      "entry": "ch03_multiscenario/hierrec.py"
+    },
+    {
+      "method": "ads",
+      "first_objective": 0.684769,
+      "last_objective": 0.611434,
+      "updated_tensors": 21,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 0.78667,
+      "heldout_task_bce": [
+        0.78667
+      ],
+      "heldout_scene_bce": {
+        "0": 0.77453,
+        "1": 0.81078,
+        "2": 0.7747
+      },
+      "entry": "ch03_multiscenario/ads.py"
+    },
+    {
+      "method": "mlora",
+      "first_objective": 0.632641,
+      "last_objective": 0.626649,
+      "updated_tensors": 4,
+      "pretrain": {
+        "first_objective": 0.682756,
+        "last_objective": 0.643944,
+        "updated_tensors": 4
+      },
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 0.70032,
+      "heldout_task_bce": [
+        0.70032
+      ],
+      "heldout_scene_bce": {
+        "0": 0.67853,
+        "1": 0.72325,
+        "2": 0.69919
+      },
+      "entry": "ch03_multiscenario/mlora.py"
+    },
+    {
+      "method": "multilora",
+      "stages": [
+        {
+          "stage": "pretrain",
+          "direction": "natural",
+          "first_objective": 0.723053,
+          "last_objective": 0.677457,
+          "updated_tensors": 6
+        },
+        {
+          "stage": "adapt",
+          "direction": "natural",
+          "first_objective": 0.6604,
+          "last_objective": 0.639346,
+          "updated_tensors": 12
+        },
+        {
+          "stage": "adapt",
+          "direction": "auxiliary",
+          "first_objective": 0.660531,
+          "last_objective": 0.643075,
+          "updated_tensors": 12
+        },
+        {
+          "stage": "fusion",
+          "direction": "natural",
+          "first_objective": 0.667621,
+          "last_objective": 0.642305,
+          "updated_tensors": 8
+        }
+      ],
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 0.71251,
+      "heldout_task_bce": [
+        0.71251
+      ],
+      "heldout_scene_bce": {
+        "0": 0.71668,
+        "1": 0.70505,
+        "2": 0.71581
+      },
+      "entry": "ch03_multiscenario/multilora.py"
+    },
+    {
+      "method": "aft",
+      "first_D_G_MMD": [
+        0.6919639706611633,
+        0.002880335785448551,
+        0.40490978956222534
+      ],
+      "last_D_G_MMD": [
+        0.7249445915222168,
+        -0.008427780121564865,
+        0.4057582914829254
+      ],
+      "chapter_formula_loss": -0.24809005856513977,
+      "inference_shape": [
+        72,
+        16
+      ],
+      "entry": "ch03_multiscenario/aft.py"
+    },
+    {
+      "method": "sass",
+      "pretrain": {
+        "first_objective": 6.9725,
+        "last_objective": 3.370659,
+        "updated_tensors": 82
+      },
+      "finetune": {
+        "first_objective": 0.378753,
+        "last_objective": 0.303992,
+        "updated_tensors": 82
+      },
+      "mean_positive_cosine": 0.90802,
+      "entry": "ch03_multiscenario/sass.py"
+    },
+    {
+      "method": "m2m",
+      "first_objective": 5.703541,
+      "last_objective": 0.075282,
+      "updated_tensors": 75,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_poisson_nll": 1.89536,
+      "min_rate": 1.04134,
+      "entry": "ch04_joint_modeling/m2m.py"
+    },
+    {
+      "method": "aesm2",
+      "first_objective": 2.136004,
+      "last_objective": 1.871358,
+      "updated_tensors": 80,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.59393,
+      "heldout_task_bce": [
+        0.68411,
+        0.59683,
+        0.50086
+      ],
+      "heldout_scene_bce": {
+        "0": 0.57312,
+        "1": 0.62081,
+        "2": 0.58787
+      },
+      "entry": "ch04_joint_modeling/aesm2.py"
+    },
+    {
+      "method": "hinet",
+      "first_objective": 5.662847,
+      "last_objective": 4.898034,
+      "updated_tensors": 197,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.61317,
+      "heldout_task_bce": [
+        0.72721,
+        0.59229,
+        0.52
+      ],
+      "heldout_scene_bce": {
+        "0": 0.57193,
+        "1": 0.64336,
+        "2": 0.62422
+      },
+      "entry": "ch04_joint_modeling/hinet.py"
+    },
+    {
+      "method": "m3oe",
+      "first_objective": 2.114449,
+      "last_objective": 1.548984,
+      "updated_tensors": 104,
+      "fusion_update": {
+        "first_objective": 1.438888,
+        "last_objective": 1.436386,
+        "updated_tensors": 4
+      },
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.58585,
+      "heldout_task_bce": [
+        0.78699,
+        0.54563,
+        0.42494
+      ],
+      "heldout_scene_bce": {
+        "0": 0.52153,
+        "1": 0.65083,
+        "2": 0.5852
+      },
+      "entry": "ch04_joint_modeling/m3oe.py"
+    },
+    {
+      "method": "mmfi",
+      "first_objective": 2.031063,
+      "last_objective": 1.861077,
+      "updated_tensors": 138,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.63324,
+      "heldout_task_bce": [
+        0.70423,
+        0.63121,
+        0.56428
+      ],
+      "heldout_scene_bce": {
+        "0": 0.61662,
+        "1": 0.64801,
+        "2": 0.63508
+      },
+      "entry": "ch04_joint_modeling/mmfi.py"
+    },
+    {
+      "method": "mmfi_hard",
+      "first_objective": 2.021302,
+      "last_objective": 1.875003,
+      "updated_tensors": 102,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.62871,
+      "heldout_task_bce": [
+        0.69022,
+        0.64182,
+        0.55408
+      ],
+      "heldout_scene_bce": {
+        "0": 0.61236,
+        "1": 0.64202,
+        "2": 0.63174
+      },
+      "entry": "ch04_joint_modeling/mmfi.py"
+    },
+    {
+      "method": "uncertainty",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        1.3140403032302856
+      ],
+      "final_classification_losses": [
+        0.68937748670578,
+        0.5529382228851318,
+        0.7669748067855835
+      ],
+      "weights": [
+        0.9609948396682739,
+        0.9620528817176819,
+        0.4826758801937103
+      ],
+      "entry": "ch05_optimization/uncertainty.py"
+    },
+    {
+      "method": "gradnorm",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7116454243659973,
+        0.6099350452423096,
+        0.7166919708251953
+      ],
+      "weights": [
+        1.0193010568618774,
+        0.9931007027626038,
+        0.9875984191894531
+      ],
+      "entry": "ch05_optimization/gradnorm.py"
+    },
+    {
+      "method": "famo",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.714989185333252,
+        0.6201890707015991,
+        0.7407628893852234
+      ],
+      "weights": [
+        0.32078447937965393,
+        0.3697222173213959,
+        0.3094933331012726
+      ],
+      "xi": [
+        0.0002268481330247596,
+        -3.378310793777928e-05,
+        -0.00019306504691485316
+      ],
+      "entry": "ch05_optimization/famo.py"
+    },
+    {
+      "method": "mgda",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7132120132446289,
+        0.6135991811752319,
+        0.7249586582183838
+      ],
+      "norm": 0.09910520911216736,
+      "gap": 3.963931266559584e-11,
+      "weights": [
+        0.7617704272270203,
+        0.1828099489212036,
+        0.05541963502764702
+      ],
+      "entry": "ch05_optimization/mgda.py"
+    },
+    {
+      "method": "mgda_ub",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7135308384895325,
+        0.6128935813903809,
+        0.7228720784187317
+      ],
+      "norm": 0.13180816173553467,
+      "gap": 4.188078839891668e-10,
+      "weights": [
+        0.27259570360183716,
+        0.38179048895835876,
+        0.3456138074398041
+      ],
+      "entry": "ch05_optimization/mgda.py"
+    },
+    {
+      "method": "pcgrad",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7134220004081726,
+        0.6128501892089844,
+        0.7226306796073914
+      ],
+      "norm": 0.1393023431301117,
+      "gap": 0.0,
+      "weights": null,
+      "entry": "ch05_optimization/pcgrad.py"
+    },
+    {
+      "method": "cagrad",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.712822437286377,
+        0.6129965782165527,
+        0.7224083542823792
+      ],
+      "norm": 0.16084901988506317,
+      "gap": 0.0,
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entry": "ch05_optimization/cagrad.py"
+    }
+  ],
+  "training": [
+    {
+      "method": "snr_trans",
+      "first_objective": 2.061946,
+      "last_objective": 1.231129,
+      "updated_tensors": 34,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.81254,
+      "heldout_task_bce": [
+        0.96246,
+        0.67621,
+        0.79895
+      ],
+      "heldout_scene_bce": {
+        "0": 0.85839,
+        "1": 0.86855,
+        "2": 0.71068
+      },
+      "entry": "ch01_multitask/snr.py"
+    },
+    {
+      "method": "snr_aver",
+      "first_objective": 2.174294,
+      "last_objective": 0.981054,
+      "updated_tensors": 25,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.78635,
+      "heldout_task_bce": [
+        0.82681,
+        0.83718,
+        0.69506
+      ],
+      "heldout_scene_bce": {
+        "0": 0.67549,
+        "1": 0.94172,
+        "2": 0.74183
+      },
+      "entry": "ch01_multitask/snr.py"
+    },
+    {
+      "method": "adatt_sp",
+      "first_objective": 2.138767,
+      "last_objective": 0.488969,
+      "updated_tensors": 74,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 2.95663,
+      "heldout_task_bce": [
+        3.99495,
+        2.13594,
+        2.73901
+      ],
+      "heldout_scene_bce": {
+        "0": 3.26298,
+        "1": 3.62626,
+        "2": 1.98065
+      },
+      "entry": "ch01_multitask/adatt.py"
+    },
+    {
+      "method": "adatt",
+      "first_objective": 2.122345,
+      "last_objective": 0.458535,
+      "updated_tensors": 92,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 4.45322,
+      "heldout_task_bce": [
+        5.73881,
+        4.15909,
+        3.46177
+      ],
+      "heldout_scene_bce": {
+        "0": 5.28224,
+        "1": 5.59193,
+        "2": 2.48549
+      },
+      "entry": "ch01_multitask/adatt.py"
+    },
+    {
+      "method": "stem",
+      "first_objective": 2.112505,
+      "last_objective": 0.229765,
+      "updated_tensors": 54,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 2.36382,
+      "heldout_task_bce": [
+        4.00909,
+        1.61301,
+        1.46935
+      ],
+      "heldout_scene_bce": {
+        "0": 3.39874,
+        "1": 2.18991,
+        "2": 1.50281
+      },
+      "entry": "ch01_multitask/stem.py"
+    },
+    {
+      "method": "home",
+      "first_objective": 2.062175,
+      "last_objective": 0.015745,
+      "updated_tensors": 156,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 4.19878,
+      "heldout_task_bce": [
+        7.04205,
+        3.64571,
+        1.9086
+      ],
+      "heldout_scene_bce": {
+        "0": 6.58998,
+        "1": 2.82634,
+        "2": 3.18004
+      },
+      "entry": "ch01_multitask/home.py"
+    },
+    {
+      "method": "esmm",
+      "first_objective": 1.195394,
+      "last_objective": 0.917033,
+      "updated_tensors": 10,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 0.93234,
+      "heldout_bce": 0.84316,
+      "heldout_task_bce": [
+        0.87498,
+        0.93234,
+        0.72216
+      ],
+      "heldout_scene_bce": {
+        "0": 0.92824,
+        "1": 0.87754,
+        "2": 0.72369
+      },
+      "entry": "ch01_multitask/esmm.py"
+    },
+    {
+      "method": "escm2_ips",
+      "first_objective": 1.842692,
+      "last_objective": 1.2567,
+      "updated_tensors": 10,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 1.39586,
+      "heldout_bce": 1.01239,
+      "heldout_task_bce": [
+        0.89141,
+        1.39586,
+        0.74991
+      ],
+      "heldout_scene_bce": {
+        "0": 1.06044,
+        "1": 1.10635,
+        "2": 0.87039
+      },
+      "entry": "ch01_multitask/escm2.py"
+    },
+    {
+      "method": "escm2_dr",
+      "first_objective": 1.9209,
+      "last_objective": 1.36229,
+      "updated_tensors": 14,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 1.30239,
+      "heldout_bce": 0.97385,
+      "heldout_task_bce": [
+        0.88908,
+        1.30239,
+        0.73008
+      ],
+      "heldout_scene_bce": {
+        "0": 1.01575,
+        "1": 1.05904,
+        "2": 0.84675
+      },
+      "entry": "ch01_multitask/escm2.py"
+    },
+    {
+      "method": "dcmt",
+      "first_objective": 2.848182,
+      "last_objective": 1.442256,
+      "updated_tensors": 17,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "oracle_cvr_bce": 1.10257,
+      "heldout_bce": 0.90164,
+      "heldout_task_bce": [
+        0.89026,
+        1.10257,
+        0.71209
+      ],
+      "heldout_scene_bce": {
+        "0": 0.97627,
+        "1": 0.94177,
+        "2": 0.78689
+      },
+      "complement_error": 0.38618,
+      "entry": "ch01_multitask/dcmt.py"
+    },
+    {
+      "method": "dmt",
+      "first_objective": 1.936548,
+      "last_objective": 0.114951,
+      "updated_tensors": 95,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 6.66584,
+      "heldout_task_bce": [
+        12.98259,
+        3.37638,
+        3.63855
+      ],
+      "heldout_scene_bce": {
+        "0": 5.29383,
+        "1": 6.96326,
+        "2": 7.74043
+      },
+      "entry": "ch02_task_relations/dmt.py"
+    },
+    {
+      "method": "aitm",
+      "first_objective": 2.248891,
+      "last_objective": 0.888828,
+      "updated_tensors": 38,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 2.04744,
+      "heldout_task_bce": [
+        0.93332,
+        2.54266,
+        2.66634
+      ],
+      "heldout_scene_bce": {
+        "0": 1.51522,
+        "1": 3.81078,
+        "2": 0.81634
+      },
+      "entry": "ch02_task_relations/aitm.py"
+    },
+    {
+      "method": "resflow",
+      "first_objective": 1.932402,
+      "last_objective": 1.115174,
+      "updated_tensors": 18,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.6853,
+      "heldout_task_bce": [
+        0.72929,
+        0.72928,
+        0.59734
+      ],
+      "heldout_scene_bce": {
+        "0": 0.61943,
+        "1": 0.78162,
+        "2": 0.65486
+      },
+      "entry": "ch02_task_relations/resflow.py"
+    },
+    {
+      "method": "resflow_monotonic",
+      "first_objective": 1.931733,
+      "last_objective": 1.156325,
+      "updated_tensors": 18,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.68449,
+      "heldout_task_bce": [
+        0.72422,
+        0.6874,
+        0.64185
+      ],
+      "heldout_scene_bce": {
+        "0": 0.6123,
+        "1": 0.77641,
+        "2": 0.66477
+      },
+      "entry": "ch02_task_relations/resflow.py"
+    },
+    {
+      "method": "task_attention",
+      "first_objective": 2.272977,
+      "last_objective": 0.669171,
+      "updated_tensors": 50,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 1.15627,
+      "heldout_task_bce": [
+        1.49703,
+        0.96832,
+        1.00347
+      ],
+      "heldout_scene_bce": {
+        "0": 1.01303,
+        "1": 1.32083,
+        "2": 1.13497
+      },
+      "residual_norm": 18.99662,
+      "entry": "ch02_task_relations/task_attention.py"
+    },
+    {
+      "method": "hmoe",
+      "first_objective": 0.687326,
+      "last_objective": 0.471529,
+      "updated_tensors": 32,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 1.18985,
+      "heldout_task_bce": [
+        1.18985
+      ],
+      "heldout_scene_bce": {
+        "0": 1.30275,
+        "1": 1.20956,
+        "2": 1.05725
+      },
+      "entry": "ch03_multiscenario/hmoe.py"
+    },
+    {
+      "method": "star",
+      "first_objective": 0.687531,
+      "last_objective": 0.16957,
+      "updated_tensors": 17,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 1.37961,
+      "heldout_task_bce": [
+        1.37961
+      ],
+      "heldout_scene_bce": {
+        "0": 1.34696,
+        "1": 1.43723,
+        "2": 1.35465
+      },
+      "entry": "ch03_multiscenario/star.py"
+    },
+    {
+      "method": "hierrec",
+      "first_objective": 0.690462,
+      "last_objective": 0.559229,
+      "updated_tensors": 19,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 26.32988,
+      "heldout_task_bce": [
+        26.32988
+      ],
+      "heldout_scene_bce": {
+        "0": 37.91477,
+        "1": 24.96829,
+        "2": 16.10658
+      },
+      "entry": "ch03_multiscenario/hierrec.py"
+    },
+    {
+      "method": "ads",
+      "first_objective": 0.684769,
+      "last_objective": 0.006841,
+      "updated_tensors": 21,
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 3.52112,
+      "heldout_task_bce": [
+        3.52112
+      ],
+      "heldout_scene_bce": {
+        "0": 3.63016,
+        "1": 6.04004,
+        "2": 0.89316
+      },
+      "entry": "ch03_multiscenario/ads.py"
+    },
+    {
+      "method": "mlora",
+      "first_objective": 0.480465,
+      "last_objective": 0.326615,
+      "updated_tensors": 4,
+      "pretrain": {
+        "first_objective": 0.682756,
+        "last_objective": 0.488671,
+        "updated_tensors": 4
+      },
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 0.97135,
+      "heldout_task_bce": [
+        0.97135
+      ],
+      "heldout_scene_bce": {
+        "0": 1.05709,
+        "1": 0.96507,
+        "2": 0.8919
+      },
+      "entry": "ch03_multiscenario/mlora.py"
+    },
+    {
+      "method": "multilora",
+      "stages": [
+        {
+          "stage": "pretrain",
+          "direction": "natural",
+          "first_objective": 0.723053,
+          "last_objective": 0.490649,
+          "updated_tensors": 6
+        },
+        {
+          "stage": "adapt",
+          "direction": "natural",
+          "first_objective": 0.533844,
+          "last_objective": 0.301802,
+          "updated_tensors": 12
+        },
+        {
+          "stage": "adapt",
+          "direction": "auxiliary",
+          "first_objective": 0.538769,
+          "last_objective": 0.3486,
+          "updated_tensors": 12
+        },
+        {
+          "stage": "fusion",
+          "direction": "natural",
+          "first_objective": 0.463449,
+          "last_objective": 0.246985,
+          "updated_tensors": 8
+        }
+      ],
+      "inference_shape": [
+        72,
+        1
+      ],
+      "heldout_bce": 1.05308,
+      "heldout_task_bce": [
+        1.05308
+      ],
+      "heldout_scene_bce": {
+        "0": 1.18012,
+        "1": 0.88474,
+        "2": 1.09439
+      },
+      "entry": "ch03_multiscenario/multilora.py"
+    },
+    {
+      "method": "aft",
+      "first_D_G_MMD": [
+        0.6919639706611633,
+        0.002880335785448551,
+        0.40490978956222534
+      ],
+      "last_D_G_MMD": [
+        0.725105345249176,
+        0.036002323031425476,
+        0.4123906195163727
+      ],
+      "chapter_formula_loss": -0.23907729983329773,
+      "inference_shape": [
+        72,
+        16
+      ],
+      "entry": "ch03_multiscenario/aft.py"
+    },
+    {
+      "method": "sass",
+      "pretrain": {
+        "first_objective": 6.9725,
+        "last_objective": 2.339078,
+        "updated_tensors": 82
+      },
+      "finetune": {
+        "first_objective": 0.36448,
+        "last_objective": 0.206183,
+        "updated_tensors": 82
+      },
+      "mean_positive_cosine": 0.94962,
+      "entry": "ch03_multiscenario/sass.py"
+    },
+    {
+      "method": "m2m",
+      "first_objective": 5.703541,
+      "last_objective": -1.914917,
+      "updated_tensors": 75,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_poisson_nll": 0.9009,
+      "min_rate": 0.34217,
+      "entry": "ch04_joint_modeling/m2m.py"
+    },
+    {
+      "method": "aesm2",
+      "first_objective": 2.136004,
+      "last_objective": 0.73155,
+      "updated_tensors": 80,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 1.31156,
+      "heldout_task_bce": [
+        0.80018,
+        1.15646,
+        1.97804
+      ],
+      "heldout_scene_bce": {
+        "0": 0.87472,
+        "1": 1.30282,
+        "2": 1.75714
+      },
+      "entry": "ch04_joint_modeling/aesm2.py"
+    },
+    {
+      "method": "hinet",
+      "first_objective": 5.662847,
+      "last_objective": 0.081178,
+      "updated_tensors": 197,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 11.33097,
+      "heldout_task_bce": [
+        19.08967,
+        11.16079,
+        3.74246
+      ],
+      "heldout_scene_bce": {
+        "0": 16.15371,
+        "1": 6.3351,
+        "2": 11.50411
+      },
+      "entry": "ch04_joint_modeling/hinet.py"
+    },
+    {
+      "method": "m3oe",
+      "first_objective": 2.114449,
+      "last_objective": 0.299853,
+      "updated_tensors": 104,
+      "fusion_update": {
+        "first_objective": 0.22591,
+        "last_objective": 0.208954,
+        "updated_tensors": 4
+      },
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 1.30957,
+      "heldout_task_bce": [
+        2.1965,
+        1.17316,
+        0.55905
+      ],
+      "heldout_scene_bce": {
+        "0": 0.96339,
+        "1": 1.78922,
+        "2": 1.1761
+      },
+      "entry": "ch04_joint_modeling/m3oe.py"
+    },
+    {
+      "method": "mmfi",
+      "first_objective": 2.031063,
+      "last_objective": 0.831413,
+      "updated_tensors": 138,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.99608,
+      "heldout_task_bce": [
+        1.5214,
+        0.80142,
+        0.66542
+      ],
+      "heldout_scene_bce": {
+        "0": 0.72794,
+        "1": 1.097,
+        "2": 1.16329
+      },
+      "entry": "ch04_joint_modeling/mmfi.py"
+    },
+    {
+      "method": "mmfi_hard",
+      "first_objective": 2.021302,
+      "last_objective": 1.167456,
+      "updated_tensors": 102,
+      "inference_shape": [
+        72,
+        3
+      ],
+      "heldout_bce": 0.74772,
+      "heldout_task_bce": [
+        1.08292,
+        0.73056,
+        0.4297
+      ],
+      "heldout_scene_bce": {
+        "0": 0.87469,
+        "1": 0.76431,
+        "2": 0.60418
+      },
+      "entry": "ch04_joint_modeling/mmfi.py"
+    },
+    {
+      "method": "uncertainty",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        1.3140403032302856
+      ],
+      "final_classification_losses": [
+        0.6303094029426575,
+        0.3594089448451996,
+        0.831288754940033
+      ],
+      "weights": [
+        0.8393242359161377,
+        0.9840414524078369,
+        0.5387009978294373
+      ],
+      "entry": "ch05_optimization/uncertainty.py"
+    },
+    {
+      "method": "gradnorm",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.6957588791847229,
+        0.5546261072158813,
+        0.6006363034248352
+      ],
+      "weights": [
+        1.090907335281372,
+        0.9690735340118408,
+        0.9400191903114319
+      ],
+      "entry": "ch05_optimization/gradnorm.py"
+    },
+    {
+      "method": "famo",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7089812755584717,
+        0.596653401851654,
+        0.6979407668113708
+      ],
+      "weights": [
+        0.31245580315589905,
+        0.3708130419254303,
+        0.3167312443256378
+      ],
+      "xi": [
+        0.0011206984054297209,
+        -0.00013708962069358677,
+        -0.0009836087701842189
+      ],
+      "entry": "ch05_optimization/famo.py"
+    },
+    {
+      "method": "mgda",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7021002769470215,
+        0.5709193348884583,
+        0.6354847550392151
+      ],
+      "norm": 0.0874650701880455,
+      "gap": 1.6791930519677312e-10,
+      "weights": [
+        0.801991879940033,
+        0.17066439986228943,
+        0.027343712747097015
+      ],
+      "entry": "ch05_optimization/mgda.py"
+    },
+    {
+      "method": "mgda_ub",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7032462358474731,
+        0.5672882795333862,
+        0.6256855726242065
+      ],
+      "norm": 0.12244316935539246,
+      "gap": 5.412710560250174e-10,
+      "weights": [
+        0.28831690549850464,
+        0.37774768471717834,
+        0.33393537998199463
+      ],
+      "entry": "ch05_optimization/mgda.py"
+    },
+    {
+      "method": "pcgrad",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7029218673706055,
+        0.567520797252655,
+        0.6250308752059937
+      ],
+      "norm": 0.11998172849416733,
+      "gap": 0.0,
+      "weights": null,
+      "entry": "ch05_optimization/pcgrad.py"
+    },
+    {
+      "method": "cagrad",
+      "initial_task_losses": [
+        0.7166393399238586,
+        0.6265069246292114,
+        0.751899003982544
+      ],
+      "final_classification_losses": [
+        0.7004535794258118,
+        0.5675749778747559,
+        0.6236529350280762
+      ],
+      "norm": 0.1502731293439865,
+      "gap": 0.0,
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "entry": "ch05_optimization/cagrad.py"
+    }
+  ]
+}

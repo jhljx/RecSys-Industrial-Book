@@ -16,7 +16,7 @@ Richer interaction can constrain reuse of candidate precomputation; identify the
 Measure incremental interaction gains, per-candidate latency, and throughput as candidate volume grows.
 
 ## Book evidence
-Original Chinese edition: `第十一章-粗排模型.pdf`, PDF pages 35–38. English preview: `ch11.pdf`, PDF pages 28–31. [English PDF](../../../../editions/en/ch11.pdf#page=28).
+Original Chinese edition: `第十一章-粗排模型.pdf`, PDF pages 35–38. [Chinese PDF](../../../../editions/en/ch11.pdf#page=28). English preview: `ch11.pdf`, PDF pages 28–31. [English PDF](../../../../editions/en/ch11.pdf#page=28).
 
 ## Extended guidance
 Evaluate gains with equal candidate budgets, available features, and measured online resource costs.

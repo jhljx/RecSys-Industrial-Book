@@ -63,6 +63,17 @@
       "multimodal-interest-modeling",
       "context-temporal-prototypes"
     ],
+    "21": [
+      "ch21-snr-routing",
+      "ch21-esmm-product-supervision",
+      "ch21-stem-forward-backward",
+      "ch21-task-token-attention",
+      "ch21-star-domain-state",
+      "ch21-mlora-frozen-backbone",
+      "ch21-aesm2-expert-selection",
+      "ch21-gradnorm-training-rate",
+      "ch21-pcgrad-pairwise-projection"
+    ],
     "23": [
       "duration-modeling",
       "duration-threshold-labels",

@@ -76,7 +76,7 @@ class RecSysAgentTest(unittest.TestCase):
         self.assertFalse(recsys_agent.requests_unreleased_pdf(root, "第十二章已发布PDF第1页"))
         self.assertFalse(recsys_agent.requests_unreleased_pdf(root, "第22章已发布PDF第1页"))
         self.assertFalse(recsys_agent.requests_unreleased_pdf(root, "第二十二章链路一致性建模已发布 PDF 的第 1 页"))
-        self.assertTrue(recsys_agent.requests_unreleased_pdf(root, "第二十一章已发布 PDF 的第 1 页"))
+        self.assertFalse(recsys_agent.requests_unreleased_pdf(root, "第二十一章已发布 PDF 的第 1 页"))
         self.assertFalse(recsys_agent.requests_unreleased_pdf(root, "第26章尚未发布，第5章如何解释链路一致性？"))
 
     def test_eval_allows_configured_top1_misses_but_not_recall_failures(self) -> None:
@@ -189,6 +189,25 @@ class RecSysAgentTest(unittest.TestCase):
         with patch.object(recsys_agent, "load", return_value=chunks):
             ranked = recsys_agent.rank(self.root, "协同过滤召回稀疏交互")
         self.assertEqual(10, ranked[0][1].chapter)
+
+    def test_named_method_uses_curated_span_without_forcing_comparisons(self) -> None:
+        folder = self.root / "knowledge/chapters"
+        folder.mkdir(parents=True)
+        (folder / "ch21.md").write_text("pdf: ch21/book.pdf\n")
+        papers = [{"method": "STEM", "chapter": 21, "pages": [21, 24]},
+                  {"method": "CAGrad", "chapter": 21, "pages": [107, 108]}]
+        (self.root / "knowledge/paper-map.json").write_text(json.dumps({"papers": papers}))
+        self.assertEqual({("book.pdf", page) for page in range(21, 25)},
+                         recsys_agent.named_method_pointers(self.root, "STEM前向共享梯度阻断"))
+        self.assertEqual(set(), recsys_agent.named_method_pointers(self.root, "STEM 与 CAGrad 比较"))
+        self.assertEqual(set(), recsys_agent.named_method_pointers(self.root, "STEMplus"))
+        chunks = [recsys_agent.Chunk("summary", "ch21/book.pdf", "PDF page 109", "title", "CAGrad平均梯度信赖域", 21, "Summary", 109, 109),
+                  recsys_agent.Chunk("method", "ch21/book.pdf", "PDF page 108", "title", "CAGrad", 21, "CAGrad", 108, 108)]
+        with patch.object(recsys_agent, "load", return_value=chunks):
+            self.assertEqual(108, recsys_agent.rank(self.root, "CAGrad平均梯度信赖域")[0][1].page_start)
+        papers.append(dict(papers[0], chapter=6))
+        (self.root / "knowledge/paper-map.json").write_text(json.dumps({"papers": papers}))
+        self.assertEqual(set(), recsys_agent.named_method_pointers(self.root, "STEM"))
 
     def test_exact_concept_title_prefers_curated_pdf_pointer(self) -> None:
         root = TOOLS.parent

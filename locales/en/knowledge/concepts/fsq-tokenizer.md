@@ -18,7 +18,7 @@ Record per-dimension distributions, combination utilization, and quantization er
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 8. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 8–9.
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 8–9. [Chinese PDF](../../../../editions/en/ch09.pdf#page=8).
 
 ## Extended guidance
 Distinguish finite scalar quantization from the engineering effects of simply rounding vector elements.

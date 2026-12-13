@@ -143,6 +143,262 @@
     "code": "/knowledge-map/code/d7bc9bab7b9de002c256.html",
     "summary": "前序阶段既要识别用户反馈，也要保留下游可能偏好的物品；下游未选中不等于已观测到负反馈。"
   },
+  "ch21-adatt-local-fusion": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 18,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/32243111c76cfde73f9f.html",
+    "summary": "本地专家路径给任务保留独立信息来源，但跨任务前向和联合梯度仍可能引入干扰。门控融合权重与本地线性权重相加后不应误当成单一归一化概率分布。"
+  },
+  "ch21-ads-aligned-attention": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 72,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/064dd8dd67b19701bc31.html",
+    "summary": "这里形成T个位置分数，不能误实现成全T×T自注意力；表示生成模块通过CTR监督训练，无需把私有查询当独立标签。"
+  },
+  "ch21-ads-chunk-query": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 70,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/064dd8dd67b19701bc31.html",
+    "summary": "分块把输出规模由T×d_Q降为G×d_Q，节约生成成本也牺牲位置差异。候选相关查询不能当成请求无关的历史预计算。"
+  },
+  "ch21-ads-sequence-transform": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 69,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/064dd8dd67b19701bc31.html",
+    "summary": "一个请求内各行为位置复用同一变换，不代表物品可离线得到唯一场景向量；隐式场景统计改变时，该变换也会改变。"
+  },
+  "ch21-aesm2-expert-selection": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 78,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/19aae5a82323a6c4f65d.html",
+    "summary": "专属和共享使用不同目标，不能把两者都改成均匀负载约束；专家分布归一化轴与最终门控归一化轴也不同。"
+  },
+  "ch21-aft-adversarial-transfer": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 47,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/9c538161704ae60d0f06.html",
+    "summary": "生成器Top-K主要服务训练负样本构造，不能直接等同线上最终推荐。MMD项的符号决定是在拉近还是扩大生成集合与点击集合的距离。"
+  },
+  "ch21-aitm-stage-transfer": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 32,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/614f3a579c7841d4b6b2.html",
+    "summary": "端到端阶段概率应随链路推进非递增，条件转化率不共享这一约束。校准惩罚也不等于结构上严格保证所有样本单调。"
+  },
+  "ch21-cagrad-average-trust-region": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 107,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/18106f0ca8889aca524b.html",
+    "summary": "约束半径控制偏离平均梯度的程度。最差一阶改善的优化不构成所有任务每步都改善的保证；参数范围关系到收敛结论。"
+  },
+  "ch21-dcmt-mirror-prior": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 12,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/451b2a1016facd744529.html",
+    "summary": "镜像标签来自模型先验，不能当成真实反事实观测。互补约束、倾向估计和两侧权重稳定性共同决定能否可靠利用非点击空间。"
+  },
+  "ch21-dmt-utility-bias": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 28,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/95fb2412734f10daff24.html",
+    "summary": "训练使用效用Logit与偏差分量，在线排序使用效用分支。把训练时的展示偏差一起输出，会破坏这种分离；训练损失权重和业务融合权重也不能混用。"
+  },
+  "ch21-escm2-risk-correction": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 7,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/a5b341556fc5c67a5448.html",
+    "summary": "DR插补网络预测的是损失，不是未点击样本的真实转化标签。IPS或DR的无偏结论依赖识别与估计条件，增加反事实损失不能代替这些条件。"
+  },
+  "ch21-esmm-product-supervision": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 5,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/ce5df0935e38eb90786d.html",
+    "summary": "未点击样本的CTCVR标签可以为零，但其点击后转化结果没有被观测。将这些样本直接作为CVR负例会改变目标；全空间训练也不自动证明CVR无偏。"
+  },
+  "ch21-famo-relative-improvement": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 99,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/a48842408910bb7f5237.html",
+    "summary": "对数损失要求正值，Softmax组合权重与最终损失系数不是同一数值；方法节省完整任务梯度存储，但仍需可靠的损失变化测量。"
+  },
+  "ch21-gradnorm-training-rate": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 97,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/42ba0fcb3d2b688f5c05.html",
+    "summary": "测量层与初始损失基准会影响权重解释；目标范数应按常量处理，权重平衡损失不应反过来任意重塑网络参数。"
+  },
+  "ch21-hierrec-implicit-scenario": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 57,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/2f88656f1f8d232a7734.html",
+    "summary": "隐式场景分支提供额外分布视角，不等于自动发现稳定业务分群；增益需要排除参数容量和条件特征泄露。"
+  },
+  "ch21-hinet-hierarchical-extraction": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 83,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/e1ef3af277d85f6d2064.html",
+    "summary": "跨场景交互与场景内多任务学习发生在不同层。把任务专家直接全场景共用，会改变原有隔离边界。"
+  },
+  "ch21-hmoe-label-space": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 40,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/693fd6262be0603d974f.html",
+    "summary": "当前场景样本可读取其他场景塔输出，但不应经这些输出直接更新其他场景专属塔；共享专家仍由各场景自身路径联合训练。"
+  },
+  "ch21-home-hierarchical-experts": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 24,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/f593f7ceb7124031a036.html",
+    "summary": "任务分组决定可访问的知识范围，专家输出稳定性决定这些路径是否真正被训练。层次掩码与两种门控应分别检验，避免把多模块收益归因于单一结构。"
+  },
+  "ch21-m2m-scenario-meta": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 73,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/d34c59ea74dbb424c492.html",
+    "summary": "广告主未来窗口的计量目标与逐曝光CTR不是同一数据口径。元参数生成解决场景适配，泊松损失的适用性仍需按目标分布核验。"
+  },
+  "ch21-m3oe-three-views": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 87,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/693fd6262be0603d974f.html",
+    "summary": "域专家与任务专家提供不同信息源，第二级权重控制视角贡献。不能把视角系数与业务目标权重混为一谈。"
+  },
+  "ch21-mgda-common-descent": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 102,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/25107cc60bb97dfc8980.html",
+    "summary": "零组合对应Pareto驻点条件，不等于每项业务指标达到全局最优。MGDA-UB在共享表示空间求权重，仍需核对映射回参数更新的假设。"
+  },
+  "ch21-mlora-frozen-backbone": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 60,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/ed2c4480b41916b2f474.html",
+    "summary": "秩决定适配容量，冻结边界决定共享知识是否保持。参数节约只计算适配器还不够，域数量和运行分支管理也影响总成本。"
+  },
+  "ch21-mmfi-interaction-attention": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 91,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/67e163d78c834a957bd5.html",
+    "summary": "基础字段交互强度与条件注意力承担不同职责；扩大交互组合数可能增加过拟合与成本，应区分交互建模和额外容量收益。"
+  },
+  "ch21-multilora-partition-fusion": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 64,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/4a3d4bdeac8c1a55af47.html",
+    "summary": "辅助域要提高划分内一致性，同时保留足够样本。增加域数或融合分支不能替代对划分有效性的验证。"
+  },
+  "ch21-pcgrad-pairwise-projection": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 106,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/4bdeabd4fe9419fb1840.html",
+    "summary": "投影顺序与参考梯度选择影响结果；处理负内积不保证多个任务最终都下降，也不代替损失尺度诊断。"
+  },
+  "ch21-resflow-directed-residual": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 35,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/99aa1a944d530e54ccec.html",
+    "summary": "层级和维度对应是加法成立的前提；方向需由任务关系支持。最终残差非正可约束链式端到端概率，中间表示无需统一非正。"
+  },
+  "ch21-sass-scenario-vectors": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 52,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/c396e4791851cd72da5d.html",
+    "summary": "预训练对齐实体不等于抹平场景差异；线上检索使用场景专属向量，全局输出主要提供训练辅助监督。"
+  },
+  "ch21-snr-routing": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 2,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/878583d1cbc29c42ca07.html",
+    "summary": "连接数下降是否转化为部署成本下降，取决于连接中是否含独立变换矩阵。SNR-Trans可删除连接矩阵，SNR-Aver往往需要整个子网络失去有效连接才有明显收益。"
+  },
+  "ch21-star-domain-state": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 43,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/cfff5c618d148467e1b2.html",
+    "summary": "域适配不仅是选择权重，还包括选择归一化统计量。只同步主干而漏掉域状态，会让同一请求在训练与服务中使用不同变换。"
+  },
+  "ch21-stem-forward-backward": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 21,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/279eccd4e1fde7a823d6.html",
+    "summary": "允许信息进入当前预测与允许当前损失改写信息源，是两个不同权限。Stop Gradient隔离后者，共享专家仍接受各任务监督。"
+  },
+  "ch21-task-token-attention": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 37,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/32243111c76cfde73f9f.html",
+    "summary": "注意力轴是任务而非历史位置。权重可以非对称，也不证明任务因果关系；残差映射必须保留各任务分数空间和输出类型。"
+  },
+  "ch21-uncertainty-loss-weight": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 95,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/ecb1ad2b9ef81156b4f3.html",
+    "summary": "学习到的权重反映任务噪声假设与损失形式，不是业务价值。分类与回归推导不同，不应一套系数无差别套用。"
+  },
   "cofars-context-prototype-search": {
     "chapter": 20,
     "pdf": "/ch20 用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf",

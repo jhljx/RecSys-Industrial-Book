@@ -16,7 +16,7 @@ Fixed-window truncation can break session boundaries.
 Define session gaps, cold-start session handling, and cross-session positions; evaluate by session count.
 
 ## Book evidence
-English preview: `ch20.pdf`, PDF pages 14–15. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 17–19. [English PDF](../../../../editions/en/ch20.pdf#page=14).
+English preview: `ch20.pdf`, PDF pages 14–15. Original Chinese edition: `第二十章-用户兴趣与序列建模.pdf`, PDF pages 17–19. [English PDF](../../../../editions/en/ch20.pdf#page=14); [Chinese PDF](../../../../editions/en/ch20.pdf#page=14).
 
 ## Extended guidance
 Truncation should preserve meaningful session boundaries.

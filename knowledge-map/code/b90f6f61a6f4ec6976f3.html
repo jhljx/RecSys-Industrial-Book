@@ -10,7 +10,7 @@
 <main id="main" class="code-page" data-source="ch25 多任务融合/code/ch03_learned_ltr/learned_ltr.py">
 <div class="overline">CH 25 / SOURCE EXAMPLE</div><h1>learned_ltr.py</h1>
 <p class="source-path">ch25 多任务融合/code/ch03_learned_ltr/learned_ltr.py</p>
-<div class="detail-links"><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/ch03_learned_ltr/learned_ltr.py">原始源码 ↗</a><a href="../reader.html#ch25">阅读第 25 章 PDF ↗</a></div>
+<div class="detail-links"><a href="../../knowledge/chapters/ch25.html">章节阅读地图 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/ch03_learned_ltr/learned_ltr.py">原始源码 ↗</a><a href="../reader.html#ch25">阅读第 25 章 PDF ↗</a></div>
 <section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>│   └── learned_ltr.py                §25.4–25.5 全局/动态权重及三类 LTR 目标</p><p>第25章：全局/上下文权重及 Pointwise、Pairwise、Listwise 融合；对应§25.4–25.5。</p>
 <p class="boundary-note">上面来自章节 README 或源码自身的说明，不是自动验证的运行结果，也不能代替 PDF 的书中论断。讲解时请结合实际代码、输入输出与原书页码。</p></section>
 <section class="code-intro" aria-labelledby="structure"><h2 id="structure">源码结构与阅读入口</h2><ol class="symbol-list"><li><a href="#L13"><code>GlobalFusion</code> · 第 13 行</a></li><li><a href="#L23"><code>DynamicFusion</code> · 第 23 行</a></li><li><a href="#L35"><code>LTRFusion</code> · 第 35 行</a></li><li><a href="#L49"><code>ranking_loss</code> · 第 49 行</a><small>只使用已曝光真实反馈；Listwise 用稳定破平局的 P-L 排列似然。</small></li><li><a href="#L72"><code>train</code> · 第 72 行</a></li></ol></section>

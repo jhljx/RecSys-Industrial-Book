@@ -41,7 +41,7 @@ class EnglishNavigationTests(unittest.TestCase):
         self.assertIn('site.data.english_concept_links[page.id]', template)
         expected = catalog.concept_links(self.data, ROOT)
         self.assertEqual(expected, json.loads((ROOT / '_data/english_concept_links.json').read_text()))
-        self.assertEqual(223, len(expected))
+        self.assertEqual(len(self.data['concepts']), len(expected))
         self.assertTrue(all(c['summary'] for c in self.data['concepts']))
         for row in expected.values():
             self.assertTrue(row['pdf'].startswith('/editions/en/'))
@@ -51,7 +51,7 @@ class EnglishNavigationTests(unittest.TestCase):
 
     def test_paper_pages_are_english_and_stale_pdfs_are_rejected(self):
         papers = {p['id']: p for p in self.data['papers']}
-        self.assertEqual(134, len(papers))
+        self.assertEqual(len(json.loads((ROOT / 'knowledge/paper-map.json').read_text())['papers']), len(papers))
         self.assertEqual([4, 5], papers['ch20-simclr-views']['pages'])
         self.assertEqual([7, 8], papers['wide-and-deep']['pages'])
         metadata = json.loads((ROOT / 'locales/en/paper-pages.json').read_text())

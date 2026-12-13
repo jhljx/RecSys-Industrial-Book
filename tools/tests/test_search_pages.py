@@ -34,6 +34,10 @@ class SearchPagesTest(unittest.TestCase):
         self.assertIn("双塔召回", generated["knowledge/concepts/two-tower.md"]["title"])
         self.assertNotIn("concepts｜", generated["knowledge/concepts/two-tower.md"]["title"])
         self.assertNotIn("GitHub issues", generated["README.md"]["description"])
+        for name in ("METHODS.md", "VERIFICATION.md"):
+            key = "ch21 多目标与多场景建模/code/" + name
+            self.assertTrue(generated[key]["title"])
+            self.assertTrue(generated[key]["description"])
 
     def test_static_catalog_has_real_links_and_pdf_evidence(self):
         generated = build_search_pages.render()
@@ -82,7 +86,8 @@ class SearchPagesTest(unittest.TestCase):
         self.assertIn("reader.html#ch12&page=1", readme)
         self.assertIn("| **第 12 章** | 精排模型（传统模型、深度架构、损失函数与实践；[已发布 PDF]", readme)
         self.assertIn("✅ **已发布**", readme)
-        self.assertIn("| **第 13 ~ 14 章** | Learning to Rank模型、重排/混排模型 | 🚧 **写作中** |", readme)
+        self.assertIn("| **第 13 ~ 14 章** | 尚未发布独立章节 PDF | 📋 **未发布** |", readme)
+        self.assertIn("不推断尚未发布章节的写作进度", readme)
         self.assertIn("本章 PDF 已发布", chapter)
         self.assertNotIn("正式发布前", chapter)
         self.assertIn(build_readme_status.render(), readme)

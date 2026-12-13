@@ -160,7 +160,7 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
         path for directory in ("cases", "docs", "knowledge", "learning-paths", "templates", "evals")
         for path in (root / directory).rglob("*.md")
     )]
-    paths.extend(root.glob("ch[0-9][0-9] */code/**/README.md"))
+    paths.extend(root.glob("ch[0-9][0-9] */code/**/*.md"))
     paths.extend((root / "locales/en").rglob("*.md"))
     result = {}
     for path in sorted(set(paths)):

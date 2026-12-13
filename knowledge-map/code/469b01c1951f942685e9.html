@@ -10,7 +10,7 @@
 <main id="main" class="code-page" data-source="ch25 多任务融合/code/ch02_search/search.py">
 <div class="overline">CH 25 / SOURCE EXAMPLE</div><h1>search.py</h1>
 <p class="source-path">ch25 多任务融合/code/ch02_search/search.py</p>
-<div class="detail-links"><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/ch02_search/search.py">原始源码 ↗</a><a href="../reader.html#ch25">阅读第 25 章 PDF ↗</a></div>
+<div class="detail-links"><a href="../../knowledge/chapters/ch25.html">章节阅读地图 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/ch02_search/search.py">原始源码 ↗</a><a href="../reader.html#ch25">阅读第 25 章 PDF ↗</a></div>
 <section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>│   └── search.py                     §25.3 网格、随机、GP 贝叶斯与交叉熵寻参</p><p>第25章：固定融合公式的网格/随机/贝叶斯/交叉熵参数寻优；对应§25.3。</p>
 <p class="boundary-note">上面来自章节 README 或源码自身的说明，不是自动验证的运行结果，也不能代替 PDF 的书中论断。讲解时请结合实际代码、输入输出与原书页码。</p></section>
 <section class="code-intro" aria-labelledby="structure"><h2 id="structure">源码结构与阅读入口</h2><ol class="symbol-list"><li><a href="#L13"><code>objective</code> · 第 13 行</a><small>[MOCK] 离线代理：只对有反馈的已曝光候选计算请求内排序一致性。</small></li><li><a href="#L24"><code>grid_search</code> · 第 24 行</a></li><li><a href="#L29"><code>random_search</code> · 第 29 行</a></li><li><a href="#L33"><code>bayesian_search</code> · 第 33 行</a><small>小规模 RBF 高斯过程代理 + 置信上界；核超参为教学配置。</small></li><li><a href="#L52"><code>cross_entropy_search</code> · 第 52 行</a></li></ol></section>

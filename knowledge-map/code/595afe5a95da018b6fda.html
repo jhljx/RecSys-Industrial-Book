@@ -10,7 +10,7 @@
 <main id="main" class="code-page" data-source="ch25 多任务融合/code/ch07_harmonrank/harmonrank.py">
 <div class="overline">CH 25 / SOURCE EXAMPLE</div><h1>harmonrank.py</h1>
 <p class="source-path">ch25 多任务融合/code/ch07_harmonrank/harmonrank.py</p>
-<div class="detail-links"><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/ch07_harmonrank/harmonrank.py">原始源码 ↗</a><a href="../reader.html#ch25">阅读第 25 章 PDF ↗</a></div>
+<div class="detail-links"><a href="../../knowledge/chapters/ch25.html">章节阅读地图 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/ch07_harmonrank/harmonrank.py">原始源码 ↗</a><a href="../reader.html#ch25">阅读第 25 章 PDF ↗</a></div>
 <section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>harmonrank.py                 §25.6 HarmonRank：共性/独立分支与软排序</p><p>第25章 HarmonRank：目标间关系/门控/线性分支与置换多面体投影排序；arXiv:2601.02955。</p>
 <p class="boundary-note">上面来自章节 README 或源码自身的说明，不是自动验证的运行结果，也不能代替 PDF 的书中论断。讲解时请结合实际代码、输入输出与原书页码。</p></section>
 <section class="code-intro" aria-labelledby="structure"><h2 id="structure">源码结构与阅读入口</h2><ol class="symbol-list"><li><a href="#L14"><code>_PermutahedronProjection</code> · 第 14 行</a><small>投影到 conv(permutations(1..N))，升序排序后用 PAVA 解等距回归。</small></li><li><a href="#L53"><code>soft_rank</code> · 第 53 行</a></li><li><a href="#L57"><code>auc_rank_loss</code> · 第 57 行</a><small>以升序 rank 的正样本秩和最大化 AUC；仅使用已曝光标签。</small></li><li><a href="#L73"><code>HarmonRank</code> · 第 73 行</a></li><li><a href="#L113"><code>train</code> · 第 113 行</a></li></ol></section>

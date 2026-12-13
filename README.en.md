@@ -21,7 +21,7 @@
 
 </div>
 
-Recommender Systems: Industrial Architecture and Core Algorithmsis an **open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)**, by **Jingxin Liu (刘京欣)**.
+Recommender Systems: Industrial Architecture and Core Algorithms is an **open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)**, by **Jingxin Liu (刘京欣)**.
 
 The book starts with the overall architecture of an industrial recommender system and brings together core algorithms and engineering practice to explain how recommendation goals and evaluation translate into a working system. It follows the pipeline through retrieval and filtering, pre-ranking, ranking, reranking and mixed ranking, explaining both the methods used at each stage and how the stages work together. Feature engineering, offline computation, online serving and vector retrieval provide the infrastructure behind that pipeline.
 
@@ -31,7 +31,7 @@ To help readers turn that understanding into practice, the repository also provi
 
 The book is intended for graduate students, recommendation and algorithm engineers, architects, and technical researchers with a foundation in machine learning or recommender systems. Readers new to the field are encouraged to study the basics of machine learning and deep learning first, then use the book to build their understanding of industrial recommendation systems.
 
-> **Edition status:** English translation previews cover all 24 released chapter PDFs, including the preface, 223 concept cards and 24 course units across two twelve-week courses. English explanations accompany 286 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
+> **Edition status:** English translation previews cover all 25 released chapter PDFs, including the preface, 255 concept cards and 24 course units across two twelve-week courses. English explanations accompany 322 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
 
 ## Start here
 
@@ -64,9 +64,9 @@ Collected editions concatenate the released chapters in order and include chapte
 | Pipeline stages | Retrieval and filtering, pre-ranking, ranking, reranking, mixed ranking and generative recommendation |
 | Models | Retrieval, pre-ranking and ranking models |
 | Data and infrastructure | Features, offline services, online serving and vector retrieval |
-| Advanced topics | Bias, user interests and sequences, pipeline consistency, watch-time prediction, personalized parameters, multi-task fusion and reinforcement learning |
+| Advanced topics | Bias, user interests and sequences, pipeline consistency, watch-time prediction, personalized parameters, multi-objective and multi-scenario modeling, multi-task fusion and reinforcement learning |
 
-The companion map connects 24 chapters, 223 concept cards, 249 prerequisite edges and 134 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
+The companion map connects 25 chapters, 255 concept cards, 281 prerequisite edges and 163 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
 
 ## AI Agent toolkit: search, learn, review and practice
 
@@ -140,7 +140,7 @@ See the [English Local Agent guide](knowledge-map/en/agent.html#start) for setup
 
 ### Visual knowledge map and PDF reader
 
-The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 223 concept cards, 249 prerequisite edges and a separate map of 134 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
+The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 255 concept cards, 281 prerequisite edges and a separate map of 163 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
 
 The [English reader](knowledge-map/en/reader.html) offers the same chapter sidebar, previous/next controls and page jump as the Chinese reader. For example, `reader.html#ch20&page=4` opens the English SimCLR discussion. The embedded viewer requests `view=FitH`; browser support varies, so direct PDF links remain available.
 
@@ -160,7 +160,7 @@ Choose the [New Engineer Path](knowledge-map/en/courses.html#new-engineer) for e
 
 Run actual normal and failure paths for practice units. For design units, supply a comparison method, counterexample/failure condition and acceptance evidence. A submitted score or an existing file does not prove understanding; the Agent must read the evidence. Review is due seven days after completion, and unit completion does not imply mastery of every related concept.
 
-Publication connects chapter PDFs with reading maps, curated concepts and updates to both courses. Builders reject stale translations and incomplete navigation. After public metadata changes, regenerate the map, code pages, English pages, language routes and search index, then run repository tests and the public-boundary check. See the [English translation workflow](docs/internationalization.md).
+Publication connects chapter PDFs with reading maps, curated concepts and updates to both courses. Chapter 21 adds task relationships, scenario adaptation and gradient optimization, together with 30 independent method scripts in five section directories, 36 runnable variants, [CPU teaching examples](knowledge-map/en/code.html#ch21) and [source reading pages](knowledge-map/en/code.html#ch21); its English PDF remains a translation preview. Builders reject stale translations and incomplete navigation. After public metadata changes, regenerate the map, code pages, English pages, language routes and search index, then run repository tests and the public-boundary check. See the [English translation workflow](docs/internationalization.md).
 
 ## Released chapter PDFs
 
@@ -187,6 +187,7 @@ The table lists the same released chapter files as the Chinese overview. Chapter
 | 18 | Vector Retrieval Systems | [Read PDF](knowledge-map/en/reader.html#ch18&page=1) | [Reading map](locales/en/knowledge/chapters/ch18.md) |
 | 19 | Bias in Recommender Systems | [Read PDF](knowledge-map/en/reader.html#ch19&page=1) | [Reading map](locales/en/knowledge/chapters/ch19.md) |
 | 20 | User Interest and Sequence Modeling | [Read PDF](knowledge-map/en/reader.html#ch20&page=1) | [Reading map](locales/en/knowledge/chapters/ch20.md) |
+| 21 | Multi-Objective and Multi-Scenario Modeling | [Read PDF](knowledge-map/en/reader.html#ch21&page=1) | [Reading map](locales/en/knowledge/chapters/ch21.md) |
 | 22 | Consistency Modeling across Recommendation Stages | [Read PDF](knowledge-map/en/reader.html#ch22&page=1) | [Reading map](locales/en/knowledge/chapters/ch22.md) |
 | 23 | Watch-Time Prediction | [Read PDF](knowledge-map/en/reader.html#ch23&page=1) | [Reading map](locales/en/knowledge/chapters/ch23.md) |
 | 24 | Personalized Network Parameters | [Read PDF](knowledge-map/en/reader.html#ch24&page=1) | [Reading map](locales/en/knowledge/chapters/ch24.md) |
@@ -200,23 +201,23 @@ Each reading map provides the released chapter's section-level structure and PDF
 <details>
 <summary>Show the status of published and planned chapters</summary>
 
-Status follows the Chinese README and the chapter PDFs in this repository. Chapters 13–14 are being written. “Completed” describes the Chinese source chapter; all currently available English PDFs remain translation previews awaiting review.
+Status follows standalone chapter PDFs in this repository; it does not infer writing progress for unreleased chapters. Available English PDFs remain translation previews awaiting review, with their own pagination.
 
 | Chapters | Coverage | Status |
 |---|---|---|
-| **1–9** | Overview, architecture, evaluation, retrieval and filtering, pre-ranking, ranking, reranking, mixed ranking and generative recommendation modules | ✅ **Completed** |
-| **10** | Retrieval models: collaborative filtering, graph retrieval, vector retrieval and two-tower models; approximately 120 pages of detailed coverage | ✅ **Completed** |
-| **11** | Pre-ranking models: two-tower, multi-tower, distillation and DNN models; approximately 50 pages of detailed coverage | ✅ **Completed** |
+| **1–9** | Overview, architecture, evaluation, retrieval and filtering, pre-ranking, ranking, reranking, mixed ranking and generative recommendation modules | ✅ **Published** |
+| **10** | Retrieval models: collaborative filtering, graph retrieval, vector retrieval and two-tower models; 99 PDF pages of detailed coverage | ✅ **Published** |
+| **11** | Pre-ranking models: two-tower, multi-tower, distillation and DNN models; 40 PDF pages of detailed coverage | ✅ **Published** |
 | **12** | Ranking models: traditional models, deep architectures, loss functions and practice; [released PDF](editions/en/ch12.pdf) | ✅ **Published** |
-| **13–14** | Learning to rank; reranking and mixed-ranking models | 🚧 **In progress** |
-| **15–18** | Remaining topics in the first volume: feature engineering, offline services, online serving and vector retrieval systems | ✅ **Completed** |
-| **19** | Recommendation bias: sample selection, user groups, confounding, exposure position and duration | ✅ **Completed** |
+| **13–14** | No standalone chapter PDFs released yet | 📋 **Not released** |
+| **15–18** | Remaining topics in the first volume: feature engineering, offline services, online serving and vector retrieval systems | ✅ **Published** |
+| **19** | Recommendation bias: sample selection, user groups, confounding, exposure position and duration | ✅ **Published** |
 | **20** | User interests and sequence modeling; [released PDF](editions/en/ch20.pdf) | ✅ **Published** |
-| **21** | No standalone chapter PDF released yet | 📋 **Not released** |
-| **22** | Consistency modeling across recommendation stages | ✅ **Completed** |
-| **23** | Watch-time prediction: weighted binary classification, discretized buckets, established methods and generative modeling | ✅ **Completed** |
-| **24** | Personalized network parameters | ✅ **Completed** |
-| **25** | Multi-task fusion | ✅ **Completed** |
+| **21** | Multi-Objective and Multi-Scenario Modeling | ✅ **Published** |
+| **22** | Consistency modeling across recommendation stages | ✅ **Published** |
+| **23** | Watch-time prediction: weighted binary classification, discretized buckets, established methods and generative modeling | ✅ **Published** |
+| **24** | Personalized network parameters | ✅ **Published** |
+| **25** | Multi-task fusion | ✅ **Published** |
 | **26–27** | No standalone chapter PDFs released yet | 📋 **Not released** |
 | **28** | Reinforcement learning applications in recommendation | ✅ **Published** |
 | **29–38** | No standalone chapter PDFs released yet | 📋 **Not released** |
@@ -225,7 +226,7 @@ Status follows the Chinese README and the chapter PDFs in this repository. Chapt
 
 ## Full book chapter outline
 
-The outline below matches the Chinese README at chapter, section and subsection level. It includes planned material: chapters 13–14, 21, 26–27 and 29–38 do not yet have standalone public PDFs. Final titles and volume organization are subject to publication. Links on published chapters open the English reader; the preface (chapter 0) is listed in the PDF table above.
+The outline below matches the Chinese README at chapter, section and subsection level. It includes planned material: chapters 13–14, 26–27 and 29–38 do not yet have standalone public PDFs. Final titles and volume organization are subject to publication. Links on published chapters open the English reader; the preface (chapter 0) is listed in the PDF table above.
 
 ### Part 1. Foundations of Recommender Systems
 
@@ -251,6 +252,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 1.5.3 Multi-Objective Optimization
         - 1.5.4 Cold Start
     - 1.6 Chapter Summary
+
 - [**Chapter 2. Recommender System Architecture**](knowledge-map/en/reader.html#ch2&page=1)
 
     - 2.1 Hybrid Recommender System Architectures
@@ -267,6 +269,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 2.6.4 Content Understanding Data from Large Models
     - 2.7 Chapter Summary
     - 2.8 References
+
 - [**Chapter 3. Evaluation of Recommender Systems**](knowledge-map/en/reader.html#ch3&page=1)
 
     - 3.1 Offline Evaluation Metrics
@@ -289,11 +292,11 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 4.1 Why Retrieval Is Needed
     - 4.2 Multi-Source Retrieval Architecture
     - 4.3 Types of Retrieval Techniques
-        - 4.3.1 User-Based Retrieval
-        - 4.3.2 Content-Based Retrieval
-        - 4.3.3 Graph-Based Retrieval
-        - 4.3.4 Vector Retrieval
-        - 4.3.5 Other Retrieval Methods
+        - 4.3.1 Collaborative Filtering Retrieval
+        - 4.3.2 Content- and Rule-Based Retrieval
+        - 4.3.3 Vector Retrieval
+        - 4.3.4 Graph-Based Retrieval
+
     - 4.4 Merging Retrieval Results
     - 4.5 Filtering and Rate Limiting
         - 4.5.1 Where Filtering Fits in the Pipeline
@@ -303,6 +306,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 4.5.5 Challenges in Filtering
     - 4.6 Chapter Summary
     - 4.7 References
+
 - [**Chapter 5. Pre-Ranking**](knowledge-map/en/reader.html#ch5&page=1)
 
     - 5.1 Why Pre-Ranking Is Needed
@@ -323,6 +327,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 5.7 Candidate Set Optimization in Pre-Ranking
     - 5.8 Chapter Summary
     - 5.9 References
+
 - [**Chapter 6. Ranking**](knowledge-map/en/reader.html#ch6&page=1)
 
     - 6.1 Ranking Module Architecture
@@ -345,6 +350,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 6.5.5 Volume Guarantees and Forced Insertion in Ranking
     - 6.6 Chapter Summary
     - 6.7 References
+
 - [**Chapter 7. Reranking**](knowledge-map/en/reader.html#ch7&page=1)
 
     - 7.1 Why Reranking Is Needed
@@ -358,6 +364,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 7.6 Reranking Postprocessing
     - 7.7 Chapter Summary
     - 7.8 References
+
 - [**Chapter 8. Mixed Ranking**](knowledge-map/en/reader.html#ch8&page=1)
 
     - 8.1 Mixed Ranking across Business Verticals
@@ -376,6 +383,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 8.6.4 Volume Guarantees and Downweighting
     - 8.7 Chapter Summary
     - 8.8 References
+
 - [**Chapter 9. Generative Recommendation**](knowledge-map/en/reader.html#ch9&page=1)
 
     - 9.1 Overview of Generative Recommendation
@@ -419,7 +427,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
             - 10.1.4.4 Analysis of the Swing Retrieval Model
         - 10.1.5 Matrix Factorization Retrieval
             - 10.1.5.1 Singular Value Decomposition (SVD)
-            - 10.1.5.2 Matrix Decomposition
+            - 10.1.5.2 Matrix Factorization
         - 10.1.6 Neural CF Retrieval
             - 10.1.6.1 GMF and MLP Models
             - 10.1.6.2 NeuMF Model
@@ -491,6 +499,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 10.7 Practical Deployment of Retrieval Models
     - 10.8 Chapter Summary
     - 10.9 References
+
 - [**Chapter 11. Pre-Ranking Models**](knowledge-map/en/reader.html#ch11&page=1)
 
     - 11.1 Two-Tower Models
@@ -535,6 +544,8 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 11.6 Practical Case Studies of Pre-Ranking Models
     - 11.7 Discussion of Pre-Ranking Practice
     - 11.8 Chapter Summary
+    - 11.9 References
+
 - [**Chapter 12. Ranking Models**](knowledge-map/en/reader.html#ch12&page=1)
 
     - 12.1 Evolution of Ranking Models
@@ -586,6 +597,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 12.7 Discussion of Ranking Practice
     - 12.8 Chapter Summary
     - 12.9 References
+
 - **Chapter 13. Learning-to-Rank Models** — In progress
 
     - 13.1 Overview of LTR Models
@@ -594,6 +606,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 13.2.1 Deep Set Model
         - 13.2.2 Set Transformer Model
     - 13.3 Chapter Summary
+
 - **Chapter 14. Reranking and Mixed-Ranking Models** — In progress
 
     - 14.1 Sequence Generation Models
@@ -643,6 +656,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 15.6.7 Feature Governance
     - 15.7 Chapter Summary
     - 15.8 References
+
 - [**Chapter 16. Offline Services for Recommendation Systems**](knowledge-map/en/reader.html#ch16&page=1)
 
     - 16.1 Training Sample Stream Services
@@ -651,6 +665,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
             - 16.1.1.2 Label Update Rules
             - 16.1.1.3 Waiting Windows and Duplicate Delivery
             - 16.1.1.4 Per-Item Joining, Filtering and Cleanup
+            - 16.1.1.5 Optimizing Conventional Sample Streams with Flink
         - 16.1.2 Cascaded Sample Streams across the Full Pipeline
         - 16.1.3 Session Sample Streams
         - 16.1.4 Non-Real-Time Sample Streams
@@ -684,7 +699,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 16.7.1 Graph Construction and Online Queries
         - 16.7.2 Selecting a Graph Database
         - 16.7.3 Exposing a Graph Database as an Online Service
-    - 16.8 Training Jobs
+    - 16.8 Offline Training Jobs
         - 16.8.1 Kafka Sample Streams and Data Processing
         - 16.8.2 Distributed Training Frameworks and Job Execution
         - 16.8.3 Synchronous Data Parallelism and Gradient Communication
@@ -693,6 +708,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 16.8.6 Mixed Precision, Anomalous Metrics and Failure Rollback
     - 16.9 Chapter Summary
     - 16.10 References
+
 - [**Chapter 17. Online Serving for Recommender Systems**](knowledge-map/en/reader.html#ch17&page=1)
 
     - 17.1 Online Inference Architecture
@@ -730,6 +746,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 17.6.6 Integrated Online and Offline Architecture for DNN Ranking Models
         - 17.6.7 Consistency between Training and Online Serving
     - 17.7 Chapter Summary
+
 - [**Chapter 18. Vector Retrieval Systems**](knowledge-map/en/reader.html#ch18&page=1)
 
     - 18.1 Overview of ANN
@@ -771,6 +788,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 19.10 Comprehensive Management of Recommendation Bias
     - 19.11 Chapter Summary
     - 19.12 References
+
 - [**Chapter 20. User Interest and Sequence Modeling**](knowledge-map/en/reader.html#ch20&page=1)
 
     - 20.1 Contrastive Learning for User Behavior Sequences
@@ -801,6 +819,9 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 20.5 Hash-Based User Behavior Sequence Modeling
         - 20.5.1 Reformer Model
         - 20.5.2 ETA and ETA-NET Models
+            - 20.5.2.1 The Computational Bottleneck of Standard Target Attention
+            - 20.5.2.2 ETA: SimHash-Based Target-Aware Behavior Retrieval
+            - 20.5.2.3 ETA-Net: Long-Sequence Modeling for Industrial Deployment
         - 20.5.3 SDIM Model
     - 20.6 Multimodal User Behavior Sequence Modeling
         - 20.6.1 Multimodal SIM Model
@@ -811,17 +832,53 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 20.7.1 DisenCTR Model
         - 20.7.2 CoFARS Model
     - 20.8 Chapter Summary
-- **Chapter 21. Multi-Objective and Multi-Scenario Modeling** — Not released
+    - 20.9 References
 
-    - 21.1 ESM
-    - 21.2 AIT
-    - 21.3 STAR
-    - 21.4 HOM
-    - 21.5 Gradient Conflicts in Multi-Objective Learning
-        - 21.5.1 PCGrad
-        - 21.5.2 CAGrad
-        - 21.5.3 GradNorm
+- [**Chapter 21. Multi-Objective and Multi-Scenario Modeling**](knowledge-map/en/reader.html#ch21&page=1)
+
+    - 21.1 Multi-Objective Modeling
+        - 21.1.1 SNR Model
+        - 21.1.2 ESMM Model
+        - 21.1.3 ESCM$^2$ Model
+        - 21.1.4 DCMT Model
+        - 21.1.5 AdaTT Model
+        - 21.1.6 STEM Model
+        - 21.1.7 HoME Model
+    - 21.2 Multi-Objective Awareness and Task Relationship Modeling
+        - 21.2.1 DMT Model
+        - 21.2.2 AITM Model
+        - 21.2.3 ResFlow Model
+        - 21.2.4 Multi-Objective-Aware Attention Modeling
+    - 21.3 Multi-Scenario Modeling
+        - 21.3.1 HMoE Model
+        - 21.3.2 STAR Model
+        - 21.3.3 AFT Model
+        - 21.3.4 SASS Model
+        - 21.3.5 HierRec Model
+        - 21.3.6 MLoRA Model
+        - 21.3.7 MultiLoRA Model
+        - 21.3.8 ADS Model
+            - 21.3.8.1 Personalized Sequence Representation Generation (PSRG)
+            - 21.3.8.2 Personalized Candidate Representation Generation (PCRG)
+            - 21.3.8.3 Target-Aware Attention and CTR Prediction
+    - 21.4 Joint Multi-Scenario and Multi-Task Modeling
+        - 21.4.1 M2M Model
+        - 21.4.2 AESM$^2$ Model
+        - 21.4.3 HiNet Model
+        - 21.4.4 M$^3$oE Model
+        - 21.4.5 MMFI Model
+    - 21.5 Multi-Task Optimization and Gradient Conflicts
+        - 21.5.1 Balancing Task Loss Weights
+            - 21.5.1.1 Uncertainty Weighting Algorithm
+            - 21.5.1.2 GradNorm Algorithm
+            - 21.5.1.3 FAMO Algorithm
+        - 21.5.2 Optimizing Multi-Task Gradient Conflicts
+            - 21.5.2.1 MGDA Algorithm
+            - 21.5.2.2 PCGrad Algorithm
+            - 21.5.2.3 CAGrad Algorithm
     - 21.6 Chapter Summary
+    - 21.7 References
+
 - [**Chapter 22. Consistency Modeling across Recommendation Stages**](knowledge-map/en/reader.html#ch22&page=1)
 
     - 22.1 Pipeline Consistency Models for Pre-Ranking
@@ -842,6 +899,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 22.3 Industrial Practice of Retrieval Pipeline Consistency Models
     - 22.4 Chapter Summary
     - 22.5 References
+
 - [**Chapter 23. Watch-Time Prediction**](knowledge-map/en/reader.html#ch23&page=1)
 
     - 23.1 Threshold-Based Watch-Time Modeling
@@ -878,6 +936,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 23.6.7 Continuous Iteration and Practical Lessons in Watch-Time Prediction
     - 23.7 Chapter Summary
     - 23.8 References
+
 - [**Chapter 24. Personalized Network Parameters**](knowledge-map/en/reader.html#ch24&page=1)
 
     - 24.1 POSO Model
@@ -903,6 +962,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
         - 24.4.3 Entire-Space Multi-Task Learning Objective
     - 24.5 Chapter Summary
     - 24.6 References
+
 - [**Chapter 25. Multi-Task Fusion**](knowledge-map/en/reader.html#ch25&page=1)
 
     - 25.1 Overview of Multi-Task Fusion
@@ -929,6 +989,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 25.7 Industrial Practice and Future Directions in Multi-Task Fusion
     - 25.8 Chapter Summary
     - 25.9 References
+
 - **Chapter 26. Long-Term Value Modeling** — Not released
 
     - 26.1 Defining Long-Term Value
@@ -937,6 +998,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 26.2 Methods for Long-Term Value Modeling
     - 26.3 User Retention Optimization
     - 26.4 Chapter Summary
+
 - **Chapter 27. Causal Recommendation** — Not released
 
     - 27.1 Motivation for Causal Modeling
@@ -966,6 +1028,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 28.8 Discussion of Reinforcement Learning for Recommendation
     - 28.9 Challenges in Reinforcement Learning for Recommendation
     - 28.10 Chapter Summary
+
 - **Chapter 29. Reinforcement Learning for Traffic Control** — Not released
 
     - 29.1 Load Control
@@ -973,6 +1036,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 29.3 Live-Streaming Traffic Control
     - 29.4 Optimizing Degraded Traffic
     - 29.5 Chapter Summary
+
 - **Chapter 30. Reinforcement Learning for Multi-Objective Fusion** — Not released
 
     - 30.1 Multi-Objective Reinforcement Learning
@@ -984,6 +1048,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 30.7 Industrial Practice
     - 30.8 Chapter Summary
     - 30.9 References
+
 - **Chapter 31. Session Recommendation and Hierarchical Decision-Making** — Not released
 
     - 31.1 Session Recommendation
@@ -994,6 +1059,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 31.6 HiFI
     - 31.7 Industrial Practice
     - 31.8 Chapter Summary
+
 - **Chapter 32. Reinforcement Learning for Reranking and Mixed Ranking** — Not released
 
     - 32.1 DPO, GRPO, DAPO, GSPO
@@ -1002,6 +1068,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 32.4 Sequence Generation Optimization
     - 32.5 Optimizing Mixed Ranking across Business Verticals
     - 32.6 Chapter Summary
+
 - **Chapter 33. Exploration and Exploitation** — Not released
 
     - 33.1 The Exploration–Exploitation Problem
@@ -1024,6 +1091,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 34.6 MMBee
     - 34.7 QARM
     - 34.8 Chapter Summary
+
 - **Chapter 35. Generative Recommendation** — Not released
 
     - 35.1 Generative Retrieval
@@ -1049,6 +1117,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 36.5 LONGER
     - 36.6 Chapter Summary
     - 36.7 References
+
 - **Chapter 37. LLMs and Agents for Recommendation** — Not released
 
     - 37.1 Overview of LLMs and Agents for Recommendation
@@ -1059,6 +1128,7 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 37.6 Agents for Recommendation Parameter Tuning
     - 37.7 Retrieval-Augmented Generation and AI Search
     - 37.8 Chapter Summary
+
 - **Chapter 38. Summary and Outlook** — Not released
 
     - 38.1 Review of the Book

@@ -256,15 +256,231 @@
         ]
       }
     ],
+    "21": [
+      {
+        "concept": "ch21-snr-routing",
+        "papers": [
+          "ch21-snr"
+        ]
+      },
+      {
+        "concept": "ch21-esmm-product-supervision",
+        "papers": [
+          "ch21-esmm"
+        ]
+      },
+      {
+        "concept": "ch21-escm2-risk-correction",
+        "papers": [
+          "ch21-escm2"
+        ]
+      },
+      {
+        "concept": "ch21-dcmt-mirror-prior",
+        "papers": [
+          "ch21-dcmt"
+        ]
+      },
+      {
+        "concept": "ch21-adatt-local-fusion",
+        "papers": [
+          "ch21-adatt-local-fusion"
+        ]
+      },
+      {
+        "concept": "ch21-stem-forward-backward",
+        "papers": [
+          "ch21-stem-forward-backward"
+        ]
+      },
+      {
+        "concept": "ch21-home-hierarchical-experts",
+        "papers": [
+          "ch21-home-hierarchical-experts"
+        ]
+      },
+      {
+        "concept": "ch21-dmt-utility-bias",
+        "papers": [
+          "ch21-dmt-utility-bias"
+        ]
+      },
+      {
+        "concept": "ch21-aitm-stage-transfer",
+        "papers": [
+          "ch21-aitm-stage-transfer"
+        ]
+      },
+      {
+        "concept": "ch21-resflow-directed-residual",
+        "papers": [
+          "ch21-resflow-directed-residual"
+        ]
+      },
+      {
+        "concept": "ch21-hmoe-label-space",
+        "papers": [
+          "ch21-hmoe-label-space"
+        ]
+      },
+      {
+        "concept": "ch21-star-domain-state",
+        "papers": [
+          "ch21-star-domain-state"
+        ]
+      },
+      {
+        "concept": "ch21-aft-adversarial-transfer",
+        "papers": [
+          "ch21-aft-adversarial-transfer"
+        ]
+      },
+      {
+        "concept": "ch21-sass-scenario-vectors",
+        "papers": [
+          "ch21-sass-scenario-vectors"
+        ]
+      },
+      {
+        "concept": "ch21-hierrec-implicit-scenario",
+        "papers": [
+          "ch21-hierrec-implicit-scenario"
+        ]
+      },
+      {
+        "concept": "ch21-mlora-frozen-backbone",
+        "papers": [
+          "ch21-mlora-frozen-backbone"
+        ]
+      },
+      {
+        "concept": "ch21-multilora-partition-fusion",
+        "papers": [
+          "ch21-multilora-partition-fusion"
+        ]
+      },
+      {
+        "concept": "ch21-ads-sequence-transform",
+        "papers": [
+          "ch21-ads"
+        ]
+      },
+      {
+        "concept": "ch21-m2m-scenario-meta",
+        "papers": [
+          "ch21-m2m-scenario-meta"
+        ]
+      },
+      {
+        "concept": "ch21-aesm2-expert-selection",
+        "papers": [
+          "ch21-aesm2-expert-selection"
+        ]
+      },
+      {
+        "concept": "ch21-hinet-hierarchical-extraction",
+        "papers": [
+          "ch21-hinet-hierarchical-extraction"
+        ]
+      },
+      {
+        "concept": "ch21-m3oe-three-views",
+        "papers": [
+          "ch21-m3oe-three-views"
+        ]
+      },
+      {
+        "concept": "ch21-mmfi-interaction-attention",
+        "papers": [
+          "ch21-mmfi-interaction-attention"
+        ]
+      },
+      {
+        "concept": "ch21-uncertainty-loss-weight",
+        "papers": [
+          "ch21-uncertainty-loss-weight"
+        ]
+      },
+      {
+        "concept": "ch21-gradnorm-training-rate",
+        "papers": [
+          "ch21-gradnorm-training-rate"
+        ]
+      },
+      {
+        "concept": "ch21-famo-relative-improvement",
+        "papers": [
+          "ch21-famo-relative-improvement"
+        ]
+      },
+      {
+        "concept": "ch21-mgda-common-descent",
+        "papers": [
+          "ch21-mgda-common-descent"
+        ]
+      },
+      {
+        "concept": "ch21-pcgrad-pairwise-projection",
+        "papers": [
+          "ch21-pcgrad-pairwise-projection"
+        ]
+      },
+      {
+        "concept": "ch21-cagrad-average-trust-region",
+        "papers": [
+          "ch21-cagrad-average-trust-region"
+        ]
+      }
+    ],
     "22": [
-      {"concept": "ecmm-entire-chain-domains", "papers": ["ch22-ecmm"]},
-      {"concept": "asmol-all-scenario-learning", "papers": ["ch22-asmol"]},
-      {"concept": "copr-chunk-rank-alignment", "papers": ["ch22-copr"]},
-      {"concept": "grace-topk-generalization", "papers": ["ch22-grace"]},
-      {"concept": "ranktower-cross-tower-interaction", "papers": ["ch22-ranktower"]},
-      {"concept": "hccp-hybrid-stage-sampling", "papers": ["ch22-hccp"]},
-      {"concept": "cs3-online-capability-synergy", "papers": ["ch22-cs3"]},
-      {"concept": "unirec-cross-stage-preference", "papers": ["ch22-unirec"]}
+      {
+        "concept": "ecmm-entire-chain-domains",
+        "papers": [
+          "ch22-ecmm"
+        ]
+      },
+      {
+        "concept": "asmol-all-scenario-learning",
+        "papers": [
+          "ch22-asmol"
+        ]
+      },
+      {
+        "concept": "copr-chunk-rank-alignment",
+        "papers": [
+          "ch22-copr"
+        ]
+      },
+      {
+        "concept": "grace-topk-generalization",
+        "papers": [
+          "ch22-grace"
+        ]
+      },
+      {
+        "concept": "ranktower-cross-tower-interaction",
+        "papers": [
+          "ch22-ranktower"
+        ]
+      },
+      {
+        "concept": "hccp-hybrid-stage-sampling",
+        "papers": [
+          "ch22-hccp"
+        ]
+      },
+      {
+        "concept": "cs3-online-capability-synergy",
+        "papers": [
+          "ch22-cs3"
+        ]
+      },
+      {
+        "concept": "unirec-cross-stage-preference",
+        "papers": [
+          "ch22-unirec"
+        ]
+      }
     ],
     "23": [
       {
@@ -318,10 +534,30 @@
       }
     ],
     "25": [
-      {"concept": "intel-intent-aware-ensemble", "papers": ["ch25-intel"]},
-      {"concept": "umre-monotonic-ensemble", "papers": ["ch25-umre"]},
-      {"concept": "emer-request-ranking", "papers": ["ch25-emer"]},
-      {"concept": "harmonrank-rank-consistency", "papers": ["ch25-harmonrank"]}
+      {
+        "concept": "intel-intent-aware-ensemble",
+        "papers": [
+          "ch25-intel"
+        ]
+      },
+      {
+        "concept": "umre-monotonic-ensemble",
+        "papers": [
+          "ch25-umre"
+        ]
+      },
+      {
+        "concept": "emer-request-ranking",
+        "papers": [
+          "ch25-emer"
+        ]
+      },
+      {
+        "concept": "harmonrank-rank-consistency",
+        "papers": [
+          "ch25-harmonrank"
+        ]
+      }
     ]
   }
 }

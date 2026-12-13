@@ -24,19 +24,19 @@
 
 </div>
 
-**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 24 chapter PDFs (860 pages), a 223-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
+**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 25 chapter PDFs (971 pages), a 255-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
 
 **《推荐系统：工业架构与核心算法》开源书稿 + 工业推荐系统教程 + AI-native 学习工作台**，由刘京欣编写。
 
 本书从工业推荐系统的整体架构出发，结合核心算法与工程实践，介绍一套推荐系统如何从目标设计、效果评估走向实际运行。内容沿着召回与过滤、粗排、精排、重排和混排展开，既讲解各阶段的模型与方法，也讨论它们如何协同工作，以及背后的特征工程、离线计算、在线服务和向量检索。
 
-随着阅读深入，读者还会接触到推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化网络参数和多任务融合等专题，以及生成式推荐和强化学习在推荐场景中的应用。这些内容都围绕实际系统中的问题展开，帮助读者理解不同方法的适用条件，以及推荐效果、计算成本、服务延迟和数据时效性之间的取舍。
+随着阅读深入，读者还会接触到推荐偏差、用户兴趣与序列建模、多目标与多场景建模、链路一致性、时长预估、个性化网络参数和多任务融合等专题，以及生成式推荐和强化学习在推荐场景中的应用。这些内容都围绕实际系统中的问题展开，帮助读者理解不同方法的适用条件，以及推荐效果、计算成本、服务延迟和数据时效性之间的取舍。
 
 为了让阅读更容易转化为理解和实践，仓库还提供了以已发布章节 PDF 为权威知识源、以本地工具为基础的 **AI Agent toolkit**。读者可以借助知识地图找到相关内容，让 Agent 检索原书并给出页码引用、讲解概念和回答追问，再结合课程任务与教学代码动手练习，通过提交学习成果、获得反馈和定期复习巩固所学。
 
 本书适合具备机器学习或推荐系统基础的研究生、推荐与算法工程师、架构师和技术研究者阅读。如果此前尚未接触相关领域，建议先学习机器学习与深度学习的基础知识，再结合本书逐步了解工业推荐系统。
 
-> **版本说明**：英文预览覆盖全部 24 份已发布 PDF（含前言）、223 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
+> **版本说明**：英文预览覆盖全部 25 份已发布 PDF（含前言）、255 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
 
 ## 从这里开始
 
@@ -71,9 +71,9 @@
 | 推荐链路 | 召回与过滤、粗排、精排、重排、混排、生成式推荐模块 |
 | 核心模型 | 召回模型、粗排模型、精排模型 |
 | 数据与服务 | 特征工程、离线服务、在线服务、向量检索 |
-| 进阶专题 | 推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化参数、多任务融合、强化学习场景 |
+| 进阶专题 | 推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化参数、多目标与多场景建模、多任务融合、强化学习场景 |
 
-知识地图连接 **24 章、223 张概念卡、249 条前置依赖**，并整理 **134 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
+知识地图连接 **25 章、255 张概念卡、281 条前置依赖**，并整理 **163 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
 
 ## AI Agent toolkit：检索、学习、复习与实践
 
@@ -113,37 +113,38 @@ python3 tools/install_skills.py --client claude
 
 ## 📚 已发布章节 PDF 阅读入口
 
-> 点击下方章节名称即可快速跳转至对应内容。第 12 章《精排模型》已发布；第 13～14 章尚未发布，不在此表中。
+> 下表列出仓库中全部已发布章节（含前言），分别提供中英文阅读入口。
 
-| 章节         | 章节名称                     | 中文 / English |
-| :--------- | :----------------------- | :-------- |
-| **第 0 章**  | 前言            | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch0&page=1) · [English](knowledge-map/en/reader.html#ch0&page=1) |
-| **第 1 章**  | 推荐系统概述                   | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch1&page=1) · [English](knowledge-map/en/reader.html#ch1&page=1) |
-| **第 2 章**  | 推荐系统架构              | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch2&page=1) · [English](knowledge-map/en/reader.html#ch2&page=1) |
-| **第 3 章**  | 推荐系统评价体系            | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch3&page=1) · [English](knowledge-map/en/reader.html#ch3&page=1) |
-| **第 4 章**  | 召回与过滤模块           | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch4&page=1) · [English](knowledge-map/en/reader.html#ch4&page=1) |
-| **第 5 章**  | 粗排模块           | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch5&page=1) · [English](knowledge-map/en/reader.html#ch5&page=1) |
-| **第 6 章**  | 精排模块          | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch6&page=1) · [English](knowledge-map/en/reader.html#ch6&page=1) |
-| **第 7 章**  | 重排模块               | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch7&page=1) · [English](knowledge-map/en/reader.html#ch7&page=1) |
-| **第 8 章**  | 混排模块               | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch8&page=1) · [English](knowledge-map/en/reader.html#ch8&page=1) |
-| **第 9 章**  | 生成式推荐模块        | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch9&page=1) · [English](knowledge-map/en/reader.html#ch9&page=1) |
-| **第 10 章** | 召回模型          | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch10&page=1) · [English](knowledge-map/en/reader.html#ch10&page=1) |
-| **第 11 章** | 粗排模型       | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch11&page=1) · [English](knowledge-map/en/reader.html#ch11&page=1) |
-| **第 12 章** | 精排模型 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch12&page=1) · [English](knowledge-map/en/reader.html#ch12&page=1) |
-| **第 15 章** | 特征工程       | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch15&page=1) · [English](knowledge-map/en/reader.html#ch15&page=1) |
-| **第 16 章** | 推荐系统离线服务      | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch16&page=1) · [English](knowledge-map/en/reader.html#ch16&page=1) |
-| **第 17 章** | 推荐系统在线服务      | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch17&page=1) · [English](knowledge-map/en/reader.html#ch17&page=1) |
-| **第 18 章** | 向量检索系统 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch18&page=1) · [English](knowledge-map/en/reader.html#ch18&page=1) |
-| **第 19 章** | 推荐系统偏差问题 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch19&page=1) · [English](knowledge-map/en/reader.html#ch19&page=1) |
-| **第 20 章** | 用户兴趣与序列建模 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch20&page=1) · [English](knowledge-map/en/reader.html#ch20&page=1) |
-| **第 22 章** | 链路一致性建模 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch22&page=1) · [English](knowledge-map/en/reader.html#ch22&page=1) |
-| **第 23 章** | 时长预估建模 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch23&page=1) · [English](knowledge-map/en/reader.html#ch23&page=1) |
-| **第 24 章** | 个性化网络参数 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch24&page=1) · [English](knowledge-map/en/reader.html#ch24&page=1) |
-| **第 25 章** | 多任务融合 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch25&page=1) · [English](knowledge-map/en/reader.html#ch25&page=1) |
-| **第 28 章** | 强化学习推荐场景 | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch28&page=1) · [English](knowledge-map/en/reader.html#ch28&page=1) |
+| 章节 | 章节名称 | 中文 / English |
+| :--- | :--- | :--- |
+| **第 0 章** | 前言 | [中文](knowledge-map/reader.html#ch0&page=1) · [English](knowledge-map/en/reader.html#ch0&page=1) |
+| **第 1 章** | 推荐系统概述 | [中文](knowledge-map/reader.html#ch1&page=1) · [English](knowledge-map/en/reader.html#ch1&page=1) |
+| **第 2 章** | 推荐系统架构 | [中文](knowledge-map/reader.html#ch2&page=1) · [English](knowledge-map/en/reader.html#ch2&page=1) |
+| **第 3 章** | 推荐系统评价体系 | [中文](knowledge-map/reader.html#ch3&page=1) · [English](knowledge-map/en/reader.html#ch3&page=1) |
+| **第 4 章** | 召回与过滤模块 | [中文](knowledge-map/reader.html#ch4&page=1) · [English](knowledge-map/en/reader.html#ch4&page=1) |
+| **第 5 章** | 粗排模块 | [中文](knowledge-map/reader.html#ch5&page=1) · [English](knowledge-map/en/reader.html#ch5&page=1) |
+| **第 6 章** | 精排模块 | [中文](knowledge-map/reader.html#ch6&page=1) · [English](knowledge-map/en/reader.html#ch6&page=1) |
+| **第 7 章** | 重排模块 | [中文](knowledge-map/reader.html#ch7&page=1) · [English](knowledge-map/en/reader.html#ch7&page=1) |
+| **第 8 章** | 混排模块 | [中文](knowledge-map/reader.html#ch8&page=1) · [English](knowledge-map/en/reader.html#ch8&page=1) |
+| **第 9 章** | 生成式推荐模块 | [中文](knowledge-map/reader.html#ch9&page=1) · [English](knowledge-map/en/reader.html#ch9&page=1) |
+| **第 10 章** | 召回模型 | [中文](knowledge-map/reader.html#ch10&page=1) · [English](knowledge-map/en/reader.html#ch10&page=1) |
+| **第 11 章** | 粗排模型 | [中文](knowledge-map/reader.html#ch11&page=1) · [English](knowledge-map/en/reader.html#ch11&page=1) |
+| **第 12 章** | 精排模型 | [中文](knowledge-map/reader.html#ch12&page=1) · [English](knowledge-map/en/reader.html#ch12&page=1) |
+| **第 15 章** | 特征工程 | [中文](knowledge-map/reader.html#ch15&page=1) · [English](knowledge-map/en/reader.html#ch15&page=1) |
+| **第 16 章** | 推荐系统离线服务 | [中文](knowledge-map/reader.html#ch16&page=1) · [English](knowledge-map/en/reader.html#ch16&page=1) |
+| **第 17 章** | 推荐系统在线服务 | [中文](knowledge-map/reader.html#ch17&page=1) · [English](knowledge-map/en/reader.html#ch17&page=1) |
+| **第 18 章** | 向量检索系统 | [中文](knowledge-map/reader.html#ch18&page=1) · [English](knowledge-map/en/reader.html#ch18&page=1) |
+| **第 19 章** | 推荐系统偏差问题 | [中文](knowledge-map/reader.html#ch19&page=1) · [English](knowledge-map/en/reader.html#ch19&page=1) |
+| **第 20 章** | 用户兴趣与序列建模 | [中文](knowledge-map/reader.html#ch20&page=1) · [English](knowledge-map/en/reader.html#ch20&page=1) |
+| **第 21 章** | 多目标与多场景建模 | [中文](knowledge-map/reader.html#ch21&page=1) · [English](knowledge-map/en/reader.html#ch21&page=1) |
+| **第 22 章** | 链路一致性建模 | [中文](knowledge-map/reader.html#ch22&page=1) · [English](knowledge-map/en/reader.html#ch22&page=1) |
+| **第 23 章** | 时长预估建模 | [中文](knowledge-map/reader.html#ch23&page=1) · [English](knowledge-map/en/reader.html#ch23&page=1) |
+| **第 24 章** | 个性化网络参数 | [中文](knowledge-map/reader.html#ch24&page=1) · [English](knowledge-map/en/reader.html#ch24&page=1) |
+| **第 25 章** | 多任务融合 | [中文](knowledge-map/reader.html#ch25&page=1) · [English](knowledge-map/en/reader.html#ch25&page=1) |
+| **第 28 章** | 强化学习推荐场景 | [中文](knowledge-map/reader.html#ch28&page=1) · [English](knowledge-map/en/reader.html#ch28&page=1) |
 
 <!-- released-status:start -->
-**公开发布快照**：24 份章节 PDF（含前言），共 860 个 PDF 页。已发布章节编号：0–12、15–20、22–25、28。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
+**公开发布快照**：25 份章节 PDF（含前言），共 971 个 PDF 页。已发布章节编号：0–12、15–25、28。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
 <!-- released-status:end -->
 
 ## ✍️ 当前写作进度
@@ -151,23 +152,23 @@ python3 tools/install_skills.py --client claude
 <details>
 <summary>展开已发布与规划中章节的状态</summary>
 
-> 以下按公开仓库中已发布的章节 PDF 标注；第 13～14 章仍在写作中。
+> 以下仅按公开仓库中的独立章节 PDF 标注发布状态，不推断尚未发布章节的写作进度。英文 PDF 的翻译审阅状态见版本说明。
 
 | 章节范围 | 涵盖内容 | 当前状态 |
 | :--- | :--- | :---: |
-| **第 1 ~ 9 章** | 推荐系统概览、架构、评价体系、召回与过滤模块、粗排/精排/重排/混排/生成式推荐模块 | ✅ **已完成** |
-| **第 10 章** | 召回模型（协同过滤/图召回/向量召回/双塔等，**约 120 页深度拆解**） | ✅ **已完成** |
-| **第 11 章** | 粗排模型（双塔模型/多塔模型/蒸馏模型/DNN模型等，**约 50页深度拆解**） | ✅ **已完成** |
+| **第 1 ~ 9 章** | 推荐系统概览、架构、评价体系、召回与过滤模块、粗排/精排/重排/混排/生成式推荐模块 | ✅ **已发布** |
+| **第 10 章** | 召回模型（协同过滤/图召回/向量召回/双塔等，**124 个 PDF 页深度拆解**） | ✅ **已发布** |
+| **第 11 章** | 粗排模型（双塔模型/多塔模型/蒸馏模型/DNN模型等，**50 个 PDF 页深度拆解**） | ✅ **已发布** |
 | **第 12 章** | 精排模型（传统模型、深度架构、损失函数与实践；[已发布 PDF](ch12%20精排模型/第十二章-精排模型.pdf)） | ✅ **已发布** |
-| **第 13 ~ 14 章** | Learning to Rank模型、重排/混排模型 | 🚧 **写作中** |
-| **第 15 ~ 18 章** | 上册其余部分（特征工程、推荐系统离线服务、推荐系统在线服务、向量检索系统） | ✅ **已完成** |
-| **第 19 章** | 推荐系统偏差问题（样本选择偏差、用户群体偏差、混淆偏差、曝光位置偏差、Duration偏差等） | ✅ **已完成** |
+| **第 13 ~ 14 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
+| **第 15 ~ 18 章** | 上册其余部分（特征工程、推荐系统离线服务、推荐系统在线服务、向量检索系统） | ✅ **已发布** |
+| **第 19 章** | 推荐系统偏差问题（样本选择偏差、用户群体偏差、混淆偏差、曝光位置偏差、Duration偏差等） | ✅ **已发布** |
 | **第 20 章** | 用户兴趣与序列建模（[已发布 PDF](ch20%20用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf)） | ✅ **已发布** |
-| **第 21 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
-| **第 22 章** | 链路一致性建模 | ✅ **已完成** |
-| **第 23 章** | 时长预估建模（基于加权二分类的时长建模、基于离散化分桶的时长建模、经典时长预估建模方法、生成式时长建模） | ✅ **已完成** |
-| **第 24 章** | 个性化网络参数 | ✅ **已完成** |
-| **第 25 章** | 多任务融合 | ✅ **已完成** |
+| **第 21 章** | 多目标与多场景建模 | ✅ **已发布** |
+| **第 22 章** | 链路一致性建模 | ✅ **已发布** |
+| **第 23 章** | 时长预估建模（基于加权二分类的时长建模、基于离散化分桶的时长建模、经典时长预估建模方法、生成式时长建模） | ✅ **已发布** |
+| **第 24 章** | 个性化网络参数 | ✅ **已发布** |
+| **第 25 章** | 多任务融合 | ✅ **已发布** |
 | **第 26 ~ 27 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 | **第 28 章** | 强化学习推荐场景 | ✅ **已发布** |
 | **第 29 ~ 38 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
@@ -176,11 +177,11 @@ python3 tools/install_skills.py --client claude
 
 ## 全书章节目录
 
-以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、21、26–27、29–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
+以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、26–27、29–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
 
 ### 第一部分 推荐系统基础
 
-- [**第 1 章 推荐系统概述**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch1&page=1)
+- [**第 1 章 推荐系统概述**](knowledge-map/reader.html#ch1&page=1)
 
     - 1.1 什么是推荐系统
     - 1.2 推荐系统发展历程
@@ -203,7 +204,7 @@ python3 tools/install_skills.py --client claude
         - 1.5.4 冷启动挑战
     - 1.6 本章小结
 
-- [**第 2 章 推荐系统架构**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch2&page=1)
+- [**第 2 章 推荐系统架构**](knowledge-map/reader.html#ch2&page=1)
 
     - 2.1 混合推荐系统架构
     - 2.2 级联式推荐系统
@@ -220,7 +221,7 @@ python3 tools/install_skills.py --client claude
     - 2.7 本章小结
     - 2.8 参考文献
 
-- [**第 3 章 推荐系统评价体系**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch3&page=1)
+- [**第 3 章 推荐系统评价体系**](knowledge-map/reader.html#ch3&page=1)
 
     - 3.1 离线评价指标
         - 3.1.1 分类指标
@@ -237,16 +238,16 @@ python3 tools/install_skills.py --client claude
 
 ### 第二部分 推荐系统模块
 
-- [**第 4 章 召回与过滤模块**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch4&page=1)
+- [**第 4 章 召回与过滤模块**](knowledge-map/reader.html#ch4&page=1)
 
     - 4.1 为什么需要召回
     - 4.2 多路召回架构
     - 4.3 召回技术分类
-        - 4.3.1 用户召回
-        - 4.3.2 内容召回
-        - 4.3.3 图召回
-        - 4.3.4 向量召回
-        - 4.3.5 其他召回
+        - 4.3.1 协同过滤召回
+        - 4.3.2 内容与规则召回
+        - 4.3.3 向量召回
+        - 4.3.4 图召回
+
     - 4.4 召回结果融合
     - 4.5 过滤限流模块
         - 4.5.1 过滤模块的位置
@@ -257,7 +258,7 @@ python3 tools/install_skills.py --client claude
     - 4.6 本章小结
     - 4.7 参考文献
 
-- [**第 5 章 粗排模块**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch5&page=1)
+- [**第 5 章 粗排模块**](knowledge-map/reader.html#ch5&page=1)
 
     - 5.1 为什么需要粗排
     - 5.2 粗排模型
@@ -278,7 +279,7 @@ python3 tools/install_skills.py --client claude
     - 5.8 本章小结
     - 5.9 参考文献
 
-- [**第 6 章 精排模块**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch6&page=1)
+- [**第 6 章 精排模块**](knowledge-map/reader.html#ch6&page=1)
 
     - 6.1 精排模块架构
     - 6.2 精排模型与 LTR 模型
@@ -301,7 +302,7 @@ python3 tools/install_skills.py --client claude
     - 6.6 本章小结
     - 6.7 参考文献
 
-- [**第 7 章 重排模块**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch7&page=1)
+- [**第 7 章 重排模块**](knowledge-map/reader.html#ch7&page=1)
 
     - 7.1 为什么需要重排
     - 7.2 重排模块架构
@@ -315,7 +316,7 @@ python3 tools/install_skills.py --client claude
     - 7.7 本章小结
     - 7.8 参考文献
 
-- [**第 8 章 混排模块**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch8&page=1)
+- [**第 8 章 混排模块**](knowledge-map/reader.html#ch8&page=1)
 
     - 8.1 多业务混排问题
     - 8.2 混排前处理
@@ -334,7 +335,7 @@ python3 tools/install_skills.py --client claude
     - 8.7 本章小结
     - 8.8 参考文献
 
-- [**第 9 章 生成式推荐模块**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch9&page=1)
+- [**第 9 章 生成式推荐模块**](knowledge-map/reader.html#ch9&page=1)
 
     - 9.1 生成式推荐概述
     - 9.2 生成式推荐架构
@@ -361,7 +362,7 @@ python3 tools/install_skills.py --client claude
 
 ### 第三部分 推荐系统核心算法
 
-- [**第 10 章 召回模型**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch10&page=1)
+- [**第 10 章 召回模型**](knowledge-map/reader.html#ch10&page=1)
 
     - 10.1 协同过滤召回
         - 10.1.1 ItemCF召回
@@ -377,7 +378,7 @@ python3 tools/install_skills.py --client claude
             - 10.1.4.4 Swing召回模型分析
         - 10.1.5 矩阵分解召回
             - 10.1.5.1 奇异值分解（SVD）
-            - 10.1.5.2 矩阵分解（Matrix Decomposition）
+            - 10.1.5.2 矩阵分解（Matrix Factorization）
         - 10.1.6 Neural CF召回
             - 10.1.6.1 GMF与MLP模型
             - 10.1.6.2 NeuMF模型
@@ -403,7 +404,7 @@ python3 tools/install_skills.py --client claude
             - 10.3.2.1 双塔召回模型原理
             - 10.3.2.2 双塔召回负采样偏差处理
             - 10.3.2.3 双塔召回模型的发展趋势
-         - 10.3.3 基于预训练语义模型的向量召回
+        - 10.3.3 基于预训练语义模型的向量召回
             - 10.3.3.1 FastText模型
             - 10.3.3.2 BERT模型
             - 10.3.3.3 Sentence-BERT模型
@@ -450,7 +451,7 @@ python3 tools/install_skills.py --client claude
     - 10.8 本章小结
     - 10.9 参考文献
 
-- [**第 11 章 粗排模型**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch11&page=1)
+- [**第 11 章 粗排模型**](knowledge-map/reader.html#ch11&page=1)
 
     - 11.1 双塔模型
         - 11.1.1 DSSM模型
@@ -472,7 +473,7 @@ python3 tools/install_skills.py --client claude
         - 11.2.4 带交叉特征的多塔模型
     - 11.3 粗排蒸馏模型
         - 11.3.1 Teacher-Student模型
-            - 11.3.1.1 显示知识蒸馏
+            - 11.3.1.1 显式知识蒸馏
             - 11.3.1.2 隐式知识蒸馏
         - 11.3.2 Rocket Launching模型
         - 11.3.3 PFD模型
@@ -494,8 +495,9 @@ python3 tools/install_skills.py --client claude
     - 11.6 粗排模型实践案例
     - 11.7 粗排模型实践讨论
     - 11.8 本章小结
+    - 11.9 参考文献
 
-- [**第 12 章 精排模型**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch12&page=1)
+- [**第 12 章 精排模型**](knowledge-map/reader.html#ch12&page=1)
 
     - 12.1 精排模型的发展历程
         - 12.1.1 机器学习时代
@@ -568,7 +570,7 @@ python3 tools/install_skills.py --client claude
 
 ### 第四部分 推荐系统工程实践
 
-- [**第 15 章 特征工程**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch15&page=1)
+- [**第 15 章 特征工程**](knowledge-map/reader.html#ch15&page=1)
 
     - 15.1 特征体系
         - 15.1.1 用户特征
@@ -577,10 +579,10 @@ python3 tools/install_skills.py --client claude
         - 15.1.4 行为特征
         - 15.1.5 多模态特征
     - 15.2 特征表示
-        -  15.2.1 特征表示形式
-        -  15.2.2 特征体系的工业化设计
-        -  15.2.3 Embedding表征的作用
-        -  15.2.4 从特征工程到表征学习
+        - 15.2.1 特征表示形式
+        - 15.2.2 特征体系的工业化设计
+        - 15.2.3 Embedding表征的作用
+        - 15.2.4 从特征工程到表征学习
     - 15.3 行为统计与用户画像
     - 15.4 实时特征
     - 15.5 特征交互建模
@@ -606,7 +608,7 @@ python3 tools/install_skills.py --client claude
     - 15.7 本章小结
     - 15.8 参考文献
 
-- [**第 16 章 推荐系统离线服务**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch16&page=1)
+- [**第 16 章 推荐系统离线服务**](knowledge-map/reader.html#ch16&page=1)
 
     - 16.1 样本流服务
         - 16.1.1 普通任务样本流服务
@@ -614,6 +616,7 @@ python3 tools/install_skills.py --client claude
             - 16.1.1.2 Label更新规则
             - 16.1.1.3 等待窗口与重复投递
             - 16.1.1.4 逐物品拼接、过滤与清理
+            - 16.1.1.5 基于 Flink 的普通样本流优化
         - 16.1.2 全链路级联样本流服务
         - 16.1.3 Session样本流服务
         - 16.1.4 非实时样本流服务
@@ -647,7 +650,7 @@ python3 tools/install_skills.py --client claude
         - 16.7.1 图数据构建与在线查询
         - 16.7.2 图数据库的技术选型
         - 16.7.3 图数据库封装为在线服务
-    - 16.8 训练任务
+    - 16.8 离线训练任务
         - 16.8.1 Kafka样本流与数据处理
         - 16.8.2 分布式训练框架与任务执行
         - 16.8.3 同步数据并行与梯度通信
@@ -657,7 +660,7 @@ python3 tools/install_skills.py --client claude
     - 16.9 本章小结
     - 16.10 参考文献
 
-- [**第 17 章 推荐系统在线服务**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch17&page=1)
+- [**第 17 章 推荐系统在线服务**](knowledge-map/reader.html#ch17&page=1)
 
     - 17.1 在线推理架构
         - 17.1.1 全链路请求处理流程
@@ -695,7 +698,7 @@ python3 tools/install_skills.py --client claude
         - 17.6.7 训练与在线服务一致性
     - 17.7 本章小结
 
-- [**第 18 章 向量检索系统**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch18&page=1)
+- [**第 18 章 向量检索系统**](knowledge-map/reader.html#ch18&page=1)
 
     - 18.1 ANN概述
     - 18.2 基于树结构的ANN
@@ -722,7 +725,7 @@ python3 tools/install_skills.py --client claude
 
 ### 第五部分 推荐系统进阶
 
-- [**第 19 章 推荐系统偏差问题**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch19&page=1)
+- [**第 19 章 推荐系统偏差问题**](knowledge-map/reader.html#ch19&page=1)
 
     - 19.1 推荐偏差问题概述
     - 19.2 样本选择偏差
@@ -737,7 +740,7 @@ python3 tools/install_skills.py --client claude
     - 19.11 本章小结
     - 19.12 参考文献
 
-- [**第 20 章 用户兴趣与序列建模**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch20&page=1)
+- [**第 20 章 用户兴趣与序列建模**](knowledge-map/reader.html#ch20&page=1)
 
     - 20.1 基于对比学习的用户行为序列建模
         - 20.1.1 InfoNCE对比学习
@@ -767,6 +770,9 @@ python3 tools/install_skills.py --client claude
     - 20.5 基于哈希的用户行为序列建模
         - 20.5.1 Reformer模型
         - 20.5.2 ETA与ETA-NET模型
+            - 20.5.2.1 标准 Target Attention 的计算瓶颈
+            - 20.5.2.2 ETA：基于 SimHash 的目标感知行为检索
+            - 20.5.2.3 ETA-Net：面向工业部署的长序列建模网络
         - 20.5.3 SDIM模型
     - 20.6 基于多模态信息的用户行为序列建模
         - 20.6.1 多模态SIM模型
@@ -777,20 +783,53 @@ python3 tools/install_skills.py --client claude
         - 20.7.1 DisenCTR模型
         - 20.7.2 CoFARS模型
     - 20.8 本章小结
+    - 20.9 参考文献
 
-- **第 21 章 多目标与多场景建模**
-
-    - 21.1 ESM
-    - 21.2 AIT
-    - 21.3 STAR
-    - 21.4 HOM
-    - 21.5 多目标梯度冲突问题
-        - 21.5.1 PCGrad
-        - 21.5.2 CAGrad
-        - 21.5.3 GradNorm
+- [**第 21 章 多目标与多场景建模**](knowledge-map/reader.html#ch21&page=1)
+    - 21.1 多目标建模
+        - 21.1.1 SNR 模型
+        - 21.1.2 ESMM 模型
+        - 21.1.3 ESCM² 模型
+        - 21.1.4 DCMT 模型
+        - 21.1.5 AdaTT 模型
+        - 21.1.6 STEM 模型
+        - 21.1.7 HoME 模型
+    - 21.2 多目标感知与任务关系建模
+        - 21.2.1 DMT 模型
+        - 21.2.2 AITM 模型
+        - 21.2.3 ResFlow 模型
+        - 21.2.4 多目标感知 Attention 建模
+    - 21.3 多场景建模
+        - 21.3.1 HMoE 模型
+        - 21.3.2 STAR 模型
+        - 21.3.3 AFT 模型
+        - 21.3.4 SASS 模型
+        - 21.3.5 HierRec 模型
+        - 21.3.6 MLoRA 模型
+        - 21.3.7 MultiLoRA 模型
+        - 21.3.8 ADS 模型
+            - 21.3.8.1 个性化序列表示生成模块（PSRG）
+            - 21.3.8.2 个性化候选表示生成模块（PCRG）
+            - 21.3.8.3 目标感知注意力与 CTR 预测
+    - 21.4 多场景与多任务联合建模
+        - 21.4.1 M2M 模型
+        - 21.4.2 AESM² 模型
+        - 21.4.3 HiNet 模型
+        - 21.4.4 M³oE 模型
+        - 21.4.5 MMFI 模型
+    - 21.5 多任务优化与梯度冲突
+        - 21.5.1 任务损失权重平衡
+            - 21.5.1.1 Uncertainty Weighting 算法
+            - 21.5.1.2 GradNorm 算法
+            - 21.5.1.3 FAMO 算法
+        - 21.5.2 多任务梯度冲突优化
+            - 21.5.2.1 MGDA 算法
+            - 21.5.2.2 PCGrad 算法
+            - 21.5.2.3 CAGrad 算法
     - 21.6 本章小结
+    - 21.7 参考文献
 
-- [**第 22 章 链路一致性建模**](ch22%20链路一致性建模/第二十二章-链路一致性建模.pdf)
+- [**第 22 章 链路一致性建模**](knowledge-map/reader.html#ch22&page=1)
 
     - 22.1 粗排链路一致性模型
         - 22.1.1 粗排模型中的样本选择偏差
@@ -811,7 +850,7 @@ python3 tools/install_skills.py --client claude
     - 22.4 本章小结
     - 22.5 参考文献
 
-- [**第 23 章 时长预估建模**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch23&page=1)
+- [**第 23 章 时长预估建模**](knowledge-map/reader.html#ch23&page=1)
 
     - 23.1 基于阈值化定义的时长建模
         - 23.1.1 Duration-aware的时长阈值定义
@@ -848,7 +887,7 @@ python3 tools/install_skills.py --client claude
     - 23.7 本章小结
     - 23.8 参考文献
 
-- [**第 24 章 个性化网络参数**](ch24%20个性化网络参数/第二十四章-个性化网络参数.pdf)
+- [**第 24 章 个性化网络参数**](knowledge-map/reader.html#ch24&page=1)
 
     - 24.1 POSO模型
         - 24.1.1 问题背景与核心思想
@@ -874,7 +913,7 @@ python3 tools/install_skills.py --client claude
     - 24.5 本章小结
     - 24.6 参考文献
 
-- [**第 25 章 多任务融合**](ch25%20多任务融合/第二十五章-多任务融合.pdf)
+- [**第 25 章 多任务融合**](knowledge-map/reader.html#ch25&page=1)
 
     - 25.1 多任务融合概述
     - 25.2 人工设计的融合方法
@@ -904,8 +943,8 @@ python3 tools/install_skills.py --client claude
 - **第 26 章 长期价值建模**
 
     - 26.1 长期价值定义
-    - 26.1.1 Delayed Reward
-    - 26.1.2 Lifetime Value
+        - 26.1.1 Delayed Reward
+        - 26.1.2 Lifetime Value
     - 26.2 长期价值建模方法
     - 26.3 用户留存优化
     - 26.4 本章小结
@@ -927,7 +966,7 @@ python3 tools/install_skills.py --client claude
 
 ### 第六部分 强化学习推荐
 
-- [**第 28 章 强化学习推荐场景**](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/reader.html#ch28&page=1)
+- [**第 28 章 强化学习推荐场景**](knowledge-map/reader.html#ch28&page=1)
 
     - 28.1 流量分配与调控
     - 28.2 流量降级优化
@@ -1009,13 +1048,13 @@ python3 tools/install_skills.py --client claude
         - 35.1.1 Diffusion 召回
         - 35.1.2 FlowCF 召回
         - 35.1.3 TIGER 召回
-    35.2 一体化召回排序
+    - 35.2 一体化召回排序
         - 35.2.1 HSTU
         - 35.2.2 OneRec
-    35.3 生成式重排
-    35.4 生成式时长预估
-    35.5 本章小结
-    35.6 参考文献
+    - 35.3 生成式重排
+    - 35.4 生成式时长预估
+    - 35.5 本章小结
+    - 35.6 参考文献
 
 ### 第八部分 推荐系统前沿趋势
 

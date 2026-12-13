@@ -344,6 +344,142 @@
         "zh": 14,
         "en": 11
       }
+    },
+    {
+      "id": "task-attention-logit-fusion",
+      "concept": "ch21-task-token-attention",
+      "related": [
+        "ch21-resflow-directed-residual"
+      ],
+      "zh": {
+        "question": "多目标感知 Attention 的跨任务信息应如何与原预测融合？",
+        "answer": "将任务塔的高层表示作为 task tokens，在任务轴上做多头自注意力。每个任务保留原始 Logit，并将注意力输出映射为任务专属 Logit 残差后相加，再计算概率。残差为零时恢复原预测，任务交互并不自动保证概率单调或所有任务同时获益。",
+        "basis": "第21章中文 PDF 第37–38页介绍 task tokens、跨任务注意力及 Logit 残差融合。",
+        "columns": [
+          "环节",
+          "输入或作用",
+          "关键检查"
+        ],
+        "rows": [
+          [
+            "任务 tokens",
+            "任务塔的高层隐藏表示",
+            "任务顺序与掩码一致"
+          ],
+          [
+            "跨任务注意力",
+            "学习样本相关的任务交互",
+            "比较逐任务收益与负迁移"
+          ],
+          [
+            "残差融合",
+            "原始 Logit 加任务专属残差",
+            "零残差恢复基线"
+          ]
+        ],
+        "checks": [
+          "融合端统一使用 Logit 空间，概率由最终 Logit 计算。",
+          "按任务和样本群核对校准与负迁移；注意力权重不等同于因果解释。"
+        ]
+      },
+      "en": {
+        "question": "How should task attention be fused with the original predictions?",
+        "answer": "Use the task towers' high-level hidden representations as task tokens and apply multi-head self-attention along the task axis. Keep each original logit and add a task-specific logit residual projected from the attention output, then compute the probability. A zero residual recovers the baseline. Task interaction alone guarantees neither monotonic probabilities nor improvements for every task.",
+        "basis": "Chapter 21 describes task tokens, cross-task attention and logit residual fusion; follow the English PDF page link for independent pagination.",
+        "columns": [
+          "Stage",
+          "Input or purpose",
+          "Check"
+        ],
+        "rows": [
+          [
+            "Task tokens",
+            "High-level task-tower representations",
+            "Consistent task ordering and masks"
+          ],
+          [
+            "Task attention",
+            "Sample-dependent task interaction",
+            "Per-task gains and negative transfer"
+          ],
+          [
+            "Residual fusion",
+            "Original logit plus task-specific residual",
+            "Zero residual recovers the baseline"
+          ]
+        ],
+        "checks": [
+          "Fuse logits and compute probabilities only from the final logits.",
+          "Evaluate calibration and negative transfer by task and sample group; attention weights are not causal explanations."
+        ]
+      },
+      "pdf_page": {
+        "zh": 37,
+        "en": 39
+      }
+    },
+    {
+      "id": "pcgrad-cagrad-choice",
+      "concept": "ch21-pcgrad-pairwise-projection",
+      "related": [
+        "ch21-cagrad-average-trust-region"
+      ],
+      "zh": {
+        "question": "多任务梯度冲突时，PCGrad 与 CAGrad 的取舍是什么？",
+        "answer": "PCGrad在梯度内积为负时逐对投影，顺序会影响多任务结果。CAGrad围绕平均梯度设置信赖区域，通过任务空间优化改善最差任务的局部进展。两者都需要核对共享参数与任务专属参数的更新职责，不能把方向调整解释为每个任务必然改善或已达到 Pareto 最优。",
+        "basis": "第21章中文 PDF 第106–107页介绍PCGrad，第107–108页介绍CAGrad。",
+        "columns": [
+          "方法",
+          "机制",
+          "限制"
+        ],
+        "rows": [
+          [
+            "PCGrad",
+            "负内积时逐对投影",
+            "多任务依赖投影顺序"
+          ],
+          [
+            "CAGrad",
+            "平均梯度附近的信赖区域",
+            "有限求解精度与额外优化开销"
+          ]
+        ],
+        "checks": [
+          "分别检查共享梯度和各任务头的梯度。",
+          "记录求解误差、逐任务损失与耗时，保留不利任务结果。"
+        ]
+      },
+      "en": {
+        "question": "How do PCGrad and CAGrad differ when task gradients conflict?",
+        "answer": "PCGrad projects task gradients pairwise when their inner product is negative; ordering affects multi-task results. CAGrad optimizes in task space within a trust region around the average gradient to improve the worst local task progress. Check ownership of shared and task-specific updates. Neither adjustment implies that every task must improve or that a Pareto optimum has been reached.",
+        "basis": "Chapter 21 separately covers PCGrad and CAGrad; the English concept links use independently verified English PDF coordinates.",
+        "columns": [
+          "Method",
+          "Mechanism",
+          "Limitation"
+        ],
+        "rows": [
+          [
+            "PCGrad",
+            "Pairwise projection for negative inner products",
+            "Order-dependent multi-task results"
+          ],
+          [
+            "CAGrad",
+            "Trust region around the average gradient",
+            "Finite solver accuracy and extra optimization cost"
+          ]
+        ],
+        "checks": [
+          "Inspect shared gradients and task-head gradients separately.",
+          "Record solver error, per-task losses and runtime; retain adverse task outcomes."
+        ]
+      },
+      "pdf_page": {
+        "zh": 106,
+        "en": 116
+      }
     }
   ]
 }

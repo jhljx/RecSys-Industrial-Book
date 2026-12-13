@@ -163,7 +163,7 @@ class KnowledgeMapTest(unittest.TestCase):
         chapter12 = [paper for paper in data["papers"] if paper["chapter"] == 12]
         self.assertTrue({"wide-and-deep", "pnn", "deepfm", "xdeepfm", "mmoe", "ple", "deepseekmoe"}
                         <= {paper["id"] for paper in chapter12})
-        self.assertEqual({7, 9, 10, 11, 12, 15, 20, 22, 23, 24, 25}, {paper["chapter"] for paper in data["papers"]})
+        self.assertEqual({paper["id"] for paper in json.loads((ROOT / "knowledge/paper-map.json").read_text())["papers"]}, {paper["id"] for paper in data["papers"]})
         self.assertEqual(len(data["papers"]), len({paper["id"] for paper in data["papers"]}))
         self.assertTrue(all(paper["pages"][0] >= 1 for paper in data["papers"]))
         self.assertTrue(all(set(paper["concepts"]) <= {concept["id"] for concept in data["concepts"]}

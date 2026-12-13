@@ -2,48 +2,52 @@
   "version": 1,
   "chapters": {
     "12": {
-      "pdf_sha256": "8de26662f73b19535afd8f7c4fb583d564747256b69c86917d912fb344da627a",
+      "pdf_sha256": "a6981c8466179e49b6600ac3b4b59a818cc0288bdea327c52faf5f3222378ae9",
       "source_pdf_sha256": "8904617df96f6f702150c9fbc7dce551a9c91520fc4a240bd42399fea1e3f8ef"
     },
     "7": {
-      "pdf_sha256": "0441a433d0f0ffed6d5cd27e5da54027b3fd216887f738a2bfbe33a82a1ba773",
+      "pdf_sha256": "a8e8ba5a5d62e2b4a94519ad913131226f56f620e8f1c4128cb59ecfdc16ecc5",
       "source_pdf_sha256": "d9a69e351e932ab956efdecf25fbb6aae8389ccb3ec91b10609c44986a6ba61e"
     },
     "9": {
-      "pdf_sha256": "adbff026929ac1ca59606f3396c3492b85af98279225ea7c243cbc7f36aaaf62",
+      "pdf_sha256": "8da10f2e5051524abfbc7878000f8baea53a4c6a10bcf5c04f2171eb6ae9185b",
       "source_pdf_sha256": "dee6870f7858bf484f621069e37019d94e9bc6ac3109718e1bdaf483f0eb319c"
     },
     "10": {
-      "pdf_sha256": "d82cc3b2219d472362c9527e23b0de1844745cbf6e5745c5250e4fe17d0493e8",
+      "pdf_sha256": "18cd18d962a2d5e8736087f1604cb10dfed63ad0fc12a466c9ee2bc6322d1058",
       "source_pdf_sha256": "8ed7008c779e55a5beb40a198c1aee2b864ee091b63c1699995db642c6b456ad"
     },
     "11": {
-      "pdf_sha256": "3a2c26da14b74f044ef85d3f773f9e48fab4c66cae78e200685951cf3511a249",
+      "pdf_sha256": "37bc907d22bfc637e30e7ec0240c28e24963a6c624722541d4d9f4147670a9dd",
       "source_pdf_sha256": "98a2ddca1253c4f96410968e8b92fde98d8873261257edbc6aa9b8ee5702b3e8"
     },
     "15": {
-      "pdf_sha256": "22d659861ba4d7488d6729b9bd42bda7da7940779115b1dc26ddb556d02d3d74",
+      "pdf_sha256": "1774af046bf13fd8702d7cf0b051db7805f0ea694e0f975be1ef7e3a7539606c",
       "source_pdf_sha256": "fcb74d3d99834f063c1c7cc10024f32f0357361dae04e3ab1d9f6759cb179029"
     },
     "23": {
-      "pdf_sha256": "b84dc8dbe3d874bbdf5eb278b714a5213fcb33f4384b518f3e3c44888dde649d",
+      "pdf_sha256": "23f2d3c1c7b2409a57c105fbbeb8c1cab8b4006270735d5dd27ca249ccefbcea",
       "source_pdf_sha256": "a5df100d61f731ff4a2be25025081d9f09f55387a8461825ddf930a2953c7fc2"
     },
     "20": {
-      "pdf_sha256": "bb935a94648b7a0009ab8fca464603a3d8e52606ef36c75f2ff6677db5cefe57",
+      "pdf_sha256": "bdb0f3ed97a375e37a456c4ade6f4f6f51ca86f74e618eaec5fc464051a04770",
       "source_pdf_sha256": "ea79dd4d5cd217263f60589ba487cfbbcd443103d5a12bd7d64ebe15e98dfd52"
     },
     "24": {
-      "pdf_sha256": "47870aa623a9517fd89e90d08f1e6da64dd7c3a9d803c8a026871987e44a8b79",
+      "pdf_sha256": "ab02a979e93f982c6d943db88b896c39c37ac5e570dc1fa7277739ecd7017166",
       "source_pdf_sha256": "3a9769ee93604419e00f98803d5d32595fe5c9f1142ab434e341bad36befce64"
     },
     "25": {
-      "pdf_sha256": "b58fdc77fb5c0c3b6a40994404839e9c297ec2a80aa67389245e1bca75cd780e",
+      "pdf_sha256": "66b0af66c84ac4c9353d8beeab948c906eb422033391164695acd6726797f566",
       "source_pdf_sha256": "08f68b7e843e1224f1cfabd1fe7ca65d2fd3e8d262f28f42f9ded1468d8f2d5d"
     },
     "22": {
-      "pdf_sha256": "532a1d41a778cd08e155c93c3b8bc9a741422056ad8df7117a17c7e04f110f99",
+      "pdf_sha256": "6c4f415e019482ff251a26aa07d012dcfa268cf706ba4a9263170e58263b4f0b",
       "source_pdf_sha256": "357ac315fcbebdea385fa0042541495a2ee40fbea95f7b1f4ce50b945b715f1a"
+    },
+    "21": {
+      "pdf_sha256": "2db5cb13936f31882cb6bdefe0426fea77f877c5380d2d5c0ce451569a6b92d2",
+      "source_pdf_sha256": "27f96959c44b2e5a6ed097067e8b85b9f374132a67fe97aeb18345be5355c812"
     }
   },
   "papers": [
@@ -1252,6 +1256,267 @@
         23
       ],
       "section": "22.1.5.2"
+    },
+    {
+      "id": "ch21-snr",
+      "chapter": 21,
+      "pages": [
+        2,
+        5
+      ],
+      "section": "21.1.1"
+    },
+    {
+      "id": "ch21-esmm",
+      "chapter": 21,
+      "pages": [
+        5,
+        8
+      ],
+      "section": "21.1.2"
+    },
+    {
+      "id": "ch21-escm2",
+      "chapter": 21,
+      "pages": [
+        8,
+        12
+      ],
+      "section": "21.1.3"
+    },
+    {
+      "id": "ch21-dcmt",
+      "chapter": 21,
+      "pages": [
+        12,
+        19
+      ],
+      "section": "21.1.4"
+    },
+    {
+      "id": "ch21-adatt-local-fusion",
+      "chapter": 21,
+      "pages": [
+        19,
+        21
+      ],
+      "section": "21.1.5"
+    },
+    {
+      "id": "ch21-stem-forward-backward",
+      "chapter": 21,
+      "pages": [
+        21,
+        24
+      ],
+      "section": "21.1.6"
+    },
+    {
+      "id": "ch21-home-hierarchical-experts",
+      "chapter": 21,
+      "pages": [
+        24,
+        28
+      ],
+      "section": "21.1.7"
+    },
+    {
+      "id": "ch21-dmt-utility-bias",
+      "chapter": 21,
+      "pages": [
+        29,
+        33
+      ],
+      "section": "21.2.1"
+    },
+    {
+      "id": "ch21-aitm-stage-transfer",
+      "chapter": 21,
+      "pages": [
+        33,
+        36
+      ],
+      "section": "21.2.2"
+    },
+    {
+      "id": "ch21-resflow-directed-residual",
+      "chapter": 21,
+      "pages": [
+        36,
+        39
+      ],
+      "section": "21.2.3"
+    },
+    {
+      "id": "ch21-hmoe-label-space",
+      "chapter": 21,
+      "pages": [
+        42,
+        45
+      ],
+      "section": "21.3.1"
+    },
+    {
+      "id": "ch21-star-domain-state",
+      "chapter": 21,
+      "pages": [
+        45,
+        50
+      ],
+      "section": "21.3.2"
+    },
+    {
+      "id": "ch21-aft-adversarial-transfer",
+      "chapter": 21,
+      "pages": [
+        50,
+        55
+      ],
+      "section": "21.3.3"
+    },
+    {
+      "id": "ch21-sass-scenario-vectors",
+      "chapter": 21,
+      "pages": [
+        55,
+        61
+      ],
+      "section": "21.3.4"
+    },
+    {
+      "id": "ch21-hierrec-implicit-scenario",
+      "chapter": 21,
+      "pages": [
+        61,
+        65
+      ],
+      "section": "21.3.5"
+    },
+    {
+      "id": "ch21-mlora-frozen-backbone",
+      "chapter": 21,
+      "pages": [
+        65,
+        69
+      ],
+      "section": "21.3.6"
+    },
+    {
+      "id": "ch21-multilora-partition-fusion",
+      "chapter": 21,
+      "pages": [
+        69,
+        74
+      ],
+      "section": "21.3.7"
+    },
+    {
+      "id": "ch21-ads",
+      "chapter": 21,
+      "pages": [
+        75,
+        76
+      ],
+      "section": "21.3.8.1"
+    },
+    {
+      "id": "ch21-m2m-scenario-meta",
+      "chapter": 21,
+      "pages": [
+        80,
+        85
+      ],
+      "section": "21.4.1"
+    },
+    {
+      "id": "ch21-aesm2-expert-selection",
+      "chapter": 21,
+      "pages": [
+        85,
+        91
+      ],
+      "section": "21.4.2"
+    },
+    {
+      "id": "ch21-hinet-hierarchical-extraction",
+      "chapter": 21,
+      "pages": [
+        91,
+        95
+      ],
+      "section": "21.4.3"
+    },
+    {
+      "id": "ch21-m3oe-three-views",
+      "chapter": 21,
+      "pages": [
+        95,
+        99
+      ],
+      "section": "21.4.4"
+    },
+    {
+      "id": "ch21-mmfi-interaction-attention",
+      "chapter": 21,
+      "pages": [
+        99,
+        104
+      ],
+      "section": "21.4.5"
+    },
+    {
+      "id": "ch21-uncertainty-loss-weight",
+      "chapter": 21,
+      "pages": [
+        105,
+        107
+      ],
+      "section": "21.5.1.1"
+    },
+    {
+      "id": "ch21-gradnorm-training-rate",
+      "chapter": 21,
+      "pages": [
+        107,
+        109
+      ],
+      "section": "21.5.1.2"
+    },
+    {
+      "id": "ch21-famo-relative-improvement",
+      "chapter": 21,
+      "pages": [
+        109,
+        112
+      ],
+      "section": "21.5.1.3"
+    },
+    {
+      "id": "ch21-mgda-common-descent",
+      "chapter": 21,
+      "pages": [
+        113,
+        116
+      ],
+      "section": "21.5.2.1"
+    },
+    {
+      "id": "ch21-pcgrad-pairwise-projection",
+      "chapter": 21,
+      "pages": [
+        116,
+        118
+      ],
+      "section": "21.5.2.2"
+    },
+    {
+      "id": "ch21-cagrad-average-trust-region",
+      "chapter": 21,
+      "pages": [
+        118,
+        120
+      ],
+      "section": "21.5.2.3"
     }
   ]
 }

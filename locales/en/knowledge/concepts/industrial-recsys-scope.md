@@ -21,7 +21,7 @@ Draw each stage, assign an owner, and identify evidence for verifying objectives
 
 ## Book evidence
 
-[English preface preview, PDF pages 1–2](../../../../editions/en/ch00.pdf#page=1). Reference edition: Chinese preface, PDF pages 1–3.
+[English preface preview, PDF pages 1–2](../../../../editions/en/ch00.pdf#page=1). Reference edition: [Chinese preface, PDF pages 1–3](../../../../editions/en/ch00.pdf#page=1).
 
 ## Extended guidance
 

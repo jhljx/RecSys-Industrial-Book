@@ -1,6 +1,6 @@
 # English edition and multilingual publication
 
-Local English previews now cover all 24 released PDFs: the complete preface and chapters 1–12, 15–20, 22, 23, 24, 25, and 28, together with translated figure labels, reading maps, all 223 concept cards, and all 24 course units. These are preview translations awaiting author/technical review. Chinese chapter PDFs remain the reference edition. The English interactive knowledge map shows translated content and explicitly labels untranslated destinations. English code explanations and the Local Agent guide cover the public teaching examples and workflows; remaining toolkit documents may still lack translations. Chapter availability is recorded in `editions/manifest.json`; a language-switch destination does not imply that its content has been translated.
+Local English previews now cover all 25 released PDFs: the complete preface and chapters 1–12, 15–25, and 28, together with translated figure labels, reading maps, all 255 concept cards, and all 24 course units. These are preview translations awaiting author/technical review. Chinese chapter PDFs remain the reference edition. The English interactive knowledge map shows translated content and explicitly labels untranslated destinations. English code explanations and the Local Agent guide cover the public teaching examples and workflows; remaining toolkit documents may still lack translations. Chapter availability is recorded in `editions/manifest.json`; a language-switch destination does not imply that its content has been translated.
 
 ## Publication model
 

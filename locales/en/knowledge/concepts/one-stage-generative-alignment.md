@@ -18,7 +18,7 @@ Compare recommendation gains, utilization, collisions, stability, and update cos
 ## Book evidence
 English preview: `ch09.pdf`, PDF pages 14–22. [English PDF](../../../../editions/en/ch09.pdf).
 
-Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 14–22.
+Original Chinese edition: `第九章-生成式推荐模块.pdf`, PDF pages 14–22. [Chinese PDF](../../../../editions/en/ch09.pdf#page=14).
 
 ## Extended guidance
 Compare with cascaded systems under equal latency and index-maintenance budgets. Single-stage training does not remove online validity checks.
