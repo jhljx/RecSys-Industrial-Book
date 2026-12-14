@@ -112,10 +112,20 @@ class KnowledgeMapTest(unittest.TestCase):
     def test_chapter_20_readme_lists_every_subsection(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         sections, subsections = readme_chapter_numbers(readme, 20)
-        self.assertEqual([f"20.{n}" for n in range(1, 9)], sections)
-        self.assertEqual([6, 6, 2, 7, 3, 4, 2, 0],
-                         [sum(part.startswith(f"20.{n}.") for part in subsections) for n in range(1, 9)])
-        for n in range(1, 9):
+        chapter = next(row for row in build_knowledge_map.build()["chapters"] if row["number"] == 20)
+        pdf = ROOT / unquote(chapter["pdf"].removeprefix("../"))
+        expected_sections, expected_subsections = set(), set()
+        for mode in ("-layout", "-raw"):
+            text = subprocess.run(["pdftotext", mode, str(pdf), "-"], check=True,
+                                  capture_output=True, text=True).stdout
+            expected_sections.update(re.findall(r"^\s*(20\.\d+)(?![\d.])\s+\S", text, re.M))
+            expected_subsections.update(re.findall(r"^\s*(20\.\d+\.\d+)(?![\d.])\s+\S", text, re.M))
+        self.assertTrue(expected_sections, pdf)
+        self.assertTrue(expected_subsections, pdf)
+        order = lambda value: tuple(map(int, value.split(".")))
+        self.assertEqual(sorted(expected_sections, key=order), sections)
+        self.assertEqual(sorted(expected_subsections, key=order), subsections)
+        for n in range(1, len(sections) + 1):
             self.assertEqual([f"20.{n}.{j}" for j in range(1, sum(x.startswith(f"20.{n}.") for x in subsections) + 1)],
                              [x for x in subsections if x.startswith(f"20.{n}.")])
 

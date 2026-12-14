@@ -159,7 +159,18 @@ window.addEventListener('load', () => {
     check('source resources', [...document.styleSheets].some(sheet => sheet.href?.endsWith('/code.css')));
     const links = [...document.querySelectorAll('.detail-links a')];
     check('source links', links.some(a => a.textContent.includes('原始源码')) && links.some(a => a.textContent.includes('阅读第 10 章 PDF')));
-    check('source hrefs', links.filter(a => !a.href.includes('reader.html')).length === 2, links.filter(a => !a.href.includes('reader.html')).map(a => a.href).join(' | '));
+    const targets = links.filter(a => !a.href.includes('reader.html'));
+    const map = targets.find(a => a.textContent.includes('章节阅读地图'));
+    const readme = targets.find(a => a.textContent.includes('章节代码说明'));
+    const source = targets.find(a => a.textContent.includes('原始源码'));
+    const local = location.protocol === 'file:';
+    const root = new URL('../../', location.href);
+    const codePath = document.querySelector('main[data-source]').dataset.source;
+    const readmePath = codePath.split('/').slice(0, 2).join('/') + (local ? '/README.md' : '/');
+    check('source hrefs', targets.length === 3 &&
+      map?.href === new URL('knowledge/chapters/ch10.' + (local ? 'md' : 'html'), root).href &&
+      readme?.href === new URL(readmePath, root).href && source?.href === new URL(codePath, root).href,
+      targets.map(a => a.href).join(' | '));
   } catch (error) { check('code source script', false, error.stack || error); }
   const marker = document.createElement('output'); marker.id = 'browser-test-result';
   marker.textContent = JSON.stringify(checks); document.body.append(marker);

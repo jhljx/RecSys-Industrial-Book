@@ -36,6 +36,7 @@ class CodePageTests(unittest.TestCase):
             self.assertTrue(page.is_file(), item["path"])
             text = page.read_text(encoding="utf-8")
             self.assertIn('id="source-code"', text)
+            self.assertIn('<script src="../site-links.js" defer></script>', text)
             self.assertIn(f'href="../../knowledge/chapters/ch{item["chapter"]:02d}.html"', text)
             self.assertIn('href="../../' + quote(item["path"].split("/")[0], safe=""), text)
             description = html.unescape(re.search(r'<meta name="description" content="([^"]+)"', text).group(1))
