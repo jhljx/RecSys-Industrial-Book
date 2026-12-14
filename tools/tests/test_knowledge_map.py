@@ -31,6 +31,25 @@ def readme_chapter_numbers(readme: str, number: int) -> tuple[list[str], list[st
 
 
 class KnowledgeMapTest(unittest.TestCase):
+    def test_chapter_21_groups_methods_under_modeling_overviews(self) -> None:
+        data = build_knowledge_map.build()
+        expected = ["ch21-multi-task-modeling", "ch21-task-relationship-modeling",
+                    "ch21-multi-scenario-modeling", "ch21-scenario-task-joint-modeling",
+                    "ch21-multi-task-optimization"]
+        groups = data["paperHierarchy"]["21"]
+        self.assertEqual(expected, [group["concept"] for group in groups])
+        self.assertEqual(expected, data["conceptFocus"]["21"])
+        self.assertTrue(all(len(group["papers"]) > 1 for group in groups))
+        self.assertIn("ch21-task-token-attention", groups[1].get("extraConcepts", []))
+        papers = {row["id"]: row for row in data["papers"] if row["chapter"] == 21}
+        assigned = [ident for group in groups for ident in group["papers"]]
+        self.assertEqual(set(papers), set(assigned))
+        self.assertEqual(len(papers), len(assigned))
+        for group in groups:
+            for ident in group["papers"]:
+                self.assertIn(group["concept"], papers[ident]["concepts"])
+                self.assertGreater(len(papers[ident]["concepts"]), 1)
+
     def test_chapter_24_has_overview_four_methods_and_cross_chapter_dependencies(self) -> None:
         data = build_knowledge_map.build()
         cards = {row["id"] for row in data["concepts"] if row["chapter"] == 24}

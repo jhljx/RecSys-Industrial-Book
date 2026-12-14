@@ -110,6 +110,9 @@ class ReadmeStatusTest(unittest.TestCase):
                 path = root / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes((ROOT / name).read_bytes())
+            (root / 'evals').mkdir()
+            (root / 'evals/retrieval.jsonl').write_text('{}\n\n{}\n{}\n')
+            (root / 'evals/README.md').write_text('当前含 97 条中英文高频查询。')
             cn = (root / 'README.md').read_text()
             cn = re.sub(r'^\| \*\*第 21 章\*\* \|[^\n]+', '| **第 21 章** | 尚未发布独立章节 PDF | 📋 **未发布** |', cn, flags=re.M)
             cn = cn.replace('- [**第 21 章 多目标与多场景建模**](knowledge-map/reader.html#ch21&page=1)', '- **第 21 章 多目标与多场景建模**')
@@ -121,6 +124,7 @@ class ReadmeStatusTest(unittest.TestCase):
                 first = [(root / name).read_bytes() for name in self.texts]
                 self.assertIn('[English](knowledge-map/en/reader.html#ch21&page=1)', first[0].decode())
                 self.assertIn('| **第 21 章** | 多目标与多场景建模 | ✅ **已发布** |', first[0].decode())
+                self.assertIn('当前含 3 条中英文高频查询', (root / 'evals/README.md').read_text())
                 status.update(root)
                 self.assertEqual(first, [(root / name).read_bytes() for name in self.texts])
 

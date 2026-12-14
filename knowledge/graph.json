@@ -202,13 +202,18 @@
     "ch21-mgda-common-descent",
     "ch21-mlora-frozen-backbone",
     "ch21-mmfi-interaction-attention",
+    "ch21-multi-scenario-modeling",
+    "ch21-multi-task-modeling",
+    "ch21-multi-task-optimization",
     "ch21-multilora-partition-fusion",
     "ch21-pcgrad-pairwise-projection",
     "ch21-resflow-directed-residual",
     "ch21-sass-scenario-vectors",
+    "ch21-scenario-task-joint-modeling",
     "ch21-snr-routing",
     "ch21-star-domain-state",
     "ch21-stem-forward-backward",
+    "ch21-task-relationship-modeling",
     "ch21-task-token-attention",
     "ch21-uncertainty-loss-weight",
     "asmol-all-scenario-learning",
@@ -1095,6 +1100,18 @@
       "ch21-mmfi-interaction-attention"
     ],
     [
+      "ch21-multi-task-modeling",
+      "ch21-multi-scenario-modeling"
+    ],
+    [
+      "multi-task-experts",
+      "ch21-multi-task-modeling"
+    ],
+    [
+      "ch21-multi-task-modeling",
+      "ch21-multi-task-optimization"
+    ],
+    [
       "ch21-mlora-frozen-backbone",
       "ch21-multilora-partition-fusion"
     ],
@@ -1111,6 +1128,14 @@
       "ch21-sass-scenario-vectors"
     ],
     [
+      "ch21-multi-task-modeling",
+      "ch21-scenario-task-joint-modeling"
+    ],
+    [
+      "ch21-multi-scenario-modeling",
+      "ch21-scenario-task-joint-modeling"
+    ],
+    [
       "multi-task-experts",
       "ch21-snr-routing"
     ],
@@ -1121,6 +1146,10 @@
     [
       "multi-task-experts",
       "ch21-stem-forward-backward"
+    ],
+    [
+      "ch21-multi-task-modeling",
+      "ch21-task-relationship-modeling"
     ],
     [
       "multi-task-experts",

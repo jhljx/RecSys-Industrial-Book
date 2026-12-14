@@ -263,7 +263,12 @@
             "ch21-famo-relative-improvement",
             "ch21-mgda-common-descent",
             "ch21-pcgrad-pairwise-projection",
-            "ch21-cagrad-average-trust-region"
+            "ch21-cagrad-average-trust-region",
+            "ch21-multi-scenario-modeling",
+            "ch21-multi-task-modeling",
+            "ch21-multi-task-optimization",
+            "ch21-scenario-task-joint-modeling",
+            "ch21-task-relationship-modeling"
           ],
           "reading": "ch05 PDF 1-16；ch06 PDF 1-18；ch11 PDF 1-49（按薄弱项选读）；ch12 PDF 1-68（必读 8-10、30-36、55-59、64-67，其余选读）；ch20 PDF 1-85（重点 13-23、31-65、78-83）；ch24 PDF 1-18（重点1-6、7-9、10-12、14-17）；ch25 PDF 1–32（重点 2–11、12–28、29–31）；ch22 PDF 1-38（重点 2-8、9-30、30-37）；ch21 PDF 1-111（1-27参数共享与CVR，28-38任务关系，39-72多场景，73-94联合建模，94-108任务优化；109-111小结与参考文献）",
           "deliverable": "效果-成本 Pareto 表、特征交叉消融、多任务结构与排序损失方案；长序列兴趣检索与目标注意力的效果-成本对照；POSO/APG/PEPNet/APPNet在冷启动分群、参数开销与在线延迟下的结构选型对照；多任务融合的 Value/Rank/Hybrid 基线与自动寻参对照，说明标签和线上护栏；级联请求样本表、Rank/Final 标签和召回双塔版本切换方案；多目标多场景选型矩阵、曝光/点击/转化标签审计、域参数与归一化版本契约，以及六种任务优化方法的效果-训练成本对照；逐卡填写机制、最小消融和失败检查",
@@ -877,7 +882,12 @@
             "ch21-famo-relative-improvement",
             "ch21-mgda-common-descent",
             "ch21-pcgrad-pairwise-projection",
-            "ch21-cagrad-average-trust-region"
+            "ch21-cagrad-average-trust-region",
+            "ch21-multi-scenario-modeling",
+            "ch21-multi-task-modeling",
+            "ch21-multi-task-optimization",
+            "ch21-scenario-task-joint-modeling",
+            "ch21-task-relationship-modeling"
           ],
           "reading": "ch05 PDF 1-16；ch06 PDF 1-18；ch11 PDF 1-49（按薄弱项选读）；ch12 PDF 1-68（必读 8-10、30-36、55-59、64-67，其余选读）；ch20 PDF 1-85（重点 13-23、31-65、78-83）；ch24 PDF 1-18（重点1-6、7-9、10-12、14-17）；ch25 PDF 1–32（重点 2–11、12–28、29–31）；ch22 PDF 1-38（重点 2-8、9-30、30-37）；ch21 PDF 1-111（1-27参数共享与CVR，28-38任务关系，39-72多场景，73-94联合建模，94-108任务优化；109-111小结与参考文献）",
           "deliverable": "固定预算的特征交叉、教师-学生、多专家和 Listwise 消融；长序列兴趣检索与目标注意力的效果-成本对照；POSO/APG/PEPNet/APPNet在冷启动分群、参数开销与在线延迟下的结构选型对照；IntEL、UMRE、EMER和HarmonRank的监督、结构与排序目标消融方案；八种链路一致性方法的样本、监督、结构与在线成本对照，以及级联召回部署设计；第21章32张机制卡的逐项假设、强基线与证伪实验矩阵；CVR识别条件、任务梯度权限、场景适配容量及六种优化器的同预算消融报告",

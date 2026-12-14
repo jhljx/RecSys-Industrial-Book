@@ -24,7 +24,7 @@
 
 </div>
 
-**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 25 chapter PDFs (971 pages), a 255-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
+**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 25 chapter PDFs (971 pages), a 260-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
 
 **《推荐系统：工业架构与核心算法》开源书稿 + 工业推荐系统教程 + AI-native 学习工作台**，由刘京欣编写。
 
@@ -36,7 +36,7 @@
 
 本书适合具备机器学习或推荐系统基础的研究生、推荐与算法工程师、架构师和技术研究者阅读。如果此前尚未接触相关领域，建议先学习机器学习与深度学习的基础知识，再结合本书逐步了解工业推荐系统。
 
-> **版本说明**：英文预览覆盖全部 25 份已发布 PDF（含前言）、255 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
+> **版本说明**：英文预览覆盖全部 25 份已发布 PDF（含前言）、260 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
 
 ## 从这里开始
 
@@ -73,7 +73,7 @@
 | 数据与服务 | 特征工程、离线服务、在线服务、向量检索 |
 | 进阶专题 | 推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化参数、多目标与多场景建模、多任务融合、强化学习场景 |
 
-知识地图连接 **25 章、255 张概念卡、281 条前置依赖**，并整理 **163 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
+知识地图连接 **25 章、260 张概念卡、287 条前置依赖**，并整理 **163 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
 
 ## AI Agent toolkit：检索、学习、复习与实践
 

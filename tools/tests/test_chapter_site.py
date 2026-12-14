@@ -25,7 +25,8 @@ class ChapterSiteTests(unittest.TestCase):
 
     def test_current_chapter_release(self):
         result = audit.check(ROOT, 21)
-        self.assertEqual(32, result["concepts"])
+        # Five chapter-level overviews supplement the 32 method/decision cards.
+        self.assertEqual(37, result["concepts"])
         self.assertEqual(29, result["papers"])
         self.assertEqual(36, result["code_sources"])
 

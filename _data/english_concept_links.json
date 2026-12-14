@@ -327,6 +327,30 @@
     "code": "/knowledge-map/en/code/67e163d78c834a957bd5.html",
     "summary": "Base field-interaction strength and conditional attention serve different roles. More interaction combinations may increase overfitting and cost; distinguish interaction modeling from gains due to extra capacity."
   },
+  "ch21-multi-scenario-modeling": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 41,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/693fd6262be0603d974f.html",
+    "summary": "HMoE, STAR, AFT, SASS, HierRec, MLoRA, MultiLoRA, and ADS address scenario differences through prediction fusion, domain states, feature transfer, scenario vectors, hierarchical conditioning, low-rank parameters, and sequence adaptation. Scenarios and prediction tasks are distinct axes."
+  },
+  "ch21-multi-task-modeling": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/878583d1cbc29c42ca07.html",
+    "summary": "SNR, AdaTT, STEM, and HoME address sharing structures and task-specific information; ESMM, ESCM², and DCMT address post-click label dependence and entire-space supervision. Diagnose sharing scope separately from supervision bias."
+  },
+  "ch21-multi-task-optimization": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 104,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/42ba0fcb3d2b688f5c05.html",
+    "summary": "Uncertainty Weighting, GradNorm, and FAMO primarily balance task weights and training; MGDA, PCGrad, and CAGrad coordinate multi-objective directions on shared parameters. Diagnose loss-scale imbalance separately from directional conflict."
+  },
   "ch21-multilora-partition-fusion": {
     "chapter": 21,
     "pdf": "/editions/en/ch21.pdf",
@@ -359,6 +383,14 @@
     "code": "/knowledge-map/en/code/c396e4791851cd72da5d.html",
     "summary": "Aligning entities in pretraining does not erase scenario differences. Online retrieval uses scenario-specific vectors; the global output primarily supplies auxiliary training supervision."
   },
+  "ch21-scenario-task-joint-modeling": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 79,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/d34c59ea74dbb424c492.html",
+    "summary": "M2M, AESM², HiNet, M³oE, and MMFI use meta-parameters, automatic expert selection, hierarchical extraction, multi-view experts, and feature interaction. Supplying scenario and task IDs does not replace comparing sharing structures and conditioning mechanisms."
+  },
   "ch21-snr-routing": {
     "chapter": 21,
     "pdf": "/editions/en/ch21.pdf",
@@ -382,6 +414,14 @@
     "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
     "code": "/knowledge-map/en/code/279eccd4e1fde7a823d6.html",
     "summary": "Allowing information into the current prediction and allowing the current loss to rewrite its source are two distinct permissions. Stop Gradient isolates the latter, while shared experts still receive supervision from all tasks."
+  },
+  "ch21-task-relationship-modeling": {
+    "chapter": 21,
+    "pdf": "/editions/en/ch21.pdf",
+    "page": 28,
+    "chapter_map": "/locales/en/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/en/code/95fb2412734f10daff24.html",
+    "summary": "DMT separates behavioral interests and bias; AITM transfers information across conversion stages; ResFlow uses directed residuals. Task-token attention learns sample-dependent interactions. Verify transfer direction and probability constraints separately."
   },
   "ch21-task-token-attention": {
     "chapter": 21,

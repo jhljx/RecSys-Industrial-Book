@@ -31,7 +31,7 @@ To help readers turn that understanding into practice, the repository also provi
 
 The book is intended for graduate students, recommendation and algorithm engineers, architects, and technical researchers with a foundation in machine learning or recommender systems. Readers new to the field are encouraged to study the basics of machine learning and deep learning first, then use the book to build their understanding of industrial recommendation systems.
 
-> **Edition status:** English translation previews cover all 25 released chapter PDFs, including the preface, 255 concept cards and 24 course units across two twelve-week courses. English explanations accompany 322 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
+> **Edition status:** English translation previews cover all 25 released chapter PDFs, including the preface, 260 concept cards and 24 course units across two twelve-week courses. English explanations accompany 322 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
 
 ## Start here
 
@@ -66,7 +66,7 @@ Collected editions concatenate the released chapters in order and include chapte
 | Data and infrastructure | Features, offline services, online serving and vector retrieval |
 | Advanced topics | Bias, user interests and sequences, pipeline consistency, watch-time prediction, personalized parameters, multi-objective and multi-scenario modeling, multi-task fusion and reinforcement learning |
 
-The companion map connects 25 chapters, 255 concept cards, 281 prerequisite edges and 163 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
+The companion map connects 25 chapters, 260 concept cards, 287 prerequisite edges and 163 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
 
 ## AI Agent toolkit: search, learn, review and practice
 
@@ -140,7 +140,7 @@ See the [English Local Agent guide](knowledge-map/en/agent.html#start) for setup
 
 ### Visual knowledge map and PDF reader
 
-The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 255 concept cards, 281 prerequisite edges and a separate map of 163 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
+The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 260 concept cards, 287 prerequisite edges and a separate map of 163 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
 
 The [English reader](knowledge-map/en/reader.html) offers the same chapter sidebar, previous/next controls and page jump as the Chinese reader. For example, `reader.html#ch20&page=4` opens the English SimCLR discussion. The embedded viewer requests `view=FitH`; browser support varies, so direct PDF links remain available.
 

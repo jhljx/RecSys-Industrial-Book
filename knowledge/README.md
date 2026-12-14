@@ -205,13 +205,18 @@
 | ch21-mgda-common-descent | MGDA最小范数梯度组合 | 21 | multi-objective |
 | ch21-mlora-frozen-backbone | MLoRA冻结共享主干与域低秩增量 | 21 | feature-crossing-deep-ranking |
 | ch21-mmfi-interaction-attention | MMFI场景任务感知特征交互 | 21 | feature-crossing-deep-ranking |
+| ch21-multi-scenario-modeling | 多场景建模 | 21 | ch21-multi-task-modeling |
+| ch21-multi-task-modeling | 多目标与多任务建模 | 21 | multi-task-experts |
+| ch21-multi-task-optimization | 多任务优化与梯度冲突 | 21 | ch21-multi-task-modeling |
 | ch21-multilora-partition-fusion | MultiLoRA自然域与辅助域融合 | 21 | ch21-mlora-frozen-backbone |
 | ch21-pcgrad-pairwise-projection | PCGrad负内积梯度投影 | 21 | multi-objective |
 | ch21-resflow-directed-residual | ResFlow有向残差与Logit单调约束 | 21 | ch21-aitm-stage-transfer |
 | ch21-sass-scenario-vectors | SASS跨场景对比与专属向量库 | 21 | two-tower |
+| ch21-scenario-task-joint-modeling | 多场景与多任务联合建模 | 21 | ch21-multi-task-modeling, ch21-multi-scenario-modeling |
 | ch21-snr-routing | SNR稀疏子网络路由 | 21 | multi-task-experts |
 | ch21-star-domain-state | STAR参数组合与分区归一化 | 21 | multi-task-experts |
 | ch21-stem-forward-backward | STEM前向共享与反向隔离 | 21 | multi-task-experts |
+| ch21-task-relationship-modeling | 多目标感知与任务关系建模 | 21 | ch21-multi-task-modeling |
 | ch21-task-token-attention | 任务Token注意力与预测残差 | 21 | multi-task-experts |
 | ch21-uncertainty-loss-weight | 同方差不确定性任务权重 | 21 | multi-objective |
 | asmol-all-scenario-learning | ASMOL 全场景目标与选择性蒸馏 | 22 | cascade-selection-bias |

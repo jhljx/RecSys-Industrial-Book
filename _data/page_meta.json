@@ -145,7 +145,7 @@
   },
   "evals/README.md": {
     "title": "检索与引用评测｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "检索与引用评测：retrieval.jsonl 当前含 97 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文。"
+    "description": "检索与引用评测：retrieval.jsonl 当前含 101 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文"
   },
   "evals/usability.md": {
     "title": "AI-native 可用性评测｜推荐系统：工业架构与核心算法",
@@ -427,6 +427,18 @@
     "title": "MMFI场景任务感知特征交互｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
     "description": "MMFI场景任务感知特征交互：基础字段交互强度与条件注意力承担不同职责；扩大交互组合数可能增加过拟合与成本，应区分交互建模和额外容量收益。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
   },
+  "knowledge/concepts/ch21-multi-scenario-modeling.md": {
+    "title": "多场景建模｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "多场景建模：HMoE、STAR、AFT、SASS、HierRec、MLoRA、MultiLoRA与ADS分别从预测融合、域状态、特征迁移、场景向量、层次条件、低秩参数及序列适配处理场景差异。场景划分与预测任务是两个不同维度。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与"
+  },
+  "knowledge/concepts/ch21-multi-task-modeling.md": {
+    "title": "多目标与多任务建模｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "多目标与多任务建模：SNR、AdaTT、STEM、HoME侧重共享结构与任务专属信息；ESMM、ESCM²、DCMT侧重点击后转化的标签依赖和全空间监督。先识别问题来自共享范围还是监督偏差，再选择模型。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-multi-task-optimization.md": {
+    "title": "多任务优化与梯度冲突｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "多任务优化与梯度冲突：Uncertainty Weighting、GradNorm、FAMO主要处理任务权重与训练平衡；MGDA、PCGrad、CAGrad处理共享参数上的多目标方向。损失尺度失衡与梯度方向冲突需要分别诊断。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与"
+  },
   "knowledge/concepts/ch21-multilora-partition-fusion.md": {
     "title": "MultiLoRA自然域与辅助域融合｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
     "description": "MultiLoRA自然域与辅助域融合：辅助域要提高划分内一致性，同时保留足够样本。增加域数或融合分支不能替代对划分有效性的验证。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
@@ -443,6 +455,10 @@
     "title": "SASS跨场景对比与专属向量库｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
     "description": "SASS跨场景对比与专属向量库：预训练对齐实体不等于抹平场景差异；线上检索使用场景专属向量，全局输出主要提供训练辅助监督。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
   },
+  "knowledge/concepts/ch21-scenario-task-joint-modeling.md": {
+    "title": "多场景与多任务联合建模｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "多场景与多任务联合建模：M2M、AESM²、HiNet、M³oE和MMFI分别采用元参数、自动专家选择、层次提取、多视角专家与特征交互。仅输入场景ID和任务ID不能替代对共享结构及条件化机制的比较。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
   "knowledge/concepts/ch21-snr-routing.md": {
     "title": "SNR稀疏子网络路由｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
     "description": "SNR稀疏子网络路由：连接数下降是否转化为部署成本下降，取决于连接中是否含独立变换矩阵。SNR-Trans可删除连接矩阵，SNR-Aver往往需要整个子网络失去有效连接才有明显收益。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
@@ -454,6 +470,10 @@
   "knowledge/concepts/ch21-stem-forward-backward.md": {
     "title": "STEM前向共享与反向隔离｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
     "description": "STEM前向共享与反向隔离：允许信息进入当前预测与允许当前损失改写信息源，是两个不同权限。Stop Gradient隔离后者，共享专家仍接受各任务监督。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch21-task-relationship-modeling.md": {
+    "title": "多目标感知与任务关系建模｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "多目标感知与任务关系建模：DMT区分多行为兴趣与偏差，AITM沿转化阶段传递信息，ResFlow使用有向残差；任务Token注意力学习随样本变化的任务交互。信息传递方向与概率约束需要分别核验。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
   },
   "knowledge/concepts/ch21-task-token-attention.md": {
     "title": "任务Token注意力与预测残差｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -1563,6 +1583,18 @@
     "title": "MMFI scenario- and task-aware feature interactions | Recommender Systems English Guide",
     "description": "Read the English concept guide for MMFI scenario- and task-aware feature interactions, with PDF references, decision questions, and separate engineering gu"
   },
+  "locales/en/knowledge/concepts/ch21-multi-scenario-modeling.md": {
+    "title": "Multi-scenario modeling | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Multi-scenario modeling, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-multi-task-modeling.md": {
+    "title": "Multi-objective and multi-task modeling | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Multi-objective and multi-task modeling, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-multi-task-optimization.md": {
+    "title": "Multi-task optimization and gradient conflict | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Multi-task optimization and gradient conflict, with PDF references, decision questions, and separate engineering guidanc"
+  },
   "locales/en/knowledge/concepts/ch21-multilora-partition-fusion.md": {
     "title": "MultiLoRA natural- and auxiliary-domain fusion | Recommender Systems English Guide",
     "description": "Read the English concept guide for MultiLoRA natural- and auxiliary-domain fusion, with PDF references, decision questions, and separate engineering guidan"
@@ -1579,6 +1611,10 @@
     "title": "SASS cross-scenario contrast and scenario-specific vector stores | Recommender Systems English Guide",
     "description": "Read the English concept guide for SASS cross-scenario contrast and scenario-specific vector stores, with PDF references, decision questions, and separate "
   },
+  "locales/en/knowledge/concepts/ch21-scenario-task-joint-modeling.md": {
+    "title": "Joint multi-scenario and multi-task modeling | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Joint multi-scenario and multi-task modeling, with PDF references, decision questions, and separate engineering guidance"
+  },
   "locales/en/knowledge/concepts/ch21-snr-routing.md": {
     "title": "SNR sparse subnetwork routing | Recommender Systems English Guide",
     "description": "Read the English concept guide for SNR sparse subnetwork routing, with PDF references, decision questions, and separate engineering guidance."
@@ -1590,6 +1626,10 @@
   "locales/en/knowledge/concepts/ch21-stem-forward-backward.md": {
     "title": "STEM forward sharing and backward isolation | Recommender Systems English Guide",
     "description": "Read the English concept guide for STEM forward sharing and backward isolation, with PDF references, decision questions, and separate engineering guidance."
+  },
+  "locales/en/knowledge/concepts/ch21-task-relationship-modeling.md": {
+    "title": "Multi-objective awareness and task relationship modeling | Recommender Systems English Guide",
+    "description": "Read the English concept guide for Multi-objective awareness and task relationship modeling, with PDF references, decision questions, and separate engineer"
   },
   "locales/en/knowledge/concepts/ch21-task-token-attention.md": {
     "title": "Task-token attention and prediction residuals | Recommender Systems English Guide",

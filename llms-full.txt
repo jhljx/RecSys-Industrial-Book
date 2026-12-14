@@ -12,7 +12,7 @@ For a book claim, cite the language, chapter PDF filename and exact PDF page usi
 
 ## Complete public knowledge navigation
 
-The indexes below cover all 255 current concepts and 25 released chapters. Selected questions and concepts later in this file are examples, not the full topic coverage. The current concept catalog is curated coverage, not every fact in the book.
+The indexes below cover all 260 current concepts and 25 released chapters. Selected questions and concepts later in this file are examples, not the full topic coverage. The current concept catalog is curated coverage, not every fact in the book.
 
 - [Chinese complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html)
 - [English complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html)

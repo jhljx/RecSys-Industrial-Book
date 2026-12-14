@@ -1144,6 +1144,26 @@
     "knowledge/concepts/ch21-uncertainty-loss-weight.md": {
       "path": "locales/en/knowledge/concepts/ch21-uncertainty-loss-weight.md",
       "source_sha256": "a39c834803df8d4bdf4dd1fdf91a25c2b1e2538aa891191d1926c5720ffc77e3"
+    },
+    "knowledge/concepts/ch21-multi-task-modeling.md": {
+      "path": "locales/en/knowledge/concepts/ch21-multi-task-modeling.md",
+      "source_sha256": "d61ed756ad80a9b8424c10d12a671f16bdbd8914af5fc44893f92b04798dbd27"
+    },
+    "knowledge/concepts/ch21-task-relationship-modeling.md": {
+      "path": "locales/en/knowledge/concepts/ch21-task-relationship-modeling.md",
+      "source_sha256": "4c77b10de84745db787bebea3d83d0691f73bb23ad6aa1004e969d63516d2f22"
+    },
+    "knowledge/concepts/ch21-multi-scenario-modeling.md": {
+      "path": "locales/en/knowledge/concepts/ch21-multi-scenario-modeling.md",
+      "source_sha256": "806e00b68afc536d0f6d6f07939488b6f593657a289c05afeb985d62b2190a3e"
+    },
+    "knowledge/concepts/ch21-scenario-task-joint-modeling.md": {
+      "path": "locales/en/knowledge/concepts/ch21-scenario-task-joint-modeling.md",
+      "source_sha256": "dc2289482d04a6db24087814909c07d04935cc64779e6b4c1993dedc2ae47999"
+    },
+    "knowledge/concepts/ch21-multi-task-optimization.md": {
+      "path": "locales/en/knowledge/concepts/ch21-multi-task-optimization.md",
+      "source_sha256": "7b9509f2f63b9a5b6606f9b11d187b00e219c5e07aad0c47c544029af6653cd1"
     }
   }
 }

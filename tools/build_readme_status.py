@@ -155,6 +155,13 @@ def update(root: Path = ROOT) -> None:
     english = re.sub(r"with \d+ concept cards, \d+ prerequisite edges and a separate map of \d+ paper methods", f"with {cards} concept cards, {edges} prerequisite edges and a separate map of {papers} paper methods", english)
     path.write_text(text, encoding="utf-8")
     english_path.write_text(english, encoding="utf-8")
+    retrieval = root / "evals/retrieval.jsonl"
+    guide = root / "evals/README.md"
+    if retrieval.is_file() and guide.is_file():
+        count = sum(bool(line.strip()) for line in retrieval.read_text(encoding="utf-8").splitlines())
+        body = guide.read_text(encoding="utf-8")
+        body = re.sub(r"当前含 \d+ 条中英文高频查询", f"当前含 {count} 条中英文高频查询", body)
+        guide.write_text(body, encoding="utf-8")
 
 
 if __name__ == "__main__":

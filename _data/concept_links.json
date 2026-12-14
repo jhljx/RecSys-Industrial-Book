@@ -327,6 +327,30 @@
     "code": "/knowledge-map/code/67e163d78c834a957bd5.html",
     "summary": "基础字段交互强度与条件注意力承担不同职责；扩大交互组合数可能增加过拟合与成本，应区分交互建模和额外容量收益。"
   },
+  "ch21-multi-scenario-modeling": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 39,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/693fd6262be0603d974f.html",
+    "summary": "HMoE、STAR、AFT、SASS、HierRec、MLoRA、MultiLoRA与ADS分别从预测融合、域状态、特征迁移、场景向量、层次条件、低秩参数及序列适配处理场景差异。场景划分与预测任务是两个不同维度。"
+  },
+  "ch21-multi-task-modeling": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 1,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/878583d1cbc29c42ca07.html",
+    "summary": "SNR、AdaTT、STEM、HoME侧重共享结构与任务专属信息；ESMM、ESCM²、DCMT侧重点击后转化的标签依赖和全空间监督。先识别问题来自共享范围还是监督偏差，再选择模型。"
+  },
+  "ch21-multi-task-optimization": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 94,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/42ba0fcb3d2b688f5c05.html",
+    "summary": "Uncertainty Weighting、GradNorm、FAMO主要处理任务权重与训练平衡；MGDA、PCGrad、CAGrad处理共享参数上的多目标方向。损失尺度失衡与梯度方向冲突需要分别诊断。"
+  },
   "ch21-multilora-partition-fusion": {
     "chapter": 21,
     "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
@@ -359,6 +383,14 @@
     "code": "/knowledge-map/code/c396e4791851cd72da5d.html",
     "summary": "预训练对齐实体不等于抹平场景差异；线上检索使用场景专属向量，全局输出主要提供训练辅助监督。"
   },
+  "ch21-scenario-task-joint-modeling": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 73,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/d34c59ea74dbb424c492.html",
+    "summary": "M2M、AESM²、HiNet、M³oE和MMFI分别采用元参数、自动专家选择、层次提取、多视角专家与特征交互。仅输入场景ID和任务ID不能替代对共享结构及条件化机制的比较。"
+  },
   "ch21-snr-routing": {
     "chapter": 21,
     "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
@@ -382,6 +414,14 @@
     "chapter_map": "/knowledge/chapters/ch21.html",
     "code": "/knowledge-map/code/279eccd4e1fde7a823d6.html",
     "summary": "允许信息进入当前预测与允许当前损失改写信息源，是两个不同权限。Stop Gradient隔离后者，共享专家仍接受各任务监督。"
+  },
+  "ch21-task-relationship-modeling": {
+    "chapter": 21,
+    "pdf": "/ch21 多目标与多场景建模/第二十一章-多目标与多场景建模.pdf",
+    "page": 28,
+    "chapter_map": "/knowledge/chapters/ch21.html",
+    "code": "/knowledge-map/code/95fb2412734f10daff24.html",
+    "summary": "DMT区分多行为兴趣与偏差，AITM沿转化阶段传递信息，ResFlow使用有向残差；任务Token注意力学习随样本变化的任务交互。信息传递方向与概率约束需要分别核验。"
   },
   "ch21-task-token-attention": {
     "chapter": 21,

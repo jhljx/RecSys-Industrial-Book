@@ -1808,7 +1808,8 @@
         5
       ],
       "concepts": [
-        "ch21-snr-routing"
+        "ch21-snr-routing",
+        "ch21-multi-task-modeling"
       ]
     },
     {
@@ -1821,7 +1822,8 @@
         7
       ],
       "concepts": [
-        "ch21-esmm-product-supervision"
+        "ch21-esmm-product-supervision",
+        "ch21-multi-task-modeling"
       ]
     },
     {
@@ -1834,7 +1836,8 @@
         12
       ],
       "concepts": [
-        "ch21-escm2-risk-correction"
+        "ch21-escm2-risk-correction",
+        "ch21-multi-task-modeling"
       ]
     },
     {
@@ -1847,7 +1850,8 @@
         18
       ],
       "concepts": [
-        "ch21-dcmt-mirror-prior"
+        "ch21-dcmt-mirror-prior",
+        "ch21-multi-task-modeling"
       ]
     },
     {
@@ -1860,7 +1864,8 @@
         21
       ],
       "concepts": [
-        "ch21-adatt-local-fusion"
+        "ch21-adatt-local-fusion",
+        "ch21-multi-task-modeling"
       ]
     },
     {
@@ -1873,7 +1878,8 @@
         24
       ],
       "concepts": [
-        "ch21-stem-forward-backward"
+        "ch21-stem-forward-backward",
+        "ch21-multi-task-modeling"
       ]
     },
     {
@@ -1886,7 +1892,8 @@
         27
       ],
       "concepts": [
-        "ch21-home-hierarchical-experts"
+        "ch21-home-hierarchical-experts",
+        "ch21-multi-task-modeling"
       ]
     },
     {
@@ -1899,7 +1906,8 @@
         32
       ],
       "concepts": [
-        "ch21-dmt-utility-bias"
+        "ch21-dmt-utility-bias",
+        "ch21-task-relationship-modeling"
       ]
     },
     {
@@ -1912,7 +1920,8 @@
         35
       ],
       "concepts": [
-        "ch21-aitm-stage-transfer"
+        "ch21-aitm-stage-transfer",
+        "ch21-task-relationship-modeling"
       ]
     },
     {
@@ -1925,7 +1934,8 @@
         37
       ],
       "concepts": [
-        "ch21-resflow-directed-residual"
+        "ch21-resflow-directed-residual",
+        "ch21-task-relationship-modeling"
       ]
     },
     {
@@ -1938,7 +1948,8 @@
         43
       ],
       "concepts": [
-        "ch21-hmoe-label-space"
+        "ch21-hmoe-label-space",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -1951,7 +1962,8 @@
         47
       ],
       "concepts": [
-        "ch21-star-domain-state"
+        "ch21-star-domain-state",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -1964,7 +1976,8 @@
         52
       ],
       "concepts": [
-        "ch21-aft-adversarial-transfer"
+        "ch21-aft-adversarial-transfer",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -1977,7 +1990,8 @@
         57
       ],
       "concepts": [
-        "ch21-sass-scenario-vectors"
+        "ch21-sass-scenario-vectors",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -1990,7 +2004,8 @@
         60
       ],
       "concepts": [
-        "ch21-hierrec-implicit-scenario"
+        "ch21-hierrec-implicit-scenario",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -2003,7 +2018,8 @@
         64
       ],
       "concepts": [
-        "ch21-mlora-frozen-backbone"
+        "ch21-mlora-frozen-backbone",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -2016,7 +2032,8 @@
         68
       ],
       "concepts": [
-        "ch21-multilora-partition-fusion"
+        "ch21-multilora-partition-fusion",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -2031,7 +2048,8 @@
       "concepts": [
         "ch21-ads-sequence-transform",
         "ch21-ads-chunk-query",
-        "ch21-ads-aligned-attention"
+        "ch21-ads-aligned-attention",
+        "ch21-multi-scenario-modeling"
       ]
     },
     {
@@ -2044,7 +2062,8 @@
         78
       ],
       "concepts": [
-        "ch21-m2m-scenario-meta"
+        "ch21-m2m-scenario-meta",
+        "ch21-scenario-task-joint-modeling"
       ]
     },
     {
@@ -2057,7 +2076,8 @@
         83
       ],
       "concepts": [
-        "ch21-aesm2-expert-selection"
+        "ch21-aesm2-expert-selection",
+        "ch21-scenario-task-joint-modeling"
       ]
     },
     {
@@ -2070,7 +2090,8 @@
         87
       ],
       "concepts": [
-        "ch21-hinet-hierarchical-extraction"
+        "ch21-hinet-hierarchical-extraction",
+        "ch21-scenario-task-joint-modeling"
       ]
     },
     {
@@ -2083,7 +2104,8 @@
         91
       ],
       "concepts": [
-        "ch21-m3oe-three-views"
+        "ch21-m3oe-three-views",
+        "ch21-scenario-task-joint-modeling"
       ]
     },
     {
@@ -2096,7 +2118,8 @@
         94
       ],
       "concepts": [
-        "ch21-mmfi-interaction-attention"
+        "ch21-mmfi-interaction-attention",
+        "ch21-scenario-task-joint-modeling"
       ]
     },
     {
@@ -2109,7 +2132,8 @@
         97
       ],
       "concepts": [
-        "ch21-uncertainty-loss-weight"
+        "ch21-uncertainty-loss-weight",
+        "ch21-multi-task-optimization"
       ]
     },
     {
@@ -2122,7 +2146,8 @@
         99
       ],
       "concepts": [
-        "ch21-gradnorm-training-rate"
+        "ch21-gradnorm-training-rate",
+        "ch21-multi-task-optimization"
       ]
     },
     {
@@ -2135,7 +2160,8 @@
         102
       ],
       "concepts": [
-        "ch21-famo-relative-improvement"
+        "ch21-famo-relative-improvement",
+        "ch21-multi-task-optimization"
       ]
     },
     {
@@ -2148,7 +2174,8 @@
         106
       ],
       "concepts": [
-        "ch21-mgda-common-descent"
+        "ch21-mgda-common-descent",
+        "ch21-multi-task-optimization"
       ]
     },
     {
@@ -2161,7 +2188,8 @@
         107
       ],
       "concepts": [
-        "ch21-pcgrad-pairwise-projection"
+        "ch21-pcgrad-pairwise-projection",
+        "ch21-multi-task-optimization"
       ]
     },
     {
@@ -2174,7 +2202,8 @@
         108
       ],
       "concepts": [
-        "ch21-cagrad-average-trust-region"
+        "ch21-cagrad-average-trust-region",
+        "ch21-multi-task-optimization"
       ]
     }
   ]

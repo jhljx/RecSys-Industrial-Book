@@ -95,3 +95,7 @@
 {"query": "PCGrad梯度冲突投影", "expected_chapters": [21]}
 {"query": "CAGrad冲突规避梯度优化", "expected_chapters": [21]}
 {"query": "MultiLoRA场景低秩参数融合", "expected_chapters": [21]}
+{"query": "多目标与多任务建模如何选择共享结构", "expected_chapters": [21]}
+{"query": "多场景建模如何保留场景差异", "expected_chapters": [21]}
+{"query": "多场景与多任务联合建模如何同时处理两个维度", "expected_chapters": [21]}
+{"query": "多任务优化如何区分权重失衡和梯度冲突", "expected_chapters": [21]}

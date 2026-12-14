@@ -61,7 +61,7 @@ class Chapter21ReleaseTest(unittest.TestCase):
         sys.path.insert(0, str(ROOT / "tools"))
         import check_chapter_site
         result = check_chapter_site.check(ROOT, 21)
-        self.assertEqual(32, result["concepts"])
+        self.assertEqual(37, result["concepts"])
         self.assertEqual(36, result["code_sources"])
 
     def test_graph_paper_hierarchy_and_source_pages_are_connected(self):

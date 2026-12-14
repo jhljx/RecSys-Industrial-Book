@@ -843,7 +843,12 @@
           "ch21-famo-relative-improvement",
           "ch21-mgda-common-descent",
           "ch21-pcgrad-pairwise-projection",
-          "ch21-cagrad-average-trust-region"
+          "ch21-cagrad-average-trust-region",
+          "ch21-multi-task-modeling",
+          "ch21-task-relationship-modeling",
+          "ch21-multi-scenario-modeling",
+          "ch21-scenario-task-joint-modeling",
+          "ch21-multi-task-optimization"
         ],
         "reading": "English previews: ch05.pdf pages 1–15; ch06.pdf pages 1–18; ch11.pdf pages 1–40. Chinese sources: ch11 PDF 1–49 (select by gaps); ch12 English PDF 1–51 (focus: 7–9, 22–27, 41–43, 47–50); Chinese PDF 1–68; ch20 English PDF 1–64 (focus 11–23, 24–50, 59–64); Chinese PDF 1–83 (focus 13–23, 31–65, 78–83); ch24 English PDF 1–16 (POSO 1–6, APG 6–8, PEPNet 8–11, APPNet 11–15); Chinese PDF 1–18; ch25 English PDF 1–26 (methods 2–9, IntEL 9–13, UMRE 13–17, EMER 17–20, HarmonRank 20–24); Chinese PDF 1–32; ch22 English PDF 1–30 (models 1–23, pre-ranking 23–27, retrieval 27–29); Chinese PDF 1–38.; ch21 English PDF pages 1–122 (sections 21.1: 1–28; 21.2: 28–41; 21.3: 41–79; 21.4: 79–104; 21.5: 104–120)",
         "deliverable": "A quality–cost Pareto table, feature-crossing ablations, and a multitask architecture and ranking-loss plan; a quality–cost comparison of long-sequence interest retrieval and target attention; an architecture-selection comparison of POSO/APG/PEPNet/APPNet under cold-start segmentation, parameter overhead, and online latency; Value/Rank/Hybrid baselines and automatic parameter-search comparisons for multitask fusion, explaining labels and online guardrails; a cascade request-sample table, Rank/Final labels, and a retrieval two-tower version-switching plan; a multi-objective, multi-scenario selection matrix, an impression/click/conversion label audit, a domain-parameter and normalization-version contract, and a quality–training-cost comparison of six task-optimization methods; mechanisms, minimal ablations, and failure checks for every card.",
@@ -874,7 +879,7 @@
           "How should loss-weight balancing and gradient-direction conflicts be diagnosed separately?"
         ]
       },
-      "source_unit_sha256": "7e9b5f5e161bc82949c2bc0a4d5ed5c7ea5b284d4c95138fabb47b7e9a6d87b6"
+      "source_unit_sha256": "c8d98ba13481b5f584b18a7328b9fe4fb8aa8cb7076d074bb4b15adb8b0864c7"
     },
     {
       "course": "graduate",
@@ -1030,7 +1035,12 @@
           "ch21-famo-relative-improvement",
           "ch21-mgda-common-descent",
           "ch21-pcgrad-pairwise-projection",
-          "ch21-cagrad-average-trust-region"
+          "ch21-cagrad-average-trust-region",
+          "ch21-multi-task-modeling",
+          "ch21-task-relationship-modeling",
+          "ch21-multi-scenario-modeling",
+          "ch21-scenario-task-joint-modeling",
+          "ch21-multi-task-optimization"
         ],
         "reading": "English previews: ch05.pdf pages 1–15; ch06.pdf pages 1–18; ch11.pdf pages 1–40. Chinese sources: ch11 PDF 1–49 (select by gaps); ch12 English PDF 1–51 (focus: 7–9, 22–27, 41–43, 47–50); Chinese PDF 1–68; ch20 English PDF 1–64 (focus 11–23, 24–50, 59–64); Chinese PDF 1–83 (focus 13–23, 31–65, 78–83); ch24 English PDF 1–16 (POSO 1–6, APG 6–8, PEPNet 8–11, APPNet 11–15); Chinese PDF 1–18; ch25 English PDF 1–26 (methods 2–9, IntEL 9–13, UMRE 13–17, EMER 17–20, HarmonRank 20–24); Chinese PDF 1–32; ch22 English PDF 1–30 (models 1–23, pre-ranking 23–27, retrieval 27–29); Chinese PDF 1–38.; ch21 English PDF pages 1–122 (sections 21.1: 1–28; 21.2: 28–41; 21.3: 41–79; 21.4: 79–104; 21.5: 104–120)",
         "deliverable": "Feature-crossing, teacher–student, multiexpert, and Listwise ablations under a fixed budget; a quality–cost comparison of long-sequence interest retrieval and target attention; an architecture-selection comparison of POSO/APG/PEPNet/APPNet under cold-start segmentation, parameter overhead, and online latency; supervision, architecture, and ranking-objective ablation plans for IntEL, UMRE, EMER, and HarmonRank; a comparison of samples, supervision, architectures, and online cost for eight chain-consistency methods, plus a cascade-retrieval deployment design; a matrix of hypotheses, strong baselines, and falsification experiments for each of Chapter 21's 32 mechanism cards; a report on CVR identification conditions, task-gradient permissions, scenario-adaptation capacity, and equal-budget ablations of six optimizers.",
@@ -1063,7 +1073,7 @@
           "How can effects from changing batches and stochastic layers be excluded from FAMO loss differences?"
         ]
       },
-      "source_unit_sha256": "61d635b7d6c0d2a62ed27846ba3f8b9ae78880c5315c36a9af763f46bb701d14"
+      "source_unit_sha256": "a8d8fd18f34f69f19f5733de30ccacc8fe32c10ee3c90e4b340105b71f1b9d2c"
     },
     {
       "course": "new-engineer",
