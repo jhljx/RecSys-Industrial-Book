@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build language switches for all public pages with explicit missing translations."""
 from __future__ import annotations
+from seo_metadata import description_snippet
 
 import hashlib
 from html import escape
@@ -79,7 +80,7 @@ def main() -> None:
         + json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + ";\n")
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English Translation Availability | Industrial Recommender Systems Book</title>
-<meta name="description" content="Check whether an English translation exists for a book guide, concept card, learning page, or teaching-code explanation, and open its original source.">
+<meta name="description" content="{escape(description_snippet('Check whether an English translation exists for a book guide, concept card, learning page, or teaching-code explanation, and open its original source.'), quote=True)}">
 <link rel="canonical" href="{BASE}knowledge-map/en/untranslated.html"><meta name="robots" content="noindex,follow">
 <link rel="stylesheet" href="../style.css"><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head>
 <body><header class="site-header"><a class="brand" href="./index.html">RECSYS <span>/ English edition</span></a></header>

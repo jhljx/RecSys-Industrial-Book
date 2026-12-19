@@ -15,6 +15,7 @@ from urllib.parse import quote
 
 from recsys_code import catalog, page_name
 from recsys_navigation import NavigationIndex
+from seo_metadata import description_snippet, page_title
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "knowledge-map/code"
@@ -59,7 +60,7 @@ def search_metadata(path: Path, chapter: int, label: str, summary: str, root: Pa
     description = f"阅读第 {chapter} 章{chapter_name}的教学源码 {path.name}：{topic[:85]}。页面展示源码、结构入口与章节说明；书中论断请核对已发布 PDF。"
     if len(description) < 90:
         description += " 学习时先核对依赖、输入输出和运行成本，再检查示例的适用条件。"
-    return title, description[:155]
+    return page_title(title), description_snippet(description)
 
 
 def build(root: Path = ROOT) -> list[dict[str, object]]:

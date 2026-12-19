@@ -12,19 +12,41 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import check_seo
 import build_search_pages
+from seo_metadata import page_title
 from build_knowledge_map import frontmatter
 
 
 class SeoTests(unittest.TestCase):
+    def test_short_titles_keep_subject_and_add_reading_context(self):
+        for title in ("第 3 章评价体系阅读地图｜推荐系统工业架构与核心算法", "Feature Freshness Guide", "x" * 49):
+            with self.subTest(title=title):
+                result = page_title(title)
+                self.assertTrue(result.startswith(title))
+                self.assertTrue(50 <= len(result) <= 60, result)
+                self.assertEqual(result, page_title(result))
+        long_title = "A topic-specific title with detailed source and chapter context " * 2
+        self.assertEqual(long_title.strip(), page_title(long_title))
+
+    def test_title_length_gate_rejects_previous_minimum(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "_data").mkdir()
+            for length in (30, 49, 50, 60):
+                with self.subTest(length=length):
+                    row = {"title": "x" * length, "description": "y" * 155}
+                    (root / "_data/page_meta.json").write_text(json.dumps({"guide.md": row}))
+                    _, failures = check_seo.check(root)
+                    self.assertEqual(length < 50, any("title too short" in error for error in failures))
+
     def test_workspace_build_is_not_discovered_as_source(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             (root / "_data").mkdir()
-            title = "Recommendation system engineering and learning guide"
-            description = "A topic-specific recommendation guide to feature consistency and serving validation with PDF evidence."
+            title = "Recommendation system engineering and learning guide with PDF sources"
+            description = "A topic-specific recommendation guide to feature consistency and serving validation with PDF evidence. Check inputs, prerequisites and outputs in the source."
             (root / "_data/page_meta.json").write_text(json.dumps({"guide.md": {"title": title, "description": description}}))
             html = f'<title>{title}</title><meta name="description" content="{description}">'
-            (root / "index.html").write_text(html.replace(description, description + " Entry page."))
+            (root / "index.html").write_text(html.replace(description, description.replace("topic-specific", "entry-specific")))
             site = root / "github/runner_temp/recsys-site"
             site.mkdir(parents=True)
             (site / "guide.html").write_text(html)
@@ -56,13 +78,28 @@ class SeoTests(unittest.TestCase):
             self.assertEqual("/" + route, frontmatter(source)["permalink"])
 
     def test_snippets_preserve_sentences_and_english_words(self):
-        sentence = "Two-tower retrieval encodes users and items separately and matches their shared representations."
+        sentence = "Two-tower retrieval encodes users and items separately, matches shared representations, and links training choices to the cited chapter PDF and teaching source."
         self.assertEqual(sentence, build_search_pages.description_snippet(sentence + " " + "Additional context " * 8))
         self.assertEqual(sentence, build_search_pages.description_snippet(sentence[:-1] + "; " + "Additional context " * 8))
         phrase = "Model version consistency and feature freshness " * 5
         snippet = build_search_pages.description_snippet(phrase)
-        self.assertLessEqual(len(snippet), 155)
-        self.assertIn(snippet.split()[-1], {"Model", "version", "consistency", "and", "feature", "freshness"})
+        self.assertLessEqual(len(snippet), 160)
+        self.assertIn(snippet.rstrip("…").split()[-1], {"Model", "version", "consistency", "and", "feature", "freshness"})
+
+    def test_short_descriptions_are_extended_and_old_range_is_rejected(self):
+        for text in ("双塔召回：阅读章节地图与教学源码。", "Two-tower retrieval: read the source and cited PDF."):
+            snippet = build_search_pages.description_snippet(text)
+            self.assertTrue(150 <= len(snippet) <= 160, snippet)
+            self.assertTrue(snippet.startswith(text))
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "_data").mkdir()
+            for length in (149, 150, 160, 161):
+                with self.subTest(length=length):
+                    row = {"title": "Recommendation model and engineering guide with PDF sources", "description": "x" * length}
+                    (root / "_data/page_meta.json").write_text(json.dumps({"guide.md": row}))
+                    _, failures = check_seo.check(root)
+                    self.assertEqual(length in (149, 161), any("outside 150–160" in error for error in failures))
 
     def test_english_metadata_uses_visible_topic_specific_prose(self):
         metadata = build_search_pages.document_metadata()
@@ -74,8 +111,8 @@ class SeoTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             (root / "_data").mkdir()
-            title = "Recommendation system engineering and learning guide"
-            description = "A topic-specific guide to recommendation models and serving validation with PDF evidence. Run python3 <file>.py."
+            title = "Recommendation system engineering and learning guide with PDF sources"
+            description = "A topic-specific guide to recommendation models and serving validation with PDF evidence. Run python3 <file>.py; check inputs and outputs."
             metadata = {path: {"title": title + " " + path, "description": description + " " + path}
                         for path in ("first.md", "second.md", "missing.md", "guide/README.md")}
             (root / "_data/page_meta.json").write_text(json.dumps(metadata), encoding="utf-8")

@@ -10,6 +10,7 @@ from urllib.parse import quote
 
 from build_code_pages import overview
 from recsys_code import page_name
+from seo_metadata import description_snippet
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://jhljx.github.io/RecSys-Industrial-Book/'
@@ -59,8 +60,7 @@ def render_source(row: dict, root: Path = ROOT) -> str:
     chapter = row['chapter']
     filename = page_name(row['path'])
     description = f'Read {path.name} in Chapter {chapter}: source code, English explanation, function entry points and links to the chapter PDF.'
-    if len(description) > 155:
-        description = f'Chapter {chapter} example {path.name}: English overview, complete source, line anchors and PDF navigation.'[:155]
+    description = description_snippet(description)
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name} | Chapter {chapter} Teaching Code | Industrial Recommender Systems</title>

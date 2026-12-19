@@ -13,9 +13,8 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-MIN_TITLE = 30
-MIN_DESCRIPTION = 80
-MAX_DESCRIPTION = 155
+from seo_metadata import MIN_DESCRIPTION, MAX_DESCRIPTION, MIN_TITLE
+
 BASE = "https://jhljx.github.io/RecSys-Industrial-Book/"
 
 

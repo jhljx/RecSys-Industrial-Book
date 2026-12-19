@@ -4,6 +4,7 @@
 Only curated cards and edition metadata are consumed; never extracted PDF text.
 """
 from __future__ import annotations
+from seo_metadata import description_snippet, page_title
 
 from functools import wraps
 from html import escape
@@ -301,7 +302,7 @@ def render_questions(english: bool = False, root: Path = ROOT) -> str:
     counterpart = '../questions.html' if english else './en/questions.html'
     assets = '../' if english else './'
     content = f'''<!doctype html><html lang="{'en' if english else 'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title><meta name="description" content="{description}"><link rel="canonical" href="{absolute(path)}">
+<title>{escape(page_title(title))}</title><meta name="description" content="{escape(description_snippet(description), quote=True)}"><link rel="canonical" href="{absolute(path)}">
 <link rel="stylesheet" href="{assets}style.css"><link rel="stylesheet" href="{assets}document.css"><script src="{assets}site-links.js?v=routes-3" defer></script></head><body>
 <header class="site-header"><a class="brand" href="./catalog.html">RECSYS</a><nav aria-label="Navigation"><a href="./catalog.html">{'Concept index' if english else '概念索引'}</a><a href="./reader.html">{'Read PDFs' if english else '阅读 PDF'}</a><a href="{counterpart}" lang="{'zh-CN' if english else 'en'}">{'简体中文' if english else 'English'}</a></nav></header>
 <main id="main" class="document"><h1>{'Engineering questions and cited answers' if english else '工程问题与出处导航'}</h1><p>{'Independently written, selective navigation. Released PDFs are authoritative; engineering checks and comparison tables are extended guidance. English PDFs are translation previews with independent pagination.' if english else '以下是独立撰写的精选问题导航。已发布 PDF 是正文权威；工程检查与对比表属于扩展说明，须结合业务验证。这里不覆盖整章，也不替代原书。'}</p>

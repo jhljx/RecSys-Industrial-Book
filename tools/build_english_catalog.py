@@ -9,6 +9,7 @@ from build_geo import geo_page
 from build_english_code import header
 from recsys_code import page_name
 from recsys_navigation import NavigationIndex
+from seo_metadata import description_snippet
 
 BASE = 'https://jhljx.github.io/RecSys-Industrial-Book/'
 
@@ -70,7 +71,7 @@ def render(data: dict, root: Path) -> str:
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chapter and Concept Index with PDF Evidence | Industrial Recommender Systems</title>
-<meta name="description" content="Browse English chapter maps, curated concept cards, source PDF page citations and teaching-code links in the static industrial recommender-system index.">
+<meta name="description" content="{escape(description_snippet('Browse English chapter maps, curated concept cards, source PDF page citations and teaching-code links in the static industrial recommender-system index.'), quote=True)}">
 <link rel="canonical" href="{BASE}knowledge-map/en/catalog.html"><link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="../document.css">
 <script src="../site-links.js?v=routes-3" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
 <a class="skip" href="#main">Skip to index</a>{header('./', 'Reading and practice', '../catalog.html')}

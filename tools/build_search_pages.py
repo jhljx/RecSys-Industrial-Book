@@ -14,6 +14,7 @@ from build_geo import geo_page, pairs
 from build_knowledge_map import ROOT, build
 from recsys_code import page_url
 from recsys_navigation import NavigationIndex
+from seo_metadata import description_snippet, page_title
 
 BASE = "https://jhljx.github.io/RecSys-Industrial-Book/"
 
@@ -81,8 +82,8 @@ def render(root: Path = ROOT) -> str:
                           for ident, question in focus_topics if ident in focus)
     return f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>章节与概念静态索引及 PDF 出处｜推荐系统工业架构与核心算法</title>
-<meta name="description" content="按章节浏览《推荐系统：工业架构与核心算法》已发布 PDF、阅读地图、概念卡及教学代码目录。概念入口标明可核查的 PDF 页码，覆盖召回、排序、特征和服务工程，便于查找书中依据、适用条件和后续学习主题。">
+<title>{escape(page_title('章节与概念静态索引及 PDF 出处｜推荐系统工业架构与核心算法'))}</title>
+<meta name="description" content="{escape(description_snippet('按章节浏览《推荐系统：工业架构与核心算法》已发布 PDF、阅读地图、概念卡及教学代码目录。概念入口标明可核查的 PDF 页码，覆盖召回、排序、特征和服务工程，便于查找书中依据、适用条件和后续学习主题。'), quote=True)}">
 <link rel="canonical" href="{BASE}knowledge-map/catalog.html">
 <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./document.css"><script src="./site-links.js?v=routes-3" defer></script><script src="./language-data.js" defer></script><script src="./language.js" defer></script></head>
 <body><a class="skip" href="#main">跳到正文</a>
@@ -149,20 +150,6 @@ def concept_links(root: Path = ROOT) -> dict[str, dict]:
     for ident, item in entries.items():
         item["summary"] = summaries[ident]
     return entries
-
-
-def description_snippet(text: str, limit: int = 155) -> str:
-    """Keep a full sentence when possible, and never cut an English word."""
-    text = re.sub(r"\s+", " ", text).strip()
-    if len(text) <= limit:
-        return text
-    snippet = text[:limit]
-    endings = list(re.finditer(r"[。！？]|[.!?;](?=\s|$)", snippet))
-    if endings and endings[-1].end() >= 80:
-        return snippet[:endings[-1].end()].removesuffix(";") + ("." if snippet[endings[-1].end() - 1] == ";" else "")
-    if text[limit - 1].isascii() and text[limit].isascii() and text[limit - 1].isalnum() and text[limit].isalnum():
-        snippet = snippet.rsplit(" ", 1)[0]
-    return snippet.rstrip(" ,;：、")
 
 
 def english_summary(body: str, chapter: bool) -> str:
@@ -258,7 +245,7 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
             description = f"{subject}: {summary}" if summary else f"Read the English {kind} for {subject}, with PDF references, decision questions, and separate engineering guidance."
             if len(description) < 80:
                 description += " Follow the cited English preview PDF pages and compare the separately paginated Chinese source."
-        result[relative] = {"title": title, "description": description_snippet(description)}
+        result[relative] = {"title": page_title(title), "description": description_snippet(description)}
     return result
 
 

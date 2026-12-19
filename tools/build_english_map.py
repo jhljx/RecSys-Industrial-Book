@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the English interactive atlas from curated translations only."""
 from __future__ import annotations
+from seo_metadata import description_snippet
 
 import copy
 import hashlib
@@ -138,10 +139,10 @@ def main(root: Path = ROOT) -> None:
             card_class = 'course-card course-card--capstone' if unit['id'].endswith('-12') else 'course-card'
             cards.append(f'<article class="{card_class}" id="{unit["id"]}"><span class="overline">WEEK {unit["week"]} / {unit["id"]}</span><h3>{escape(unit["title"])}</h3><div class="course-chapters">{links}</div><p class="course-reading">{escape(unit["reading"])}</p><h4>Deliverable</h4><p>{escape(unit["deliverable"])}</p><h4>Acceptance checks</h4><ul>{checks}</ul><h4>Questions</h4><ul>{questions}</ul>{practice}<details><summary>Stable concept IDs</summary><p>{escape(", ".join(unit["concepts"]))}</p></details></article>')
         sections.append(f'<section class="course-section" id="{path["id"]}"><div class="section-heading"><div><h2>{escape(path["title"])}</h2><p>{escape(path["audience"])}</p><p><a href="../../locales/en/learning-paths/{path["id"]}.html">Path overview and study guidance</a></p></div></div><div class="course-card-grid">{"".join(cards)}</div></section>')
-    (out / 'courses.html').write_text("""<!doctype html><html lang="en"><head>
+    (out / 'courses.html').write_text(f"""<!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>English Learning Paths | Industrial Recommender Systems</title>
-<meta name="description" content="Study industrial recommender systems through two English courses, with chapter readings, practical tasks, deliverables, and acceptance checks.">
+<meta name="description" content="{escape(description_snippet('Study industrial recommender systems through two English courses, with chapter readings, practical tasks, deliverables, and acceptance checks.'), quote=True)}">
 <link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/courses.html">
 <link rel="stylesheet" href="../style.css?v=bilingual-layout-2"><link rel="stylesheet" href="./style.css?v=english-layout-3">
 <script src="../site-links.js?v=routes-3" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script>
