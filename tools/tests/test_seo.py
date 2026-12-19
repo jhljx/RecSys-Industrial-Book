@@ -16,6 +16,31 @@ from build_knowledge_map import frontmatter
 
 
 class SeoTests(unittest.TestCase):
+    def test_workspace_build_is_not_discovered_as_source(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "_data").mkdir()
+            title = "Recommendation system engineering and learning guide"
+            description = "A topic-specific recommendation guide to feature consistency and serving validation with PDF evidence."
+            (root / "_data/page_meta.json").write_text(json.dumps({"guide.md": {"title": title, "description": description}}))
+            html = f'<title>{title}</title><meta name="description" content="{description}">'
+            (root / "index.html").write_text(html.replace(description, description + " Entry page."))
+            site = root / "github/runner_temp/recsys-site"
+            site.mkdir(parents=True)
+            (site / "guide.html").write_text(html)
+            (site / "index.html").write_text((root / "index.html").read_text())
+            report = check_seo.audit_published(root, site_dir=site)
+            self.assertEqual(2, report["page_count"])
+            self.assertEqual(0, report["failed_pages"])
+            self.assertEqual({"", "guide.html"}, {page["route"] for page in report["pages"]})
+
+    def test_missing_build_directory_fails_before_page_discovery(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            with patch.object(check_seo, "published_targets") as discover:
+                with self.assertRaisesRegex(ValueError, "build directory does not exist"):
+                    check_seo.audit_published(ROOT, site_dir=Path(temporary) / "missing")
+                discover.assert_not_called()
+
     def test_quoted_yaml_title_is_decoded_for_navigation(self):
         title = "Cascade Retrieval: Tower Reuse and Version Constraints"
         source = (ROOT / "locales/en/knowledge/concepts/cascade-recall-serving.md").read_text(encoding="utf-8")

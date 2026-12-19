@@ -1,6 +1,7 @@
 # Local Agent indexes and personal learning state
 .recsys-agent/
 .recsys-workspace/
+.recsys-site/
 
 ## Core latex/pdflatex auxiliary files:
 *.aux

@@ -32,7 +32,7 @@
 
 运行 `python3 tools/build_search_pages.py` 和 `python3 tools/build_code_pages.py` 后，用 `python3 tools/check_seo.py` 检查公开文档、导航页与代码页是否具备独立标题和描述。当前检查采用标题至少 30 个字符、描述 80–155 个字符的维护阈值，用于捕捉过短或重复的元数据；这些阈值不是搜索引擎的排名承诺，也不能替代按页面内容审阅。中文标题的显示宽度与英文不同，不为满足英文字符数建议堆砌关键词。描述取自独立编写的公开导航内容；英文概念卡使用定义、核心判断和工程检查，章节地图使用主线与学习产出，优先保留完整句子并避免截断英文单词。
 
-源码通过不代表最终 HTML 正确。validate 工作流使用 GitHub Pages 的 Jekyll 构建，再运行 `python3 tools/check_seo.py --site-dir "$RUNNER_TEMP/recsys-site" --report /tmp/seo-build.json`，检查每个生成文档及静态页面的实际标签和源数据是否一致。目录 README 对应目录下的 `index.html`；带语言元数据的英文 README 显式声明目录 `permalink`，避免 sitemap 与双语导航指向 404。不要全局开启 `readme_index.with_frontmatter`：插件会再次处理自动生成的 README 页，导致原有目录路由上移。`CONTRIBUTING.md` 显式声明 layout，避免被可选 front matter 插件排除。同一文档的 `source_path` 别名不重复计为独立内容，其他页面的重复描述仍会报错。构建报告作为 `seo-build-audit` 工件保存。
+源码通过不代表最终 HTML 正确。validate 工作流使用 GitHub Pages 的 Jekyll 构建，再运行 `python3 tools/check_seo.py --site-dir .recsys-site --report /tmp/seo-build.json`，检查每个生成文档及静态页面的实际标签和源数据是否一致。目录 README 对应目录下的 `index.html`；带语言元数据的英文 README 显式声明目录 `permalink`，避免 sitemap 与双语导航指向 404。不要全局开启 `readme_index.with_frontmatter`：插件会再次处理自动生成的 README 页，导致原有目录路由上移。`CONTRIBUTING.md` 显式声明 layout，避免被可选 front matter 插件排除。同一文档的 `source_path` 别名不重复计为独立内容，其他页面的重复描述仍会报错。构建报告作为 `seo-build-audit` 工件保存。 Docker 版 Jekyll action 会在 destination 前添加容器工作区路径，因此 CI 使用工作区相对目录 `.recsys-site`，并用同一路径校验；该隐藏目录已加入 Git 忽略规则。审计器显式排除构建目录，路径不存在时立即报错，避免重复扫描产物或把路径错误逐页展开。
 
 部署成功后，独立的 `deployed-seo` 任务按实际发布提交核对 sitemap 中的 HTML 页面，并额外检查报告示例中的 AGENTS 页；保存 `seo-live-audit` 工件。可手动运行 `python3 tools/check_seo.py --live --report /tmp/seo-live.json`。该命令只读取 HTML，不请求重新收录；网络失败、页面缺失、标签异常以及与源数据不一致都会报告，不能把抓取失败算作通过。修改尚未部署时，线上与本地摘要不一致是待发布差异。
 

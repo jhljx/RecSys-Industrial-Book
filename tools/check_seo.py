@@ -93,16 +93,19 @@ def check(root: Path = ROOT) -> tuple[int, list[str]]:
     return len(rows), failures
 
 
-def published_targets(root: Path = ROOT, identities: dict | None = None) -> dict[str, tuple[str, str]]:
+def published_targets(root: Path = ROOT, identities: dict | None = None, *, site_dir: Path | None = None) -> dict[str, tuple[str, str]]:
     """Map public source metadata to Jekyll routes, including directory READMEs."""
     metadata = json.loads((root / "_data/page_meta.json").read_text(encoding="utf-8"))
     targets = {}
     identities = identities if identities is not None else {}
+    excluded = site_dir.resolve() if site_dir is not None else None
     for path, row in metadata.items():
         route = path.removesuffix("README.md") if path.endswith("/README.md") else path.removesuffix(".md") + ".html"
         targets[route] = (row["title"], row["description"])
         identities[route] = path
     for path in root.rglob("*.html"):
+        if excluded is not None and path.resolve().is_relative_to(excluded):
+            continue  # Build output is evidence, never another source page.
         relative = path.relative_to(root)
         if any(part.startswith((".", "_")) for part in relative.parts) or relative.parts[:2] == ("tools", "templates"):
             continue
@@ -133,8 +136,10 @@ def audit_published(root: Path = ROOT, *, site_dir: Path | None = None,
     """Compare actual HTML with generated metadata; a network failure is a failure."""
     if (site_dir is None) == (not live):
         raise ValueError("select exactly one of site_dir or live")
+    if site_dir is not None and not site_dir.is_dir():
+        raise ValueError(f"build directory does not exist: {site_dir}; check the Jekyll action destination and --site-dir")
     identities = {}
-    targets = published_targets(root, identities)
+    targets = published_targets(root, identities, site_dir=site_dir)
     if urls is not None:
         selected = {}
         for url in urls:
@@ -217,7 +222,10 @@ def main() -> None:
         parser.error("--urls and --report require --live or --site-dir")
     if args.live or args.site_dir:
         urls = [line.strip() for line in args.urls.read_text(encoding="utf-8").splitlines() if line.strip()] if args.urls else None
-        report = audit_published(site_dir=args.site_dir, live=args.live, urls=urls)
+        try:
+            report = audit_published(site_dir=args.site_dir, live=args.live, urls=urls)
+        except ValueError as error:
+            parser.error(str(error))
         if args.report:
             args.report.parent.mkdir(parents=True, exist_ok=True)
             args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

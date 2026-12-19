@@ -73,9 +73,9 @@ jobs:
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./
-          destination: ${{ runner.temp }}/recsys-site
+          destination: ./.recsys-site
       - name: Check rendered page titles and descriptions
-        run: python3 tools/check_seo.py --site-dir "$RUNNER_TEMP/recsys-site" --report "$RUNNER_TEMP/seo-build.json"
+        run: python3 tools/check_seo.py --site-dir .recsys-site --report "$RUNNER_TEMP/seo-build.json"
       - name: Save rendered SEO audit
         if: always()
         uses: actions/upload-artifact@v4
