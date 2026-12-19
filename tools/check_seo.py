@@ -18,6 +18,11 @@ from seo_metadata import MIN_DESCRIPTION, MAX_DESCRIPTION, MIN_TITLE
 BASE = "https://jhljx.github.io/RecSys-Industrial-Book/"
 
 
+def description_identity(description: str) -> str:
+    """Whitespace and capitalization do not make a description page-specific."""
+    return " ".join(description.split()).casefold()
+
+
 class HeadMetadata(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
@@ -85,7 +90,7 @@ def check(root: Path = ROOT) -> tuple[int, list[str]]:
             failures.append(f"{path}: title too short ({len(title.strip())} characters)")
         if not MIN_DESCRIPTION <= len(description.strip()) <= MAX_DESCRIPTION:
             failures.append(f"{path}: description length {len(description.strip())} outside {MIN_DESCRIPTION}–{MAX_DESCRIPTION}")
-        descriptions[description.strip()].append(path)
+        descriptions[description_identity(description)].append(path)
     for description, paths in descriptions.items():
         if len(paths) > 1:
             failures.append("duplicate description: " + ", ".join(sorted(paths)))
@@ -196,7 +201,7 @@ def audit_published(root: Path = ROOT, *, site_dir: Path | None = None,
     for page in pages:
         identity = identities[page["route"]]
         if page.get("description") and identity not in seen:
-            descriptions[page["description"]].append(page)
+            descriptions[description_identity(page["description"])].append(page)
             seen.add(identity)
     for group in descriptions.values():
         if len(group) > 1:

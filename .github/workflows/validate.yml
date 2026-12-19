@@ -33,6 +33,8 @@ jobs:
         run: |
           python3 tools/build_knowledge_map.py
           git diff --exit-code -- knowledge-map/data.js
+      - name: Reject short titles, short descriptions, and duplicate descriptions before regeneration
+        run: python3 tools/check_seo.py
       - name: Check committed code reading pages
         run: |
           python3 tools/build_code_pages.py

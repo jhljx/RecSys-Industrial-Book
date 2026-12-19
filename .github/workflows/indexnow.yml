@@ -3,19 +3,31 @@ name: Notify IndexNow after Pages publication
 on:
   page_build:
   workflow_dispatch:
+  schedule:
+    - cron: '20 1 * * *'
 
 permissions:
   contents: read
 
 jobs:
   deployed-seo:
-    if: github.event_name == 'page_build' && github.event.build.status == 'built'
+    if: github.event_name != 'page_build' || github.event.build.status == 'built'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.build.commit }}
+          ref: ${{ github.event.build.commit || github.sha }}
+      - name: Select the latest published commit for scheduled and manual audits
+        if: github.event_name != 'page_build'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          commit="$(gh api "repos/${GITHUB_REPOSITORY}/pages/builds" --jq '[.[] | select(.status == "built")][0].commit')"
+          test -n "$commit" && test "$commit" != null
+          git fetch origin "$commit"
+          git checkout --detach "$commit"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -29,6 +41,8 @@ jobs:
           path: ${{ runner.temp }}/seo-live.json
           if-no-files-found: ignore
   notify:
+    needs: deployed-seo
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

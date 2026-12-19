@@ -17,6 +17,33 @@ from build_knowledge_map import frontmatter
 
 
 class SeoTests(unittest.TestCase):
+    def test_all_three_regressions_fail_in_rendered_html(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "_data").mkdir()
+            site = root / "_site"
+            site.mkdir()
+            rows = {
+                "short-title": ("x" * 49, "a" * 155),
+                "short-description": ("x" * 50, "b" * 149),
+                "duplicate-one": ("x" * 50, "Topic-specific guide " + "c" * 135),
+                "duplicate-two": ("x" * 50, "topic-specific guide  " + "c" * 135),
+                "valid": ("x" * 50, "d" * 155),
+            }
+            metadata = {}
+            for name, (title, description) in rows.items():
+                metadata[name + ".md"] = {"title": title, "description": description}
+                (site / (name + ".html")).write_text(f'<title>{title}</title><meta name="description" content="{description}">')
+            (root / "_data/page_meta.json").write_text(json.dumps(metadata))
+            _, failures = check_seo.check(root)
+            self.assertTrue(any("duplicate description" in error for error in failures))
+            pages = {row["route"]: row for row in check_seo.audit_published(root, site_dir=site)["pages"]}
+            self.assertTrue(any("title too short" in error for error in pages["short-title.html"]["errors"]))
+            self.assertTrue(any("description length" in error for error in pages["short-description.html"]["errors"]))
+            for name in ("duplicate-one", "duplicate-two"):
+                self.assertTrue(any("duplicate description" in error for error in pages[name + ".html"]["errors"]))
+            self.assertEqual([], pages["valid.html"]["errors"])
+
     def test_short_titles_keep_subject_and_add_reading_context(self):
         for title in ("第 3 章评价体系阅读地图｜推荐系统工业架构与核心算法", "Feature Freshness Guide", "x" * 49):
             with self.subTest(title=title):

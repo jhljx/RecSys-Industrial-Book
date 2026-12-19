@@ -84,6 +84,13 @@ For book answers, distinguish `本书依据` and `扩展说明`. For engineering
 - 知识地图的概念/章节详情提供可复制本地 `ask` 命令；静态网页不运行模型，不读写个人学习状态。修改 `app.js` 时更新 HTML 缓存键并核对本地及 Pages 路由。
 - 工程 CLI 的 `--project` 只发现目标项目入口候选，`--domain` 与 `--evidence` 检查用户提供的本地 JSON 契约样本；不得将这些样本当作线上事实或将目标项目资料写入公开仓库。结论仍须追溯目标代码路径和实际运行证据。
 
+## SEO regression checks
+
+- Every public page must have exactly one title of at least 50 characters and one page-specific meta description of 150–160 characters. Aim for 50–60 characters when extending a short title; preserve its subject and use real reading context.
+- Use `tools/seo_metadata.py` for generated titles and descriptions. Fix metadata in its generator or public source, never only in generated HTML. Independent pages must not reuse descriptions; changing capitalization or whitespace does not make a description unique.
+- After changing public page content, templates or metadata generators, run `python3 tools/check_seo.py` and the SEO tests. Also audit the actual Jekyll output with `python3 tools/check_seo.py --site-dir .recsys-site`; source checks alone cannot detect template fallbacks or truncation.
+- Keep the pre-generation, generated-source and rendered-HTML checks in `validate.yml`. The deployed audit must pass before IndexNow notification; scheduled and manual audits compare against the latest successfully published commit. Do not report local checks as deployed fixes or cleared webmaster warnings.
+
 ## GEO and bilingual discovery
 
 - `knowledge/geo-questions.json` contains selective, independently written bilingual question navigation. Verify exact PDF pages before changing answers; keep book evidence separate from extended comparisons and engineering checks. Do not copy unverified model-generated claims or expand it into chapter-equivalent summaries.

@@ -34,7 +34,9 @@
 
 源码通过不代表最终 HTML 正确。validate 工作流使用 GitHub Pages 的 Jekyll 构建，再运行 `python3 tools/check_seo.py --site-dir .recsys-site --report /tmp/seo-build.json`，检查每个生成文档及静态页面的实际标签和源数据是否一致。目录 README 对应目录下的 `index.html`；带语言元数据的英文 README 显式声明目录 `permalink`，避免 sitemap 与双语导航指向 404。不要全局开启 `readme_index.with_frontmatter`：插件会再次处理自动生成的 README 页，导致原有目录路由上移。`CONTRIBUTING.md` 显式声明 layout，避免被可选 front matter 插件排除。同一文档的 `source_path` 别名不重复计为独立内容，其他页面的重复描述仍会报错。构建报告作为 `seo-build-audit` 工件保存。 Docker 版 Jekyll action 会在 destination 前添加容器工作区路径，因此 CI 使用工作区相对目录 `.recsys-site`，并用同一路径校验；该隐藏目录已加入 Git 忽略规则。审计器显式排除构建目录，路径不存在时立即报错，避免重复扫描产物或把路径错误逐页展开。
 
-部署成功后，独立的 `deployed-seo` 任务按实际发布提交核对 sitemap 中的 HTML 页面，并额外检查报告示例中的 AGENTS 页；保存 `seo-live-audit` 工件。可手动运行 `python3 tools/check_seo.py --live --report /tmp/seo-live.json`。该命令只读取 HTML，不请求重新收录；网络失败、页面缺失、标签异常以及与源数据不一致都会报告，不能把抓取失败算作通过。修改尚未部署时，线上与本地摘要不一致是待发布差异。
+部署成功后，独立的 `deployed-seo` 任务按实际发布提交核对 sitemap 中的 HTML 页面，并额外检查报告示例中的 AGENTS 页；保存 `seo-live-audit` 工件。工作流每天 UTC 01:20（北京时间 09:20）巡检，也支持手动触发；这两种入口先选择最近成功发布的提交，避免拿未部署修改与线上比较。IndexNow 通知必须等待线上审计成功，定时巡检只读取页面，不发送通知。可手动运行 `python3 tools/check_seo.py --live --report /tmp/seo-live.json`。该命令只读取 HTML，不请求重新收录；网络失败、页面缺失、标签异常以及与源数据不一致都会报告，不能把抓取失败算作通过。修改尚未部署时，线上与本地摘要不一致是待发布差异。
+
+validate 在重新生成页面之前检查已提交元数据，生成后再次检查，并核对最终 Jekyll HTML。任一阶段发现标题少于 50 字符、描述不在 150–160 字符范围或独立页面描述重复，检查任务都会失败；大小写或空白变化不能绕过重复描述检查。要禁止失败检查的 PR 合并，仓库管理员还需将 validate 设置为分支保护的必需检查；这些 CI 检查本身不改变 GitHub Pages 的发布设置。
 
 若要核对站长工具给出的受影响页面，将完整 URL 每行一条保存到本地文件，再运行 `python3 tools/check_seo.py --live --urls /tmp/affected-urls.txt --report /tmp/affected-seo.json`。工具只接受本项目的规范页面 URL，按页保留实际标题、描述和错误；下载的报告和站长工具清单无需提交到公开仓库。截图中的 37 个短描述、21 个重复描述、19 个短标题是 77 次页面告警，可能涉及重叠页面；加上站点级外链建议共 78 项，不能推断为 78 个独立页面。
 
