@@ -151,6 +151,33 @@ def concept_links(root: Path = ROOT) -> dict[str, dict]:
     return entries
 
 
+def description_snippet(text: str, limit: int = 155) -> str:
+    """Keep a full sentence when possible, and never cut an English word."""
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    snippet = text[:limit]
+    endings = list(re.finditer(r"[。！？]|[.!?;](?=\s|$)", snippet))
+    if endings and endings[-1].end() >= 80:
+        return snippet[:endings[-1].end()].removesuffix(";") + ("." if snippet[endings[-1].end() - 1] == ";" else "")
+    if text[limit - 1].isascii() and text[limit].isascii() and text[limit - 1].isalnum() and text[limit].isalnum():
+        snippet = snippet.rsplit(" ", 1)[0]
+    return snippet.rstrip(" ,;：、")
+
+
+def english_summary(body: str, chapter: bool) -> str:
+    """Use visible, curated navigation prose, excluding PDF evidence passages."""
+    headings = ("Main thread", "Learning outcome") if chapter else ("Definition", "Core judgment", "Engineering checks")
+    paragraphs = []
+    for heading in headings:
+        match = re.search(r"(?ms)^## " + re.escape(heading) + r"\s*\n(.*?)(?=^## |\Z)", body)
+        if match:
+            paragraphs.append(match.group(1).strip())
+    prose = " ".join(paragraphs)
+    prose = re.sub(r"\[([^]]+)\]\([^)]+\)", r"\1", prose)
+    return re.sub(r"[`*_]", "", prose)
+
+
 def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
     """Use only independently written public Markdown for page-specific search snippets."""
     data = build(root)
@@ -200,7 +227,7 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
             prose = re.sub(r"\s+", " ", prose).strip()
             if ".tex" in prose:
                 prose = "查看已发布章节的教学代码说明、源码入口和运行前提；书中依据以公开 PDF 页码为准。"
-            description = f"{title}：{prose[:105]}" if prose else f"{title}：浏览推荐系统工业架构与核心算法的公开导航、教学示例和实践说明，具体书籍论断以已发布 PDF 为准。"
+            description = f"{title}：{prose}" if prose else f"{title}：浏览推荐系统工业架构与核心算法的公开导航、教学示例和实践说明，具体书籍论断以已发布 PDF 为准。"
             if relative.startswith("knowledge/chapters/") and len(description) < 75:
                 description += " 本页提供章节主题导航与已发布 PDF 依据，便于按页阅读和核查。"
             elif len(description) < 60:
@@ -220,11 +247,18 @@ def document_metadata(root: Path = ROOT) -> dict[str, dict[str, str]]:
         elif relative == "docs/internationalization.md":
             title = "English Edition Roadmap and Multilingual Publication Workflow"
             description = "Follow the English translation roadmap, terminology choices, PDF review requirements, and multilingual publication workflow for the recommender systems book."
+        elif relative == "AGENTS.md":
+            title = "AGENTS.md 使用规范｜推荐系统问答、工程实践与已发布 PDF 引用指南"
+            description = "本仓库的 Agent 工作规范：按推荐系统问答或工程开发选择工作流程，检索已发布 PDF 并引用章节与页码，区分本书依据、教学代码和扩展说明。介绍公开内容边界、知识地图与双语导航的生成要求，以及修改后的测试和发布校验。"
         elif relative.startswith("locales/en/"):
-            title = f"{frontmatter_title.group(1).strip() if frontmatter_title else title} | Recommender Systems English Guide"
+            subject = frontmatter_title.group(1).strip(' \"') if frontmatter_title else re.sub(r"[`*_]", "", heading.group(1)).strip() if heading else path.parent.name
+            title = f"{subject} | Recommender Systems English Guide"
             kind = "chapter reading map" if "/chapters/" in relative else "concept guide"
-            description = f"Read the English {kind} for {title.split(' | ')[0]}, with PDF references, decision questions, and separate engineering guidance."[:155]
-        result[relative] = {"title": title, "description": description[:155]}
+            summary = english_summary(body, kind == "chapter reading map")
+            description = f"{subject}: {summary}" if summary else f"Read the English {kind} for {subject}, with PDF references, decision questions, and separate engineering guidance."
+            if len(description) < 80:
+                description += " Follow the cited English preview PDF pages and compare the separately paginated Chinese source."
+        result[relative] = {"title": title, "description": description_snippet(description)}
     return result
 
 

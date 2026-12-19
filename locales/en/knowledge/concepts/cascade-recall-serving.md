@@ -1,6 +1,6 @@
 ---
 id: cascade-recall-serving
-title: Cascade Retrieval: Tower Reuse and Version Constraints
+title: "Cascade Retrieval: Tower Reuse and Version Constraints"
 chapter: 22
 prerequisites: [cascade-rank-final-training, vector-retrieval, version-consistency]
 lang: en

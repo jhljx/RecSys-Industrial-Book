@@ -69,6 +69,20 @@ jobs:
           git diff --exit-code -- README.md README.en.md
       - name: Check site coverage for every released chapter
         run: python3 tools/check_chapter_site.py --all-released
+      - name: Build the final GitHub Pages HTML
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ${{ runner.temp }}/recsys-site
+      - name: Check rendered page titles and descriptions
+        run: python3 tools/check_seo.py --site-dir "$RUNNER_TEMP/recsys-site" --report "$RUNNER_TEMP/seo-build.json"
+      - name: Save rendered SEO audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-build-audit
+          path: ${{ runner.temp }}/seo-build.json
+          if-no-files-found: ignore
       - name: Build local PDF index and enforce retrieval quality (index is required by repository tests)
         run: |
           python3 tools/recsys_agent.py index

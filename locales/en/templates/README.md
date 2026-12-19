@@ -1,6 +1,7 @@
 ---
 lang: en
 title: Runnable Recommendation-System Projects
+permalink: /locales/en/templates/
 ---
 # Runnable recommendation-system projects
 

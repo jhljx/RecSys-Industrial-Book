@@ -8,6 +8,26 @@ permissions:
   contents: read
 
 jobs:
+  deployed-seo:
+    if: github.event_name == 'page_build' && github.event.build.status == 'built'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.build.commit }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit deployed HTML against the published commit
+        run: python3 tools/check_seo.py --live --report "$RUNNER_TEMP/seo-live.json"
+      - name: Save deployed SEO audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-live-audit
+          path: ${{ runner.temp }}/seo-live.json
+          if-no-files-found: ignore
   notify:
     runs-on: ubuntu-latest
     timeout-minutes: 5

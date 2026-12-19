@@ -1,7 +1,7 @@
 {
   "AGENTS.md": {
-    "title": "AGENTS.md｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "AGENTS.md：This public repository is both the reader distribution for 推荐系统：工业架构与核心算法 and a local Agent toolkit for r"
+    "title": "AGENTS.md 使用规范｜推荐系统问答、工程实践与已发布 PDF 引用指南",
+    "description": "本仓库的 Agent 工作规范：按推荐系统问答或工程开发选择工作流程，检索已发布 PDF 并引用章节与页码，区分本书依据、教学代码和扩展说明。介绍公开内容边界、知识地图与双语导航的生成要求，以及修改后的测试和发布校验。"
   },
   "CHANGELOG.md": {
     "title": "Changelog｜推荐系统工业架构与核心算法公开文档与学习实践指南",
@@ -17,7 +17,7 @@
   },
   "README.en.md": {
     "title": "Industrial Recommender Systems Book and AI Agent Toolkit",
-    "description": "An open recommender-systems book and AI-native learning workspace: PDF citations, guided courses, review and runnable practice with a local-first AI Agent "
+    "description": "An open recommender-systems book and AI-native learning workspace: PDF citations, guided courses, review and runnable practice with a local-first AI Agent"
   },
   "README.md": {
     "title": "推荐系统：工业架构与核心算法｜AI-native 学习工作台与 Agent 工具包",
@@ -41,47 +41,47 @@
   },
   "ch03 推荐系统评价体系/code/README.md": {
     "title": "ch03 推荐系统评价体系 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch03 推荐系统评价体系 — 代码示例：本目录对应教材第 3 章，覆盖离线指标、在线指标、A/B 实验体系与监控体系的 Python 实现，共 14 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。本章全部脚"
+    "description": "ch03 推荐系统评价体系 — 代码示例：本目录对应教材第 3 章，覆盖离线指标、在线指标、A/B 实验体系与监控体系的 Python 实现，共 14 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch04 召回与过滤模块/code/README.md": {
     "title": "ch04 召回与过滤模块 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch04 召回与过滤模块 — 代码示例：本目录对应教材第 4 章，覆盖召回模块的工程链路与过滤限流模块的策略体系，共 13 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。本章定位是「链路与策略」，模型只做能"
+    "description": "ch04 召回与过滤模块 — 代码示例：本目录对应教材第 4 章，覆盖召回模块的工程链路与过滤限流模块的策略体系，共 13 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch05 粗排模块/code/README.md": {
     "title": "ch05 粗排模块 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch05 粗排模块 — 代码示例：本目录对应教材第 5 章，覆盖粗排模块的完整链路与核心策略算法，共 15 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。除 ch02prerankmodel/twot"
+    "description": "ch05 粗排模块 — 代码示例：本目录对应教材第 5 章，覆盖粗排模块的完整链路与核心策略算法，共 15 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch06 精排模块/code/README.md": {
     "title": "ch06 精排模块 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch06 精排模块 — 代码示例：本目录用纯 Python(标准库 + torch + numpy)复刻第 6 章正文的精排链路、预估任务、 多目标融合公式与流量调控策略:每个脚本独立可跑、只打印数值表格,把正文里的公式、 伪代码与结论都变成可"
+    "description": "ch06 精排模块 — 代码示例：本目录用纯 Python(标准库 + torch + numpy)复刻第 6 章正文的精排链路、预估任务、 多目标融合公式与流量调控策略:每个脚本独立可跑、只打印数值表格,把正文里的公式、 伪代码与结论都变成可以亲手改参数复现的实验。"
   },
   "ch07 重排模块/code/README.md": {
     "title": "ch07 重排模块 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch07 重排模块 — 代码示例：本目录对应教材第 7 章，覆盖重排模块的完整链路：为什么需要重排、重排架构、序列生成（Actor）、序列评估与选序（Critic）、多样性打散（MMR / DPP / SSD）、重排后处理，共 14 个可运行脚"
+    "description": "ch07 重排模块 — 代码示例：本目录对应教材第 7 章，覆盖重排模块的完整链路：为什么需要重排、重排架构、序列生成（Actor）、序列评估与选序（Critic）、多样性打散（MMR / DPP / SSD）、重排后处理，共 14 个可运行脚本。"
   },
   "ch08 混排模块/code/README.md": {
     "title": "ch08 混排模块 - 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch08 混排模块 - 代码示例：本目录对应教材第 8 章「混排模块」，用 Python 复刻正文的混排链路（前处理 → 序列生成 → 序列排序 → 价值评估 → 后处理与流量调控），共 13 个可运行脚本。目录编号与正文节次一一对应，每个脚本"
+    "description": "ch08 混排模块 - 代码示例：本目录对应教材第 8 章「混排模块」，用 Python 复刻正文的混排链路（前处理 → 序列生成 → 序列排序 → 价值评估 → 后处理与流量调控），共 13 个可运行脚本。"
   },
   "ch09 生成式推荐模块/code/README.md": {
     "title": "ch09 生成式推荐模块 - 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch09 生成式推荐模块 - 代码示例：本目录对应教材第 9 章「生成式推荐模块」，用 Python 复刻生成式推荐的核心链路（语义ID生成 → 生成式推荐模型 → 物品ID检索 → 一阶段联合训练 → 落地问题与讨论），共 18 个可运行脚本。目录"
+    "description": "ch09 生成式推荐模块 - 代码示例：本目录对应教材第 9 章「生成式推荐模块」，用 Python 复刻生成式推荐的核心链路（语义ID生成 → 生成式推荐模型 → 物品ID检索 → 一阶段联合训练 → 落地问题与讨论），共 18 个可运行脚本。"
   },
   "ch10 召回模型/code/README.md": {
     "title": "ch10 召回模型 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch10 召回模型 — 代码示例：本目录对应教材第 10 章，覆盖召回阶段主流模型的 Python 实现，共 38 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。神经网络类脚本（含图网络、向量召回、序"
+    "description": "ch10 召回模型 — 代码示例：本目录对应教材第 10 章，覆盖召回阶段主流模型的 Python 实现，共 38 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch11 粗排模型/code/README.md": {
     "title": "ch11 粗排模型 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch11 粗排模型 — 代码示例：本目录对应教材第 11 章，覆盖粗排阶段主流模型的 Python 实现，共 16 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。除纯统计的 delayedfeedba"
+    "description": "ch11 粗排模型 — 代码示例：本目录对应教材第 11 章，覆盖粗排阶段主流模型的 Python 实现，共 16 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch12 精排模型/code/README.md": {
     "title": "ch12 精排模型 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch12 精排模型 — 代码示例：本目录对应教材第 12 章，覆盖精排阶段主流模型的 Python 实现，共 16 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。全部脚本仅依赖 PyTorch（pip"
+    "description": "ch12 精排模型 — 代码示例：本目录对应教材第 12 章，覆盖精排阶段主流模型的 Python 实现，共 16 个可运行脚本。目录编号与正文节次一一对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch15 特征工程/code/README.md": {
     "title": "ch15 特征工程 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch15 特征工程 — 代码示例：本目录对应教材第 15 章，覆盖特征体系、特征表示、行为与实时特征、特征交互、特征筛选与治理五个部分，共 26 个可运行脚本（另含 3 个公共模块）。目录编号与正文节次对应，均可直接 python3 <文件>."
+    "description": "ch15 特征工程 — 代码示例：本目录对应教材第 15 章，覆盖特征体系、特征表示、行为与实时特征、特征交互、特征筛选与治理五个部分，共 26 个可运行脚本（另含 3 个公共模块）。目录编号与正文节次对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch16 推荐系统离线服务/code/README.md": {
     "title": "ch16 推荐系统离线服务 — 代码示例｜推荐系统：工业架构与核心算法",
@@ -93,15 +93,15 @@
   },
   "ch18 向量检索系统/code/README.md": {
     "title": "ch18 向量检索系统 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch18 向量检索系统 — 代码示例：本目录对应教材第 18 章，按正文六节组织：ANN 成本直觉、树结构（KD / 球树 / 随机投影树）、局部敏感哈希（MinHash / SimHash / Banding）、乘积量化（PQ / IVFADC）"
+    "description": "ch18 向量检索系统 — 代码示例：本目录对应教材第 18 章，按正文六节组织：ANN 成本直觉、树结构（KD / 球树 / 随机投影树）、局部敏感哈希（MinHash / SimHash / Banding）、乘积量化（PQ / IVFADC）、HNSW、工具选型与索引生命周期。"
   },
   "ch21 多目标与多场景建模/code/METHODS.md": {
     "title": "第21章方法机制与实现边界｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "第21章方法机制与实现边界：所有数据、输入预处理、场景与候选均为 MOCK。以下说明是代码导航，不是正文摘录；页码为已校对的 111 页中文独立 PDF 页序，不适用于全书印刷页码或英文 PDF。每个脚本直接定义对应模型或算法；不声称完整"
+    "description": "第21章方法机制与实现边界：所有数据、输入预处理、场景与候选均为 MOCK。以下说明是代码导航，不是正文摘录；页码为已校对的 111 页中文独立 PDF 页序，不适用于全书印刷页码或英文 PDF。每个脚本直接定义对应模型或算法；不声称完整论文复现。新目录主路径的验证状态见 VERIFICATION.md。"
   },
   "ch21 多目标与多场景建模/code/README.md": {
     "title": "ch21 多目标与多场景建模 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch21 多目标与多场景建模 — 代码示例：本目录按第 21 章的五个大节组织，包含 30 个方法脚本、36 个方法/变体。各方法的模型类或算法函数在同名脚本中直接定义；根目录共用合成数据、通用层、训练和验证工具。所有特征、ID、场景、行为、候选集与标签"
+    "description": "ch21 多目标与多场景建模 — 代码示例：本目录按第 21 章的五个大节组织，包含 30 个方法脚本、36 个方法/变体。各方法的模型类或算法函数在同名脚本中直接定义；根目录共用合成数据、通用层、训练和验证工具。"
   },
   "ch21 多目标与多场景建模/code/VERIFICATION.md": {
     "title": "第21章代码验证｜推荐系统工业架构与核心算法公开文档与学习实践指南",
@@ -109,15 +109,15 @@
   },
   "ch22 链路一致性建模/code/README.md": {
     "title": "ch22 链路一致性建模 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch22 链路一致性建模 — 代码示例：本目录按第 22 章的方法与工业实践组织，包含 8 个论文方法脚本、1 个工业实践脚本和统一训练/验证入口。各模型采用小型 PyTorch 计算图和结构化合成级联日志，展示正文强调的机制；MOCK 表示日志、教"
+    "description": "ch22 链路一致性建模 — 代码示例：本目录按第 22 章的方法与工业实践组织，包含 8 个论文方法脚本、1 个工业实践脚本和统一训练/验证入口。各模型采用小型 PyTorch 计算图和结构化合成级联日志，展示正文强调的机制；MOCK 表示日志、教师输出、特征、缓存或服务由本地数据代替。"
   },
   "ch23 时长预估建模/code/README.md": {
     "title": "ch23 时长预估建模 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch23 时长预估建模 — 代码示例：本目录对应教材第 23 章，覆盖时长 Label 设计、加权二分类、离散化建模、经典时长预估方法、生成式时长预估与工业实践六个部分，共 14 个可运行脚本加 1 个公共模块。目录编号与正文节次对应，均可直接 p"
+    "description": "ch23 时长预估建模 — 代码示例：本目录对应教材第 23 章，覆盖时长 Label 设计、加权二分类、离散化建模、经典时长预估方法、生成式时长预估与工业实践六个部分，共 14 个可运行脚本加 1 个公共模块。目录编号与正文节次对应，均可直接 python3 <文件>.py 运行。"
   },
   "ch25 多任务融合/code/README.md": {
     "title": "ch25 多任务融合 — 代码示例｜推荐系统：工业架构与核心算法",
-    "description": "ch25 多任务融合 — 代码示例：本目录对应教材第 25 章，按方法演进组织 7 组可运行示例：人工公式、自动寻参、学习式融合与排序学习，以及 IntEL、UMRE、EMER、HarmonRank 四篇论文的方法模块。代码使用 PyTorch "
+    "description": "ch25 多任务融合 — 代码示例：本目录对应教材第 25 章，按方法演进组织 7 组可运行示例：人工公式、自动寻参、学习式融合与排序学习，以及 IntEL、UMRE、EMER、HarmonRank 四篇论文的方法模块。"
   },
   "docs/agent-guide.md": {
     "title": "Agent 使用指南｜推荐系统工业架构与核心算法公开文档与学习实践指南",
@@ -129,11 +129,11 @@
   },
   "docs/discoverability.md": {
     "title": "可引用的公开入口与搜索收录｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "可引用的公开入口与搜索收录：本仓库发布《推荐系统：工业架构与核心算法》的中文已发布 PDF 与英文翻译预览。英文 PDF 尚待作者与技术审阅，两种语言页码独立。PDF 是正文权威；概念卡、精选问题页、代码页和 Agent 工具用于导航、练"
+    "description": "可引用的公开入口与搜索收录：本仓库发布《推荐系统：工业架构与核心算法》的中文已发布 PDF 与英文翻译预览。英文 PDF 尚待作者与技术审阅，两种语言页码独立。PDF 是正文权威；概念卡、精选问题页、代码页和 Agent 工具用于导航、练习和工程参考。"
   },
   "docs/internationalization.md": {
     "title": "English Edition Roadmap and Multilingual Publication Workflow",
-    "description": "Follow the English translation roadmap, terminology choices, PDF review requirements, and multilingual publication workflow for the recommender systems boo"
+    "description": "Follow the English translation roadmap, terminology choices, PDF review requirements, and multilingual publication workflow for the recommender systems"
   },
   "docs/learning-agent-guide.md": {
     "title": "如何用好推荐系统学习 Agent｜推荐系统：工业架构与核心算法",
@@ -141,11 +141,11 @@
   },
   "docs/local-preview.md": {
     "title": "本地站点预览｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "本地站点预览：直接打开 knowledge-map/index.html 可离线使用知识地图、章节阅读器与代码目录；页面中的文档链接会指向原始 Markdown。若想检查和 GitHub Pages 相近的文档排版与目录 U"
+    "description": "本地站点预览：直接打开 knowledge-map/index.html 可离线使用知识地图、章节阅读器与代码目录；页面中的文档链接会指向原始 Markdown。若想检查和 GitHub Pages 相近的文档排版与目录 URL，可以在已安装 Ruby/Jekyll 的本机，从仓库根目录启动 Jekyll："
   },
   "evals/README.md": {
     "title": "检索与引用评测｜推荐系统工业架构与核心算法公开文档与学习实践指南",
-    "description": "检索与引用评测：retrieval.jsonl 当前含 101 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文"
+    "description": "检索与引用评测：retrieval.jsonl 当前含 101 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文。"
   },
   "evals/usability.md": {
     "title": "AI-native 可用性评测｜推荐系统：工业架构与核心算法",
@@ -429,7 +429,7 @@
   },
   "knowledge/concepts/ch21-multi-scenario-modeling.md": {
     "title": "多场景建模｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "多场景建模：HMoE、STAR、AFT、SASS、HierRec、MLoRA、MultiLoRA与ADS分别从预测融合、域状态、特征迁移、场景向量、层次条件、低秩参数及序列适配处理场景差异。场景划分与预测任务是两个不同维度。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与"
+    "description": "多场景建模：HMoE、STAR、AFT、SASS、HierRec、MLoRA、MultiLoRA与ADS分别从预测融合、域状态、特征迁移、场景向量、层次条件、低秩参数及序列适配处理场景差异。场景划分与预测任务是两个不同维度。"
   },
   "knowledge/concepts/ch21-multi-task-modeling.md": {
     "title": "多目标与多任务建模｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -437,7 +437,7 @@
   },
   "knowledge/concepts/ch21-multi-task-optimization.md": {
     "title": "多任务优化与梯度冲突｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "多任务优化与梯度冲突：Uncertainty Weighting、GradNorm、FAMO主要处理任务权重与训练平衡；MGDA、PCGrad、CAGrad处理共享参数上的多目标方向。损失尺度失衡与梯度方向冲突需要分别诊断。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与"
+    "description": "多任务优化与梯度冲突：Uncertainty Weighting、GradNorm、FAMO主要处理任务权重与训练平衡；MGDA、PCGrad、CAGrad处理共享参数上的多目标方向。损失尺度失衡与梯度方向冲突需要分别诊断。"
   },
   "knowledge/concepts/ch21-multilora-partition-fusion.md": {
     "title": "MultiLoRA自然域与辅助域融合｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -565,11 +565,11 @@
   },
   "knowledge/concepts/diversity-reranking.md": {
     "title": "MMR、DPP 与 SSD 多样性算法选型｜第 7 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "MMR、DPP 与 SSD 多样性算法选型：目标与相似度已定时，再比较算法：MMR 逐步平衡相关性与冗余，DPP 考虑集合层面排斥，SSD 用向量正交化思路打散；选择由候选规模、可解释性和计算预算共同决定。本卡不重复定义多样性指标。 阅读第 7 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用"
+    "description": "MMR、DPP 与 SSD 多样性算法选型：目标与相似度已定时，再比较算法：MMR 逐步平衡相关性与冗余，DPP 考虑集合层面排斥，SSD 用向量正交化思路打散；选择由候选规模、可解释性和计算预算共同决定。本卡不重复定义多样性指标。"
   },
   "knowledge/concepts/diversity.md": {
     "title": "列表多样性的目标与相似度口径｜第 7 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "列表多样性的目标与相似度口径：先决定列表要防止哪种重复：主题、作者、内容表征或相邻位置的相似；没有明确相似度与展示窗口，任何打散算法都难以对应具体体验问题。本卡定义多样性目标，不负责 MMR、DPP、SSD 的算法选型。 阅读第 7 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取"
+    "description": "列表多样性的目标与相似度口径：先决定列表要防止哪种重复：主题、作者、内容表征或相邻位置的相似；没有明确相似度与展示窗口，任何打散算法都难以对应具体体验问题。本卡定义多样性目标，不负责 MMR、DPP、SSD 的算法选型。"
   },
   "knowledge/concepts/dlrm-dot-interaction.md": {
     "title": "DLRM点积交互｜第 12 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -641,7 +641,7 @@
   },
   "knowledge/concepts/feature-crossing-deep-ranking.md": {
     "title": "精排特征交叉与深层表征融合｜第 12 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "精排特征交叉与深层表征融合：精排模型需要同时利用有明确业务语义的低阶特征组合与深层网络学习的非线性关系。Wide & Deep 并行融合人工交叉与 DNN；DeepFM 利用 FM 学习二阶交互并与 DNN 共享特征嵌入；DLRM 则显式计算嵌入间交互后交由顶部网络组合。它们的交互位置、参数共享方式和成本不同"
+    "description": "精排特征交叉与深层表征融合：精排模型需要同时利用有明确业务语义的低阶特征组合与深层网络学习的非线性关系。Wide & Deep 并行融合人工交叉与 DNN；DeepFM 利用 FM 学习二阶交互并与 DNN 共享特征嵌入；DLRM 则显式计算嵌入间交互后交由顶部网络组合。"
   },
   "knowledge/concepts/feature-engineering.md": {
     "title": "特征工程｜第 15 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -669,7 +669,7 @@
   },
   "knowledge/concepts/fibinet-bilinear.md": {
     "title": "FiBiNet双线性交互｜第 15 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "FiBiNet双线性交互：域重要性与域对交互是两种不同信号，分别消融才能判断收益来源。LHUC调节隐藏单元贡献，FiBiNet的SE分支调节特征域贡献，二者属于第15章从动态贡献走向特征重加权的相关思想，不能视为相同结构。 阅读第 15 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工"
+    "description": "FiBiNet双线性交互：域重要性与域对交互是两种不同信号，分别消融才能判断收益来源。LHUC调节隐藏单元贡献，FiBiNet的SE分支调节特征域贡献，二者属于第15章从动态贡献走向特征重加权的相关思想，不能视为相同结构。"
   },
   "knowledge/concepts/filtering.md": {
     "title": "过滤｜第 4 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -837,7 +837,7 @@
   },
   "knowledge/concepts/load-pid-control.md": {
     "title": "混排 Load 与 PID 流量调控｜第 8 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "混排 Load 与 PID 流量调控：当混排目标流量随请求波动、静态比例无法稳定满足时，可先用 Load 统计观测偏差，再用窗口反馈的 PID 调节流量；它控制目标负载而不替代候选序列的价值排序，也不承担强插／保量的硬规则决策。 阅读第 8 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件"
+    "description": "混排 Load 与 PID 流量调控：当混排目标流量随请求波动、静态比例无法稳定满足时，可先用 Load 统计观测偏差，再用窗口反馈的 PID 调节流量；它控制目标负载而不替代候选序列的价值排序，也不承担强插／保量的硬规则决策。"
   },
   "knowledge/concepts/long-history-interest-modeling.md": {
     "title": "长历史兴趣检索与压缩｜第 20 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -993,7 +993,7 @@
   },
   "knowledge/concepts/personalized-network-parameters.md": {
     "title": "个性化网络参数｜第 24 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "个性化网络参数：提供个性化输入特征不保证共享网络会用好少数群体信号；POSO强调冷启动群体门控，APG生成条件参数，PEPNet使用先验调制Embedding和任务塔，APPNet学习个性化分支与主预测分支的梯度归属。第15章LHUC的隐藏单元贡献调制为门控路线提供先前概念。 阅读第 24 章关联概念卡，按所"
+    "description": "个性化网络参数：提供个性化输入特征不保证共享网络会用好少数群体信号；POSO强调冷启动群体门控，APG生成条件参数，PEPNet使用先验调制Embedding和任务塔，APPNet学习个性化分支与主预测分支的梯度归属。第15章LHUC的隐藏单元贡献调制为门控路线提供先前概念。"
   },
   "knowledge/concepts/pinsage-neighbor-sampling.md": {
     "title": "PinSage重要邻居采样｜第 10 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -1297,7 +1297,7 @@
   },
   "knowledge/concepts/weighted-lr-duration.md": {
     "title": "Weighted LR 时长反解｜第 23 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
-    "description": "Weighted LR 时长反解：Weighted LR 是时长目标的一条独立路线，与阈值二分类和离散分桶并列：它对观看样本按时长加权训练二分类，再由预测概率的 Odds 反解时长；该概率不能直接解释为普通点击率或观看率。 阅读第 23 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工"
+    "description": "Weighted LR 时长反解：Weighted LR 是时长目标的一条独立路线，与阈值二分类和离散分桶并列：它对观看样本按时长加权训练二分类，再由预测概率的 Odds 反解时长；该概率不能直接解释为普通点击率或观看率。"
   },
   "knowledge/concepts/xdeepfm-cin.md": {
     "title": "xDeepFM显式高阶交互｜第 12 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
@@ -1317,7 +1317,7 @@
   },
   "locales/en/cases/multi-recall-tail-latency.md": {
     "title": "Tail-Latency Regression in Multi-Channel Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Tail-Latency Regression in Multi-Channel Retrieval, with PDF references, decision questions, and separate engineering gu"
+    "description": "Read the English concept guide for Tail-Latency Regression in Multi-Channel Retrieval, with PDF references, decision questions, and separate engineering"
   },
   "locales/en/knowledge/chapters/ch00.md": {
     "title": "Preface reading map | Recommender Systems English Guide",
@@ -1325,1143 +1325,1143 @@
   },
   "locales/en/knowledge/chapters/ch01.md": {
     "title": "Introduction to Recommender Systems | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Introduction to Recommender Systems, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Introduction to Recommender Systems: Start with the definition and evolution of recommendation, connect user, platform, and ecosystem value to observable"
   },
   "locales/en/knowledge/chapters/ch02.md": {
     "title": "Recommender System Architecture | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Recommender System Architecture, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Recommender System Architecture: Choose blended and cascade architectures, connect offline production to online requests, and integrate degradation"
   },
   "locales/en/knowledge/chapters/ch03.md": {
     "title": "Evaluation of Recommender Systems | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Evaluation of Recommender Systems, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Evaluation of Recommender Systems: Offline metrics support rapid screening; online metrics measure real business effects."
   },
   "locales/en/knowledge/chapters/ch04.md": {
     "title": "Retrieval and Filtering | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Retrieval and Filtering, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Retrieval and Filtering: Expand useful candidate coverage within a latency budget."
   },
   "locales/en/knowledge/chapters/ch05.md": {
     "title": "Pre-Ranking | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Pre-Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Pre-Ranking: Preserve the candidates ranking needs within a limited computation budget."
   },
   "locales/en/knowledge/chapters/ch06.md": {
     "title": "Fine Ranking | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Fine Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Fine Ranking: Fine ranking connects prediction tasks to business ordering. Sparse feedback, multi-objective formulas, traffic control, and hard constraints"
   },
   "locales/en/knowledge/chapters/ch07.md": {
     "title": "Reranking | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Reranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Reranking: Move from the highest score per item to the best list: generate candidates, evaluate list value, diversify, and postprocess."
   },
   "locales/en/knowledge/chapters/ch08.md": {
     "title": "Mixed Ranking | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Mixed Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Mixed Ranking: Scores from different businesses require calibration before lists can be generated, ranked, and evaluated under shared constraints."
   },
   "locales/en/knowledge/chapters/ch09.md": {
     "title": "Generative Recommendation | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Generative Recommendation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Generative Recommendation: Discretize items as semantic IDs, generate them with a sequence model, and recover servable items."
   },
   "locales/en/knowledge/chapters/ch10.md": {
     "title": "Retrieval Models | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Retrieval Models, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Retrieval Models: Choose a retrieval paradigm from available signals and serving constraints."
   },
   "locales/en/knowledge/chapters/ch11.md": {
     "title": "Pre-Ranking Models | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Pre-Ranking Models, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Pre-Ranking Models: Choose two-tower, multi-tower, distilled, or lightweight DNN models by their ability to approach ranking quality within online resource"
   },
   "locales/en/knowledge/chapters/ch12.md": {
     "title": "Ranking Models | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Ranking Models, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Ranking Models: Start with the evolution, core challenges, and traditional models of ranking."
   },
   "locales/en/knowledge/chapters/ch15.md": {
     "title": "Feature Engineering | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Feature Engineering, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Feature Engineering: Follow the feature lifecycle from sources and representations through production freshness, interaction modeling, and governance."
   },
   "locales/en/knowledge/chapters/ch16.md": {
     "title": "Offline Services for Recommendation Systems | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Offline Services for Recommendation Systems, with PDF references, decision questions, and separate engineering gui"
+    "description": "Offline Services for Recommendation Systems: Turn logs into temporally correct samples, features, content vectors, and indexes, then reliably train"
   },
   "locales/en/knowledge/chapters/ch17.md": {
     "title": "Online Serving for Recommender Systems | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Online Serving for Recommender Systems, with PDF references, decision questions, and separate engineering guidance"
+    "description": "Online Serving for Recommender Systems: Treat serving as a request dependency graph with coordinated budgets, compatible versions, degradation, and"
   },
   "locales/en/knowledge/chapters/ch18.md": {
     "title": "Vector Retrieval Systems | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Vector Retrieval Systems, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Vector Retrieval Systems: ANN exchanges approximation for throughput, latency, and memory."
   },
   "locales/en/knowledge/chapters/ch19.md": {
     "title": "Bias in Recommender Systems | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Bias in Recommender Systems, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Bias in Recommender Systems: Observed data may not represent the target population."
   },
   "locales/en/knowledge/chapters/ch20.md": {
     "title": "User Interest and Sequence Modeling | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for User Interest and Sequence Modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "User Interest and Sequence Modeling: Feedback representations, target attention, and interest evolution lead to long-history memory, retrieval, hashing"
   },
   "locales/en/knowledge/chapters/ch21.md": {
     "title": "Multi-Objective and Multi-Scenario Modeling | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Multi-Objective and Multi-Scenario Modeling, with PDF references, decision questions, and separate engineering gui"
+    "description": "Read the English chapter reading map for Multi-Objective and Multi-Scenario Modeling, with PDF references, decision questions, and separate engineering"
   },
   "locales/en/knowledge/chapters/ch22.md": {
     "title": "Consistency Modeling across Recommendation Stages | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Consistency Modeling across Recommendation Stages, with PDF references, decision questions, and separate engineeri"
+    "description": "Consistency Modeling across Recommendation Stages: Earlier cascade stages face larger candidate sets."
   },
   "locales/en/knowledge/chapters/ch23.md": {
     "title": "Watch-Time Prediction | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Watch-Time Prediction, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Watch-Time Prediction: Watch time is long-tailed, truncated, and affected by content length."
   },
   "locales/en/knowledge/chapters/ch24.md": {
     "title": "Personalized Network Parameters | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Personalized Network Parameters, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Personalized Network Parameters: Start with minority-group training signals being submerged in a shared model."
   },
   "locales/en/knowledge/chapters/ch25.md": {
     "title": "Multi-Task Fusion | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Multi-Task Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-Task Fusion: Move from fixed formulas and global search to contextual weights, ranking learning, and fusion models that address objective conflict."
   },
   "locales/en/knowledge/chapters/ch28.md": {
     "title": "Reinforcement Learning Applications in Recommendation | Recommender Systems English Guide",
-    "description": "Read the English chapter reading map for Reinforcement Learning Applications in Recommendation, with PDF references, decision questions, and separate engin"
+    "description": "Reinforcement Learning Applications in Recommendation: First establish state transitions, delayed returns, and sequential decisions."
   },
   "locales/en/knowledge/concepts/ab-experiment.md": {
     "title": "A/B Experiments | Recommender Systems English Guide",
-    "description": "Read the English concept guide for A/B Experiments, with PDF references, decision questions, and separate engineering guidance."
+    "description": "A/B Experiments: A/B experimentation randomly assigns traffic to strategy groups and compares outcomes under consistent metric definitions."
   },
   "locales/en/knowledge/concepts/afn-adaptive-order.md": {
     "title": "Adaptive Interaction Orders in AFN | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Adaptive Interaction Orders in AFN, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Adaptive Interaction Orders in AFN: AFN combines features through learnable logarithmic transforms to adapt interaction orders."
   },
   "locales/en/knowledge/concepts/ann-index-lifecycle.md": {
     "title": "ANN Index Replacement and Consistency | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ANN Index Replacement and Consistency, with PDF references, decision questions, and separate engineering guidance."
+    "description": "ANN Index Replacement and Consistency: Build a new index from vectors, validate queries, switch readers, and retain rollback while preserving"
   },
   "locales/en/knowledge/concepts/ann-index.md": {
     "title": "Choosing an ANN Index | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Choosing an ANN Index, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Choosing an ANN Index: A data structure organizing vectors for approximate neighbor queries."
   },
   "locales/en/knowledge/concepts/apg-conditional-parameters.md": {
     "title": "APG Conditional Parameter Generation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for APG Conditional Parameter Generation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "APG Conditional Parameter Generation: APG generates prediction weights from example conditions and controls cost through low rank, decomposed execution"
   },
   "locales/en/knowledge/concepts/appnet-feature-partition.md": {
     "title": "APPNet Feature Partitioning and Parameter Gates | Recommender Systems English Guide",
-    "description": "Read the English concept guide for APPNet Feature Partitioning and Parameter Gates, with PDF references, decision questions, and separate engineering guida"
+    "description": "APPNet Feature Partitioning and Parameter Gates: APPNet learns field- or embedding-dimension gradient allocation through AFP, STE, and stop-gradient, and"
   },
   "locales/en/knowledge/concepts/asmol-all-scenario-learning.md": {
     "title": "ASMOL All-Scenario Objectives and Selective Distillation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ASMOL All-Scenario Objectives and Selective Distillation, with PDF references, decision questions, and separate engineer"
+    "description": "ASMOL All-Scenario Objectives and Selective Distillation: ASMOL shifts pre-ranking toward hit rate on high-quality candidate sets, using multi-scenario"
   },
   "locales/en/knowledge/concepts/attention-polarization.md": {
     "title": "De-Anchor Attention Polarization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for De-Anchor Attention Polarization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "De-Anchor Attention Polarization: Lifelong target attention can overconcentrate on a few events and suppress other interests."
   },
   "locales/en/knowledge/concepts/augmented-behavior-contrast.md": {
     "title": "Augmented Behavior Contrast | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Augmented Behavior Contrast, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Augmented Behavior Contrast: Shuffled positive sequences supply auxiliary positives; short viewing and explicit dislike provide distinct negatives."
   },
   "locales/en/knowledge/concepts/autoint-field-attention.md": {
     "title": "Field Attention in AutoInt | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Field Attention in AutoInt, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Field Attention in AutoInt: AutoInt uses multi-head self-attention to learn interactions among feature fields."
   },
   "locales/en/knowledge/concepts/behavior-feedback-contrast.md": {
     "title": "Behavior Feedback Contrastive Objectives | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Behavior Feedback Contrastive Objectives, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Behavior Feedback Contrastive Objectives: Feedback-based contrastive objectives provide historical representations and selection signals."
   },
   "locales/en/knowledge/concepts/bert4rec-masked-items.md": {
     "title": "BERT4Rec Bidirectional Masked Modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for BERT4Rec Bidirectional Masked Modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "BERT4Rec Bidirectional Masked Modeling: Predict masked items using surrounding behavior to learn bidirectional sequence representations."
   },
   "locales/en/knowledge/concepts/bst-self-attention.md": {
     "title": "BST Behavior Self-Attention | Recommender Systems English Guide",
-    "description": "Read the English concept guide for BST Behavior Self-Attention, with PDF references, decision questions, and separate engineering guidance."
+    "description": "BST Behavior Self-Attention: Behavior-to-behavior attention builds contextual history, unlike target-to-history weighting."
   },
   "locales/en/knowledge/concepts/cain-context-aware-history.md": {
     "title": "CAIN Neighbor-Context Interests | Recommender Systems English Guide",
-    "description": "Read the English concept guide for CAIN Neighbor-Context Interests, with PDF references, decision questions, and separate engineering guidance."
+    "description": "CAIN Neighbor-Context Interests: Neighboring historical events reveal interest shifts. Compare isolated events and local temporal convolutions."
   },
   "locales/en/knowledge/concepts/can-coaction.md": {
     "title": "Feature Co-Action in CAN | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Feature Co-Action in CAN, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Feature Co-Action in CAN: CAN models candidate-conditioned transformations of behavior representations through feature co-action networks."
   },
   "locales/en/knowledge/concepts/cascade-rank-final-training.md": {
     "title": "Dual-Objective Rank/Final Training | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Dual-Objective Rank/Final Training, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Dual-Objective Rank/Final Training: Rank uses ranking Top-K positives; Final uses final re-ranking Top-K positives."
   },
   "locales/en/knowledge/concepts/cascade-recall-serving.md": {
     "title": "Cascade Retrieval: Tower Reuse and Version Constraints | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Cascade Retrieval: Tower Reuse and Version Constraints, with PDF references, decision questions, and separate engineerin"
+    "description": "Cascade Retrieval: Tower Reuse and Version Constraints: Index item vectors from a pre-ranking consistency two-tower model in ANN."
   },
   "locales/en/knowledge/concepts/cascade-selection-bias.md": {
     "title": "Sample Selection Bias in Cascade Pre-Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Sample Selection Bias in Cascade Pre-Ranking, with PDF references, decision questions, and separate engineering guidance"
+    "description": "Sample Selection Bias in Cascade Pre-Ranking: Pre-ranking candidates greatly outnumber exposures."
   },
   "locales/en/knowledge/concepts/ch21-adatt-local-fusion.md": {
     "title": "AdaTT cross-task fusion and local expert paths | Recommender Systems English Guide",
-    "description": "Read the English concept guide for AdaTT cross-task fusion and local expert paths, with PDF references, decision questions, and separate engineering guidan"
+    "description": "AdaTT cross-task fusion and local expert paths: At each layer, the current task representation gates experts from all tasks, while local linear fusion"
   },
   "locales/en/knowledge/concepts/ch21-ads-aligned-attention.md": {
     "title": "ADS position-aligned matching and CTR supervision | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ADS position-aligned matching and CTR supervision, with PDF references, decision questions, and separate engineering gui"
+    "description": "ADS position-aligned matching and CTR supervision: Map the PSRG sequence and PCRG queries to aligned Q, K, and V."
   },
   "locales/en/knowledge/concepts/ch21-ads-chunk-query.md": {
     "title": "ADS PCRG multiple queries and chunk budgets | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ADS PCRG multiple queries and chunk budgets, with PDF references, decision questions, and separate engineering guidance."
+    "description": "ADS PCRG multiple queries and chunk budgets: PCRG combines candidate-item and scenario features to generate position-private queries and adds a"
   },
   "locales/en/knowledge/concepts/ch21-ads-sequence-transform.md": {
     "title": "ADS PSRG scenario-conditioned sequence transformation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ADS PSRG scenario-conditioned sequence transformation, with PDF references, decision questions, and separate engineering"
+    "description": "ADS PSRG scenario-conditioned sequence transformation: PSRG generates private scales and biases from the sample's scenario features, combines them with a"
   },
   "locales/en/knowledge/concepts/ch21-aesm2-expert-selection.md": {
     "title": "AESM² automatic selection of specific and shared experts | Recommender Systems English Guide",
-    "description": "Read the English concept guide for AESM² automatic selection of specific and shared experts, with PDF references, decision questions, and separate engineer"
+    "description": "AESM² automatic selection of specific and shared experts: At both the scenario and task levels, select specific and shared experts using KL distances from"
   },
   "locales/en/knowledge/concepts/ch21-aft-adversarial-transfer.md": {
     "title": "AFT cross-domain preference transfer and adversarial negatives | Recommender Systems English Guide",
-    "description": "Read the English concept guide for AFT cross-domain preference transfer and adversarial negatives, with PDF references, decision questions, and separate en"
+    "description": "AFT cross-domain preference transfer and adversarial negatives: The generator uses cross-domain behaviors and target-domain information to produce training"
   },
   "locales/en/knowledge/concepts/ch21-aitm-stage-transfer.md": {
     "title": "AITM stage-vector transfer and expectation calibration | Recommender Systems English Guide",
-    "description": "Read the English concept guide for AITM stage-vector transfer and expectation calibration, with PDF references, decision questions, and separate engineerin"
+    "description": "AITM stage-vector transfer and expectation calibration: Along a multistep conversion chain, pass high-level vectors from preceding tasks to subsequent"
   },
   "locales/en/knowledge/concepts/ch21-cagrad-average-trust-region.md": {
     "title": "CAGrad conflict avoidance around the average gradient | Recommender Systems English Guide",
-    "description": "Read the English concept guide for CAGrad conflict avoidance around the average gradient, with PDF references, decision questions, and separate engineering"
+    "description": "CAGrad conflict avoidance around the average gradient: Centered on the average task gradient, choose a direction within a relative-norm constraint that"
   },
   "locales/en/knowledge/concepts/ch21-dcmt-mirror-prior.md": {
     "title": "DCMT mirrored counterfactuals and the complementary prior | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DCMT mirrored counterfactuals and the complementary prior, with PDF references, decision questions, and separate enginee"
+    "description": "DCMT mirrored counterfactuals and the complementary prior: Use factual and counterfactual CVR branches, combining click and nonclick propensity weighting"
   },
   "locales/en/knowledge/concepts/ch21-dmt-utility-bias.md": {
     "title": "DMT multiple-behavior interests and utility–bias separation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DMT multiple-behavior interests and utility–bias separation, with PDF references, decision questions, and separate engin"
+    "description": "DMT multiple-behavior interests and utility–bias separation: Encode click, add-to-cart, and order interests separately and predict jointly using a"
   },
   "locales/en/knowledge/concepts/ch21-escm2-risk-correction.md": {
     "title": "ESCM² IPS and DR risk correction | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ESCM² IPS and DR risk correction, with PDF references, decision questions, and separate engineering guidance."
+    "description": "ESCM² IPS and DR risk correction: Beyond joint CTR and CTCVR training, add click-propensity-weighted risk to CVR."
   },
   "locales/en/knowledge/concepts/ch21-esmm-product-supervision.md": {
     "title": "ESMM product supervision and CVR label boundaries | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ESMM product supervision and CVR label boundaries, with PDF references, decision questions, and separate engineering gui"
+    "description": "ESMM product supervision and CVR label boundaries: Supervise CTR and CTCVR on impression samples and construct the joint probability as CTR×CVR."
   },
   "locales/en/knowledge/concepts/ch21-famo-relative-improvement.md": {
     "title": "FAMO relative loss improvement and inexpensive weight updates | Recommender Systems English Guide",
-    "description": "Read the English concept guide for FAMO relative loss improvement and inexpensive weight updates, with PDF references, decision questions, and separate eng"
+    "description": "FAMO relative loss improvement and inexpensive weight updates: Approximate the information needed to optimize combination weights using changes in log"
   },
   "locales/en/knowledge/concepts/ch21-gradnorm-training-rate.md": {
     "title": "GradNorm gradient magnitude and training-rate balancing | Recommender Systems English Guide",
-    "description": "Read the English concept guide for GradNorm gradient magnitude and training-rate balancing, with PDF references, decision questions, and separate engineeri"
+    "description": "GradNorm gradient magnitude and training-rate balancing: Measure weighted task-gradient norms on designated shared parameters, set target norms using"
   },
   "locales/en/knowledge/concepts/ch21-hierrec-implicit-scenario.md": {
     "title": "HierRec explicit and implicit scenario parameter generation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HierRec explicit and implicit scenario parameter generation, with PDF references, decision questions, and separate engin"
+    "description": "HierRec explicit and implicit scenario parameter generation: First generate network transformations from explicit scenario conditions, then discover"
   },
   "locales/en/knowledge/concepts/ch21-hinet-hierarchical-extraction.md": {
     "title": "HiNet information extraction across scenarios before tasks | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HiNet information extraction across scenarios before tasks, with PDF references, decision questions, and separate engine"
+    "description": "HiNet information extraction across scenarios before tasks: First use SEI to extract scenario-shared and scenario-specific information and SAN to aggregate"
   },
   "locales/en/knowledge/concepts/ch21-hmoe-label-space.md": {
     "title": "HMoE label-space fusion and scenario gradient constraints | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HMoE label-space fusion and scenario gradient constraints, with PDF references, decision questions, and separate enginee"
+    "description": "HMoE label-space fusion and scenario gradient constraints: First extract implicit relationships using shared experts and scenario towers, then gate and"
   },
   "locales/en/knowledge/concepts/ch21-home-hierarchical-experts.md": {
     "title": "HoME task hierarchies and effective expert training | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HoME task hierarchies and effective expert training, with PDF references, decision questions, and separate engineering g"
+    "description": "HoME task hierarchies and effective expert training: Organize multigated experts into global, task-category, and task-specific levels."
   },
   "locales/en/knowledge/concepts/ch21-m2m-scenario-meta.md": {
     "title": "M2M scenario meta-parameters and advertiser objectives | Recommender Systems English Guide",
-    "description": "Read the English concept guide for M2M scenario meta-parameters and advertiser objectives, with PDF references, decision questions, and separate engineerin"
+    "description": "M2M scenario meta-parameters and advertiser objectives: Extract expert views and task anchors from advertiser behavior and performance sequences."
   },
   "locales/en/knowledge/concepts/ch21-m3oe-three-views.md": {
     "title": "M³oE fusion of shared, domain, and task views | Recommender Systems English Guide",
-    "description": "Read the English concept guide for M³oE fusion of shared, domain, and task views, with PDF references, decision questions, and separate engineering guidanc"
+    "description": "M³oE fusion of shared, domain, and task views: Arrange shared, domain, and task experts in parallel."
   },
   "locales/en/knowledge/concepts/ch21-mgda-common-descent.md": {
     "title": "MGDA minimum-norm gradient combination | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MGDA minimum-norm gradient combination, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MGDA minimum-norm gradient combination: Find the minimum-norm point in the convex hull of task gradients and combine shared-parameter updates using"
   },
   "locales/en/knowledge/concepts/ch21-mlora-frozen-backbone.md": {
     "title": "MLoRA frozen shared backbone and domain low-rank increments | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MLoRA frozen shared backbone and domain low-rank increments, with PDF references, decision questions, and separate engin"
+    "description": "MLoRA frozen shared backbone and domain low-rank increments: First train a shared multidomain backbone, then freeze the shared components and learn only"
   },
   "locales/en/knowledge/concepts/ch21-mmfi-interaction-attention.md": {
     "title": "MMFI scenario- and task-aware feature interactions | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MMFI scenario- and task-aware feature interactions, with PDF references, decision questions, and separate engineering gu"
+    "description": "MMFI scenario- and task-aware feature interactions: Construct field-level first- and second-order interactions, then use fully shared, partially shared"
   },
   "locales/en/knowledge/concepts/ch21-multi-scenario-modeling.md": {
     "title": "Multi-scenario modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-scenario modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-scenario modeling: Use common information across business scenarios in one model while preserving scenario-specific distributions, parameter states"
   },
   "locales/en/knowledge/concepts/ch21-multi-task-modeling.md": {
     "title": "Multi-objective and multi-task modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-objective and multi-task modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-objective and multi-task modeling: Jointly learn click, conversion, duration, or other prediction tasks in one model, choosing shared representations"
   },
   "locales/en/knowledge/concepts/ch21-multi-task-optimization.md": {
     "title": "Multi-task optimization and gradient conflict | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-task optimization and gradient conflict, with PDF references, decision questions, and separate engineering guidanc"
+    "description": "Multi-task optimization and gradient conflict: Coordinate loss weights, training rates, and gradient directions when multiple tasks update shared"
   },
   "locales/en/knowledge/concepts/ch21-multilora-partition-fusion.md": {
     "title": "MultiLoRA natural- and auxiliary-domain fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MultiLoRA natural- and auxiliary-domain fusion, with PDF references, decision questions, and separate engineering guidan"
+    "description": "MultiLoRA natural- and auxiliary-domain fusion: Train low-rank adapters separately for natural and auxiliary domains."
   },
   "locales/en/knowledge/concepts/ch21-pcgrad-pairwise-projection.md": {
     "title": "PCGrad projection of gradients with negative inner products | Recommender Systems English Guide",
-    "description": "Read the English concept guide for PCGrad projection of gradients with negative inner products, with PDF references, decision questions, and separate engin"
+    "description": "PCGrad projection of gradients with negative inner products: When two task gradients have a negative inner product, project the current gradient onto the"
   },
   "locales/en/knowledge/concepts/ch21-resflow-directed-residual.md": {
     "title": "ResFlow directed residuals and logit monotonicity constraints | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ResFlow directed residuals and logit monotonicity constraints, with PDF references, decision questions, and separate eng"
+    "description": "ResFlow directed residuals and logit monotonicity constraints: Create directed additive connections between corresponding layers of task networks, using"
   },
   "locales/en/knowledge/concepts/ch21-sass-scenario-vectors.md": {
     "title": "SASS cross-scenario contrast and scenario-specific vector stores | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SASS cross-scenario contrast and scenario-specific vector stores, with PDF references, decision questions, and separate "
+    "description": "SASS cross-scenario contrast and scenario-specific vector stores: Pretrain on cross-scenario views of the same user or item, then fine-tune using scenario"
   },
   "locales/en/knowledge/concepts/ch21-scenario-task-joint-modeling.md": {
     "title": "Joint multi-scenario and multi-task modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Joint multi-scenario and multi-task modeling, with PDF references, decision questions, and separate engineering guidance"
+    "description": "Joint multi-scenario and multi-task modeling: Handle scenario distribution differences and task objective differences jointly, choosing shared, dedicated"
   },
   "locales/en/knowledge/concepts/ch21-snr-routing.md": {
     "title": "SNR sparse subnetwork routing | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SNR sparse subnetwork routing, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SNR sparse subnetwork routing: Split shared layers into parallel subnetworks and learn connections that determine parameter-sharing scope."
   },
   "locales/en/knowledge/concepts/ch21-star-domain-state.md": {
     "title": "STAR parameter composition and partitioned normalization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for STAR parameter composition and partitioned normalization, with PDF references, decision questions, and separate engineer"
+    "description": "STAR parameter composition and partitioned normalization: Share embeddings while maintaining normalization state and network parameters by business domain."
   },
   "locales/en/knowledge/concepts/ch21-stem-forward-backward.md": {
     "title": "STEM forward sharing and backward isolation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for STEM forward sharing and backward isolation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "STEM forward sharing and backward isolation: Combine shared and task-specific embeddings with expert networks."
   },
   "locales/en/knowledge/concepts/ch21-task-relationship-modeling.md": {
     "title": "Multi-objective awareness and task relationship modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-objective awareness and task relationship modeling, with PDF references, decision questions, and separate engineer"
+    "description": "Multi-objective awareness and task relationship modeling: Organize high-level information transfer using behavior differences, conversion-stage"
   },
   "locales/en/knowledge/concepts/ch21-task-token-attention.md": {
     "title": "Task-token attention and prediction residuals | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Task-token attention and prediction residuals, with PDF references, decision questions, and separate engineering guidanc"
+    "description": "Task-token attention and prediction residuals: Stack high-level representations from each task tower for the same sample as task tokens."
   },
   "locales/en/knowledge/concepts/ch21-uncertainty-loss-weight.md": {
     "title": "Homoscedastic-uncertainty task weights | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Homoscedastic-uncertainty task weights, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Homoscedastic-uncertainty task weights: Learn a sample-independent noise parameter for each task, using the corresponding likelihood to form loss weights"
   },
   "locales/en/knowledge/concepts/cofars-context-prototype-search.md": {
     "title": "CoFARS Context-Prototype Selection | Recommender Systems English Guide",
-    "description": "Read the English concept guide for CoFARS Context-Prototype Selection, with PDF references, decision questions, and separate engineering guidance."
+    "description": "CoFARS Context-Prototype Selection: CoFARS learns preference prototypes, aggregates context transitions in a temporal graph, and selects history by target"
   },
   "locales/en/knowledge/concepts/cold-start.md": {
     "title": "Cold Start | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Cold Start, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Cold Start: Cold start occurs when a system must retrieve or rank recommendations for a user or item with insufficient historical interactions."
   },
   "locales/en/knowledge/concepts/collaborative-filtering-recall.md": {
     "title": "Collaborative-Filtering Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Collaborative-Filtering Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Collaborative-Filtering Retrieval: Find candidates from historical user–item interactions using similarities between users or items."
   },
   "locales/en/knowledge/concepts/consistency-modeling.md": {
     "title": "Consistency Modeling across Recommendation Stages | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Consistency Modeling across Recommendation Stages, with PDF references, decision questions, and separate engineering gui"
+    "description": "Consistency Modeling across Recommendation Stages: Align upstream retrieval or pre-ranking objectives with downstream ordering or final business objectives"
   },
   "locales/en/knowledge/concepts/context-temporal-prototypes.md": {
     "title": "Context Temporal Graphs and Interest Prototypes | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Context Temporal Graphs and Interest Prototypes, with PDF references, decision questions, and separate engineering guida"
+    "description": "Context Temporal Graphs and Interest Prototypes: Context prototypes and temporal graphs organize history for interest selection."
   },
   "locales/en/knowledge/concepts/contextual-fusion-weights.md": {
     "title": "Contextual Dynamic Fusion Weights | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Contextual Dynamic Fusion Weights, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Contextual Dynamic Fusion Weights: Generate task weights from users, items, or request contexts so objective contributions vary across scenarios or"
   },
   "locales/en/knowledge/concepts/copr-chunk-rank-alignment.md": {
     "title": "COPR Chunk Sampling and Rank Alignment | Recommender Systems English Guide",
-    "description": "Read the English concept guide for COPR Chunk Sampling and Rank Alignment, with PDF references, decision questions, and separate engineering guidance."
+    "description": "COPR Chunk Sampling and Rank Alignment: COPR samples chunks of the ranking order, uses a plug-in alignment module to learn pre-ranking/ranking ECPM order"
   },
   "locales/en/knowledge/concepts/cread-restoration.md": {
     "title": "CREAD Classification and Time Restoration | Recommender Systems English Guide",
-    "description": "Read the English concept guide for CREAD Classification and Time Restoration, with PDF references, decision questions, and separate engineering guidance."
+    "description": "CREAD Classification and Time Restoration: Use adaptive discretization for duration classification, then restore a continuous prediction."
   },
   "locales/en/knowledge/concepts/creator-side-recommendation.md": {
     "title": "Creator-Side Recommendation and Supply Exposure | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Creator-Side Recommendation and Supply Exposure, with PDF references, decision questions, and separate engineering guida"
+    "description": "Creator-Side Recommendation and Supply Exposure: Creator-side recommendation starts with content or a creator and finds potentially interested users"
   },
   "locales/en/knowledge/concepts/cs3-online-capability-synergy.md": {
     "title": "CS3 Online Two-Tower Capability Synergy | Recommender Systems English Guide",
-    "description": "Read the English concept guide for CS3 Online Two-Tower Capability Synergy, with PDF references, decision questions, and separate engineering guidance."
+    "description": "CS3 Online Two-Tower Capability Synergy: CS3 uses cyclic adaptive structure to refine single-tower features, cross-tower synchronization to exchange"
   },
   "locales/en/knowledge/concepts/d2co-noise.md": {
     "title": "D2Co Biased and Noisy Watch-Time Signals | Recommender Systems English Guide",
-    "description": "Read the English concept guide for D2Co Biased and Noisy Watch-Time Signals, with PDF references, decision questions, and separate engineering guidance."
+    "description": "D2Co Biased and Noisy Watch-Time Signals: D2Co separates interest from viewing signals affected by both physical-duration bias and behavioral noise."
   },
   "locales/en/knowledge/concepts/d2q-deconfounding.md": {
     "title": "D2Q Duration Deconfounding | Recommender Systems English Guide",
-    "description": "Read the English concept guide for D2Q Duration Deconfounding, with PDF references, decision questions, and separate engineering guidance."
+    "description": "D2Q Duration Deconfounding: D2Q distinguishes viewing differences associated with physical content duration from those associated with user interest"
   },
   "locales/en/knowledge/concepts/dat-dual-augmentation.md": {
     "title": "DAT Dual Augmentation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DAT Dual Augmentation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "DAT Dual Augmentation: DAT augments two-tower representations and training signals to use user and candidate information more fully."
   },
   "locales/en/knowledge/concepts/data-leakage.md": {
     "title": "Point-in-Time Feature Leakage | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Point-in-Time Feature Leakage, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Point-in-Time Feature Leakage: Feature leakage occurs when a training example includes information unavailable at its prediction time, exceeding the data"
   },
   "locales/en/knowledge/concepts/dcn-v2-cross.md": {
     "title": "Explicit Cross Matrices in DCN-V2 | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Explicit Cross Matrices in DCN-V2, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Explicit Cross Matrices in DCN-V2: DCN-V2 expands cross-network transformations to capture higher-order combinations through multiple explicit cross layers"
   },
   "locales/en/knowledge/concepts/delayed-feedback-multitower.md": {
     "title": "Delayed-Feedback Label-Maturity Windows | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Delayed-Feedback Label-Maturity Windows, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Delayed-Feedback Label-Maturity Windows: Multi-tower feedback modeling must account for labels whose observation windows have not ended."
   },
   "locales/en/knowledge/concepts/dien-interest-evolution.md": {
     "title": "DIEN Interest Evolution | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DIEN Interest Evolution, with PDF references, decision questions, and separate engineering guidance."
+    "description": "DIEN Interest Evolution: DIEN extracts stepwise interest states and then target-guided evolution."
   },
   "locales/en/knowledge/concepts/diger-differentiable-id.md": {
     "title": "DIGER Differentiable Semantic IDs | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DIGER Differentiable Semantic IDs, with PDF references, decision questions, and separate engineering guidance."
+    "description": "DIGER Differentiable Semantic IDs: DIGER uses differentiable discretization to jointly optimize semantic-ID learning and downstream generative"
   },
   "locales/en/knowledge/concepts/din-local-activation.md": {
     "title": "DIN Target-Conditioned Local Activation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DIN Target-Conditioned Local Activation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "DIN Target-Conditioned Local Activation: DIN dynamically weights historical events for each target instead of uniform pooling."
   },
   "locales/en/knowledge/concepts/disenctr-dynamic-interest-graph.md": {
     "title": "DisenCTR Dynamic Interest Graphs | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DisenCTR Dynamic Interest Graphs, with PDF references, decision questions, and separate engineering guidance."
+    "description": "DisenCTR Dynamic Interest Graphs: Dynamic user--item graphs disentangle interests and combine temporal effects for prediction."
   },
   "locales/en/knowledge/concepts/diversity-reranking.md": {
     "title": "Choosing MMR, DPP, and SSD for Diversification | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Choosing MMR, DPP, and SSD for Diversification, with PDF references, decision questions, and separate engineering guidan"
+    "description": "Choosing MMR, DPP, and SSD for Diversification: MMR, DPP, and SSD construct low-redundancy reranked lists through incremental item selection, subset"
   },
   "locales/en/knowledge/concepts/diversity.md": {
     "title": "List Diversity Objectives and Similarity Definitions | Recommender Systems English Guide",
-    "description": "Read the English concept guide for List Diversity Objectives and Similarity Definitions, with PDF references, decision questions, and separate engineering "
+    "description": "List Diversity Objectives and Similarity Definitions: List diversity expresses differences across topics, creators, or content representations."
   },
   "locales/en/knowledge/concepts/dlrm-dot-interaction.md": {
     "title": "Dot-Product Interactions in DLRM | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Dot-Product Interactions in DLRM, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Dot-Product Interactions in DLRM: DLRM maps sparse features to vectors, computes dot-product interactions, and passes those interactions to its top network"
   },
   "locales/en/knowledge/concepts/dsin-session-interest.md": {
     "title": "DSIN Session Interests | Recommender Systems English Guide",
-    "description": "Read the English concept guide for DSIN Session Interests, with PDF references, decision questions, and separate engineering guidance."
+    "description": "DSIN Session Interests: Within-session relations and between-session shifts represent distinct scales."
   },
   "locales/en/knowledge/concepts/duration-bucket-modeling.md": {
     "title": "Watch-Time Bucket Modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Watch-Time Bucket Modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Watch-Time Bucket Modeling: Map continuous time to mutually exclusive bins, predict their probabilities, and optionally restore expected duration or other"
   },
   "locales/en/knowledge/concepts/duration-distribution.md": {
     "title": "Watch-Time Distribution Modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Watch-Time Distribution Modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Watch-Time Distribution Modeling: Estimate conditional probabilities of different viewing durations given users and content rather than only one point"
   },
   "locales/en/knowledge/concepts/duration-modeling.md": {
     "title": "Watch-Time Prediction | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Watch-Time Prediction, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Watch-Time Prediction: Estimate how long users may view or consume content from user, content, and request context, representing duration as a number"
   },
   "locales/en/knowledge/concepts/duration-threshold-labels.md": {
     "title": "Watch-Time Threshold Labels | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Watch-Time Threshold Labels, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Watch-Time Threshold Labels: Convert continuous time into one or more classification labels based on absolute time, content-length ratios, or related"
   },
   "locales/en/knowledge/concepts/dynamic-fusion-constraints.md": {
     "title": "Constraints and Training for Dynamic Weights | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Constraints and Training for Dynamic Weights, with PDF references, decision questions, and separate engineering guidance"
+    "description": "Constraints and Training for Dynamic Weights: Nonnegativity, normalization, range bounds, and training strategies constrain dynamic weights and ordering"
   },
   "locales/en/knowledge/concepts/ecmm-entire-chain-domains.md": {
     "title": "ECMM Entire-Chain Cross-Domain Modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ECMM Entire-Chain Cross-Domain Modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "ECMM Entire-Chain Cross-Domain Modeling: ECMM uses candidates across cascade stages, organizes downstream admission and final clicks as related tasks, and"
   },
   "locales/en/knowledge/concepts/eges-side-information.md": {
     "title": "EGES Side-Information Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for EGES Side-Information Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "EGES Side-Information Fusion: EGES combines item-ID and side-information embeddings with learnable weights to reduce interaction-graph sparsity."
   },
   "locales/en/knowledge/concepts/embedding-server.md": {
     "title": "Embedding Server | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Embedding Server, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Embedding Server: A separate service provides entity vectors or sparse parameters to recommendation models, decoupling storage from computation."
   },
   "locales/en/knowledge/concepts/emer-request-ranking.md": {
     "title": "EMER Request-Level Multi-Objective Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for EMER Request-Level Multi-Objective Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "EMER Request-Level Multi-Objective Ranking: A Transformer models request candidates as a list, trained from relative satisfaction and independent"
   },
   "locales/en/knowledge/concepts/eta-net-serving.md": {
     "title": "ETA-Net Long-Sequence Serving | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ETA-Net Long-Sequence Serving, with PDF references, decision questions, and separate engineering guidance."
+    "description": "ETA-Net Long-Sequence Serving: Hash history retrieval joins the CTR backbone for retrieve-then-predict serving."
   },
   "locales/en/knowledge/concepts/eta-simhash-retrieval.md": {
     "title": "ETA SimHash Behavior Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ETA SimHash Behavior Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "ETA SimHash Behavior Retrieval: Hash distances select target-related history before precise attention. Compare exact similarity."
   },
   "locales/en/knowledge/concepts/etegrec-end-to-end-token.md": {
     "title": "ETEGRec End-to-End Item Tokens | Recommender Systems English Guide",
-    "description": "Read the English concept guide for ETEGRec End-to-End Item Tokens, with PDF references, decision questions, and separate engineering guidance."
+    "description": "ETEGRec End-to-End Item Tokens: ETEGRec jointly learns discrete item tokens and generative recommendation so downstream objectives constrain token"
   },
   "locales/en/knowledge/concepts/exploration.md": {
     "title": "Exploration and Exploitation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Exploration and Exploitation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Exploration and Exploitation: Exploration selects content with insufficient information to observe feedback."
   },
   "locales/en/knowledge/concepts/exposure-bias.md": {
     "title": "Exposure Bias | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Exposure Bias, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Exposure Bias: Only items displayed by historical policies provide observed responses, and those exposure decisions are nonuniform."
   },
   "locales/en/knowledge/concepts/fallback.md": {
     "title": "Degradation and Fallback | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Degradation and Fallback, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Degradation and Fallback: Degradation reduces pipeline functionality when dependencies time out or capacity is limited."
   },
   "locales/en/knowledge/concepts/feature-crossing-deep-ranking.md": {
     "title": "Feature Crosses and Deep Representation Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Feature Crosses and Deep Representation Fusion, with PDF references, decision questions, and separate engineering guidan"
+    "description": "Feature Crosses and Deep Representation Fusion: Feature crossing and deep representation fusion combine explicit feature combinations with higher-order"
   },
   "locales/en/knowledge/concepts/feature-engineering.md": {
     "title": "Feature Engineering | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Feature Engineering, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Feature Engineering: Feature engineering transforms raw user, item, context, and behavior data into representations for recommendation training and"
   },
   "locales/en/knowledge/concepts/feature-freshness.md": {
     "title": "Feature Freshness | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Feature Freshness, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Feature Freshness: Feature freshness describes when a new fact becomes usable by recommendation requests after collection, processing, and distribution:"
   },
   "locales/en/knowledge/concepts/feature-governance.md": {
     "title": "Feature Governance | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Feature Governance, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Feature Governance: Feature governance manages definitions, sources, time semantics, versions, and usage relationships so each production feature has an"
   },
   "locales/en/knowledge/concepts/feature-interaction-models.md": {
     "title": "Selecting Feature Interaction Models | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Selecting Feature Interaction Models, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Selecting Feature Interaction Models: Feature interaction models express user–item combinations through explicit crosses, field attention, bilinear"
   },
   "locales/en/knowledge/concepts/feature-pruning.md": {
     "title": "Group Pruning of Redundant Features | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Group Pruning of Redundant Features, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Group Pruning of Redundant Features: Group pruning organizes features with similar information and measures what useful information is lost when a whole"
   },
   "locales/en/knowledge/concepts/feedback-loop.md": {
     "title": "Recommendation Feedback Loop | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Recommendation Feedback Loop, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Recommendation Feedback Loop: A recommendation feedback loop is the cycle in which displayed results influence user behavior, and recorded behavior"
   },
   "locales/en/knowledge/concepts/fibinet-bilinear.md": {
     "title": "Bilinear Interactions in FiBiNet | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Bilinear Interactions in FiBiNet, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Bilinear Interactions in FiBiNet: FiBiNet combines field-importance estimation with bilinear functions to strengthen pairwise field interactions."
   },
   "locales/en/knowledge/concepts/filtering.md": {
     "title": "Filtering | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Filtering, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Filtering: Filtering removes candidates that should not proceed, using eligibility, content state, user relationships, or historical records."
   },
   "locales/en/knowledge/concepts/fim-frequency-interest.md": {
     "title": "FIM Frequency-Aware Multi-View Interests | Recommender Systems English Guide",
-    "description": "Read the English concept guide for FIM Frequency-Aware Multi-View Interests, with PDF references, decision questions, and separate engineering guidance."
+    "description": "FIM Frequency-Aware Multi-View Interests: Local-life preferences combine attribute views with periodic frequencies."
   },
   "locales/en/knowledge/concepts/flashattention-io.md": {
     "title": "FlashAttention I/O Optimization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for FlashAttention I/O Optimization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "FlashAttention I/O Optimization: FlashAttention reduces high-bandwidth memory reads and writes by computing exact attention in tiles, without changing the"
   },
   "locales/en/knowledge/concepts/flowtime-personal-prior.md": {
     "title": "FlowTime Personalized Flow Priors | Recommender Systems English Guide",
-    "description": "Read the English concept guide for FlowTime Personalized Flow Priors, with PDF references, decision questions, and separate engineering guidance."
+    "description": "FlowTime Personalized Flow Priors: FlowTime expresses continuous watch-time distributions with personalized priors and flow transformations."
   },
   "locales/en/knowledge/concepts/forward-inverted-index-update.md": {
     "title": "Coordinated Forward and Inverted Index Updates | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Coordinated Forward and Inverted Index Updates, with PDF references, decision questions, and separate engineering guidan"
+    "description": "Coordinated Forward and Inverted Index Updates: Update item-ID attribute records and attribute-to-item candidate records to reflect the same changed state."
   },
   "locales/en/knowledge/concepts/fscd-feature-cost.md": {
     "title": "FSCD Learnable Feature Selection | Recommender Systems English Guide",
-    "description": "Read the English concept guide for FSCD Learnable Feature Selection, with PDF references, decision questions, and separate engineering guidance."
+    "description": "FSCD Learnable Feature Selection: FSCD learns which features justify online access by balancing pre-ranking quality against computation."
   },
   "locales/en/knowledge/concepts/fsq-tokenizer.md": {
     "title": "FSQ Finite Scalar Quantization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for FSQ Finite Scalar Quantization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "FSQ Finite Scalar Quantization: FSQ maps scalars in a low-dimensional continuous representation to finite values, whose Cartesian product forms an implicit"
   },
   "locales/en/knowledge/concepts/fusion-bayesian-optimization.md": {
     "title": "Bayesian Optimization for Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Bayesian Optimization for Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Bayesian Optimization for Fusion: Fit a surrogate from historical parameters and rewards, then use an acquisition function to select the next configuration"
   },
   "locales/en/knowledge/concepts/fusion-cross-entropy-search.md": {
     "title": "Cross-Entropy Search for Fusion Parameters | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Cross-Entropy Search for Fusion Parameters, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Cross-Entropy Search for Fusion Parameters: Sample parameter configurations, evaluate them, retain high-reward elites, and update the sampling distribution"
   },
   "locales/en/knowledge/concepts/fusion-grid-random-search.md": {
     "title": "Grid and Random Search for Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Grid and Random Search for Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Grid and Random Search for Fusion: Grid search enumerates specified parameter combinations of a fixed formula."
   },
   "locales/en/knowledge/concepts/fusion-search-boundaries.md": {
     "title": "Objectives and Guardrails for Parameter Search | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Objectives and Guardrails for Parameter Search, with PDF references, decision questions, and separate engineering guidan"
+    "description": "Objectives and Guardrails for Parameter Search: Search optimizes only parameters of a fixed formula."
   },
   "locales/en/knowledge/concepts/gdcn-gated-cross.md": {
     "title": "Gated Deep Crosses in GDCN | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Gated Deep Crosses in GDCN, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Gated Deep Crosses in GDCN: GDCN adds gates to a deep cross network to select useful interaction information and control noise."
   },
   "locales/en/knowledge/concepts/generated-item-lookup.md": {
     "title": "Generated-ID to Servable-Item Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Generated-ID to Servable-Item Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Generated-ID to Servable-Item Retrieval: Retrieval parses generated discrete identifiers and maps them to actual inventory items."
   },
   "locales/en/knowledge/concepts/generative-recsys.md": {
     "title": "Generative Recommendation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Generative Recommendation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Generative Recommendation: Generative recommendation uses sequence-generation models to progressively produce candidate identifiers or recommendation"
   },
   "locales/en/knowledge/concepts/generative-token-objective.md": {
     "title": "Generative Recommendation Sequence Objective | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Generative Recommendation Sequence Objective, with PDF references, decision questions, and separate engineering guidance"
+    "description": "Generative Recommendation Sequence Objective: The sequence objective trains a model to predict subsequent tokens from historical user behavior and discrete"
   },
   "locales/en/knowledge/concepts/grace-topk-generalization.md": {
     "title": "GRACE Multi-Threshold Consistency and Long-Tail Generalization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for GRACE Multi-Threshold Consistency and Long-Tail Generalization, with PDF references, decision questions, and separate en"
+    "description": "GRACE Multi-Threshold Consistency and Long-Tail Generalization: GRACE learns several downstream Top-K membership objectives and uses item-representation"
   },
   "locales/en/knowledge/concepts/graph-recall.md": {
     "title": "Graph-Based Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Graph-Based Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Graph-Based Retrieval: Represent users, items, and other entities as nodes and interactions or associations as edges, then generate candidates from graph"
   },
   "locales/en/knowledge/concepts/graph-walk-bias.md": {
     "title": "Graph Random-Walk Sampling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Graph Random-Walk Sampling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Graph Random-Walk Sampling: DeepWalk and Node2Vec turn random walks into node contexts and learn embeddings from co-occurrence."
   },
   "locales/en/knowledge/concepts/hard-negative.md": {
     "title": "Hard Negatives | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Hard Negatives, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Hard Negatives: Candidates close to a positive example or user interest that are labeled negative in the current training data."
   },
   "locales/en/knowledge/concepts/harmonrank-rank-consistency.md": {
     "title": "HarmonRank Rank Consistency | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HarmonRank Rank Consistency, with PDF references, decision questions, and separate engineering guidance."
+    "description": "HarmonRank Rank Consistency: Differentiable sorting optimizes an approximation to multi-objective AUC, with parallel relationship modeling, distinctive"
   },
   "locales/en/knowledge/concepts/hccp-hybrid-stage-sampling.md": {
     "title": "HCCP Hierarchical Cross-Stage Sampling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HCCP Hierarchical Cross-Stage Sampling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "HCCP Hierarchical Cross-Stage Sampling: HCCP combines exposures, downstream candidates, retrieval tails, other requests, and global pools with global/local"
   },
   "locales/en/knowledge/concepts/hnsw-search-budget.md": {
     "title": "HNSW Hierarchical Search Budget | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HNSW Hierarchical Search Budget, with PDF references, decision questions, and separate engineering guidance."
+    "description": "HNSW Hierarchical Search Budget: Navigate from sparse upper layers to dense bottom layers, then expand bottom-layer candidates."
   },
   "locales/en/knowledge/concepts/hnsw.md": {
     "title": "HNSW | Recommender Systems English Guide",
-    "description": "Read the English concept guide for HNSW, with PDF references, decision questions, and separate engineering guidance."
+    "description": "HNSW: A layered nearest-neighbor graph navigated from sparse upper levels to a complete bottom level."
   },
   "locales/en/knowledge/concepts/hybrid-architecture.md": {
     "title": "Hybrid Recommendation Architecture | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Hybrid Recommendation Architecture, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Hybrid Recommendation Architecture: A hybrid architecture lets multiple recommendation signals, algorithms, or strategies participate in candidate"
   },
   "locales/en/knowledge/concepts/hybrid-value-rank-fusion.md": {
     "title": "Hybrid Value–Rank Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Hybrid Value–Rank Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Hybrid Value–Rank Fusion: Transform predicted values and their request-level ranks, then combine them into a final score."
   },
   "locales/en/knowledge/concepts/industrial-recsys-scope.md": {
     "title": "The industrial recommendation pipeline | Recommender Systems English Guide",
-    "description": "Read the English concept guide for The industrial recommendation pipeline, with PDF references, decision questions, and separate engineering guidance."
+    "description": "The industrial recommendation pipeline: An industrial recommendation pipeline connects business objectives, data and candidate production, ranking services"
   },
   "locales/en/knowledge/concepts/infonce-density-ratio.md": {
     "title": "InfoNCE and Density Ratios | Recommender Systems English Guide",
-    "description": "Read the English concept guide for InfoNCE and Density Ratios, with PDF references, decision questions, and separate engineering guidance."
+    "description": "InfoNCE and Density Ratios: InfoNCE casts context/true-successor matching as classification among positive and negative candidates."
   },
   "locales/en/knowledge/concepts/intel-intent-aware-ensemble.md": {
     "title": "IntEL Intention-Aware Item-Level Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for IntEL Intention-Aware Item-Level Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "IntEL Intention-Aware Item-Level Fusion: Predict joint category and behavior intentions from Session history, item history, and current context."
   },
   "locales/en/knowledge/concepts/inttower-interaction.md": {
     "title": "IntTower Interaction Efficiency | Recommender Systems English Guide",
-    "description": "Read the English concept guide for IntTower Interaction Efficiency, with PDF references, decision questions, and separate engineering guidance."
+    "description": "IntTower Interaction Efficiency: IntTower enhances user–item interactions while retaining an efficient two-tower framework."
   },
   "locales/en/knowledge/concepts/ivfadc-residual-code.md": {
     "title": "IVFADC Residual Quantization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for IVFADC Residual Quantization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "IVFADC Residual Quantization: Use coarse clustering to narrow the search, then product-quantize residuals relative to cluster centers."
   },
   "locales/en/knowledge/concepts/kd-tree-pruning.md": {
     "title": "KD-Tree Spatial Pruning | Recommender Systems English Guide",
-    "description": "Read the English concept guide for KD-Tree Spatial Pruning, with PDF references, decision questions, and separate engineering guidance."
+    "description": "KD-Tree Spatial Pruning: Recursively partition vectors along coordinate axes and prune branches using boundary distances."
   },
   "locales/en/knowledge/concepts/late-feedback-labels.md": {
     "title": "Merging Late Labels and Waiting for Samples | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Merging Late Labels and Waiting for Samples, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Merging Late Labels and Waiting for Samples: Join requests with asynchronous feedback and collect labels within a bounded observation period before"
   },
   "locales/en/knowledge/concepts/latency-budget.md": {
     "title": "Latency Budget | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Latency Budget, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Latency Budget: The time available to an online recommendation request, divided among stages and RPCs, including transport and response assembly."
   },
   "locales/en/knowledge/concepts/lcn-cross-domain-lifetime.md": {
     "title": "LCN Cross-Domain Lifelong Behavior | Recommender Systems English Guide",
-    "description": "Read the English concept guide for LCN Cross-Domain Lifelong Behavior, with PDF references, decision questions, and separate engineering guidance."
+    "description": "LCN Cross-Domain Lifelong Behavior: Cross Representation Production and Lifelong Attention Pyramid transform source-domain history into target-domain"
   },
   "locales/en/knowledge/concepts/learnable-global-fusion.md": {
     "title": "Learnable Global Fusion Parameters | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Learnable Global Fusion Parameters, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Learnable Global Fusion Parameters: Make global weights of a fixed formula trainable from ranking supervision while retaining one shared vector across"
   },
   "locales/en/knowledge/concepts/lfq-tokenizer.md": {
     "title": "LFQ Lookup-Free Quantization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for LFQ Lookup-Free Quantization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "LFQ Lookup-Free Quantization: LFQ combines multidimensional binary variables into discrete indices without nearest-neighbor lookup over learned code"
   },
   "locales/en/knowledge/concepts/lhuc-hidden-unit-adaptation.md": {
     "title": "Hidden-Unit Contribution Adaptation in LHUC | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Hidden-Unit Contribution Adaptation in LHUC, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Hidden-Unit Contribution Adaptation in LHUC: LHUC adds condition-dependent amplitude coefficients to hidden units in a shared network, adapting to speakers"
   },
   "locales/en/knowledge/concepts/lightgcn-propagation.md": {
     "title": "LightGCN Neighbor Propagation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for LightGCN Neighbor Propagation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "LightGCN Neighbor Propagation: LightGCN removes feature transformations and nonlinear activations from graph convolution and aggregates collaborative"
   },
   "locales/en/knowledge/concepts/lightweight-dnn-pre-ranking.md": {
     "title": "Lightweight Pre-Ranking DNNs and Feature Budgets | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Lightweight Pre-Ranking DNNs and Feature Budgets, with PDF references, decision questions, and separate engineering guid"
+    "description": "Lightweight Pre-Ranking DNNs and Feature Budgets: A bounded deep network quickly scores user, candidate, and interaction features."
   },
   "locales/en/knowledge/concepts/listwise-ranking-loss.md": {
     "title": "Listwise Ranking Loss | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Listwise Ranking Loss, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Listwise Ranking Loss: A listwise ranking loss trains on the candidate list within one request, comparing the full set of predictions with list-level"
   },
   "locales/en/knowledge/concepts/lmn-shared-memory.md": {
     "title": "LMN Cross-User Shared Memory | Recommender Systems English Guide",
-    "description": "Read the English concept guide for LMN Cross-User Shared Memory, with PDF references, decision questions, and separate engineering guidance."
+    "description": "LMN Cross-User Shared Memory: Shared memory extracts reusable long-term interaction knowledge across users."
   },
   "locales/en/knowledge/concepts/load-pid-control.md": {
     "title": "Load and PID Traffic Control in Mixed Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Load and PID Traffic Control in Mixed Ranking, with PDF references, decision questions, and separate engineering guidanc"
+    "description": "Load and PID Traffic Control in Mixed Ranking: Load measures business traffic or allocation."
   },
   "locales/en/knowledge/concepts/long-history-interest-modeling.md": {
     "title": "Long-History Interest Retrieval and Compression | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Long-History Interest Retrieval and Compression, with PDF references, decision questions, and separate engineering guida"
+    "description": "Long-History Interest Retrieval and Compression: Target retrieval, memory, frequency representations, and cross-domain compression reduce long-history"
   },
   "locales/en/knowledge/concepts/long-sequence-retrieval.md": {
     "title": "Target Retrieval from Long Histories | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Target Retrieval from Long Histories, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Target Retrieval from Long Histories: Retrieve candidate-relevant events before precise aggregation. Fix history and candidate counts."
   },
   "locales/en/knowledge/concepts/lsh-retrieval.md": {
     "title": "Locality-Sensitive Hash Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Locality-Sensitive Hash Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Locality-Sensitive Hash Retrieval: Organize objects into buckets using hashes that make similar objects more likely to share signatures, then search"
   },
   "locales/en/knowledge/concepts/ltr-fusion-supervision.md": {
     "title": "LTR Fusion Inputs and Supervision | Recommender Systems English Guide",
-    "description": "Read the English concept guide for LTR Fusion Inputs and Supervision, with PDF references, decision questions, and separate engineering guidance."
+    "description": "LTR Fusion Inputs and Supervision: Feed predictions, optional ranks, and context to a ranking model."
   },
   "locales/en/knowledge/concepts/mimn-user-memory.md": {
     "title": "MIMN User Interest Memory | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MIMN User Interest Memory, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MIMN User Interest Memory: MIMN retains long history in multichannel user memory, updated outside requests by a user-interest center."
   },
   "locales/en/knowledge/concepts/mind-dynamic-routing.md": {
     "title": "MIND Dynamic-Routing Interest Capsules | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MIND Dynamic-Routing Interest Capsules, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MIND Dynamic-Routing Interest Capsules: MIND organizes user actions into multiple interest vectors through dynamic routing and retrieves from several"
   },
   "locales/en/knowledge/concepts/minhash-jaccard.md": {
     "title": "MinHash Set Similarity Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MinHash Set Similarity Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MinHash Set Similarity Retrieval: Estimate Jaccard similarity with the minimum value under random permutations."
   },
   "locales/en/knowledge/concepts/mirrn-multigranularity.md": {
     "title": "MIRRN Multi-Granularity Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MIRRN Multi-Granularity Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MIRRN Multi-Granularity Retrieval: Target, recent, and global queries retrieve complementary histories for refinement and fusion."
   },
   "locales/en/knowledge/concepts/miss-multimodal-tree.md": {
     "title": "MISS Multimodal Tree Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MISS Multimodal Tree Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MISS Multimodal Tree Retrieval: Collaborative and content long-history searches operate over multimodal index nodes."
   },
   "locales/en/knowledge/concepts/mixed-ranking.md": {
     "title": "Mixed Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Mixed Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Mixed Ranking: Mixed ranking organizes candidates from different businesses or content sources into one display list and determines their relative"
   },
   "locales/en/knowledge/concepts/mixed-sequence-generation.md": {
     "title": "Cross-Business Sequence Generation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Cross-Business Sequence Generation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Cross-Business Sequence Generation: Cross-business sequence generation constructs candidate combined lists under business and display constraints."
   },
   "locales/en/knowledge/concepts/mixed-sequence-ranking.md": {
     "title": "Ranking Cross-Business Candidate Sequences | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Ranking Cross-Business Candidate Sequences, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Ranking Cross-Business Candidate Sequences: Candidate-sequence ranking compares combined lists across businesses using a common evaluation signal."
   },
   "locales/en/knowledge/concepts/mixed-value-evaluation.md": {
     "title": "User, Platform, and Ecosystem Value in Mixed Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for User, Platform, and Ecosystem Value in Mixed Ranking, with PDF references, decision questions, and separate engineering "
+    "description": "User, Platform, and Ecosystem Value in Mixed Ranking: Mixed-ranking value evaluation measures the overall effects of cross-business lists on consumption"
   },
   "locales/en/knowledge/concepts/mmoe-task-gates.md": {
     "title": "Task-Specific Expert Gates in MMoE | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Task-Specific Expert Gates in MMoE, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Task-Specific Expert Gates in MMoE: MMoE learns a separate expert-mixture gate for each prediction task, reorganizing shared representations for that task."
   },
   "locales/en/knowledge/concepts/moco-queue.md": {
     "title": "MoCo Momentum Queue | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MoCo Momentum Queue, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MoCo Momentum Queue: A momentum encoder produces keys; a FIFO queue maintains negatives across batches."
   },
   "locales/en/knowledge/concepts/model-distillation.md": {
     "title": "Pre-Ranking Model Distillation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Pre-Ranking Model Distillation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Pre-Ranking Model Distillation: Train a lightweight pre-ranking student using a high-capacity teacher's outputs or representations."
   },
   "locales/en/knowledge/concepts/model-release.md": {
     "title": "Atomic Model Release | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Atomic Model Release, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Atomic Model Release: Bind weights, runtime data, feature definitions, code, and dependencies into an identifiable release unit switched into serving"
   },
   "locales/en/knowledge/concepts/multi-interest-pre-ranking.md": {
     "title": "Multi-Interest Representations for Pre-Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-Interest Representations for Pre-Ranking, with PDF references, decision questions, and separate engineering guidan"
+    "description": "Multi-Interest Representations for Pre-Ranking: Retain several user-interest representations and match candidates with relevant interests."
   },
   "locales/en/knowledge/concepts/multi-interest-recall.md": {
     "title": "Multi-Interest Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-Interest Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-Interest Retrieval: Represent a user with several vectors or interest states and retrieve candidates from different interest directions."
   },
   "locales/en/knowledge/concepts/multi-objective.md": {
     "title": "Multi-Objective Modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-Objective Modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-Objective Modeling: Multi-objective modeling predicts or jointly learns several behavioral or utility targets within a recommendation task, such as"
   },
   "locales/en/knowledge/concepts/multi-recall.md": {
     "title": "Multi-Channel Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-Channel Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-Channel Retrieval: Multi-channel retrieval uses several candidate-generation channels in parallel or in combination to collect items from different"
   },
   "locales/en/knowledge/concepts/multi-task-experts.md": {
     "title": "Multi-Task Expert Models | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-Task Expert Models, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-Task Expert Models: Multi-task expert models extract features through multiple shared or task-specific network branches, then combine them separately"
   },
   "locales/en/knowledge/concepts/multi-tower-pre-ranking.md": {
     "title": "Multi-Tower Pre-Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-Tower Pre-Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-Tower Pre-Ranking: Separate branches encode feature groups or matching paths and combine their information into candidate scores."
   },
   "locales/en/knowledge/concepts/multimodal-interest-modeling.md": {
     "title": "Multimodal Interest and Semantic Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multimodal Interest and Semantic Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multimodal Interest and Semantic Fusion: Text and image semantics enrich history representations, quantized retrieval, and staged fusion."
   },
   "locales/en/knowledge/concepts/multimodal-sim-search.md": {
     "title": "Multimodal SIM Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multimodal SIM Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multimodal SIM Retrieval: Content vectors replace ID-only retrieval representations to match related content across IDs."
   },
   "locales/en/knowledge/concepts/muse-stagewise-modality.md": {
     "title": "MUSE Stage-Specific Modality Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MUSE Stage-Specific Modality Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MUSE Stage-Specific Modality Fusion: Multimodal GSU retrieval and fine-grained ESU fusion serve different roles."
   },
   "locales/en/knowledge/concepts/mvke-interest-kernels.md": {
     "title": "MVKE Virtual-Kernel Interest Experts | Recommender Systems English Guide",
-    "description": "Read the English concept guide for MVKE Virtual-Kernel Interest Experts, with PDF references, decision questions, and separate engineering guidance."
+    "description": "MVKE Virtual-Kernel Interest Experts: Virtual-kernel experts represent different interests and are combined according to the target."
   },
   "locales/en/knowledge/concepts/negative-sampling.md": {
     "title": "Negative Sampling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Negative Sampling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Negative Sampling: Select training negatives by a sampling rule when complete negative labels are unavailable or the negative population is too large."
   },
   "locales/en/knowledge/concepts/neural-cf-interaction.md": {
     "title": "Neural CF Nonlinear Interaction | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Neural CF Nonlinear Interaction, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Neural CF Nonlinear Interaction: Neural CF replaces a fixed inner product with learned interactions between user and item embeddings."
   },
   "locales/en/knowledge/concepts/observability.md": {
     "title": "Recommendation Observability | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Recommendation Observability, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Recommendation Observability: Pipeline records, metrics, and request traces describe candidate flow, model outputs, and service state to diagnose changes"
   },
   "locales/en/knowledge/concepts/offline-online-architecture.md": {
     "title": "The Delivery Boundary Between Offline Production and Online Requests | Recommender Systems English Guide",
-    "description": "Read the English concept guide for The Delivery Boundary Between Offline Production and Online Requests, with PDF references, decision questions, and separ"
+    "description": "The Delivery Boundary Between Offline Production and Online Requests: This boundary connects published batch-computed features, models, and indexes to"
   },
   "locales/en/knowledge/concepts/offline-online-evaluation.md": {
     "title": "Offline and Online Evaluation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Offline and Online Evaluation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Offline and Online Evaluation: Offline evaluation measures a method on historical or held-out data."
   },
   "locales/en/knowledge/concepts/offline-pipeline.md": {
     "title": "Offline Recommendation Pipeline | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Offline Recommendation Pipeline, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Offline Recommendation Pipeline: Produce training samples, features, evaluated models, and release artifacts from logs and snapshots outside request-time"
   },
   "locales/en/knowledge/concepts/one-stage-generative-alignment.md": {
     "title": "Alignment in Single-Stage Generative Recommendation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Alignment in Single-Stage Generative Recommendation, with PDF references, decision questions, and separate engineering g"
+    "description": "Alignment in Single-Stage Generative Recommendation: Alignment establishes joint or alternating optimization between discrete item coding and generative"
   },
   "locales/en/knowledge/concepts/online-serving.md": {
     "title": "Online Recommendation Serving | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Online Recommendation Serving, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Online Recommendation Serving: The request-processing pipeline that retrieves candidates, computes ranking, applies policies, and returns recommendations"
   },
   "locales/en/knowledge/concepts/overload-control.md": {
     "title": "Overload Control | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Overload Control, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Overload Control: Admission limits, rejection, or circuit breaking constrain work when traffic or dependency load exceeds capacity, preventing queues and"
   },
   "locales/en/knowledge/concepts/pdn-path-matching.md": {
     "title": "PDN Path-Matching Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for PDN Path-Matching Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "PDN Path-Matching Retrieval: PDN constructs matching signals from graph paths between a user and candidate items."
   },
   "locales/en/knowledge/concepts/pepnet-gate-nu.md": {
     "title": "PEPNet Prior-Driven Gates | Recommender Systems English Guide",
-    "description": "Read the English concept guide for PEPNet Prior-Driven Gates, with PDF references, decision questions, and separate engineering guidance."
+    "description": "PEPNet Prior-Driven Gates: PEPNet converts personalized priors into gates: EPNet modulates shared embeddings by scenario."
   },
   "locales/en/knowledge/concepts/personalized-network-parameters.md": {
     "title": "Personalized Network Parameters | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Personalized Network Parameters, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Personalized Network Parameters: Personalized network parameters retain a shared backbone while user, item, or scenario conditions modulate activations"
   },
   "locales/en/knowledge/concepts/pinsage-neighbor-sampling.md": {
     "title": "PinSage Important-Neighbor Sampling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for PinSage Important-Neighbor Sampling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "PinSage Important-Neighbor Sampling: PinSage combines random-walk neighbor importance with sampled graph convolution on large item graphs."
   },
   "locales/en/knowledge/concepts/ple-progressive-separation.md": {
     "title": "Progressive Shared and Private Experts in PLE | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Progressive Shared and Private Experts in PLE, with PDF references, decision questions, and separate engineering guidanc"
+    "description": "Progressive Shared and Private Experts in PLE: PLE places shared and task-specific experts in multiple layers to progressively extract commonalities and"
   },
   "locales/en/knowledge/concepts/pnn-product-interaction.md": {
     "title": "Explicit Product Interactions in PNN | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Explicit Product Interactions in PNN, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Explicit Product Interactions in PNN: PNN computes product signals between feature fields before the deep network, explicitly introducing second-order"
   },
   "locales/en/knowledge/concepts/point-in-time-join.md": {
     "title": "Point-in-Time Join | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Point-in-Time Join, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Point-in-Time Join: Join historical samples to feature records available at their prediction time rather than backfilling current values."
   },
   "locales/en/knowledge/concepts/position-bias.md": {
     "title": "Position Bias | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Position Bias, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Position Bias: The same item receives different opportunities for examination and clicks at different display positions. Log position and exposure context."
   },
   "locales/en/knowledge/concepts/position-debiasing.md": {
     "title": "Position Debiasing | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Position Debiasing, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Position Debiasing: Position debiasing estimates or controls observation opportunities using display positions and interaction feedback."
   },
   "locales/en/knowledge/concepts/positive-negative-sequence.md": {
     "title": "Separate Positive and Negative Feedback Sequences | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Separate Positive and Negative Feedback Sequences, with PDF references, decision questions, and separate engineering gui"
+    "description": "Separate Positive and Negative Feedback Sequences: Separate encoders for recent positive and short-watch/negative feedback supply different interest"
   },
   "locales/en/knowledge/concepts/poso-submergence.md": {
     "title": "POSO Cold-Start Personalization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for POSO Cold-Start Personalization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "POSO Cold-Start Personalization: POSO uses cold-start codes to control personalized submodules or activation gates within a shared recommender, countering"
   },
   "locales/en/knowledge/concepts/pq-semantic-tokenizer.md": {
     "title": "PQ Grouped Vector Quantization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for PQ Grouped Vector Quantization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "PQ Grouped Vector Quantization: PQ partitions vector dimensions into independent subspaces and combines their quantized codes, rather than quantizing"
   },
   "locales/en/knowledge/concepts/pre-ranking-chain-consistency.md": {
     "title": "Consistency Between Pre-Ranking and Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Consistency Between Pre-Ranking and Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Consistency Between Pre-Ranking and Ranking: Pipeline consistency measures agreement between upstream selection and downstream ranking preferences"
   },
   "locales/en/knowledge/concepts/pre-ranking-objective-fusion.md": {
     "title": "Value-Based and Rank-Based Objective Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Value-Based and Rank-Based Objective Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Value-Based and Rank-Based Objective Fusion: These approaches combine predictions for multiple objectives, or their individual orderings, into a"
   },
   "locales/en/knowledge/concepts/pre-ranking-set-optimization.md": {
     "title": "Candidate-Set Optimization in Pre-Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Candidate-Set Optimization in Pre-Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Candidate-Set Optimization in Pre-Ranking: Set optimization selects a collection for downstream processing as a whole, rather than simply scoring items"
   },
   "locales/en/knowledge/concepts/pre-ranking-two-tower.md": {
     "title": "Two-Tower Pre-Ranking and Interaction Trade-offs | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Two-Tower Pre-Ranking and Interaction Trade-offs, with PDF references, decision questions, and separate engineering guid"
+    "description": "Two-Tower Pre-Ranking and Interaction Trade-offs: Encode users and candidates separately, then use their match to score pre-ranking candidates."
   },
   "locales/en/knowledge/concepts/pre-ranking.md": {
     "title": "Pre-Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Pre-Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Pre-Ranking: Pre-ranking is the candidate-selection stage after retrieval and before ranking."
   },
   "locales/en/knowledge/concepts/privileged-feature-distillation.md": {
     "title": "PFD Privileged Feature Distillation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for PFD Privileged Feature Distillation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "PFD Privileged Feature Distillation: A teacher transfers information from richer training-time features to a student using only online-available inputs."
   },
   "locales/en/knowledge/concepts/psrq-semantic-codebooks.md": {
     "title": "PSRQ Semantic Residual Quantization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for PSRQ Semantic Residual Quantization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "PSRQ Semantic Residual Quantization: Modality-specific and joint Semantic IDs support multi-codebook cross-attention interests."
   },
   "locales/en/knowledge/concepts/quantization.md": {
     "title": "Vector Quantization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Vector Quantization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Vector Quantization: Map continuous vectors to finite discrete representations for compact storage and approximate distance computation."
   },
   "locales/en/knowledge/concepts/quota-truncation.md": {
     "title": "Quotas and Candidate Truncation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Quotas and Candidate Truncation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Quotas and Candidate Truncation: A quota limits candidate counts for a source or category."
   },
   "locales/en/knowledge/concepts/rank-fusion-robustness.md": {
     "title": "Distribution Robustness of Rank Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Distribution Robustness of Rank Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Distribution Robustness of Rank Fusion: Sort request candidates by each task prediction, then map their relative positions to a common fusion score."
   },
   "locales/en/knowledge/concepts/ranking-evaluation-metrics.md": {
     "title": "Global Discrimination and Top-of-List Evaluation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Global Discrimination and Top-of-List Evaluation, with PDF references, decision questions, and separate engineering guid"
+    "description": "Global Discrimination and Top-of-List Evaluation: Ranking evaluation comprises measures of sample discrimination, ordering within a request, and quality at"
   },
   "locales/en/knowledge/concepts/ranking-formula.md": {
     "title": "Multi-Objective Ranking Formulas | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Multi-Objective Ranking Formulas, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Multi-Objective Ranking Formulas: A multi-objective ranking formula transforms and combines predictions for different targets into a candidate ranking"
   },
   "locales/en/knowledge/concepts/ranking-loss-selection.md": {
     "title": "Ranking Losses and Probability Calibration | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Ranking Losses and Probability Calibration, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Ranking Losses and Probability Calibration: Choosing ranking losses and assessing calibration involves selecting per-example, pairwise, or whole-list"
   },
   "locales/en/knowledge/concepts/ranking-ltr-choice.md": {
     "title": "Choosing Behavioral Prediction and LTR Objectives | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Choosing Behavioral Prediction and LTR Objectives, with PDF references, decision questions, and separate engineering gui"
+    "description": "Choosing Behavioral Prediction and LTR Objectives: Behavioral prediction estimates user feedback."
   },
   "locales/en/knowledge/concepts/ranking-traffic-control.md": {
     "title": "Fine-Ranking Traffic Control and Hard Constraints | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Fine-Ranking Traffic Control and Hard Constraints, with PDF references, decision questions, and separate engineering gui"
+    "description": "Fine-Ranking Traffic Control and Hard Constraints: Fine-ranking traffic control adjusts specific content's exposure opportunities or imposes mandatory"
   },
   "locales/en/knowledge/concepts/ranking.md": {
     "title": "Fine Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Fine Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Fine Ranking: Fine ranking applies richer features and models to candidates selected by earlier stages, producing personalized ranking signals."
   },
   "locales/en/knowledge/concepts/ranktower-cross-tower-interaction.md": {
     "title": "RankTower Bidirectional Cross-Tower Interaction | Recommender Systems English Guide",
-    "description": "Read the English concept guide for RankTower Bidirectional Cross-Tower Interaction, with PDF references, decision questions, and separate engineering guida"
+    "description": "RankTower Bidirectional Cross-Tower Interaction: Multi-head gating creates multiple user and item views."
   },
   "locales/en/knowledge/concepts/recall-concurrency-isolation.md": {
     "title": "Timeout and Empty-Channel Isolation in Parallel Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Timeout and Empty-Channel Isolation in Parallel Retrieval, with PDF references, decision questions, and separate enginee"
+    "description": "Timeout and Empty-Channel Isolation in Parallel Retrieval: This request-orchestration mechanism handles each channel's execution deadline and empty-result"
   },
   "locales/en/knowledge/concepts/recall-fusion.md": {
     "title": "Retrieval Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Retrieval Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Retrieval Fusion: Retrieval fusion merges channel outputs into a downstream-consumable set, recording source identifiers, deduplicating items, and"
   },
   "locales/en/knowledge/concepts/recall-route-selection.md": {
     "title": "Selecting Retrieval Technologies | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Selecting Retrieval Technologies, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Selecting Retrieval Technologies: Retrieval technology selection chooses candidate-generation channels and their applications based on available"
   },
   "locales/en/knowledge/concepts/recommendation-log-contract.md": {
     "title": "Recommendation Request and Feedback Logging Contracts | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Recommendation Request and Feedback Logging Contracts, with PDF references, decision questions, and separate engineering"
+    "description": "Recommendation Request and Feedback Logging Contracts: A logging contract specifies how requests, impressions, interactions, and experiment records are"
   },
   "locales/en/knowledge/concepts/recsys-funnel.md": {
     "title": "Recommendation Funnel | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Recommendation Funnel, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Recommendation Funnel: The recommendation funnel progressively narrows candidates through retrieval, selection, and ranking until a display list is formed."
   },
   "locales/en/knowledge/concepts/reformer-lsh-attention.md": {
     "title": "Reformer LSH Attention | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Reformer LSH Attention, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Reformer LSH Attention: LSH restricts pairwise attention to similar buckets, with reversible layers reducing memory."
   },
   "locales/en/knowledge/concepts/reranking-postprocessing.md": {
     "title": "Final Hard-Constraint Postprocessing | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Final Hard-Constraint Postprocessing, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Final Hard-Constraint Postprocessing: Final reranking postprocessing applies deterministic rules to positions and display eligibility before the list is"
   },
   "locales/en/knowledge/concepts/reranking-sequence-evaluation.md": {
     "title": "Evaluating Reranked List Value | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Evaluating Reranked List Value, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Evaluating Reranked List Value: List evaluation scores a complete candidate ordering so that different display sequences can be compared."
   },
   "locales/en/knowledge/concepts/reranking-sequence-generation.md": {
     "title": "Candidate List Generation for Reranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Candidate List Generation for Reranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Candidate List Generation for Reranking: Candidate list generation constructs several display orderings from a candidate set and position conditions for"
   },
   "locales/en/knowledge/concepts/reranking.md": {
     "title": "Reranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Reranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Reranking: Reranking adjusts an existing candidate ordering to form the displayed list, considering position, relationships between items, and list-level"
   },
   "locales/en/knowledge/concepts/rl-recsys.md": {
     "title": "Reinforcement Learning for Recommendation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Reinforcement Learning for Recommendation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Reinforcement Learning for Recommendation: RL recommendation treats successive requests as mutually influencing decisions, selects actions from user state"
   },
   "locales/en/knowledge/concepts/rocket-launching-training.md": {
     "title": "Rocket Launching Joint Training | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Rocket Launching Joint Training, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Rocket Launching Joint Training: A larger auxiliary network guides a lightweight network during training; only the lightweight student is deployed."
   },
   "locales/en/knowledge/concepts/rq-kmeans-tokenizer.md": {
     "title": "RQ-KMeans Residual Clustering | Recommender Systems English Guide",
-    "description": "Read the English concept guide for RQ-KMeans Residual Clustering, with PDF references, decision questions, and separate engineering guidance."
+    "description": "RQ-KMeans Residual Clustering: RQ-KMeans clusters the previous residual at each level and uses successive cluster-center indices as semantic IDs."
   },
   "locales/en/knowledge/concepts/rq-vae-quantization.md": {
     "title": "RQ-VAE Residual Quantization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for RQ-VAE Residual Quantization, with PDF references, decision questions, and separate engineering guidance."
+    "description": "RQ-VAE Residual Quantization: RQ-VAE learns composable discrete semantic IDs through an encoder, successive residual codebooks, and a decoder."
   },
   "locales/en/knowledge/concepts/safe-exploration.md": {
     "title": "Safe Exploration | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Safe Exploration, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Safe Exploration: Safe exploration bounds eligible candidates and risk exposure while trying uncertain recommendations to collect new feedback."
   },
   "locales/en/knowledge/concepts/sample-selection-bias.md": {
     "title": "Sample Selection Bias | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Sample Selection Bias, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Sample Selection Bias: Successive filtering changes the observable candidate set; items removed upstream cannot generate downstream feedback."
   },
   "locales/en/knowledge/concepts/sasrec-causal-attention.md": {
     "title": "SASRec Causal Sequence Attention | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SASRec Causal Sequence Attention, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SASRec Causal Sequence Attention: SASRec uses causal self-attention to select historical interests relevant to predicting the next item."
   },
   "locales/en/knowledge/concepts/score-calibration.md": {
     "title": "Score Calibration | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Score Calibration, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Score Calibration: Score calibration maps raw model or business scores to an interpretable scale suitable for comparison."
   },
   "locales/en/knowledge/concepts/sdim-collision-aggregation.md": {
     "title": "SDIM Collision Aggregation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SDIM Collision Aggregation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SDIM Collision Aggregation: Multiround hash collisions approximate target weights; history encoding can move to a separate service."
   },
   "locales/en/knowledge/concepts/sdm-long-short-interest.md": {
     "title": "SDM Long- and Short-Term Interest Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SDM Long- and Short-Term Interest Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SDM Long- and Short-Term Interest Fusion: SDM combines recent behavior sequences with long-term preferences to capture current intent and stable interests."
   },
   "locales/en/knowledge/concepts/semantic-id.md": {
     "title": "Semantic ID | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Semantic ID, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Semantic ID: A semantic ID is a combination of tokens obtained by discretizing an item representation, identifying the item through a sequence suitable for"
   },
   "locales/en/knowledge/concepts/semantic-item-embedding.md": {
     "title": "Retrieval with Pretrained Semantic Embeddings | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Retrieval with Pretrained Semantic Embeddings, with PDF references, decision questions, and separate engineering guidanc"
+    "description": "Retrieval with Pretrained Semantic Embeddings: Use item embeddings from pretrained text encoders in vector retrieval, providing searchable representations"
   },
   "locales/en/knowledge/concepts/sequence-attention-overview.md": {
     "title": "Target Attention and Interest Evolution | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Target Attention and Interest Evolution, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Target Attention and Interest Evolution: Target attention extracts candidate-related interests; temporal structures model their evolution."
   },
   "locales/en/knowledge/concepts/sequence-contrast-augmentation.md": {
     "title": "Sequence Contrastive View Augmentation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Sequence Contrastive View Augmentation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Sequence Contrastive View Augmentation: CL4SRec creates two augmented views of a sequence and encourages their representations to stay close under"
   },
   "locales/en/knowledge/concepts/sequence-contrast-overview.md": {
     "title": "Contrastive Feedback Sequence Modeling | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Contrastive Feedback Sequence Modeling, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Contrastive Feedback Sequence Modeling: Sequence views and feedback define positive/negative pairs for discriminative interests."
   },
   "locales/en/knowledge/concepts/sequence-hash-aggregation.md": {
     "title": "Sequence Hash Retrieval and Aggregation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Sequence Hash Retrieval and Aggregation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Sequence Hash Retrieval and Aggregation: Hashing represents or selects historical behaviors for interest modeling. Vary bucket counts and hashes."
   },
   "locales/en/knowledge/concepts/sequence-memory-overview.md": {
     "title": "Long-Term Interest Memory | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Long-Term Interest Memory, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Long-Term Interest Memory: Updatable memory states retain long-term interests and reduce full-history recomputation."
   },
   "locales/en/knowledge/concepts/sequential-recall.md": {
     "title": "Sequential Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Sequential Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Sequential Retrieval: Use the order and context of user actions to model currently relevant interests and generate candidates."
   },
   "locales/en/knowledge/concepts/sim-two-stage-search.md": {
     "title": "SIM Two-Stage Behavior Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SIM Two-Stage Behavior Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SIM Two-Stage Behavior Retrieval: GSU narrows lifelong history before ESU performs target-aware modeling."
   },
   "locales/en/knowledge/concepts/simclr-views.md": {
     "title": "SimCLR Augmented Views | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SimCLR Augmented Views, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SimCLR Augmented Views: Two augmentations of one sample form positives; other batch samples form negatives."
   },
   "locales/en/knowledge/concepts/simhash-hamming.md": {
     "title": "SimHash Hamming Neighbors | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SimHash Hamming Neighbors, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SimHash Hamming Neighbors: Map vectors to binary signatures through random hyperplanes and estimate angular similarity with Hamming distance."
   },
   "locales/en/knowledge/concepts/simsiam-stop-gradient.md": {
     "title": "SimSiam Stop-Gradient | Recommender Systems English Guide",
-    "description": "Read the English concept guide for SimSiam Stop-Gradient, with PDF references, decision questions, and separate engineering guidance."
+    "description": "SimSiam Stop-Gradient: Positive views can train representations, with prediction heads and stop-gradient helping prevent collapse."
   },
   "locales/en/knowledge/concepts/structured-candidate-search.md": {
     "title": "Structured Candidate Search | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Structured Candidate Search, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Structured Candidate Search: Use graph paths or item trees to narrow the online matching space of a large catalog."
   },
   "locales/en/knowledge/concepts/swing-common-user-penalty.md": {
     "title": "Swing Common-User Denoising | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Swing Common-User Denoising, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Swing Common-User Denoising: Swing penalizes interaction overlap between common users in item co-occurrence, reducing spurious similarity caused by highly"
   },
   "locales/en/knowledge/concepts/target-attention-ranking.md": {
     "title": "Target Attention in Ranking | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Target Attention in Ranking, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Target Attention in Ranking: Target attention uses the current candidate item to weight a user’s behavior history and aggregate interests relevant to that"
   },
   "locales/en/knowledge/concepts/tdm-tree-search.md": {
     "title": "TDM Tree-Based Candidate Search | Recommender Systems English Guide",
-    "description": "Read the English concept guide for TDM Tree-Based Candidate Search, with PDF references, decision questions, and separate engineering guidance."
+    "description": "TDM Tree-Based Candidate Search: TDM organizes a large catalog as a tree and filters candidates level by level to reduce exhaustive scoring."
   },
   "locales/en/knowledge/concepts/tdssm-temporal-tower.md": {
     "title": "TDSSM Long- and Short-Term Interests | Recommender Systems English Guide",
-    "description": "Read the English concept guide for TDSSM Long- and Short-Term Interests, with PDF references, decision questions, and separate engineering guidance."
+    "description": "TDSSM Long- and Short-Term Interests: TDSSM adds a recent-behavior temporal network to the user tower while retaining static long-term interests."
   },
   "locales/en/knowledge/concepts/tin-temporal-correlation.md": {
     "title": "TIN Semantic and Temporal Correlation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for TIN Semantic and Temporal Correlation, with PDF references, decision questions, and separate engineering guidance."
+    "description": "TIN Semantic and Temporal Correlation: Target/history semantic similarity and temporal proximity are jointly represented."
   },
   "locales/en/knowledge/concepts/tpm-progressive-regression.md": {
     "title": "TPM Tree-Based Progressive Regression | Recommender Systems English Guide",
-    "description": "Read the English concept guide for TPM Tree-Based Progressive Regression, with PDF references, decision questions, and separate engineering guidance."
+    "description": "TPM Tree-Based Progressive Regression: Organize time ranges into progressive tree decisions and refine duration predictions step by step."
   },
   "locales/en/knowledge/concepts/twin-search-consistency.md": {
     "title": "TWIN Two-Stage Consistency | Recommender Systems English Guide",
-    "description": "Read the English concept guide for TWIN Two-Stage Consistency, with PDF references, decision questions, and separate engineering guidance."
+    "description": "TWIN Two-Stage Consistency: CP-GSU uses relevance consistent with precise target attention."
   },
   "locales/en/knowledge/concepts/twin-v2-lifetime-compression.md": {
     "title": "TWIN-V2 Lifelong Compression | Recommender Systems English Guide",
-    "description": "Read the English concept guide for TWIN-V2 Lifelong Compression, with PDF references, decision questions, and separate engineering guidance."
+    "description": "TWIN-V2 Lifelong Compression: Offline hierarchical clustering compresses lifelong behavior before online retrieval."
   },
   "locales/en/knowledge/concepts/two-tower.md": {
     "title": "Two-Tower Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Two-Tower Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Two-Tower Retrieval: Encode users and items separately and retrieve items by their match in a shared representation space."
   },
   "locales/en/knowledge/concepts/umre-monotonic-ensemble.md": {
     "title": "UMRE Monotonic Transformation and Personalized Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for UMRE Monotonic Transformation and Personalized Fusion, with PDF references, decision questions, and separate engineering"
+    "description": "UMRE Monotonic Transformation and Personalized Fusion: Learn personalized monotonic score transforms and history/candidate-conditioned weights while"
   },
   "locales/en/knowledge/concepts/unirec-cross-stage-preference.md": {
     "title": "UniRec Cross-Stage Multi-Task Preference Optimization | Recommender Systems English Guide",
-    "description": "Read the English concept guide for UniRec Cross-Stage Multi-Task Preference Optimization, with PDF references, decision questions, and separate engineering"
+    "description": "UniRec Cross-Stage Multi-Task Preference Optimization: UniRec connects pre-ranking and ranking fusion towers and jointly optimizes within-stage and"
   },
   "locales/en/knowledge/concepts/unisid-joint-embedding.md": {
     "title": "UniSID Joint Semantic-ID and Content Representation | Recommender Systems English Guide",
-    "description": "Read the English concept guide for UniSID Joint Semantic-ID and Content Representation, with PDF references, decision questions, and separate engineering g"
+    "description": "UniSID Joint Semantic-ID and Content Representation: UniSID jointly produces item embeddings and hierarchical semantic IDs using a unified multimodal model"
   },
   "locales/en/knowledge/concepts/user-group-bias.md": {
     "title": "User Group Bias | Recommender Systems English Guide",
-    "description": "Read the English concept guide for User Group Bias, with PDF references, decision questions, and separate engineering guidance."
+    "description": "User Group Bias: Differences in behavioral opportunities and sample volume across groups can make training and evaluation favor high-frequency users."
   },
   "locales/en/knowledge/concepts/value-fusion-compensation.md": {
     "title": "Compensation and Synergy in Value Fusion | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Compensation and Synergy in Value Fusion, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Compensation and Synergy in Value Fusion: Directly combine task predictions. A linear sum permits one high objective to compensate for another low one."
   },
   "locales/en/knowledge/concepts/vector-retrieval.md": {
     "title": "Vector Retrieval | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Vector Retrieval, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Vector Retrieval: Represent queries and objects as vectors and find nearby objects by distance or similarity to form candidates."
   },
   "locales/en/knowledge/concepts/version-consistency.md": {
     "title": "Model and Data Version Consistency | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Model and Data Version Consistency, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Model and Data Version Consistency: Model weights, feature definitions, entity vectors, and retrieval indexes used online form a compatible set that"
   },
   "locales/en/knowledge/concepts/weighted-lr-duration.md": {
     "title": "Weighted LR Watch-Time Recovery | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Weighted LR Watch-Time Recovery, with PDF references, decision questions, and separate engineering guidance."
+    "description": "Weighted LR Watch-Time Recovery: Weight binary-classification samples by viewing time and recover duration targets from the weighted-class probability and"
   },
   "locales/en/knowledge/concepts/xdeepfm-cin.md": {
     "title": "Explicit Higher-Order Interactions in xDeepFM | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Explicit Higher-Order Interactions in xDeepFM, with PDF references, decision questions, and separate engineering guidanc"
+    "description": "Explicit Higher-Order Interactions in xDeepFM: xDeepFM uses a Compressed Interaction Network (CIN) to explicitly construct higher-order feature"
   },
   "locales/en/learning-paths/graduate.md": {
     "title": "Graduate Learning Path for Modeling and Credible Experiments | Recommender Systems English Guide",
-    "description": "Read the English concept guide for Graduate Learning Path for Modeling and Credible Experiments, with PDF references, decision questions, and separate engi"
+    "description": "Read the English concept guide for Graduate Learning Path for Modeling and Credible Experiments, with PDF references, decision questions, and separate"
   },
   "locales/en/learning-paths/new-engineer.md": {
     "title": "End-to-End Learning Path for Recommendation Engineers | Recommender Systems English Guide",
@@ -2485,7 +2485,7 @@
   },
   "templates/recommendation-pipeline/README.md": {
     "title": "Recommendation request pipeline template｜推荐系统：工业架构与核心算法",
-    "description": "Recommendation request pipeline template：A minimal runnable template for Agent-assisted architecture work. It demonstrates explicit request budget"
+    "description": "Recommendation request pipeline template：A minimal runnable template for Agent-assisted architecture work."
   },
   "templates/serving-reliability/README.md": {
     "title": "在线服务稳定性项目｜推荐系统工业架构与核心算法公开文档与学习实践指南",

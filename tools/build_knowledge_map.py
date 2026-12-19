@@ -25,7 +25,13 @@ def frontmatter(text: str) -> dict[str, str]:
     match = re.match(r"\A---\n(.*?)\n---", text, re.S)
     if not match:
         raise ValueError("missing frontmatter")
-    return dict(re.findall(r"^([a-z_]+):\s*(.+)$", match.group(1), re.M))
+    values = dict(re.findall(r"^([a-z_]+):\s*(.+)$", match.group(1), re.M))
+    for key, value in values.items():
+        if value.startswith('"') and value.endswith('"'):
+            values[key] = json.loads(value)
+        elif value.startswith("'") and value.endswith("'"):
+            values[key] = value[1:-1].replace("''", "'")
+    return values
 
 
 def section(text: str, heading: str) -> str:

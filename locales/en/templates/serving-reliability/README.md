@@ -1,6 +1,7 @@
 ---
 lang: en
 title: Serving Reliability Practice
+permalink: /locales/en/templates/serving-reliability/
 ---
 # Serving reliability practice
 

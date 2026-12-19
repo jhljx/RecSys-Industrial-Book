@@ -5,13 +5,87 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from html import escape
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import check_seo
+import build_search_pages
+from build_knowledge_map import frontmatter
 
 
 class SeoTests(unittest.TestCase):
+    def test_quoted_yaml_title_is_decoded_for_navigation(self):
+        title = "Cascade Retrieval: Tower Reuse and Version Constraints"
+        source = (ROOT / "locales/en/knowledge/concepts/cascade-recall-serving.md").read_text(encoding="utf-8")
+        self.assertEqual(title, frontmatter(source)["title"])
+        self.assertEqual("It's a guide", frontmatter("---\ntitle: 'It''s a guide'\n---\n")["title"])
+
+    def test_frontmatter_readmes_keep_directory_routes(self):
+        self.assertNotIn("with_frontmatter: true", (ROOT / "_config.yml").read_text(encoding="utf-8"))
+        targets = check_seo.published_targets(ROOT)
+        for route in ("locales/en/templates/", "locales/en/templates/serving-reliability/"):
+            self.assertIn(route, targets)
+            source = (ROOT / route / "README.md").read_text(encoding="utf-8")
+            self.assertEqual("/" + route, frontmatter(source)["permalink"])
+
+    def test_snippets_preserve_sentences_and_english_words(self):
+        sentence = "Two-tower retrieval encodes users and items separately and matches their shared representations."
+        self.assertEqual(sentence, build_search_pages.description_snippet(sentence + " " + "Additional context " * 8))
+        self.assertEqual(sentence, build_search_pages.description_snippet(sentence[:-1] + "; " + "Additional context " * 8))
+        phrase = "Model version consistency and feature freshness " * 5
+        snippet = build_search_pages.description_snippet(phrase)
+        self.assertLessEqual(len(snippet), 155)
+        self.assertIn(snippet.split()[-1], {"Model", "version", "consistency", "and", "feature", "freshness"})
+
+    def test_english_metadata_uses_visible_topic_specific_prose(self):
+        metadata = build_search_pages.document_metadata()
+        self.assertIn("Encode users and items separately", metadata["locales/en/knowledge/concepts/two-tower.md"]["description"])
+        self.assertIn("Offline metrics", metadata["locales/en/knowledge/chapters/ch03.md"]["description"])
+        self.assertIn("Agent 工作规范", metadata["AGENTS.md"]["description"])
+
+    def test_rendered_audit_detects_template_fallback_and_missing_pages(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "_data").mkdir()
+            title = "Recommendation system engineering and learning guide"
+            description = "A topic-specific guide to recommendation models and serving validation with PDF evidence. Run python3 <file>.py."
+            metadata = {path: {"title": title + " " + path, "description": description + " " + path}
+                        for path in ("first.md", "second.md", "missing.md", "guide/README.md")}
+            (root / "_data/page_meta.json").write_text(json.dumps(metadata), encoding="utf-8")
+            site = root / "_site"
+            site.mkdir()
+            for path in ("first.html", "second.html"):
+                (site / path).write_text(f'<title>{title}</title><meta name="description" content="{description}">', encoding="utf-8")
+            (site / "guide").mkdir()
+            row = metadata["guide/README.md"]
+            (site / "guide/index.html").write_text(f'<title>{row["title"]}</title><meta name="description" content="{escape(row["description"], quote=True)}">', encoding="utf-8")
+            report = check_seo.audit_published(root, site_dir=site)
+            self.assertEqual(4, report["page_count"])
+            self.assertEqual(3, report["failed_pages"])
+            pages = {page["route"]: page for page in report["pages"]}
+            self.assertTrue(any("template or deployment mismatch" in error for error in pages["first.html"]["errors"]))
+            self.assertTrue(any("duplicate description" in error for error in pages["second.html"]["errors"]))
+            self.assertTrue(any("HTML unavailable" in error for error in pages["missing.html"]["errors"]))
+            self.assertEqual([], pages["guide/"]["errors"])
+            self.assertIn("<file>.py", pages["guide/"]["description"])
+
+    def test_url_selection_rejects_outside_project(self):
+        with self.assertRaisesRegex(ValueError, "canonical project page"):
+            check_seo.audit_published(ROOT, site_dir=ROOT, urls=["https://example.com/page.html"])
+
+    def test_failed_live_fetch_is_reported_as_failed_page(self):
+        with patch.object(check_seo, "urlopen", side_effect=OSError("connection unavailable")):
+            report = check_seo.audit_published(ROOT, live=True, urls=[check_seo.BASE + "AGENTS.html"])
+        self.assertEqual(1, report["page_count"])
+        self.assertEqual(1, report["failed_pages"])
+        self.assertIn("HTML unavailable", report["pages"][0]["errors"][0])
+
+    def test_empty_url_selection_cannot_pass(self):
+        with self.assertRaisesRegex(ValueError, "no public HTML pages"):
+            check_seo.audit_published(ROOT, live=True, urls=[])
+
     def test_public_pages_have_complete_distinct_metadata(self):
         count, failures = check_seo.check(ROOT)
         self.assertGreater(count, 500)
@@ -26,12 +100,14 @@ class SeoTests(unittest.TestCase):
                 "second.md": {"title": "Short", "description": "Repeated"},
             }), encoding="utf-8")
             (root / "missing.md").write_text("# Public document", encoding="utf-8")
+            (root / "bad-title.md").write_text("---\ntitle: Models: Serving\n---\n", encoding="utf-8")
             (root / "index.html").write_text("<title>Missing description</title>", encoding="utf-8")
             _, failures = check_seo.check(root)
             self.assertTrue(any("title too short" in error for error in failures))
             self.assertTrue(any("duplicate description" in error for error in failures))
             self.assertTrue(any("missing.md" in error for error in failures))
             self.assertTrue(any("exactly one" in error for error in failures))
+            self.assertTrue(any("YAML title" in error for error in failures))
 
     def test_head_metadata_decodes_entities_and_counts_duplicate_tags(self):
         parsed = check_seo.HeadMetadata()

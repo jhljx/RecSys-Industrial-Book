@@ -30,7 +30,13 @@
 
 ## 元数据检查与报告核对
 
-运行 `python3 tools/build_search_pages.py` 和 `python3 tools/build_code_pages.py` 后，用 `python3 tools/check_seo.py` 检查公开文档、导航页与代码页是否具备独立标题和描述。当前检查采用标题至少 30 个字符、描述 80–155 个字符的维护阈值，用于捕捉过短或重复的元数据；这些阈值不是搜索引擎的排名承诺，也不能替代按页面内容审阅。
+运行 `python3 tools/build_search_pages.py` 和 `python3 tools/build_code_pages.py` 后，用 `python3 tools/check_seo.py` 检查公开文档、导航页与代码页是否具备独立标题和描述。当前检查采用标题至少 30 个字符、描述 80–155 个字符的维护阈值，用于捕捉过短或重复的元数据；这些阈值不是搜索引擎的排名承诺，也不能替代按页面内容审阅。中文标题的显示宽度与英文不同，不为满足英文字符数建议堆砌关键词。描述取自独立编写的公开导航内容；英文概念卡使用定义、核心判断和工程检查，章节地图使用主线与学习产出，优先保留完整句子并避免截断英文单词。
+
+源码通过不代表最终 HTML 正确。validate 工作流使用 GitHub Pages 的 Jekyll 构建，再运行 `python3 tools/check_seo.py --site-dir "$RUNNER_TEMP/recsys-site" --report /tmp/seo-build.json`，检查每个生成文档及静态页面的实际标签和源数据是否一致。目录 README 对应目录下的 `index.html`；带语言元数据的英文 README 显式声明目录 `permalink`，避免 sitemap 与双语导航指向 404。不要全局开启 `readme_index.with_frontmatter`：插件会再次处理自动生成的 README 页，导致原有目录路由上移。`CONTRIBUTING.md` 显式声明 layout，避免被可选 front matter 插件排除。同一文档的 `source_path` 别名不重复计为独立内容，其他页面的重复描述仍会报错。构建报告作为 `seo-build-audit` 工件保存。
+
+部署成功后，独立的 `deployed-seo` 任务按实际发布提交核对 sitemap 中的 HTML 页面，并额外检查报告示例中的 AGENTS 页；保存 `seo-live-audit` 工件。可手动运行 `python3 tools/check_seo.py --live --report /tmp/seo-live.json`。该命令只读取 HTML，不请求重新收录；网络失败、页面缺失、标签异常以及与源数据不一致都会报告，不能把抓取失败算作通过。修改尚未部署时，线上与本地摘要不一致是待发布差异。
+
+若要核对站长工具给出的受影响页面，将完整 URL 每行一条保存到本地文件，再运行 `python3 tools/check_seo.py --live --urls /tmp/affected-urls.txt --report /tmp/affected-seo.json`。工具只接受本项目的规范页面 URL，按页保留实际标题、描述和错误；下载的报告和站长工具清单无需提交到公开仓库。截图中的 37 个短描述、21 个重复描述、19 个短标题是 77 次页面告警，可能涉及重叠页面；加上站点级外链建议共 78 项，不能推断为 78 个独立页面。
 
 站长工具的汇总 CSV 只给出类型与数量时，不能把汇总数量映射为确定的页面清单。应在工具中查看具体受影响 URL，并与正式部署后的 HTML 源码逐一核对。已经更新的页面仍可能显示上一次抓取的结果；部署后通过 URL Inspection 请求重新抓取，再观察下一轮报告。
 
