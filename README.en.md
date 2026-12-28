@@ -31,7 +31,7 @@ To help readers turn that understanding into practice, the repository also provi
 
 The book is intended for graduate students, recommendation and algorithm engineers, architects, and technical researchers with a foundation in machine learning or recommender systems. Readers new to the field are encouraged to study the basics of machine learning and deep learning first, then use the book to build their understanding of industrial recommendation systems.
 
-> **Edition status:** English translation previews cover all 26 released chapter PDFs, including the preface, 295 concept cards and 24 course units across two twelve-week courses. English explanations accompany 327 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
+> **Edition status:** English translation previews cover all 26 released chapter PDFs, including the preface, 295 concept cards and 24 course units across two twelve-week courses. English explanations accompany 340 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
 
 ## Start here
 

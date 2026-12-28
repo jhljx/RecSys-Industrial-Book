@@ -54,6 +54,11 @@ class ReadmeStatusTest(unittest.TestCase):
         self.assertIn(f'with {cards} concept cards, {edges} prerequisite edges and a separate map of {papers} paper methods', en)
         self.assertIn('translation previews', en)
 
+    def test_english_example_count_matches_actual_public_sources(self):
+        count = len(status.catalog(ROOT))
+        self.assertIn(f'English explanations accompany {count} public source examples',
+                      self.texts['README.en.md'])
+
     def test_markdown_tables_lists_and_local_links(self):
         numbers = []
         for name, text in self.texts.items():
