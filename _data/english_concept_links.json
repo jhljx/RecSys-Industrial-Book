@@ -439,6 +439,78 @@
     "code": "/knowledge-map/en/code/ecb1ad2b9ef81156b4f3.html",
     "summary": "Learned weights reflect task-noise assumptions and loss forms, not business value. Classification and regression have different derivations; do not apply one coefficient formula indiscriminately."
   },
+  "ch22-cross-stage-targets": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/a47936cebb4416964bef.html",
+    "summary": "ECMM uses entire-chain domain supervision and ASMOL unifies scenario samples; both address which samples and objectives should train pre-ranking."
+  },
+  "ch22-downstream-preference-alignment": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/d6535fdefa43fedb8ed8.html",
+    "summary": "COPR uses chunk alignment and GRACE studies Top-K generalization; the common decision is how downstream preferences constrain upstream ranking."
+  },
+  "ch22-model-sample-coordination": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/92320c18ca9d0c7e26ca.html",
+    "summary": "Model interaction and hybrid-stage sampling are complementary routes; distinguish offline learning gains from additional serving cost."
+  },
+  "ch22-online-joint-coordination": {
+    "chapter": 22,
+    "pdf": "/editions/en/ch22.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/en/code/21c126e8eae926603bdb.html",
+    "summary": "CS3 emphasizes online capability sharing and UniRec joint preference modeling; both address isolated stages and local optimization."
+  },
+  "ch24-conditional-weight-generation": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "Weight generation is an independent modeling decision. APG represents it here; low-rank and shared matrices are cost-control mechanisms."
+  },
+  "ch24-feature-gradient-allocation": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 11,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "Which features and gradients should belong to each branch is an independent decision, implemented by APPNet through automatic partitioning and personalization."
+  },
+  "ch24-personalized-modulation": {
+    "chapter": 24,
+    "pdf": "/editions/en/ch24.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "POSO and PEPNet retain a shared backbone with conditional modulation, while differing in gate placement, priors, and multitask structure."
+  },
+  "ch25-personalized-fusion-decisions": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/6563e250bc929676ce42.html",
+    "summary": "IntEL learns intent-aware item-level fusion; UMRE combines monotonic score transforms with objective trade-offs. Both personalize the combination of objectives."
+  },
+  "ch25-ranking-supervision-alignment": {
+    "chapter": 25,
+    "pdf": "/editions/en/ch25.pdf",
+    "page": 17,
+    "chapter_map": "/locales/en/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/en/code/4b245a32f54fc4cddd9b.html",
+    "summary": "EMER uses request-level comparisons and relative satisfaction; HarmonRank studies differentiable ranking and objective relationships. Both address supervision and evaluation alignment."
+  },
   "ch30-action-collapse-release-control": {
     "chapter": 30,
     "pdf": "/editions/en/ch30.pdf",
@@ -922,7 +994,7 @@
   "duration-distribution": {
     "chapter": 23,
     "pdf": "/editions/en/ch23.pdf",
-    "page": 28,
+    "page": 26,
     "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
     "code": "/knowledge-map/en/code/95a9321cf312ab4b587a.html",
     "summary": "Time targets are long-tailed, truncated, and content-length-dependent. Full distributions express uncertainty and utilities unavailable from point estimates."
@@ -930,7 +1002,7 @@
   "duration-modeling": {
     "chapter": 23,
     "pdf": "/editions/en/ch23.pdf",
-    "page": 1,
+    "page": 2,
     "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
     "code": "/knowledge-map/en/code/95a9321cf312ab4b587a.html",
     "summary": "Long tails, truncation, and content-length dependence require care beyond ordinary regression. Threshold classification, Weighted LR, and buckets are alternative label/loss paths; weighted classification is not a subsequent step of thresholding or binning."
@@ -1198,6 +1270,14 @@
     "chapter_map": "/locales/en/knowledge/chapters/ch09.html",
     "code": "/knowledge-map/en/code/d1a4228ecb4b77286ff1.html",
     "summary": "A generated token sequence is not yet displayable content. Valid semantic IDs must map to inventory items, with duplicate and missing mappings handled before comparison with traditional retrieval."
+  },
+  "generative-duration-estimation": {
+    "chapter": 23,
+    "pdf": "/editions/en/ch23.pdf",
+    "page": 28,
+    "chapter_map": "/locales/en/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/en/code/83c4f7a40f7410190bcc.html",
+    "summary": "GR generates duration tokens autoregressively; FlowTime uses continuous VAE generation and flow-based personalized priors. Their shared paradigm is generative prediction."
   },
   "generative-recsys": {
     "chapter": 9,

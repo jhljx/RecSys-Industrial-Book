@@ -53,11 +53,13 @@ class KnowledgeMapTest(unittest.TestCase):
     def test_chapter_24_has_overview_four_methods_and_cross_chapter_dependencies(self) -> None:
         data = build_knowledge_map.build()
         cards = {row["id"] for row in data["concepts"] if row["chapter"] == 24}
-        self.assertEqual({"personalized-network-parameters", "poso-submergence", "apg-conditional-parameters",
-                          "pepnet-gate-nu", "appnet-feature-partition"}, cards)
+        methods = {"poso-submergence", "apg-conditional-parameters", "pepnet-gate-nu", "appnet-feature-partition"}
+        macro = {"personalized-network-parameters", "ch24-personalized-modulation",
+                 "ch24-conditional-weight-generation", "ch24-feature-gradient-allocation"}
+        self.assertEqual(methods | macro, cards)
         self.assertEqual(4, len([row for row in data["papers"] if row["chapter"] == 24]))
-        self.assertEqual(4, len(data["paperHierarchy"]["24"]))
-        self.assertEqual(cards, set(data["conceptFocus"]["24"]))
+        self.assertEqual(3, len(data["paperHierarchy"]["24"]))
+        self.assertEqual(macro, set(data["conceptFocus"]["24"]))
         self.assertIn(["cold-start", "poso-submergence"], data["edges"])
         self.assertIn(["lhuc-hidden-unit-adaptation", "personalized-network-parameters"], data["edges"])
         self.assertIn(["personalized-network-parameters", "poso-submergence"], data["edges"])
@@ -116,7 +118,7 @@ class KnowledgeMapTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "exactly once"):
                 build_knowledge_map.load_paper_hierarchy(root, data["chapters"], data["concepts"], data["papers"])
 
-    def test_new_chapter_papers_receive_one_temporary_parent(self) -> None:
+    def test_missing_curated_hierarchy_rejects_method_card_fallback(self) -> None:
         data = build_knowledge_map.build()
         catalog = {"version": 1, "chapters": json.loads(json.dumps(data["paperHierarchy"]))}
         del catalog["chapters"]["9"]
@@ -124,9 +126,32 @@ class KnowledgeMapTest(unittest.TestCase):
             root = Path(directory)
             (root / "knowledge").mkdir()
             (root / "knowledge/paper-hierarchy.json").write_text(json.dumps(catalog))
-            hierarchy = build_knowledge_map.load_paper_hierarchy(root, data["chapters"], data["concepts"], data["papers"])
-            self.assertEqual({"rq-vae", "diger", "etegrec", "unisid"},
-                             {id for group in hierarchy["9"] for id in group["papers"]})
+            with self.assertRaisesRegex(ValueError, "method-card fallback is forbidden"):
+                build_knowledge_map.load_paper_hierarchy(root, data["chapters"], data["concepts"], data["papers"])
+
+    def test_repaired_chapters_use_macro_parents_and_correct_paper_membership(self) -> None:
+        data = build_knowledge_map.build()
+        expected = {
+            "22": [["ch22-ecmm", "ch22-asmol"], ["ch22-copr", "ch22-grace"],
+                   ["ch22-ranktower", "ch22-hccp"], ["ch22-cs3", "ch22-unirec"]],
+            "24": [["ch24-poso", "ch24-pepnet"], ["ch24-apg"], ["ch24-appnet"]],
+            "25": [["ch25-intel", "ch25-umre"], ["ch25-emer", "ch25-harmonrank"]]}
+        papers = {row["id"]: row for row in data["papers"]}
+        for chapter, memberships in expected.items():
+            groups = data["paperHierarchy"][chapter]
+            self.assertEqual(memberships, [group["papers"] for group in groups])
+            for group in groups:
+                self.assertIn(group["concept"], data["conceptFocus"][chapter])
+                for ident in group["papers"]:
+                    self.assertIn(group["concept"], papers[ident]["concepts"])
+        groups = data["paperHierarchy"]["23"]
+        self.assertEqual(["generative-regression-duration", "flowtime"],
+                         next(g["papers"] for g in groups if g["concept"] == "generative-duration-estimation"))
+        self.assertFalse({"generative-regression-duration", "flowtime"} &
+                         set(next(g["papers"] for g in groups if g["concept"] == "duration-distribution")))
+        self.assertTrue(all(not g.get("extraConcepts") for g in data["paperHierarchy"]["30"]))
+        self.assertIn("ch30-mdp-decision-horizon", {c["id"] for c in data["concepts"]})
+        self.assertNotIn("items.push(node(concepts.get(id).title", (ROOT / "knowledge-map/paper-map.js").read_text())
 
     def test_chapter_20_readme_lists_every_subsection(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

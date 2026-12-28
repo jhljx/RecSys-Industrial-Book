@@ -220,6 +220,10 @@
     "cascade-rank-final-training",
     "cascade-recall-serving",
     "cascade-selection-bias",
+    "ch22-cross-stage-targets",
+    "ch22-downstream-preference-alignment",
+    "ch22-model-sample-coordination",
+    "ch22-online-joint-coordination",
     "consistency-modeling",
     "copr-chunk-rank-alignment",
     "cs3-online-capability-synergy",
@@ -236,13 +240,19 @@
     "duration-modeling",
     "duration-threshold-labels",
     "flowtime-personal-prior",
+    "generative-duration-estimation",
     "tpm-progressive-regression",
     "weighted-lr-duration",
     "apg-conditional-parameters",
     "appnet-feature-partition",
+    "ch24-conditional-weight-generation",
+    "ch24-feature-gradient-allocation",
+    "ch24-personalized-modulation",
     "pepnet-gate-nu",
     "personalized-network-parameters",
     "poso-submergence",
+    "ch25-personalized-fusion-decisions",
+    "ch25-ranking-supervision-alignment",
     "contextual-fusion-weights",
     "dynamic-fusion-constraints",
     "emer-request-ranking",
@@ -1227,6 +1237,22 @@
       "cascade-selection-bias"
     ],
     [
+      "cascade-selection-bias",
+      "ch22-cross-stage-targets"
+    ],
+    [
+      "ch22-cross-stage-targets",
+      "ch22-downstream-preference-alignment"
+    ],
+    [
+      "ch22-cross-stage-targets",
+      "ch22-model-sample-coordination"
+    ],
+    [
+      "ch22-downstream-preference-alignment",
+      "ch22-online-joint-coordination"
+    ],
+    [
       "version-consistency",
       "consistency-modeling"
     ],
@@ -1307,6 +1333,10 @@
       "flowtime-personal-prior"
     ],
     [
+      "duration-modeling",
+      "generative-duration-estimation"
+    ],
+    [
       "duration-distribution",
       "tpm-progressive-regression"
     ],
@@ -1332,6 +1362,18 @@
     ],
     [
       "personalized-network-parameters",
+      "ch24-conditional-weight-generation"
+    ],
+    [
+      "personalized-network-parameters",
+      "ch24-feature-gradient-allocation"
+    ],
+    [
+      "personalized-network-parameters",
+      "ch24-personalized-modulation"
+    ],
+    [
+      "personalized-network-parameters",
       "pepnet-gate-nu"
     ],
     [
@@ -1349,6 +1391,14 @@
     [
       "personalized-network-parameters",
       "poso-submergence"
+    ],
+    [
+      "contextual-fusion-weights",
+      "ch25-personalized-fusion-decisions"
+    ],
+    [
+      "ltr-fusion-supervision",
+      "ch25-ranking-supervision-alignment"
     ],
     [
       "learnable-global-fusion",

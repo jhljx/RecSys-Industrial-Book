@@ -12,7 +12,7 @@ For a book claim, cite the language, chapter PDF filename and exact PDF page usi
 
 ## Complete public knowledge navigation
 
-The indexes below cover all 295 current concepts and 26 released chapters. Selected questions and concepts later in this file are examples, not the full topic coverage. The current concept catalog is curated coverage, not every fact in the book.
+The indexes below cover all 305 current concepts and 26 released chapters. Selected questions and concepts later in this file are examples, not the full topic coverage. The current concept catalog is curated coverage, not every fact in the book.
 
 - [Chinese complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html)
 - [English complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html)
@@ -128,8 +128,8 @@ Each concept page is canonical for its language. Cite the linked chapter PDF pag
 - [COPR Chunk Sampling and Rank Alignment](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/copr-chunk-rank-alignment.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=7)
 - [时长分桶建模](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/duration-bucket-modeling.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch23%20%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1.pdf#page=16)
 - [Watch-Time Bucket Modeling](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/duration-bucket-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=13)
-- [时长预估](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/duration-modeling.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch23%20%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1.pdf#page=2)
-- [Watch-Time Prediction](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/duration-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=1)
+- [时长预估](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/duration-modeling.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch23%20%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%97%B6%E9%95%BF%E9%A2%84%E4%BC%B0%E5%BB%BA%E6%A8%A1.pdf#page=25)
+- [Watch-Time Prediction](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/duration-modeling.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch23.pdf#page=2)
 - [ECMM 全链路跨域建模](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/ecmm-entire-chain-domains.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch22%20%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%AB%A0-%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7%E5%BB%BA%E6%A8%A1.pdf#page=3)
 - [ECMM Entire-Chain Cross-Domain Modeling](https://jhljx.github.io/RecSys-Industrial-Book/locales/en/knowledge/concepts/ecmm-entire-chain-domains.html) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch22.pdf#page=3)
 - [降级与兜底](https://jhljx.github.io/RecSys-Industrial-Book/knowledge/concepts/fallback.html) · [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch17%20%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%9C%A8%E7%BA%BF%E6%9C%8D%E5%8A%A1/%E7%AC%AC%E5%8D%81%E4%B8%83%E7%AB%A0-%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F%E5%9C%A8%E7%BA%BF%E6%9C%8D%E5%8A%A1.pdf#page=3)

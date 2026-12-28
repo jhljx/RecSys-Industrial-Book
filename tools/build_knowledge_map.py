@@ -90,18 +90,9 @@ def load_paper_hierarchy(root: Path, chapters: list[dict], concepts: list[dict],
         raise ValueError("invalid paper hierarchy schema")
     by_concept = {row["id"]: row for row in concepts}
     by_paper = {row["id"]: row for row in papers}
-    # A newly released chapter may reach the builder before its editorial hierarchy
-    # is curated. Give each paper one local parent so the release still works.
-    for number in sorted({row["chapter"] for row in papers} - {int(key) for key in source["chapters"]}):
-        groups: dict[str, list[str]] = {}
-        for paper in papers:
-            if paper["chapter"] != number:
-                continue
-            parent = next((id for id in paper["concepts"] if by_concept[id]["chapter"] == number), None)
-            if parent is None:
-                raise ValueError(f"paper has no local hierarchy concept: {paper['id']}")
-            groups.setdefault(parent, []).append(paper["id"])
-        source["chapters"][str(number)] = [{"concept": id, "papers": ids} for id, ids in groups.items()]
+    missing = {row["chapter"] for row in papers} - {int(key) for key in source["chapters"]}
+    if missing:
+        raise ValueError(f"missing curated macro paper hierarchy: {sorted(missing)}; method-card fallback is forbidden")
     expected = {row["id"] for row in papers}
     assigned = []
     for chapter, groups in source["chapters"].items():

@@ -43,7 +43,8 @@ window.addEventListener('load', () => {
     check('chapter 20 summary graph', document.querySelectorAll('#graph-view .graph-node.local').length === 11 &&
       !document.querySelector('#graph-view').textContent.includes('DIN 目标局部激活'), document.querySelector('#graph-count').textContent);
     select.value = '24'; select.dispatchEvent(new Event('change', {bubbles: true}));
-    check('chapter 24 LHUC connection', document.querySelectorAll('#graph-view .graph-node.local').length === 5 &&
+    check('chapter 24 macro overview and LHUC connection', document.querySelectorAll('#graph-view .graph-node.local').length === 4 &&
+      !document.querySelector('#graph-view').textContent.includes('POSO个性化信号淹没') &&
       document.querySelector('#graph-view').textContent.includes('LHUC隐藏单元贡献自适应'), document.querySelector('#graph-count').textContent);
     select.value = '15'; select.dispatchEvent(new Event('change', {bubbles: true}));
     check('chapter 15 LHUC and FiBiNet', document.querySelector('#graph-view').textContent.includes('LHUC隐藏单元贡献自适应') &&

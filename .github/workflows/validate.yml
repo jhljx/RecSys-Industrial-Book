@@ -71,6 +71,10 @@ jobs:
           git diff --exit-code -- README.md README.en.md
       - name: Check site coverage for every released chapter
         run: python3 tools/check_chapter_site.py --all-released
+      - name: Check macro concept grouping and paper-only leaf regressions
+        env:
+          PYTHONPATH: tools/tests
+        run: python3 -m unittest test_knowledge_map.KnowledgeMapTest.test_repaired_chapters_use_macro_parents_and_correct_paper_membership -v
       - name: Build the final GitHub Pages HTML
         uses: actions/jekyll-build-pages@v1
         with:
@@ -97,7 +101,7 @@ jobs:
         uses: browser-actions/setup-chrome@v1
         with:
           chrome-version: '131.0.6778.85'
-      - name: Run repository tests (templates, chapter smoke, routes, browser)
+      - name: Run repository tests (templates, chapter smoke, taxonomy, routes, bilingual browser)
         env:
           RECSYS_TEST_CHROME: ${{ steps.chrome.outputs.chrome-path }}
           RECSYS_REQUIRE_BROWSER: '1'

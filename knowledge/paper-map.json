@@ -1209,7 +1209,8 @@
       ],
       "concepts": [
         "duration-distribution",
-        "duration-modeling"
+        "duration-modeling",
+        "generative-duration-estimation"
       ]
     },
     {
@@ -1223,7 +1224,8 @@
       ],
       "concepts": [
         "duration-distribution",
-        "flowtime-personal-prior"
+        "flowtime-personal-prior",
+        "generative-duration-estimation"
       ]
     },
     {
@@ -1600,7 +1602,8 @@
         6
       ],
       "concepts": [
-        "poso-submergence"
+        "poso-submergence",
+        "ch24-personalized-modulation"
       ]
     },
     {
@@ -1613,7 +1616,8 @@
         9
       ],
       "concepts": [
-        "apg-conditional-parameters"
+        "apg-conditional-parameters",
+        "ch24-conditional-weight-generation"
       ]
     },
     {
@@ -1626,7 +1630,8 @@
         12
       ],
       "concepts": [
-        "pepnet-gate-nu"
+        "pepnet-gate-nu",
+        "ch24-personalized-modulation"
       ]
     },
     {
@@ -1639,7 +1644,8 @@
         17
       ],
       "concepts": [
-        "appnet-feature-partition"
+        "appnet-feature-partition",
+        "ch24-feature-gradient-allocation"
       ]
     },
     {
@@ -1652,7 +1658,8 @@
         16
       ],
       "concepts": [
-        "intel-intent-aware-ensemble"
+        "intel-intent-aware-ensemble",
+        "ch25-personalized-fusion-decisions"
       ]
     },
     {
@@ -1665,7 +1672,8 @@
         20
       ],
       "concepts": [
-        "umre-monotonic-ensemble"
+        "umre-monotonic-ensemble",
+        "ch25-personalized-fusion-decisions"
       ]
     },
     {
@@ -1678,7 +1686,8 @@
         24
       ],
       "concepts": [
-        "emer-request-ranking"
+        "emer-request-ranking",
+        "ch25-ranking-supervision-alignment"
       ]
     },
     {
@@ -1691,7 +1700,8 @@
         29
       ],
       "concepts": [
-        "harmonrank-rank-consistency"
+        "harmonrank-rank-consistency",
+        "ch25-ranking-supervision-alignment"
       ]
     },
     {
@@ -1704,7 +1714,8 @@
         5
       ],
       "concepts": [
-        "ecmm-entire-chain-domains"
+        "ecmm-entire-chain-domains",
+        "ch22-cross-stage-targets"
       ]
     },
     {
@@ -1717,7 +1728,8 @@
         8
       ],
       "concepts": [
-        "asmol-all-scenario-learning"
+        "asmol-all-scenario-learning",
+        "ch22-cross-stage-targets"
       ]
     },
     {
@@ -1730,7 +1742,8 @@
         12
       ],
       "concepts": [
-        "copr-chunk-rank-alignment"
+        "copr-chunk-rank-alignment",
+        "ch22-downstream-preference-alignment"
       ]
     },
     {
@@ -1743,7 +1756,8 @@
         14
       ],
       "concepts": [
-        "grace-topk-generalization"
+        "grace-topk-generalization",
+        "ch22-downstream-preference-alignment"
       ]
     },
     {
@@ -1756,7 +1770,8 @@
         18
       ],
       "concepts": [
-        "ranktower-cross-tower-interaction"
+        "ranktower-cross-tower-interaction",
+        "ch22-model-sample-coordination"
       ]
     },
     {
@@ -1769,7 +1784,8 @@
         22
       ],
       "concepts": [
-        "hccp-hybrid-stage-sampling"
+        "hccp-hybrid-stage-sampling",
+        "ch22-model-sample-coordination"
       ]
     },
     {
@@ -1782,7 +1798,8 @@
         25
       ],
       "concepts": [
-        "cs3-online-capability-synergy"
+        "cs3-online-capability-synergy",
+        "ch22-online-joint-coordination"
       ]
     },
     {
@@ -1795,7 +1812,8 @@
         30
       ],
       "concepts": [
-        "unirec-cross-stage-preference"
+        "unirec-cross-stage-preference",
+        "ch22-online-joint-coordination"
       ]
     },
     {

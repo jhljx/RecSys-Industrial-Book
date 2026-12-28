@@ -61,6 +61,9 @@ For book answers, distinguish `本书依据` and `扩展说明`. For engineering
 
 ## Public knowledge map
 
+- Keep paper navigation as chapter → independent macro problem/decision concept → representative paper method. Curate macro parents before method cards; a method-specific title is not a chapter taxonomy. Missing `paper-hierarchy.json` selections must fail rather than create method-card parents automatically. Every reviewed parent must appear in the chapter overview and in its assigned papers' concept links.
+- Render only paper methods at the leaf level. Supporting concepts stay in the concept graph/cards and paper details; never render `extraConcepts` as paper leaves. Preserve independent singleton macro branches when justified. Run the semantic taxonomy regression tests and inspect both language views after changes; matching counts alone does not prove correct grouping.
+
 - `knowledge-map/index.html` is a dependency-free reader page for both local `file://` browsing and GitHub Pages under `/RecSys-Industrial-Book/knowledge-map/`.
 - `knowledge-map/data.js` is generated from released chapter maps, concept cards, `knowledge/graph.json`, and `learning-paths/courses.json` by `python3 tools/build_knowledge_map.py`; never edit it by hand or include PDF extraction or private learning state.
 - On Pages, directory `README.md` files resolve at the directory URL (for example `knowledge/`), not `README.html`. Individual Markdown documents resolve as `.html`. Shared `_layouts/default.html` and `knowledge-map/document.js` keep document navigation within the themed site.

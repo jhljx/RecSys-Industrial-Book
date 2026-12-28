@@ -223,6 +223,10 @@
 | cascade-rank-final-training | 粗排 Rank/Final 双目标训练 | 22 | cascade-selection-bias, pre-ranking-chain-consistency |
 | cascade-recall-serving | 级联召回的双塔复用与版本约束 | 22 | cascade-rank-final-training, vector-retrieval, version-consistency |
 | cascade-selection-bias | 级联粗排的样本选择偏差 | 22 | pre-ranking, sample-selection-bias |
+| ch22-cross-stage-targets | 粗排目标重构与跨阶段样本建模 | 22 | cascade-selection-bias |
+| ch22-downstream-preference-alignment | 下游排序偏好一致性 | 22 | ch22-cross-stage-targets |
+| ch22-model-sample-coordination | 跨阶段模型与样本协同 | 22 | ch22-cross-stage-targets |
+| ch22-online-joint-coordination | 在线能力协同与多阶段联合优化 | 22 | ch22-downstream-preference-alignment |
 | consistency-modeling | 链路一致性建模 | 22 | version-consistency |
 | copr-chunk-rank-alignment | COPR 分块采样与排序对齐 | 22 | pre-ranking-chain-consistency |
 | cs3-online-capability-synergy | CS3 在线双塔能力协同 | 22 | pre-ranking-two-tower, version-consistency |
@@ -239,13 +243,19 @@
 | duration-modeling | 时长预估 | 23 | multi-objective |
 | duration-threshold-labels | 时长阈值标签 | 23 | duration-modeling |
 | flowtime-personal-prior | FlowTime个性化流先验 | 23 | duration-distribution |
+| generative-duration-estimation | 生成式时长预估 | 23 | duration-modeling |
 | tpm-progressive-regression | TPM树状渐进回归 | 23 | duration-distribution |
 | weighted-lr-duration | Weighted LR 时长反解 | 23 | duration-modeling |
 | apg-conditional-parameters | APG条件参数生成 | 24 | personalized-network-parameters |
 | appnet-feature-partition | APPNet自动特征划分与参数门控 | 24 | personalized-network-parameters, pepnet-gate-nu, apg-conditional-parameters |
+| ch24-conditional-weight-generation | 条件化网络权重生成 | 24 | personalized-network-parameters |
+| ch24-feature-gradient-allocation | 个性化特征与梯度分工 | 24 | personalized-network-parameters |
+| ch24-personalized-modulation | 个性化门控与表示调制 | 24 | personalized-network-parameters |
 | pepnet-gate-nu | PEPNet先验驱动的双层门控 | 24 | personalized-network-parameters, lhuc-hidden-unit-adaptation |
 | personalized-network-parameters | 个性化网络参数 | 24 | lhuc-hidden-unit-adaptation |
 | poso-submergence | POSO冷启动个性化模块 | 24 | cold-start, personalized-network-parameters |
+| ch25-personalized-fusion-decisions | 个性化融合决策与目标权衡 | 25 | contextual-fusion-weights |
+| ch25-ranking-supervision-alignment | 多目标排序监督与优化一致性 | 25 | ltr-fusion-supervision |
 | contextual-fusion-weights | 上下文动态融合权重 | 25 | learnable-global-fusion |
 | dynamic-fusion-constraints | 动态权重的约束与训练 | 25 | contextual-fusion-weights |
 | emer-request-ranking | EMER 请求级多目标排序 | 25 | ltr-fusion-supervision |

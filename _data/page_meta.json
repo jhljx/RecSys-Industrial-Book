@@ -539,6 +539,42 @@
     "title": "同方差不确定性任务权重｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
     "description": "同方差不确定性任务权重：学习到的权重反映任务噪声假设与损失形式，不是业务价值。分类与回归推导不同，不应一套系数无差别套用。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别…"
   },
+  "knowledge/concepts/ch22-cross-stage-targets.md": {
+    "title": "粗排目标重构与跨阶段样本建模｜第 22 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "粗排目标重构与跨阶段样本建模：ECMM以全链路域监督组织学习，ASMOL统一不同场景样本；共同问题是粗排应向哪些样本和目标学习，而非复用某一论文的特定模块。 阅读第 22 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对…"
+  },
+  "knowledge/concepts/ch22-downstream-preference-alignment.md": {
+    "title": "下游排序偏好一致性｜第 22 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "下游排序偏好一致性：COPR的分块排序对齐与GRACE的Top-K泛化属于不同实现；宏观决策是如何用下游偏好约束上游排序。 阅读第 22 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别…"
+  },
+  "knowledge/concepts/ch22-model-sample-coordination.md": {
+    "title": "跨阶段模型与样本协同｜第 22 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "跨阶段模型与样本协同：模型交互与混合阶段采样是互补路线；需区分离线协同收益和在线额外计算代价。 阅读第 22 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖条件与适用…"
+  },
+  "knowledge/concepts/ch22-online-joint-coordination.md": {
+    "title": "在线能力协同与多阶段联合优化｜第 22 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "在线能力协同与多阶段联合优化：CS3侧重在线能力协同，UniRec侧重跨阶段偏好联合建模；二者回应链路局部最优和阶段信息隔离。 阅读第 22 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需…"
+  },
+  "knowledge/concepts/ch24-conditional-weight-generation.md": {
+    "title": "条件化网络权重生成｜第 24 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "条件化网络权重生成：这一分支对应独立的权重生成问题；APG是本章代表，低秩与共享矩阵只是控制成本的实现机制。 阅读第 24 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出…"
+  },
+  "knowledge/concepts/ch24-feature-gradient-allocation.md": {
+    "title": "个性化特征与梯度分工｜第 24 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "个性化特征与梯度分工：分支应消费哪些特征、接受哪些梯度是独立宏观问题；APPNet通过自动划分与个性化参数网络实现该决策。 阅读第 24 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别…"
+  },
+  "knowledge/concepts/ch24-personalized-modulation.md": {
+    "title": "个性化门控与表示调制｜第 24 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "个性化门控与表示调制：POSO与PEPNet都保留共享主体并引入条件调制；门控位置、先验来源和多任务结构不同，不能混用论文专属节点。 阅读第 24 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程…"
+  },
+  "knowledge/concepts/ch25-personalized-fusion-decisions.md": {
+    "title": "个性化融合决策与目标权衡｜第 25 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "个性化融合决策与目标权衡：IntEL侧重意图感知的物品级融合，UMRE结合单调分数变换与多目标权衡；共同决策是如何个性化组合目标。 阅读第 25 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩…"
+  },
+  "knowledge/concepts/ch25-ranking-supervision-alignment.md": {
+    "title": "多目标排序监督与优化一致性｜第 25 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "多目标排序监督与优化一致性：EMER构造请求级比较与相对满意度监督，HarmonRank关注可微排序和目标间关系；宏观问题是监督与排序评价的一致性。 阅读第 25 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
+  },
   "knowledge/concepts/ch30-action-collapse-release-control.md": {
     "title": "动作坍缩监控与策略更新控制｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
     "description": "动作坍缩监控与策略更新控制：实时训练与实时推断的快速反馈可能放大分布异常。动作熵下降需结合分群收益、探索覆盖和样本异常判断，不能直接解释为成功收敛。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
@@ -918,6 +954,10 @@
   "knowledge/concepts/generated-item-lookup.md": {
     "title": "生成语义 ID 到可服务物品检索｜第 9 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
     "description": "生成语义 ID 到可服务物品检索：生成 token 序列不是最终可展示物品；必须将有效语义 ID 映射回在库物品，并处理多对一重复与查不到物品等异常，才能与传统召回比较。 阅读第 9 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PD…"
+  },
+  "knowledge/concepts/generative-duration-estimation.md": {
+    "title": "生成式时长预估｜第 23 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "生成式时长预估：GR采用自回归时长token生成，FlowTime采用连续VAE生成与Flow个性化先验；共同范式是生成式预估，不能仅以时长分布建模替代。 阅读第 23 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本…"
   },
   "knowledge/concepts/generative-recsys.md": {
     "title": "生成式推荐｜第 9 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
@@ -1839,6 +1879,42 @@
     "title": "Homoscedastic-uncertainty task weights | Recommender Systems English Guide",
     "description": "Homoscedastic-uncertainty task weights: Learn a sample-independent noise parameter for each task, using the corresponding likelihood to form loss weights and a…"
   },
+  "locales/en/knowledge/concepts/ch22-cross-stage-targets.md": {
+    "title": "Cross-Stage Objectives and Sample Modeling | Recommender Systems English Guide",
+    "description": "Cross-Stage Objectives and Sample Modeling: Design pre-ranking objectives and sample coverage across the full cascade to reduce bias from feedback selected by…"
+  },
+  "locales/en/knowledge/concepts/ch22-downstream-preference-alignment.md": {
+    "title": "Downstream Ranking Preference Alignment | Recommender Systems English Guide",
+    "description": "Downstream Ranking Preference Alignment: Preserve candidates valuable to downstream ranking and maintain preference alignment as selection and exposure…"
+  },
+  "locales/en/knowledge/concepts/ch22-model-sample-coordination.md": {
+    "title": "Cross-Stage Model and Sample Coordination | Recommender Systems English Guide",
+    "description": "Cross-Stage Model and Sample Coordination: Coordinate information exchange and training samples so a low-cost stage can learn from later-stage judgments."
+  },
+  "locales/en/knowledge/concepts/ch22-online-joint-coordination.md": {
+    "title": "Online Capability Sharing and Joint Stage Optimization | Recommender Systems English Guide",
+    "description": "Online Capability Sharing and Joint Stage Optimization: Coordinate reusable model capabilities, preference signals, and final decision objectives across…"
+  },
+  "locales/en/knowledge/concepts/ch24-conditional-weight-generation.md": {
+    "title": "Conditional Network Weight Generation | Recommender Systems English Guide",
+    "description": "Conditional Network Weight Generation: Generate network weights from example conditions and balance expressiveness against parameter-generation See details."
+  },
+  "locales/en/knowledge/concepts/ch24-feature-gradient-allocation.md": {
+    "title": "Personalized Feature and Gradient Allocation | Recommender Systems English Guide",
+    "description": "Personalized Feature and Gradient Allocation: Allocate feature responsibilities between shared prediction and personalization branches and coordinate their…"
+  },
+  "locales/en/knowledge/concepts/ch24-personalized-modulation.md": {
+    "title": "Personalized Gating and Representation Modulation | Recommender Systems English Guide",
+    "description": "Personalized Gating and Representation Modulation: Use conditional gates to modulate representations or module contributions within a shared network so…"
+  },
+  "locales/en/knowledge/concepts/ch25-personalized-fusion-decisions.md": {
+    "title": "Personalized Fusion Decisions and Objective Trade-offs | Recommender Systems English Guide",
+    "description": "Personalized Fusion Decisions and Objective Trade-offs: Learn fusion decisions conditioned on users, requests, and candidates, coordinating the contributions…"
+  },
+  "locales/en/knowledge/concepts/ch25-ranking-supervision-alignment.md": {
+    "title": "Multiobjective Ranking Supervision and Optimization Alignment | Recommender Systems English Guide",
+    "description": "Multiobjective Ranking Supervision and Optimization Alignment: Construct multiobjective supervision from relative candidate preferences and align fusion…"
+  },
   "locales/en/knowledge/concepts/ch30-action-collapse-release-control.md": {
     "title": "Monitoring Action Collapse and Controlling Policy Updates | Recommender Systems English Guide",
     "description": "Monitoring Action Collapse and Controlling Policy Updates: Monitor whether policy outputs concentrate on a few weights or extreme combinations, and control the…"
@@ -2218,6 +2294,10 @@
   "locales/en/knowledge/concepts/generated-item-lookup.md": {
     "title": "Generated-ID to Servable-Item Retrieval | Recommender Systems English Guide",
     "description": "Generated-ID to Servable-Item Retrieval: Retrieval parses generated discrete identifiers and maps them to actual inventory items. A generated token sequence is…"
+  },
+  "locales/en/knowledge/concepts/generative-duration-estimation.md": {
+    "title": "Generative Watch-Time Prediction | Recommender Systems English Guide",
+    "description": "Generative Watch-Time Prediction: Generate watch time conditionally, using discrete duration sequences or continuous latent-variable generation to represent…"
   },
   "locales/en/knowledge/concepts/generative-recsys.md": {
     "title": "Generative Recommendation | Recommender Systems English Guide",

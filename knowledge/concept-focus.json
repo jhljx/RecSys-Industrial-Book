@@ -75,14 +75,14 @@
       "duration-threshold-labels",
       "weighted-lr-duration",
       "duration-bucket-modeling",
-      "duration-distribution"
+      "duration-distribution",
+      "generative-duration-estimation"
     ],
     "24": [
       "personalized-network-parameters",
-      "poso-submergence",
-      "apg-conditional-parameters",
-      "pepnet-gate-nu",
-      "appnet-feature-partition"
+      "ch24-personalized-modulation",
+      "ch24-conditional-weight-generation",
+      "ch24-feature-gradient-allocation"
     ],
     "30": [
       "ch30-sequential-fusion-decisions",
@@ -92,6 +92,27 @@
       "ch30-pareto-tradeoff-selection",
       "ch30-cascade-policy-cooperation",
       "ch30-stable-fusion-operations"
+    ],
+    "22": [
+      "ch22-cross-stage-targets",
+      "ch22-downstream-preference-alignment",
+      "ch22-model-sample-coordination",
+      "ch22-online-joint-coordination",
+      "cascade-selection-bias",
+      "cascade-rank-final-training",
+      "cascade-recall-serving"
+    ],
+    "25": [
+      "value-fusion-compensation",
+      "rank-fusion-robustness",
+      "hybrid-value-rank-fusion",
+      "fusion-search-boundaries",
+      "learnable-global-fusion",
+      "contextual-fusion-weights",
+      "dynamic-fusion-constraints",
+      "ltr-fusion-supervision",
+      "ch25-personalized-fusion-decisions",
+      "ch25-ranking-supervision-alignment"
     ]
   }
 }

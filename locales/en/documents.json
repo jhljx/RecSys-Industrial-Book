@@ -723,43 +723,43 @@
     },
     "knowledge/concepts/d2q-deconfounding.md": {
       "path": "locales/en/knowledge/concepts/d2q-deconfounding.md",
-      "source_sha256": "43f6f4895e60cb232e10dbc98c909f55b7bbf7bb61a6db7195c4d06acb16fbed"
+      "source_sha256": "23b4f1265a9b055f4f40e16b6b49c9d90d4827888372bb8020abee7fd668314e"
     },
     "knowledge/concepts/flowtime-personal-prior.md": {
       "path": "locales/en/knowledge/concepts/flowtime-personal-prior.md",
-      "source_sha256": "f469023a29ce158bf5ca645b79380815e402e22a7af1bc6011f0a28cd0dd10d0"
+      "source_sha256": "20413334bd258eadfdab8c626fc6b6580f80f59834dffd430222a21f97758b2c"
     },
     "knowledge/concepts/duration-threshold-labels.md": {
       "path": "locales/en/knowledge/concepts/duration-threshold-labels.md",
-      "source_sha256": "80d7211552e37ade771826c3443db70ee2754aa6ac689b62a090646c7e88feb1"
+      "source_sha256": "9084a3e7821f693d35b6f5a51dc5b454d0f81dd24046cadea479da146766c2dc"
     },
     "knowledge/concepts/duration-distribution.md": {
       "path": "locales/en/knowledge/concepts/duration-distribution.md",
-      "source_sha256": "9be3d938941afa43fc1be4c0a486b5299914323b2bc40979dea058acaddbe553"
+      "source_sha256": "c59d9503ad5c4fa522ede102fe1232fdd37088b9adc2a6655db45b889fbae163"
     },
     "knowledge/concepts/duration-bucket-modeling.md": {
       "path": "locales/en/knowledge/concepts/duration-bucket-modeling.md",
-      "source_sha256": "886a21869e783e70d03ec51f5d3a8962cac02601065f239d9834ec6becf0f330"
+      "source_sha256": "52f636249afabf12d02c2629734551ae69a34e00b160a058379f2ef5ca2dc3a4"
     },
     "knowledge/concepts/duration-modeling.md": {
       "path": "locales/en/knowledge/concepts/duration-modeling.md",
-      "source_sha256": "681d691d58de913b52699e32594d52f868adacb00ea42003741364d723b6a95e"
+      "source_sha256": "350af9f175bef605f5ed84fdcb4b5c42e00db598f6a38fc110213bab2b56ec00"
     },
     "knowledge/concepts/tpm-progressive-regression.md": {
       "path": "locales/en/knowledge/concepts/tpm-progressive-regression.md",
-      "source_sha256": "d979c0d93b2ef670fdce485516643b7206d455f2e6bc8b20c03e5bb4fb4a1ca7"
+      "source_sha256": "8fdab13b703e8a499d7a0e0d35c10b7ac2b93934b0a76218583c7370b2f45020"
     },
     "knowledge/concepts/d2co-noise.md": {
       "path": "locales/en/knowledge/concepts/d2co-noise.md",
-      "source_sha256": "77bf239fcfba09f88f65199f826c0a6e3ce89433b58be5f9a7593eb9d9d2bcc2"
+      "source_sha256": "c7d1db3627f8e476da003a436bd175fb155332c628780e783286d16478b939d2"
     },
     "knowledge/concepts/weighted-lr-duration.md": {
       "path": "locales/en/knowledge/concepts/weighted-lr-duration.md",
-      "source_sha256": "cce5f6b3088f3ef757791ec5bc8a717e2c15e63e8be701f7fbb5fe7b99d41279"
+      "source_sha256": "ae35ffcbbe8ebcd6205a01d86c7c4fda63277defa34062e1943324476df28f41"
     },
     "knowledge/concepts/cread-restoration.md": {
       "path": "locales/en/knowledge/concepts/cread-restoration.md",
-      "source_sha256": "5080f9732e7cc2cfefb2f71110b4f8709473a7c280b6ed00184c0e7cefd92bea"
+      "source_sha256": "0b2bb635a3c67659a80c26c7f734f430c471d53bd8f1aed267fd2642c423eb63"
     },
     "knowledge/chapters/ch16.md": {
       "path": "locales/en/knowledge/chapters/ch16.md",
@@ -1308,6 +1308,46 @@
     "knowledge/chapters/ch30.md": {
       "path": "locales/en/knowledge/chapters/ch30.md",
       "source_sha256": "86000f024bb322f062f714f963ac2f7af697a7678993c1853ff405390c57a77a"
+    },
+    "knowledge/concepts/ch22-cross-stage-targets.md": {
+      "path": "locales/en/knowledge/concepts/ch22-cross-stage-targets.md",
+      "source_sha256": "d75bfffca274b3add3a76b570d25cdb85875cf81e7ebc82b940ac557a92a5ff9"
+    },
+    "knowledge/concepts/ch22-downstream-preference-alignment.md": {
+      "path": "locales/en/knowledge/concepts/ch22-downstream-preference-alignment.md",
+      "source_sha256": "9cb4f83d39169f25addd82d6e270957ea79ef433923da760aff11e25fd6341ce"
+    },
+    "knowledge/concepts/ch22-model-sample-coordination.md": {
+      "path": "locales/en/knowledge/concepts/ch22-model-sample-coordination.md",
+      "source_sha256": "04189c8ec5368e9b43428359c6a4092a53be17e01d00d95683848277b42c8100"
+    },
+    "knowledge/concepts/ch22-online-joint-coordination.md": {
+      "path": "locales/en/knowledge/concepts/ch22-online-joint-coordination.md",
+      "source_sha256": "f6fa6942262b6d7ccfa3c10ecbcd386b72fa27d149b454a1fcf87b6eaf872e45"
+    },
+    "knowledge/concepts/generative-duration-estimation.md": {
+      "path": "locales/en/knowledge/concepts/generative-duration-estimation.md",
+      "source_sha256": "2da1bb94e37e6e87e0a422c4577148ded5031da0d6ab8d1959b7aa931ddabd8d"
+    },
+    "knowledge/concepts/ch24-conditional-weight-generation.md": {
+      "path": "locales/en/knowledge/concepts/ch24-conditional-weight-generation.md",
+      "source_sha256": "66817ec87721586d4df92ba9f7c720a060380d93e63f203fd2aa3ac1ffa8e525"
+    },
+    "knowledge/concepts/ch24-feature-gradient-allocation.md": {
+      "path": "locales/en/knowledge/concepts/ch24-feature-gradient-allocation.md",
+      "source_sha256": "f3e6f0b216dd40fa9bd14aa069ee3af9ff853160bce1edd16cbc74c9d072ac9b"
+    },
+    "knowledge/concepts/ch24-personalized-modulation.md": {
+      "path": "locales/en/knowledge/concepts/ch24-personalized-modulation.md",
+      "source_sha256": "d4efbfee0b943e288e28a0a35641c15ce4cfeb18e8b5d8ab28f75ac568a79cf6"
+    },
+    "knowledge/concepts/ch25-personalized-fusion-decisions.md": {
+      "path": "locales/en/knowledge/concepts/ch25-personalized-fusion-decisions.md",
+      "source_sha256": "4cc9fc12367df5d7e36dea4852b1a7b6e1fb8d0060c8eaf402bc74a287747657"
+    },
+    "knowledge/concepts/ch25-ranking-supervision-alignment.md": {
+      "path": "locales/en/knowledge/concepts/ch25-ranking-supervision-alignment.md",
+      "source_sha256": "0db16cee9aea6190f813717f62e31380f29e4d005fceadaa0bb14bb5173be371"
     }
   }
 }

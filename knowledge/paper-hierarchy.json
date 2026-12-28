@@ -317,50 +317,30 @@
     ],
     "22": [
       {
-        "concept": "ecmm-entire-chain-domains",
+        "concept": "ch22-cross-stage-targets",
         "papers": [
-          "ch22-ecmm"
-        ]
-      },
-      {
-        "concept": "asmol-all-scenario-learning",
-        "papers": [
+          "ch22-ecmm",
           "ch22-asmol"
         ]
       },
       {
-        "concept": "copr-chunk-rank-alignment",
+        "concept": "ch22-downstream-preference-alignment",
         "papers": [
-          "ch22-copr"
-        ]
-      },
-      {
-        "concept": "grace-topk-generalization",
-        "papers": [
+          "ch22-copr",
           "ch22-grace"
         ]
       },
       {
-        "concept": "ranktower-cross-tower-interaction",
+        "concept": "ch22-model-sample-coordination",
         "papers": [
-          "ch22-ranktower"
-        ]
-      },
-      {
-        "concept": "hccp-hybrid-stage-sampling",
-        "papers": [
+          "ch22-ranktower",
           "ch22-hccp"
         ]
       },
       {
-        "concept": "cs3-online-capability-synergy",
+        "concept": "ch22-online-joint-coordination",
         "papers": [
-          "ch22-cs3"
-        ]
-      },
-      {
-        "concept": "unirec-cross-stage-preference",
-        "papers": [
+          "ch22-cs3",
           "ch22-unirec"
         ]
       }
@@ -384,7 +364,12 @@
         "concept": "duration-distribution",
         "papers": [
           "d2q",
-          "egmn",
+          "egmn"
+        ]
+      },
+      {
+        "concept": "generative-duration-estimation",
+        "papers": [
           "generative-regression-duration",
           "flowtime"
         ]
@@ -392,25 +377,20 @@
     ],
     "24": [
       {
-        "concept": "poso-submergence",
+        "concept": "ch24-personalized-modulation",
         "papers": [
-          "ch24-poso"
+          "ch24-poso",
+          "ch24-pepnet"
         ]
       },
       {
-        "concept": "pepnet-gate-nu",
+        "concept": "ch24-conditional-weight-generation",
         "papers": [
           "ch24-apg"
         ]
       },
       {
-        "concept": "appnet-feature-partition",
-        "papers": [
-          "ch24-pepnet"
-        ]
-      },
-      {
-        "concept": "apg-conditional-parameters",
+        "concept": "ch24-feature-gradient-allocation",
         "papers": [
           "ch24-appnet"
         ]
@@ -418,26 +398,16 @@
     ],
     "25": [
       {
-        "concept": "intel-intent-aware-ensemble",
+        "concept": "ch25-personalized-fusion-decisions",
         "papers": [
-          "ch25-intel"
-        ]
-      },
-      {
-        "concept": "umre-monotonic-ensemble",
-        "papers": [
+          "ch25-intel",
           "ch25-umre"
         ]
       },
       {
-        "concept": "emer-request-ranking",
+        "concept": "ch25-ranking-supervision-alignment",
         "papers": [
-          "ch25-emer"
-        ]
-      },
-      {
-        "concept": "harmonrank-rank-consistency",
-        "papers": [
+          "ch25-emer",
           "ch25-harmonrank"
         ]
       }
@@ -450,10 +420,6 @@
           "ch30-rlur",
           "ch30-xmtf",
           "ch30-grade"
-        ],
-        "extraConcepts": [
-          "ch30-mdp-decision-horizon",
-          "ch30-state-action-contract"
         ]
       },
       {

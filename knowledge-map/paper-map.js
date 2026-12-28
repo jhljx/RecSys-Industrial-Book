@@ -66,8 +66,8 @@
     document.getElementById('paper-count').textContent = `${groups.length} 类汇总概念 · ${rows.length} 个代表论文方法`;
     const branches = groups.map(group => {
       const items = group.papers.map(id => node(selected.get(id).method, [], {paperId: id}));
-      for (const id of group.extraConcepts || [])
-        items.push(node(concepts.get(id).title, [], {conceptId: id}));
+      // Only representative papers belong at the leaf level. Supporting concept
+      // cards remain in the concept graph and paper details, never as paper leaves.
       return node(concepts.get(group.concept).title, items, {conceptId: group.concept});
     });
     const tree = node(`第 ${number} 章 · ${chapters.get(number).title}`, branches);

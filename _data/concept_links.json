@@ -439,6 +439,78 @@
     "code": "/knowledge-map/code/ecb1ad2b9ef81156b4f3.html",
     "summary": "学习到的权重反映任务噪声假设与损失形式，不是业务价值。分类与回归推导不同，不应一套系数无差别套用。"
   },
+  "ch22-cross-stage-targets": {
+    "chapter": 22,
+    "pdf": "/ch22 链路一致性建模/第二十二章-链路一致性建模.pdf",
+    "page": 3,
+    "chapter_map": "/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/code/a47936cebb4416964bef.html",
+    "summary": "ECMM以全链路域监督组织学习，ASMOL统一不同场景样本；共同问题是粗排应向哪些样本和目标学习，而非复用某一论文的特定模块。"
+  },
+  "ch22-downstream-preference-alignment": {
+    "chapter": 22,
+    "pdf": "/ch22 链路一致性建模/第二十二章-链路一致性建模.pdf",
+    "page": 8,
+    "chapter_map": "/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/code/d6535fdefa43fedb8ed8.html",
+    "summary": "COPR的分块排序对齐与GRACE的Top-K泛化属于不同实现；宏观决策是如何用下游偏好约束上游排序。"
+  },
+  "ch22-model-sample-coordination": {
+    "chapter": 22,
+    "pdf": "/ch22 链路一致性建模/第二十二章-链路一致性建模.pdf",
+    "page": 14,
+    "chapter_map": "/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/code/92320c18ca9d0c7e26ca.html",
+    "summary": "模型交互与混合阶段采样是互补路线；需区分离线协同收益和在线额外计算代价。"
+  },
+  "ch22-online-joint-coordination": {
+    "chapter": 22,
+    "pdf": "/ch22 链路一致性建模/第二十二章-链路一致性建模.pdf",
+    "page": 22,
+    "chapter_map": "/knowledge/chapters/ch22.html",
+    "code": "/knowledge-map/code/21c126e8eae926603bdb.html",
+    "summary": "CS3侧重在线能力协同，UniRec侧重跨阶段偏好联合建模；二者回应链路局部最优和阶段信息隔离。"
+  },
+  "ch24-conditional-weight-generation": {
+    "chapter": 24,
+    "pdf": "/ch24 个性化网络参数/第二十四章-个性化网络参数.pdf",
+    "page": 6,
+    "chapter_map": "/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "这一分支对应独立的权重生成问题；APG是本章代表，低秩与共享矩阵只是控制成本的实现机制。"
+  },
+  "ch24-feature-gradient-allocation": {
+    "chapter": 24,
+    "pdf": "/ch24 个性化网络参数/第二十四章-个性化网络参数.pdf",
+    "page": 12,
+    "chapter_map": "/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "分支应消费哪些特征、接受哪些梯度是独立宏观问题；APPNet通过自动划分与个性化参数网络实现该决策。"
+  },
+  "ch24-personalized-modulation": {
+    "chapter": 24,
+    "pdf": "/ch24 个性化网络参数/第二十四章-个性化网络参数.pdf",
+    "page": 1,
+    "chapter_map": "/knowledge/chapters/ch24.html",
+    "code": "",
+    "summary": "POSO与PEPNet都保留共享主体并引入条件调制；门控位置、先验来源和多任务结构不同，不能混用论文专属节点。"
+  },
+  "ch25-personalized-fusion-decisions": {
+    "chapter": 25,
+    "pdf": "/ch25 多任务融合/第二十五章-多任务融合.pdf",
+    "page": 12,
+    "chapter_map": "/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/code/6563e250bc929676ce42.html",
+    "summary": "IntEL侧重意图感知的物品级融合，UMRE结合单调分数变换与多目标权衡；共同决策是如何个性化组合目标。"
+  },
+  "ch25-ranking-supervision-alignment": {
+    "chapter": 25,
+    "pdf": "/ch25 多任务融合/第二十五章-多任务融合.pdf",
+    "page": 20,
+    "chapter_map": "/knowledge/chapters/ch25.html",
+    "code": "/knowledge-map/code/4b245a32f54fc4cddd9b.html",
+    "summary": "EMER构造请求级比较与相对满意度监督，HarmonRank关注可微排序和目标间关系；宏观问题是监督与排序评价的一致性。"
+  },
   "ch30-action-collapse-release-control": {
     "chapter": 30,
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
@@ -922,7 +994,7 @@
   "duration-distribution": {
     "chapter": 23,
     "pdf": "/ch23 时长预估建模/第二十三章-时长预估建模.pdf",
-    "page": 37,
+    "page": 35,
     "chapter_map": "/knowledge/chapters/ch23.html",
     "code": "/knowledge-map/code/95a9321cf312ab4b587a.html",
     "summary": "时长目标长尾、截断且受内容长度影响；预测完整分布能表达点估计无法表示的不确定性和不同业务效用。"
@@ -930,7 +1002,7 @@
   "duration-modeling": {
     "chapter": 23,
     "pdf": "/ch23 时长预估建模/第二十三章-时长预估建模.pdf",
-    "page": 2,
+    "page": 25,
     "chapter_map": "/knowledge/chapters/ch23.html",
     "code": "/knowledge-map/code/95a9321cf312ab4b587a.html",
     "summary": "时长目标具有长尾、截断和内容时长依赖，不能直接按普通回归问题处理；阈值二分类、Weighted LR 与离散分桶是不同标签/损失路径，不应把加权二分类当成阈值或分桶的后续步骤。"
@@ -1198,6 +1270,14 @@
     "chapter_map": "/knowledge/chapters/ch09.html",
     "code": "/knowledge-map/code/d1a4228ecb4b77286ff1.html",
     "summary": "生成 token 序列不是最终可展示物品；必须将有效语义 ID 映射回在库物品，并处理多对一重复与查不到物品等异常，才能与传统召回比较。"
+  },
+  "generative-duration-estimation": {
+    "chapter": 23,
+    "pdf": "/ch23 时长预估建模/第二十三章-时长预估建模.pdf",
+    "page": 37,
+    "chapter_map": "/knowledge/chapters/ch23.html",
+    "code": "/knowledge-map/code/83c4f7a40f7410190bcc.html",
+    "summary": "GR采用自回归时长token生成，FlowTime采用连续VAE生成与Flow个性化先验；共同范式是生成式预估，不能仅以时长分布建模替代。"
   },
   "generative-recsys": {
     "chapter": 9,
