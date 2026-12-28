@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "sources": {
+    "ch30 强化学习多任务融合/code/multi_critic.py": {
+      "description": "Independent tabular critics, fusion actions, projected dual updates and explicit finite-policy guardrails for a synthetic two-request environment.",
+      "source_description_sha256": "259486b25972e71b2c2f99ea573306dd80d90d3ef8f02722f1492361fb8f9072"
+    },
+    "ch30 强化学习多任务融合/code/pareto_group.py": {
+      "description": "Two-task minimum-norm gradient coordination, common-descent backtracking, Dirichlet exploration and clipped categorical group-relative updates.",
+      "source_description_sha256": "550da8230271300d42a7363192cad04b274101181a30c4fb2c5ef829ad753f06"
+    },
+    "ch30 强化学习多任务融合/code/reward_mdp.py": {
+      "description": "Reward scaling, conserved delayed credit, true terminal masks, cross-session discounting and censored joins with synthetic feedback.",
+      "source_description_sha256": "710ceb1bffdfa667b003259b984a6f48d277c3e9807ea0d76eea5df97e3e33be"
+    },
+    "ch30 强化学习多任务融合/code/test_mechanisms.py": {
+      "description": "Fifteen mathematical and boundary tests for terminal masks, independent critic targets, dual signs, feasibility, Pareto descent and group exploration.",
+      "source_description_sha256": "5a91150ad95b5cc0ddc15591689ff12464a338f8c30bc31836833b32b0a8381a"
+    },
+    "ch30 强化学习多任务融合/code/verify_all.py": {
+      "description": "Twelve isolated normal and rejected CLI paths with timeout limits, JSON assertions and the mechanism test suite.",
+      "source_description_sha256": "fe9fe0a7908e997801090dabc5e773fe2fbc6c5c4e1098e12bc62240b8fa16c7"
+    }
+  }
+}

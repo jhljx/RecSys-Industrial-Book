@@ -441,6 +441,47 @@
           "ch25-harmonrank"
         ]
       }
+    ],
+    "30": [
+      {
+        "concept": "ch30-sequential-fusion-decisions",
+        "papers": [
+          "ch30-batchrl-mtf",
+          "ch30-rlur",
+          "ch30-xmtf",
+          "ch30-grade"
+        ],
+        "extraConcepts": [
+          "ch30-mdp-decision-horizon",
+          "ch30-state-action-contract"
+        ]
+      },
+      {
+        "concept": "ch30-rl-assisted-model-training",
+        "papers": [
+          "ch30-rmtl",
+          "ch30-smorl"
+        ]
+      },
+      {
+        "concept": "ch30-primary-auxiliary-constraints",
+        "papers": [
+          "ch30-tscac"
+        ]
+      },
+      {
+        "concept": "ch30-pareto-tradeoff-selection",
+        "papers": [
+          "ch30-paperec",
+          "ch30-pantheon"
+        ]
+      },
+      {
+        "concept": "ch30-cascade-policy-cooperation",
+        "papers": [
+          "ch30-unex-rl"
+        ]
+      }
     ]
   }
 }

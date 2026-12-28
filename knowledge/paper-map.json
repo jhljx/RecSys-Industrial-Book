@@ -2205,6 +2205,156 @@
         "ch21-cagrad-average-trust-region",
         "ch21-multi-task-optimization"
       ]
+    },
+    {
+      "id": "ch30-batchrl-mtf",
+      "method": "BatchRL-MTF",
+      "title": "Multi-task fusion via reinforcement learning for long-term user satisfaction in recommender systems",
+      "chapter": 30,
+      "pages": [
+        7,
+        11
+      ],
+      "concepts": [
+        "ch30-sequential-fusion-decisions",
+        "ch30-batchrl-action-support",
+        "ch30-batchrl-exploration-cycle"
+      ]
+    },
+    {
+      "id": "ch30-rmtl",
+      "method": "RMTL",
+      "title": "Multi-task recommendations with reinforcement learning",
+      "chapter": 30,
+      "pages": [
+        11,
+        15
+      ],
+      "concepts": [
+        "ch30-rl-assisted-model-training",
+        "ch30-rmtl-task-critic-weighting"
+      ]
+    },
+    {
+      "id": "ch30-rlur",
+      "method": "RLUR",
+      "title": "Reinforcing user retention in a billion scale short video recommender system",
+      "chapter": 30,
+      "pages": [
+        15,
+        17
+      ],
+      "concepts": [
+        "ch30-sequential-fusion-decisions",
+        "ch30-rlur-cross-session-value",
+        "ch30-rlur-normalization-exploration"
+      ]
+    },
+    {
+      "id": "ch30-tscac",
+      "method": "TSCAC",
+      "title": "Two-stage constrained actor-critic for short video recommendation",
+      "chapter": 30,
+      "pages": [
+        17,
+        21
+      ],
+      "concepts": [
+        "ch30-primary-auxiliary-constraints",
+        "ch30-tscac-auxiliary-policy-anchor",
+        "ch30-separate-critic-value-contract"
+      ]
+    },
+    {
+      "id": "ch30-xmtf",
+      "method": "xMTF",
+      "title": "xmtf: A formula-free model for reinforcement-learning-based multi-task fusion in recommender systems",
+      "chapter": 30,
+      "pages": [
+        21,
+        25
+      ],
+      "concepts": [
+        "ch30-sequential-fusion-decisions",
+        "ch30-xmtf-monotonic-fusion",
+        "ch30-xmtf-lowdim-hybrid"
+      ]
+    },
+    {
+      "id": "ch30-paperec",
+      "method": "PAPERec",
+      "title": "Personalized approximate pareto-efficient recommendation",
+      "chapter": 30,
+      "pages": [
+        26,
+        30
+      ],
+      "concepts": [
+        "ch30-pareto-tradeoff-selection",
+        "ch30-paperec-position-weights",
+        "ch30-pareto-stationarity-boundary"
+      ]
+    },
+    {
+      "id": "ch30-pantheon",
+      "method": "Pantheon",
+      "title": "Pantheon: Personalized multi-objective ensemble sort via iterative pareto policy optimization",
+      "chapter": 30,
+      "pages": [
+        30,
+        33
+      ],
+      "concepts": [
+        "ch30-pareto-tradeoff-selection",
+        "ch30-pantheon-representation-fusion",
+        "ch30-pantheon-iterative-pareto-search"
+      ]
+    },
+    {
+      "id": "ch30-smorl",
+      "method": "SMORL",
+      "title": "Choosing the best of both worlds: Diverse and novel recommendations through multi-objective reinforcement learning",
+      "chapter": 30,
+      "pages": [
+        34,
+        36
+      ],
+      "concepts": [
+        "ch30-rl-assisted-model-training",
+        "ch30-smorl-training-regularizer",
+        "ch30-smorl-diversity-novelty-proxies"
+      ]
+    },
+    {
+      "id": "ch30-grade",
+      "method": "GRADE",
+      "title": "GRADE: Personalized Multi-Task Fusion via Group-relative Reinforcement Learning with Adaptive Dirichlet Exploration",
+      "chapter": 30,
+      "pages": [
+        36,
+        40
+      ],
+      "concepts": [
+        "ch30-sequential-fusion-decisions",
+        "ch30-grade-group-relative-update",
+        "ch30-grade-dirichlet-exploration",
+        "ch30-grade-composite-reward"
+      ]
+    },
+    {
+      "id": "ch30-unex-rl",
+      "method": "UNEX-RL",
+      "title": "Unex-rl: reinforcing long-term rewards in multi-stage recommender systems with unidirectional execution",
+      "chapter": 30,
+      "pages": [
+        40,
+        43
+      ],
+      "concepts": [
+        "ch30-cascade-policy-cooperation",
+        "ch30-unex-cascade-replay",
+        "ch30-unex-gradient-reward-variance"
+      ]
     }
   ]
 }

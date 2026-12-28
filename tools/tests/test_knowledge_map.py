@@ -236,7 +236,9 @@ class KnowledgeMapTest(unittest.TestCase):
             data = build_knowledge_map.build()
             self.assertEqual([23], data["groups"][-1]["chapters"])
             self.assertEqual("additional", next(row["group"] for row in data["chapters"] if row["number"] == 23))
-            self.assertEqual([19, 20, 28], data["groups"][-2]["chapters"])
+            self.assertEqual([number for key, _, _, numbers in build_knowledge_map.GROUPS
+                              if key == "frontiers" for number in numbers],
+                             data["groups"][-2]["chapters"])
 
     def test_committed_data_matches_generator(self) -> None:
         result = subprocess.run([sys.executable, str(ROOT / "tools/build_knowledge_map.py")], capture_output=True, text=True, check=True)

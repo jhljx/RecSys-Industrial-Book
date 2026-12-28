@@ -506,7 +506,8 @@
           "chapters": [
             22,
             23,
-            28
+            28,
+            30
           ],
           "concepts": [
             "consistency-modeling",
@@ -522,17 +523,63 @@
             "d2co-noise",
             "d2q-deconfounding",
             "flowtime-personal-prior",
-            "tpm-progressive-regression"
+            "tpm-progressive-regression",
+            "ch30-sequential-fusion-decisions",
+            "ch30-rl-assisted-model-training",
+            "ch30-primary-auxiliary-constraints",
+            "ch30-pareto-tradeoff-selection",
+            "ch30-cascade-policy-cooperation",
+            "ch30-reward-value-alignment",
+            "ch30-stable-fusion-operations",
+            "ch30-mdp-decision-horizon",
+            "ch30-state-action-contract",
+            "ch30-reward-horizon-contract",
+            "ch30-reward-scalarization-contract",
+            "ch30-sparse-credit-assignment",
+            "ch30-batchrl-action-support",
+            "ch30-batchrl-exploration-cycle",
+            "ch30-rmtl-task-critic-weighting",
+            "ch30-rlur-cross-session-value",
+            "ch30-rlur-normalization-exploration",
+            "ch30-tscac-auxiliary-policy-anchor",
+            "ch30-separate-critic-value-contract",
+            "ch30-xmtf-monotonic-fusion",
+            "ch30-xmtf-lowdim-hybrid",
+            "ch30-pareto-stationarity-boundary",
+            "ch30-paperec-position-weights",
+            "ch30-pantheon-representation-fusion",
+            "ch30-pantheon-iterative-pareto-search",
+            "ch30-smorl-training-regularizer",
+            "ch30-smorl-diversity-novelty-proxies",
+            "ch30-grade-group-relative-update",
+            "ch30-grade-dirichlet-exploration",
+            "ch30-grade-composite-reward",
+            "ch30-unex-cascade-replay",
+            "ch30-unex-gradient-reward-variance",
+            "ch30-session-join-terminal-integrity",
+            "ch30-action-collapse-release-control",
+            "ch30-critic-ranking-reliability"
           ],
-          "reading": "ch22 PDF 2-37；ch23 PDF 2-46；ch28 PDF 3-18",
-          "deliverable": "时长标签方案与安全探索决策表",
+          "reading": "ch22 PDF 2-37；ch23 PDF 2-46；ch28 PDF 3-18；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）",
+          "deliverable": "时长标签方案与安全探索决策表；第30章35张概念卡的作用位置与检查清单、10种方法的接口对照、固定融合/监督动态融合/RL的验证计划，以及伪终止与动作坍缩两条故障处理设计",
           "acceptance": [
             "处理长尾分布、校准和异常值",
-            "规则或 bandit 足够时不引入 RL"
+            "规则或 bandit 足够时不引入 RL",
+            "覆盖全部宏观问题与机制卡，正确区分RMTL/SMORL训练改进和直接融合策略。",
+            "对齐请求、Session与跨Session回访窗口；分清奖励权重、融合权重及TSCAC主辅收益约束。",
+            "明确xMTF单调损失的软约束、PAPERec梯度奖励与Pantheon规则IPPO的差异。",
+            "解释GRADE的预训练、组内优势、Dirichlet浓度和复合奖励；验证近零组方差与先验奖励偏差。",
+            "修改上游动作后检查UNEX-RL下游观测重建，区分CIC前向和SG反向控制。",
+            "检查拼接完整率、final比例、Critic排序和分群动作；列出版本、超时、过载回退及回滚条件。"
           ],
           "questions": [
             "时长标签为何不能只做普通回归？",
-            "采用 RL 的必要条件和停止条件是什么？"
+            "采用 RL 的必要条件和停止条件是什么？",
+            "为什么RMTL和SMORL不能被当作线上融合权重Actor？",
+            "为什么RLUR要在Session边界折扣，回访时间为什么是成本？",
+            "xMTF低维外层与高维内层如何分工，软单调损失能保证什么？",
+            "主辅约束、Pareto选解和GRADE组内比较分别适合什么问题？",
+            "拼接故障怎样经Critic和Actor传导为动作偏移，UNEX-RL为什么不能沿用旧下游观测？"
           ]
         },
         {
@@ -564,7 +611,8 @@
             23,
             24,
             25,
-            28
+            28,
+            30
           ],
           "concepts": [
             "recsys-funnel",
@@ -599,18 +647,58 @@
             "ch21-star-domain-state",
             "ch21-stem-forward-backward",
             "ch21-task-token-attention",
-            "ch21-uncertainty-loss-weight"
+            "ch21-uncertainty-loss-weight",
+            "ch30-sequential-fusion-decisions",
+            "ch30-rl-assisted-model-training",
+            "ch30-primary-auxiliary-constraints",
+            "ch30-pareto-tradeoff-selection",
+            "ch30-cascade-policy-cooperation",
+            "ch30-reward-value-alignment",
+            "ch30-stable-fusion-operations",
+            "ch30-mdp-decision-horizon",
+            "ch30-state-action-contract",
+            "ch30-reward-horizon-contract",
+            "ch30-reward-scalarization-contract",
+            "ch30-sparse-credit-assignment",
+            "ch30-batchrl-action-support",
+            "ch30-batchrl-exploration-cycle",
+            "ch30-rmtl-task-critic-weighting",
+            "ch30-rlur-cross-session-value",
+            "ch30-rlur-normalization-exploration",
+            "ch30-tscac-auxiliary-policy-anchor",
+            "ch30-separate-critic-value-contract",
+            "ch30-xmtf-monotonic-fusion",
+            "ch30-xmtf-lowdim-hybrid",
+            "ch30-pareto-stationarity-boundary",
+            "ch30-paperec-position-weights",
+            "ch30-pantheon-representation-fusion",
+            "ch30-pantheon-iterative-pareto-search",
+            "ch30-smorl-training-regularizer",
+            "ch30-smorl-diversity-novelty-proxies",
+            "ch30-grade-group-relative-update",
+            "ch30-grade-dirichlet-exploration",
+            "ch30-grade-composite-reward",
+            "ch30-unex-cascade-replay",
+            "ch30-unex-gradient-reward-variance",
+            "ch30-session-join-terminal-integrity",
+            "ch30-action-collapse-release-control",
+            "ch30-critic-ranking-reliability"
           ],
-          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）",
-          "deliverable": "可运行的端到端设计、两条故障路径和复盘",
+          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）",
+          "deliverable": "可运行的端到端设计、两条故障路径和复盘；附第30章全部35张卡的选型证据与方法定位索引，至少覆盖一种融合策略及一种训练或级联扩展，纳入奖励成熟、伪终止、价值偏差和动作坍缩的迁移检查",
           "acceptance": [
             "第三方可按文档复现",
             "结论可追溯到 PDF、配置或输出",
-            "在新业务场景完成迁移设计"
+            "在新业务场景完成迁移设计",
+            "完整纳入第30章宏观与机制概念，复用原毕业项目证据链并准确注明PDF阅读页。",
+            "区分训练改进、融合决策、主辅约束、Pareto选解与级联协作；至少对选定方案建立非RL强基线及可证伪验收。",
+            "把奖励窗口、行为支持、候选和参数版本、服务预算、故障回退与回滚写入迁移设计，不能以训练收敛替代真实业务收益。"
           ],
           "questions": [
             "系统最危险的单点假设是什么？",
-            "如果 QPS 翻倍，先失效的环节和证据是什么？"
+            "如果 QPS 翻倍，先失效的环节和证据是什么？",
+            "换业务后，第30章哪一种动作接口或反馈窗口假设最先失效？",
+            "若final比例异常或Critic价值排序失真，怎样保护服务并判断策略晋升是否可信？"
           ]
         }
       ]
@@ -1126,22 +1214,74 @@
           "week": 11,
           "title": "强化学习与安全探索",
           "chapters": [
-            28
+            28,
+            30
           ],
           "concepts": [
             "exploration",
             "safe-exploration",
-            "rl-recsys"
+            "rl-recsys",
+            "ch30-sequential-fusion-decisions",
+            "ch30-rl-assisted-model-training",
+            "ch30-primary-auxiliary-constraints",
+            "ch30-pareto-tradeoff-selection",
+            "ch30-cascade-policy-cooperation",
+            "ch30-reward-value-alignment",
+            "ch30-stable-fusion-operations",
+            "ch30-mdp-decision-horizon",
+            "ch30-state-action-contract",
+            "ch30-reward-horizon-contract",
+            "ch30-reward-scalarization-contract",
+            "ch30-sparse-credit-assignment",
+            "ch30-batchrl-action-support",
+            "ch30-batchrl-exploration-cycle",
+            "ch30-rmtl-task-critic-weighting",
+            "ch30-rlur-cross-session-value",
+            "ch30-rlur-normalization-exploration",
+            "ch30-tscac-auxiliary-policy-anchor",
+            "ch30-separate-critic-value-contract",
+            "ch30-xmtf-monotonic-fusion",
+            "ch30-xmtf-lowdim-hybrid",
+            "ch30-pareto-stationarity-boundary",
+            "ch30-paperec-position-weights",
+            "ch30-pantheon-representation-fusion",
+            "ch30-pantheon-iterative-pareto-search",
+            "ch30-smorl-training-regularizer",
+            "ch30-smorl-diversity-novelty-proxies",
+            "ch30-grade-group-relative-update",
+            "ch30-grade-dirichlet-exploration",
+            "ch30-grade-composite-reward",
+            "ch30-unex-cascade-replay",
+            "ch30-unex-gradient-reward-variance",
+            "ch30-session-join-terminal-integrity",
+            "ch30-action-collapse-release-control",
+            "ch30-critic-ranking-reliability"
           ],
-          "reading": "ch28 PDF 3-18",
-          "deliverable": "MDP 定义、非 RL 基线和安全评估",
+          "reading": "ch28 PDF 3-18；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）",
+          "deliverable": "MDP 定义、非 RL 基线和安全评估；第30章35张卡的可证伪假设矩阵与10种方法的同预算消融，覆盖奖励窗口、主辅约束、Pareto理论边界、组相对策略和级联回放；给出迁移与故障实验设计",
           "acceptance": [
             "定义状态、动作、奖励、终止和行为策略",
-            "离线评估不可信时不宣称可上线"
+            "离线评估不可信时不宣称可上线",
+            "覆盖35张卡、16个小节和10篇方法，按作用对象比较强基线，控制候选、特征、标签窗口、容量和服务预算。",
+            "分别验证RMTL动态损失权重与SMORL训练正则的收益，报告服务分支、校准和多目标表现。",
+            "对照BatchRL-MTF行为支持和在线探索、RLUR双价值与跨Session折扣；说明日志支持和延迟截尾假设。",
+            "用辅助收益与违反率验收TSCAC，不把KL代理当作业务可行性；验证多Critic可加条件。",
+            "消融xMTF单调损失及内外层迁移；区分Pareto驻点、局部正权重最优和线上收益。",
+            "比较PAPERec梯度策略与Pantheon评估规则搜索，并控制分数校准和模型版本。",
+            "消融GRADE组相对优势、参考约束、浓度与三类奖励，报告近零组方差、密度比和真实指标偏差。",
+            "分别消融UNEX-RL的CIC、SG和CQR，检验候选可恢复、前向一致及条件奖励变换的偏好边界。",
+            "注入伪终止、价值排序误差和动作坍缩，报告分群置信区间、容量假设、停止条件与回滚。"
           ],
           "questions": [
             "问题为何必须是序列决策？",
-            "探索预算和安全下界如何设定？"
+            "探索预算和安全下界如何设定？",
+            "日志顺序MDP怎样与动作改变环境的假设区分，如何证伪训练层改进的长期价值解释？",
+            "如何评价跨Session未成熟回访标签和行为支持不足对RLUR/BatchRL-MTF的影响？",
+            "多Critic线性可加需要什么条件，TSCAC的代理约束与真实约束如何分别验收？",
+            "如何反例验证xMTF软单调损失和可加表达的边界？",
+            "PAPERec梯度驻点与Pantheon正权重局部最优为何都不能证明线上全目标改善？",
+            "GRADE的同请求奖励比较是否足以支持Session长期回报结论？",
+            "CIC前向重建与SG梯度截断解决的是什么不同问题，CQR会否改变跨群体价值取舍？"
           ]
         },
         {
@@ -1173,7 +1313,8 @@
             23,
             24,
             25,
-            28
+            28,
+            30
           ],
           "concepts": [
             "offline-online-evaluation",
@@ -1208,18 +1349,58 @@
             "ch21-star-domain-state",
             "ch21-stem-forward-backward",
             "ch21-task-token-attention",
-            "ch21-uncertainty-loss-weight"
+            "ch21-uncertainty-loss-weight",
+            "ch30-sequential-fusion-decisions",
+            "ch30-rl-assisted-model-training",
+            "ch30-primary-auxiliary-constraints",
+            "ch30-pareto-tradeoff-selection",
+            "ch30-cascade-policy-cooperation",
+            "ch30-reward-value-alignment",
+            "ch30-stable-fusion-operations",
+            "ch30-mdp-decision-horizon",
+            "ch30-state-action-contract",
+            "ch30-reward-horizon-contract",
+            "ch30-reward-scalarization-contract",
+            "ch30-sparse-credit-assignment",
+            "ch30-batchrl-action-support",
+            "ch30-batchrl-exploration-cycle",
+            "ch30-rmtl-task-critic-weighting",
+            "ch30-rlur-cross-session-value",
+            "ch30-rlur-normalization-exploration",
+            "ch30-tscac-auxiliary-policy-anchor",
+            "ch30-separate-critic-value-contract",
+            "ch30-xmtf-monotonic-fusion",
+            "ch30-xmtf-lowdim-hybrid",
+            "ch30-pareto-stationarity-boundary",
+            "ch30-paperec-position-weights",
+            "ch30-pantheon-representation-fusion",
+            "ch30-pantheon-iterative-pareto-search",
+            "ch30-smorl-training-regularizer",
+            "ch30-smorl-diversity-novelty-proxies",
+            "ch30-grade-group-relative-update",
+            "ch30-grade-dirichlet-exploration",
+            "ch30-grade-composite-reward",
+            "ch30-unex-cascade-replay",
+            "ch30-unex-gradient-reward-variance",
+            "ch30-session-join-terminal-integrity",
+            "ch30-action-collapse-release-control",
+            "ch30-critic-ranking-reliability"
           ],
-          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）",
-          "deliverable": "论文式报告、复现实验包、失败案例与上线边界",
+          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）",
+          "deliverable": "论文式报告、复现实验包、失败案例与上线边界；附第30章全部35张卡的选型证据与方法定位索引，至少覆盖一种融合策略及一种训练或级联扩展，纳入奖励成熟、伪终止、价值偏差和动作坍缩的迁移检查",
           "acceptance": [
             "第三方可复现且结论有置信区间",
             "本书依据、实验发现和推断分开",
-            "在新数据分布上完成迁移测试"
+            "在新数据分布上完成迁移测试",
+            "完整纳入第30章宏观与机制概念，复用原毕业项目证据链并准确注明PDF阅读页。",
+            "区分训练改进、融合决策、主辅约束、Pareto选解与级联协作；至少对选定方案建立非RL强基线及可证伪验收。",
+            "把奖励窗口、行为支持、候选和参数版本、服务预算、故障回退与回滚写入迁移设计，不能以训练收敛替代真实业务收益。"
           ],
           "questions": [
             "哪项结论对数据分布变化最敏感？",
-            "失败结果如何改变原假设？"
+            "失败结果如何改变原假设？",
+            "换业务后，第30章哪一种动作接口或反馈窗口假设最先失效？",
+            "若final比例异常或Critic价值排序失真，怎样保护服务并判断策略晋升是否可信？"
           ]
         }
       ]

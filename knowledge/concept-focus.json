@@ -83,6 +83,15 @@
       "apg-conditional-parameters",
       "pepnet-gate-nu",
       "appnet-feature-partition"
+    ],
+    "30": [
+      "ch30-sequential-fusion-decisions",
+      "ch30-rl-assisted-model-training",
+      "ch30-reward-value-alignment",
+      "ch30-primary-auxiliary-constraints",
+      "ch30-pareto-tradeoff-selection",
+      "ch30-cascade-policy-cooperation",
+      "ch30-stable-fusion-operations"
     ]
   }
 }

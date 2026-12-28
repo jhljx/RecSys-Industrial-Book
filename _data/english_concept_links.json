@@ -439,6 +439,286 @@
     "code": "/knowledge-map/en/code/ecb1ad2b9ef81156b4f3.html",
     "summary": "Learned weights reflect task-noise assumptions and loss forms, not business value. Classification and regression have different derivations; do not apply one coefficient formula indiscriminately."
   },
+  "ch30-action-collapse-release-control": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 39,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "Rapid feedback between real-time training and inference can amplify distribution anomalies. Interpret declining action entropy together with cohort returns, exploration coverage, and sample anomalies; it alone does not establish successful convergence."
+  },
+  "ch30-batchrl-action-support": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "In BatchRL-MTF, a CVAE generates candidates near the historical distribution, a perturbation network provides local improvement, and the minimum of two Q estimates mitigates overestimation. These mechanisms cannot supply feedback for completely unsupported actions."
+  },
+  "ch30-batchrl-exploration-cycle": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "Random exploration broadens coverage, while local noise refines the current policy. BatchRL-MTF uses daily updates and recent trajectories: this is a specific separation of training and serving, rather than a universal refresh schedule."
+  },
+  "ch30-cascade-policy-cooperation": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 36,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "The defining issue is that candidates and observations change with upstream actions. UNEX-RL reconstructs the pipeline in order to maintain the relationship between training and execution; a shared reward supplies a common objective but cannot repair inconsistent replay on its own."
+  },
+  "ch30-critic-ranking-reliability": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 39,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "A converged critic loss can coexist with systematic errors in action ranking, causing the actor to follow incorrect value signals. Reducing training variance does not eliminate value bias."
+  },
+  "ch30-grade-composite-reward": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 33,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "GRADE uses priors to supplement sparse feedback and a soft format reward to discourage polarization. In this design, GPM relevance uses predicted scores; not every post component is an actual user label."
+  },
+  "ch30-grade-dirichlet-exploration": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 33,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/fea4b0bb55f762bbb0a5.html",
+    "summary": "The Dirichlet distribution matches the geometry of weights, and concentration controls exploration. Having the policy output as its mean does not make every sample close to that output or prevent near-single-objective extremes at low concentration."
+  },
+  "ch30-grade-group-relative-update": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 33,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/fea4b0bb55f762bbb0a5.html",
+    "summary": "GRADE starts with multiobjective LambdaLoss pretraining and then uses GRPO fine-tuning. Group comparison removes the need for an additional critic, but does not establish accurate estimation of session or cross-session returns."
+  },
+  "ch30-mdp-decision-horizon": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "Request-level actions need not imply request-level objectives: the same weight decision may be evaluated by session or cross-session returns. Specify both where actions take effect and what termination means."
+  },
+  "ch30-pantheon-iterative-pareto-search": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 28,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/fea4b0bb55f762bbb0a5.html",
+    "summary": "Pantheon’s IPPO is an evaluation-driven rule search, rather than a clipped PPO objective or an actor–critic policy network. A local-optimum result for strictly positive weights does not guarantee that one training run finds a better online Pareto solution."
+  },
+  "ch30-pantheon-representation-fusion": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 28,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "Pantheon avoids the information compression of pXTR-only inputs by using high-dimensional representations. Its unified score enters multiple task losses; it is not a separately calibrated probability for every behavior."
+  },
+  "ch30-paperec-position-weights": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/fea4b0bb55f762bbb0a5.html",
+    "summary": "PAPERec alternates updates to the weight policy and single-objective models. Weights affect both training losses and online score fusion. The reward emphasizes gradient balance rather than directly measuring post-hoc user benefit."
+  },
+  "ch30-pareto-stationarity-boundary": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 24,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/fea4b0bb55f762bbb0a5.html",
+    "summary": "A zero weighted gradient is a first-order multiobjective balance condition. In nonconvex problems, it neither guarantees global Pareto optimality nor implies that every online objective improves."
+  },
+  "ch30-pareto-tradeoff-selection": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 23,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/fea4b0bb55f762bbb0a5.html",
+    "summary": "PAPERec combines personalized weights with gradient coordination. Pantheon iteratively searches training weights by comparing base and reference models on multiple objectives. They share a selection problem, but use a user/position-level policy and model-iteration rule search respectively."
+  },
+  "ch30-primary-auxiliary-constraints": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "When primary and auxiliary roles are clear, constraints express business intent more directly than fixed weighting. TSCAC uses auxiliary policies to limit primary-policy deviation; policy proximity must still be evaluated alongside actual auxiliary returns."
+  },
+  "ch30-reward-horizon-contract": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/451118a4217870975cc6.html",
+    "summary": "Cumulative session feedback and cross-session return visits cover different horizons. Immediate feedback provides dense supervision but cannot be equated directly with long-term satisfaction."
+  },
+  "ch30-reward-scalarization-contract": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/451118a4217870975cc6.html",
+    "summary": "Reward weights and ranking-fusion weights are distinct variables: the former define the value sought by the policy, while the latter control candidate ranking. Soft penalties do not guarantee return floors."
+  },
+  "ch30-reward-value-alignment": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/451118a4217870975cc6.html",
+    "summary": "Scalarization defines the training interface and cumulative return aggregates over time; neither automatically aligns proxies with user satisfaction. Define real value and observation windows before choosing normalization, auxiliary rewards, or constraints."
+  },
+  "ch30-rl-assisted-model-training": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "RMTL uses task critics to adjust BCE training weights. SMORL regularizes a sequence encoder with multiobjective Q-learning. These training improvements require separate selection criteria from methods that directly generate online fusion weights."
+  },
+  "ch30-rlur-cross-session-value": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "RLUR seeks to shorten the interval between leaving and returning. Discounting is one within sessions and applies across sessions. Separate retention and immediate critics avoid treating time costs and behavioral benefits as rewards with the same optimization direction."
+  },
+  "ch30-rlur-normalization-exploration": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 14,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "Normalization addresses differences in user cost scales; RND addresses state coverage. Both are auxiliary mechanisms: predicted reference times and novel states do not themselves measure satisfaction."
+  },
+  "ch30-rmtl-task-critic-weighting": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 10,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "RMTL’s actor outputs task predictions, while critics provide dynamic loss weights during training. A transition to the next logged sample has different semantics from an online fusion action changing the user environment."
+  },
+  "ch30-separate-critic-value-contract": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 16,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "True values are linearly additive under the same policy, discounting and termination, with fixed linear reward weights. Approximate multiple critics and a single critic can nevertheless have different errors."
+  },
+  "ch30-sequential-fusion-decisions": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "Choose the time scale before the action representation. BatchRL-MTF emphasizes session-level returns, RLUR extends to cross-session return visits, xMTF expands the fusion function, and GRADE uses group-relative comparison. Their shared fusion problem has different training and value-signal boundaries."
+  },
+  "ch30-session-join-terminal-integrity": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 39,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "Join failures increase the final-sample rate, change value targets, and drive action-distribution drift. The terminal-sample rate is a training-data quality signal."
+  },
+  "ch30-smorl-diversity-novelty-proxies": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 31,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "SMORL measures diversity relative to the most recently clicked item and novelty from the popularity of the top-1 predicted item. Neither directly measures whether the user has seen the content or the experience of an entire list."
+  },
+  "ch30-smorl-training-regularizer": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 31,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "SMORL’s RL training branch incorporates accuracy, diversity, and novelty objectives. Online top-k results come from the self-supervised branch, rather than an added RL actor for fusion weights."
+  },
+  "ch30-sparse-credit-assignment": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "Cumulative returns propagate future information but cannot uniquely identify each action’s causal contribution. Auxiliary rewards increase density and may also change the optimization direction."
+  },
+  "ch30-stable-fusion-operations": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 39,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "The final-sample rate, critic errors, and action collapse can trigger a chain of drift. Release evaluation must follow the data-to-policy pipeline rather than relying only on training loss or average reward."
+  },
+  "ch30-state-action-contract": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "Weight vectors, nonlinear function parameters, task predictions, and training-loss weights have different interfaces. More action dimensions raise exploration and serving costs; start with the smallest effective control space."
+  },
+  "ch30-tscac-auxiliary-policy-anchor": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 16,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/e55a72b5a4be877e78c9.html",
+    "summary": "TSCAC uses KL constraints for stochastic policies and action similarity in its deterministic extension. The chapter’s basic request-level action is a recommended video; it should not be described as necessarily producing fusion coefficients."
+  },
+  "ch30-unex-cascade-replay": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 36,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "UNEX-RL’s CIC addresses replay observation dependencies and cascade effects together. Reusing historical downstream observations after regenerating upstream actions mismatches actions and the environment."
+  },
+  "ch30-unex-gradient-reward-variance": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 36,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "/knowledge-map/en/code/451118a4217870975cc6.html",
+    "summary": "UNEX-RL’s SG changes the backward path, while CQR changes reward scales. They control gradient and reward variance respectively; neither should be described as complete causal attribution through the cascade."
+  },
+  "ch30-xmtf-lowdim-hybrid": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 19,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "xMTF lets an actor search a few outer parameters per task, then trains the inner layer from pairwise relationships in the complete fusion ranking. Transfer labels come from model rankings, rather than new user feedback."
+  },
+  "ch30-xmtf-monotonic-fusion": {
+    "chapter": 30,
+    "pdf": "/editions/en/ch30.pdf",
+    "page": 19,
+    "chapter_map": "/locales/en/knowledge/chapters/ch30.html",
+    "code": "",
+    "summary": "xMTF learns nonlinear univariate transformations through MFC and penalizes order violations with a pairwise loss. This is a soft training constraint, not a strict architectural guarantee of global monotonicity."
+  },
   "cofars-context-prototype-search": {
     "chapter": 20,
     "pdf": "/editions/en/ch20.pdf",

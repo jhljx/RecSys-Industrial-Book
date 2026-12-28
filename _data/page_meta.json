@@ -119,6 +119,14 @@
     "title": "ch25 多任务融合 — 代码示例｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
     "description": "ch25 多任务融合 — 代码示例：本目录对应教材第 25 章，按方法演进组织 7 组可运行示例：人工公式、自动寻参、学习式融合与排序学习，以及 IntEL、UMRE、EMER、HarmonRank 四篇论文的方法模块。代码使用 PyTorch 和小规模 MOCK 合成请求日志，用于检查关键结构、损失和梯度路径；不声…"
   },
+  "ch30 强化学习多任务融合/code/README.en.md": {
+    "title": "Chapter 30: reinforcement learning for multi-task fusion｜推荐系统：工业架构与核心算法",
+    "description": "Chapter 30: reinforcement learning for multi-task fusion：Three CPU-only examples teach modeling and optimization mechanics with MOCK synthetic data. They are…"
+  },
+  "ch30 强化学习多任务融合/code/README.md": {
+    "title": "第30章：强化学习多任务融合教学代码｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "第30章：强化学习多任务融合教学代码：三个独立、CPU 可运行的示例将建模、价值估计与策略更新串联起来。全部反馈、状态、预测分数和用户偏好均为 MOCK 合成数据。这些是机制教学与参数实验，不是论文复现，也不提供线上效果结论。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩…"
+  },
   "docs/agent-guide.md": {
     "title": "Agent 使用指南｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
     "description": "Agent 使用指南：本仓库把发布 PDF 作为权威正文，把 knowledge/ 作为导航层，把命令行工具和 Skills 作为工作流层。无需 MCP、数据库或云端知识库。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已…"
@@ -145,7 +153,7 @@
   },
   "evals/README.md": {
     "title": "检索与引用评测｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 阅读依据、教学代码与学习指南",
-    "description": "检索与引用评测：retrieval.jsonl 当前含 101 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程…"
+    "description": "检索与引用评测：retrieval.jsonl 当前含 106 条中英文高频查询。每条指定允许命中的章节；评测同时报告 Hit@1、Recall@5 和 PDF 页码引用有效性。题目数以文件实际记录为准，新增题目后同步更新本文。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程…"
   },
   "evals/usability.md": {
     "title": "AI-native 可用性评测｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
@@ -161,7 +169,7 @@
   },
   "knowledge/chapters/README.md": {
     "title": "章节知识地图｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 阅读依据、教学代码与学习指南",
-    "description": "章节知识地图：这里按发布的 25 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+    "description": "章节知识地图：这里按发布的 26 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
   },
   "knowledge/chapters/ch00.md": {
     "title": "第 0 章前言阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
@@ -262,6 +270,10 @@
   "knowledge/chapters/ch28.md": {
     "title": "第 28 章强化学习推荐场景阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 与章节学习指南",
     "description": "第 28 章《强化学习推荐场景》阅读地图：28.1 流量分配、28.2 降级优化、28.3 多任务融合 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出…"
+  },
+  "knowledge/chapters/ch30.md": {
+    "title": "第 30 章强化学习多任务融合阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 与章节学习指南",
+    "description": "第 30 章《强化学习多任务融合》阅读地图：30.1 RL 多目标融合建模、30.2 多目标 Reward 设计、30.3 基于强化学习的多任务融合方法 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码…"
   },
   "knowledge/concepts/ab-experiment.md": {
     "title": "A/B 实验｜第 3 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
@@ -482,6 +494,146 @@
   "knowledge/concepts/ch21-uncertainty-loss-weight.md": {
     "title": "同方差不确定性任务权重｜第 21 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
     "description": "同方差不确定性任务权重：学习到的权重反映任务噪声假设与损失形式，不是业务价值。分类与回归推导不同，不应一套系数无差别套用。 阅读第 21 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别…"
+  },
+  "knowledge/concepts/ch30-action-collapse-release-control.md": {
+    "title": "动作坍缩监控与策略更新控制｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "动作坍缩监控与策略更新控制：实时训练与实时推断的快速反馈可能放大分布异常。动作熵下降需结合分群收益、探索覆盖和样本异常判断，不能直接解释为成功收敛。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
+  },
+  "knowledge/concepts/ch30-batchrl-action-support.md": {
+    "title": "离线融合策略的行为支持约束｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "离线融合策略的行为支持约束：BatchRL-MTF的CVAE负责生成历史分布附近的候选，扰动网络提供局部改善，双Q取较小值缓解过估计。三者不能补足完全未覆盖的动作反馈。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PD…"
+  },
+  "knowledge/concepts/ch30-batchrl-exploration-cycle.md": {
+    "title": "离线策略与在线探索的数据闭环｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "离线策略与在线探索的数据闭环：随机探索扩展覆盖，局部噪声细化已有策略；BatchRL-MTF采用天级更新和近期轨迹训练，是一种训练与服务分离的具体方案，不能照搬为通用更新频率。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发…"
+  },
+  "knowledge/concepts/ch30-cascade-policy-cooperation.md": {
+    "title": "单向候选链路的策略协作｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "单向候选链路的策略协作：多阶段协作的核心是候选与观测随上游动作变化，而非增加智能体数量。UNEX-RL通过按顺序重建链路保持训练与执行关系；共享奖励只提供共同目标，不能单独修复回放不一致。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航…"
+  },
+  "knowledge/concepts/ch30-critic-ranking-reliability.md": {
+    "title": "Critic价值排序与策略误导诊断｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "Critic价值排序与策略误导诊断：Critic损失收敛仍可能存在系统性动作排序偏差，Actor会沿错误价值信号更新；降低训练方差不等于消除价值偏差。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依…"
+  },
+  "knowledge/concepts/ch30-grade-composite-reward.md": {
+    "title": "反馈、模型先验与格式奖励分工｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "反馈、模型先验与格式奖励分工：GRADE利用先验补足稀疏反馈、格式软奖励限制极化；GPM相关性在该设计中使用预估分数，不能把全部post分量统一称为真实用户标签。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页…"
+  },
+  "knowledge/concepts/ch30-grade-dirichlet-exploration.md": {
+    "title": "单纯形动作的Dirichlet探索｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "单纯形动作的Dirichlet探索：Dirichlet符合权重几何约束，浓度控制探索强度；均值等于策略输出不表示每个样本都接近它，也不阻止低浓度时接近单目标极端。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页…"
+  },
+  "knowledge/concepts/ch30-grade-group-relative-update.md": {
+    "title": "请求内组相对优势与受限策略更新｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "请求内组相对优势与受限策略更新：GRADE先用多目标LambdaLoss预训练，再用GRPO微调；组比较避免额外Critic，但不能因此宣称已准确估计Session或跨Session长期回报。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节…"
+  },
+  "knowledge/concepts/ch30-mdp-decision-horizon.md": {
+    "title": "融合MDP的决策位置与时间尺度｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "融合MDP的决策位置与时间尺度：请求级动作不等于请求级优化目标；同一次权重决策可以按Session或跨Session回报评价。动作作用位置和终止语义必须同时给出。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页…"
+  },
+  "knowledge/concepts/ch30-pantheon-iterative-pareto-search.md": {
+    "title": "模型迭代层的正权重搜索与分数校准｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "模型迭代层的正权重搜索与分数校准：Pantheon的IPPO是评估驱动的规则搜索，不是PPO裁剪目标或Actor-Critic策略网络。严格正权重的局部最优结论，也不保证一次训练得到更优线上Pareto解。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch30-pantheon-representation-fusion.md": {
+    "title": "高维任务表征复用与梯度隔离｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "高维任务表征复用与梯度隔离：Pantheon利用高维表征避免只接收pXTR的压缩信息；统一分数参与各任务损失，不能当作每个行为概率都已校准的独立预测。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依…"
+  },
+  "knowledge/concepts/ch30-paperec-position-weights.md": {
+    "title": "列表位置级个性化权重与梯度奖励｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "列表位置级个性化权重与梯度奖励：PAPERec交替更新权重策略和单目标模型，权重同时参与训练损失与线上目标分数融合。其奖励侧重梯度平衡，不直接等同用户后验收益。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码…"
+  },
+  "knowledge/concepts/ch30-pareto-stationarity-boundary.md": {
+    "title": "Pareto驻点与业务最优的区别｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "Pareto驻点与业务最优的区别：加权梯度为零是多目标一阶平衡条件，非凸问题中不构成全局Pareto最优保证，更不意味着线上各目标都提升。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例…"
+  },
+  "knowledge/concepts/ch30-pareto-tradeoff-selection.md": {
+    "title": "冲突目标的Pareto权衡与选解｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "冲突目标的Pareto权衡与选解：PAPERec将个性化权重与梯度协调结合；Pantheon根据基础模型和参考模型的多目标评估迭代搜索训练权重。二者共享选解问题，但前者是用户与列表位置级策略，后者是模型迭代层规则搜索。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch30-primary-auxiliary-constraints.md": {
+    "title": "主目标优先与辅助收益约束｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "主目标优先与辅助收益约束：主辅关系明确时，约束建模比固定加权更能表达业务意图；TSCAC以辅助策略限制主策略偏离，但策略接近程度仍须与真实辅助收益一起验收。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对…"
+  },
+  "knowledge/concepts/ch30-reward-horizon-contract.md": {
+    "title": "即时反馈与长期回报窗口｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "即时反馈与长期回报窗口：Session累计反馈和跨Session回访衡量不同时间范围；即时反馈可提供稠密监督，但不能直接视为长期满意度。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和…"
+  },
+  "knowledge/concepts/ch30-reward-scalarization-contract.md": {
+    "title": "奖励尺度、标量化与约束选择｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "奖励尺度、标量化与约束选择：奖励权重与排序融合权重不是同一变量；前者定义策略追求的价值，后者控制候选排序。软惩罚也不等价于保证收益底线。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和…"
+  },
+  "knowledge/concepts/ch30-reward-value-alignment.md": {
+    "title": "多目标奖励与真实用户价值对齐｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "多目标奖励与真实用户价值对齐：奖励标量化解决训练接口，累计回报解决时间聚合，二者都不能自动保证代理信号与用户满意度一致。先确定真实价值及观测窗口，再选择归一化、辅助奖励或约束。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发…"
+  },
+  "knowledge/concepts/ch30-rl-assisted-model-training.md": {
+    "title": "强化学习辅助推荐模型训练｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "强化学习辅助推荐模型训练：RMTL用任务Critic调节BCE训练权重；SMORL用多目标Q学习正则化序列编码器。它们属于训练层改进，应与直接生成线上融合权重的方案分开选型。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布…"
+  },
+  "knowledge/concepts/ch30-rlur-cross-session-value.md": {
+    "title": "跨Session留存与即时反馈双价值建模｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "跨Session留存与即时反馈双价值建模：RLUR希望缩短离开到再次返回的时间；Session内折扣为1，跨Session才折扣。留存Critic与即时Critic分开，避免把时间成本和行为收益混成同方向奖励。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。"
+  },
+  "knowledge/concepts/ch30-rlur-normalization-exploration.md": {
+    "title": "回访尺度归一化与状态新颖性探索｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "回访尺度归一化与状态新颖性探索：归一化针对用户间成本尺度差异，RND针对状态覆盖；两者均是辅助机制，预测参考时间和新颖状态都不等于真实满意度。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学…"
+  },
+  "knowledge/concepts/ch30-rmtl-task-critic-weighting.md": {
+    "title": "任务Critic驱动的动态训练权重｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "任务Critic驱动的动态训练权重：RMTL的Actor输出任务预测值，Critic提供动态损失权重；权重调整发生在训练过程。日志下一条样本的转移与线上融合动作改变用户环境是不同语义。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按…"
+  },
+  "knowledge/concepts/ch30-separate-critic-value-contract.md": {
+    "title": "分目标Critic与加权价值的条件｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "分目标Critic与加权价值的条件：同一策略、相同折扣和终止条件、固定线性奖励权重下，真实价值具有线性可加性；函数近似后的多个Critic与单Critic仍可能产生不同误差。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布…"
+  },
+  "knowledge/concepts/ch30-sequential-fusion-decisions.md": {
+    "title": "面向连续反馈的个性化融合决策｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "面向连续反馈的个性化融合决策：先确定时间尺度，再选择动作表达：BatchRL-MTF偏向Session内权重，RLUR延伸至跨Session回访，xMTF扩展融合函数，GRADE采用组内相对比较。四者共享融合决策问题，训练机制与价值信号各有边界。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并…"
+  },
+  "knowledge/concepts/ch30-session-join-terminal-integrity.md": {
+    "title": "Session拼接完整率与伪终止识别｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践",
+    "description": "Session拼接完整率与伪终止识别：拼接故障会抬高final比例，改变价值目标并推动动作分布漂移；终止样本比例是策略训练的数据质量信号。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例…"
+  },
+  "knowledge/concepts/ch30-smorl-diversity-novelty-proxies.md": {
+    "title": "多样性与新颖性的奖励代理｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "多样性与新颖性的奖励代理：SMORL多样性相对最近点击物品，新颖性依据Top-1预测物品的流行度；两者均不等于用户真正未见或整个列表的体验。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示…"
+  },
+  "knowledge/concepts/ch30-smorl-training-regularizer.md": {
+    "title": "多目标Q学习作为序列模型训练正则｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "多目标Q学习作为序列模型训练正则：SMORL的RL分支在训练中融入准确性、多样性和新颖性目标，在线Top-k来自自监督分支；不是线上另加一个RL融合权重Actor。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+  },
+  "knowledge/concepts/ch30-sparse-credit-assignment.md": {
+    "title": "稀疏延迟反馈的归因边界｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "稀疏延迟反馈的归因边界：累计回报能传播未来信息，却不能唯一识别每个动作的因果贡献；辅助奖励增加密度，也可能改变优化方向。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检…"
+  },
+  "knowledge/concepts/ch30-stable-fusion-operations.md": {
+    "title": "融合策略的数据与运行稳定性｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "融合策略的数据与运行稳定性：final比例、Critic误差和动作坍缩可能形成连锁偏移。上线评估必须沿数据到策略的链路检查，不能只观察训练损失或平均奖励。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本…"
+  },
+  "knowledge/concepts/ch30-state-action-contract.md": {
+    "title": "融合状态可用性与动作边界｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "融合状态可用性与动作边界：权重向量、非线性函数参数、任务预测值和训练损失权重具有不同接口。增加动作维度会提高探索和服务成本，应先保留最小有效控制空间。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依…"
+  },
+  "knowledge/concepts/ch30-tscac-auxiliary-policy-anchor.md": {
+    "title": "辅助策略锚点与两阶段约束更新｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "辅助策略锚点与两阶段约束更新：TSCAC随机策略使用KL约束，确定性扩展使用动作相似度；本章请求级基本动作对应推荐视频，不能直接把它改述为必然输出融合系数。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对…"
+  },
+  "knowledge/concepts/ch30-unex-cascade-replay.md": {
+    "title": "上游动作改变后的级联信息重建｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "上游动作改变后的级联信息重建：UNEX-RL的CIC同时处理回放观测依赖与级联影响；重新生成上游动作后继续使用历史下游观测，会造成动作与环境不匹配。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
+  },
+  "knowledge/concepts/ch30-unex-gradient-reward-variance.md": {
+    "title": "级联前向、梯度截断与分位奖励｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "级联前向、梯度截断与分位奖励：UNEX-RL的SG只改变反向路径，CQR改变奖励尺度；两者分别控制梯度和奖励方差，不能混称为完整级联因果归因。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学…"
+  },
+  "knowledge/concepts/ch30-xmtf-lowdim-hybrid.md": {
+    "title": "低维策略搜索与高维排序知识迁移｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "低维策略搜索与高维排序知识迁移：xMTF让Actor搜索每任务少量外层参数，再用完整融合结果的Pairwise关系训练内层。迁移标签来自模型排序，不是新的真实用户反馈。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PD…"
+  },
+  "knowledge/concepts/ch30-xmtf-monotonic-fusion.md": {
+    "title": "可学习融合函数的单调性检查｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
+    "description": "可学习融合函数的单调性检查：xMTF用MFC学习非线性单变量变换，并以Pairwise损失惩罚顺序违反。训练损失约束是软约束，不能表述为网络结构提供严格全域单调保证。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
   },
   "knowledge/concepts/cofars-context-prototype-search.md": {
     "title": "CoFARS 上下文原型筛选｜第 20 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
@@ -1419,6 +1571,10 @@
     "title": "Reinforcement Learning Applications in Recommendation | Recommender Systems English Guide",
     "description": "Reinforcement Learning Applications in Recommendation: First establish state transitions, delayed returns, and sequential decisions. Then consider RL for…"
   },
+  "locales/en/knowledge/chapters/ch30.md": {
+    "title": "Reinforcement Learning for Multi-Task Fusion | Recommender Systems English Guide",
+    "description": "Read the English chapter reading map for Reinforcement Learning for Multi-Task Fusion, with PDF references, decision questions, and separate engineering…"
+  },
   "locales/en/knowledge/concepts/ab-experiment.md": {
     "title": "A/B Experiments | Recommender Systems English Guide",
     "description": "A/B Experiments: A/B experimentation randomly assigns traffic to strategy groups and compares outcomes under consistent metric definitions. Randomization…"
@@ -1638,6 +1794,146 @@
   "locales/en/knowledge/concepts/ch21-uncertainty-loss-weight.md": {
     "title": "Homoscedastic-uncertainty task weights | Recommender Systems English Guide",
     "description": "Homoscedastic-uncertainty task weights: Learn a sample-independent noise parameter for each task, using the corresponding likelihood to form loss weights and a…"
+  },
+  "locales/en/knowledge/concepts/ch30-action-collapse-release-control.md": {
+    "title": "Monitoring Action Collapse and Controlling Policy Updates | Recommender Systems English Guide",
+    "description": "Monitoring Action Collapse and Controlling Policy Updates: Monitor whether policy outputs concentrate on a few weights or extreme combinations, and control the…"
+  },
+  "locales/en/knowledge/concepts/ch30-batchrl-action-support.md": {
+    "title": "Behavioral Support Constraints for Offline Fusion Policies | Recommender Systems English Guide",
+    "description": "Behavioral Support Constraints for Offline Fusion Policies: Restrict offline fusion search with a distribution that generates historical actions and bounded…"
+  },
+  "locales/en/knowledge/concepts/ch30-batchrl-exploration-cycle.md": {
+    "title": "Closing the Data Loop between Offline Policies and Online Exploration | Recommender Systems English Guide",
+    "description": "Closing the Data Loop between Offline Policies and Online Exploration: Collect new trajectories through controlled random exploration and noise around the…"
+  },
+  "locales/en/knowledge/concepts/ch30-cascade-policy-cooperation.md": {
+    "title": "Policy Cooperation in a One-Way Candidate Cascade | Recommender Systems English Guide",
+    "description": "Policy Cooperation in a One-Way Candidate Cascade: In a recommendation pipeline that progressively filters candidates, jointly consider how upstream actions…"
+  },
+  "locales/en/knowledge/concepts/ch30-critic-ranking-reliability.md": {
+    "title": "Diagnosing Critic Value Rankings and Misleading Policy Updates | Recommender Systems English Guide",
+    "description": "Diagnosing Critic Value Rankings and Misleading Policy Updates: Beyond numerical error, check whether the critic ranks fusion actions in a way that reflects…"
+  },
+  "locales/en/knowledge/concepts/ch30-grade-composite-reward.md": {
+    "title": "Separating Feedback, Model-Prior, and Format Rewards | Recommender Systems English Guide",
+    "description": "Separating Feedback, Model-Prior, and Format Rewards: Combine post-hoc ranking feedback, prediction-model priors, and business preferences over weight…"
+  },
+  "locales/en/knowledge/concepts/ch30-grade-dirichlet-exploration.md": {
+    "title": "Dirichlet Exploration over Simplex Actions | Recommender Systems English Guide",
+    "description": "Dirichlet Exploration over Simplex Actions: Use policy weights as the mean and total concentration to control dispersion, directly sampling nonnegative fusion…"
+  },
+  "locales/en/knowledge/concepts/ch30-grade-group-relative-update.md": {
+    "title": "Within-Request Group-Relative Advantages and Constrained Policy Updates | Recommender Systems English Guide",
+    "description": "Within-Request Group-Relative Advantages and Constrained Policy Updates: Sample multiple fusion actions for the same request, derive advantages from relative…"
+  },
+  "locales/en/knowledge/concepts/ch30-mdp-decision-horizon.md": {
+    "title": "Decision Location and Time Scale in a Fusion MDP | Recommender Systems English Guide",
+    "description": "Decision Location and Time Scale in a Fusion MDP: Treat one fusion decision as a step and define the modeling contract for state, action, feedback, next state…"
+  },
+  "locales/en/knowledge/concepts/ch30-pantheon-iterative-pareto-search.md": {
+    "title": "Positive-Weight Search and Score Calibration across Model Iterations | Recommender Systems English Guide",
+    "description": "Positive-Weight Search and Score Calibration across Model Iterations: Maintain base and reference fusion models, use multiobjective evaluation to promote…"
+  },
+  "locales/en/knowledge/concepts/ch30-pantheon-representation-fusion.md": {
+    "title": "Reusing High-Dimensional Task Representations with Gradient Isolation | Recommender Systems English Guide",
+    "description": "Reusing High-Dimensional Task Representations with Gradient Isolation: Reuse hidden vectors from fine-ranking task towers and independent user/item features to…"
+  },
+  "locales/en/knowledge/concepts/ch30-paperec-position-weights.md": {
+    "title": "Personalized Position-Level Weights and Gradient Rewards | Recommender Systems English Guide",
+    "description": "Personalized Position-Level Weights and Gradient Rewards: Generate objective weights from the user, current list position, and already generated list."
+  },
+  "locales/en/knowledge/concepts/ch30-pareto-stationarity-boundary.md": {
+    "title": "Distinguishing Pareto Stationarity from Business Optimality | Recommender Systems English Guide",
+    "description": "Distinguishing Pareto Stationarity from Business Optimality: Describe first-order Pareto stationarity by whether a normalized nonnegative combination of…"
+  },
+  "locales/en/knowledge/concepts/ch30-pareto-tradeoff-selection.md": {
+    "title": "Selecting Pareto Tradeoffs among Conflicting Objectives | Recommender Systems English Guide",
+    "description": "Selecting Pareto Tradeoffs among Conflicting Objectives: Select compromises among nondominated multiobjective solutions according to user preferences and…"
+  },
+  "locales/en/knowledge/concepts/ch30-primary-auxiliary-constraints.md": {
+    "title": "Prioritizing a Primary Objective with Auxiliary Return Constraints | Recommender Systems English Guide",
+    "description": "Prioritizing a Primary Objective with Auxiliary Return Constraints: Improve a primary business objective while setting acceptable cumulative-return floors for…"
+  },
+  "locales/en/knowledge/concepts/ch30-reward-horizon-contract.md": {
+    "title": "Immediate Feedback and Long-Term Return Windows | Recommender Systems English Guide",
+    "description": "Immediate Feedback and Long-Term Return Windows: Define current-decision behavioral feedback separately from delayed signals such as later consumption and…"
+  },
+  "locales/en/knowledge/concepts/ch30-reward-scalarization-contract.md": {
+    "title": "Reward Scales, Scalarization, and Constraint Selection | Recommender Systems English Guide",
+    "description": "Reward Scales, Scalarization, and Constraint Selection: Normalize objectives or transform them into utilities before choosing weighted rewards, state-dependent…"
+  },
+  "locales/en/knowledge/concepts/ch30-reward-value-alignment.md": {
+    "title": "Aligning Multiobjective Rewards with Actual User Value | Recommender Systems English Guide",
+    "description": "Aligning Multiobjective Rewards with Actual User Value: Convert feedback with different units, densities, and delays into learnable rewards while retaining…"
+  },
+  "locales/en/knowledge/concepts/ch30-rl-assisted-model-training.md": {
+    "title": "RL-Assisted Training of Recommendation Models | Recommender Systems English Guide",
+    "description": "RL-Assisted Training of Recommendation Models: Use sequential value or multiobjective Q-learning to modify training weights, regularizers, or See details."
+  },
+  "locales/en/knowledge/concepts/ch30-rlur-cross-session-value.md": {
+    "title": "Separate Values for Cross-Session Retention and Immediate Feedback | Recommender Systems English Guide",
+    "description": "Separate Values for Cross-Session Retention and Immediate Feedback: Use requests as decision steps, estimate return-time costs and immediate-feedback values…"
+  },
+  "locales/en/knowledge/concepts/ch30-rlur-normalization-exploration.md": {
+    "title": "Normalizing Return-Time Scales and Exploring Novel States | Recommender Systems English Guide",
+    "description": "Normalizing Return-Time Scales and Exploring Novel States: Normalize delayed costs against a predicted return-time reference scale, and add exploration signals…"
+  },
+  "locales/en/knowledge/concepts/ch30-rmtl-task-critic-weighting.md": {
+    "title": "Dynamic Training Weights Driven by Task Critics | Recommender Systems English Guide",
+    "description": "Dynamic Training Weights Driven by Task Critics: Estimate each prediction task’s value from session-ordered data, and transform that value into a BCE training…"
+  },
+  "locales/en/knowledge/concepts/ch30-separate-critic-value-contract.md": {
+    "title": "Conditions for Objective-Specific Critics and Weighted Values | Recommender Systems English Guide",
+    "description": "Conditions for Objective-Specific Critics and Weighted Values: Estimate values separately for objectives with different scales and densities, then combine them…"
+  },
+  "locales/en/knowledge/concepts/ch30-sequential-fusion-decisions.md": {
+    "title": "Personalized Fusion Decisions under Sequential Feedback | Recommender Systems English Guide",
+    "description": "Personalized Fusion Decisions under Sequential Feedback: Treat the combination of existing task predictions as a decision conditioned on user and request state…"
+  },
+  "locales/en/knowledge/concepts/ch30-session-join-terminal-integrity.md": {
+    "title": "Session Join Completeness and False Termination | Recommender Systems English Guide",
+    "description": "Session Join Completeness and False Termination: Distinguish actual session endings from next requests that are not yet joined or fail association, making…"
+  },
+  "locales/en/knowledge/concepts/ch30-smorl-diversity-novelty-proxies.md": {
+    "title": "Reward Proxies for Diversity and Novelty | Recommender Systems English Guide",
+    "description": "Reward Proxies for Diversity and Novelty: Approximate content differences using semantic distances from frozen item embeddings, and long-tail novelty using…"
+  },
+  "locales/en/knowledge/concepts/ch30-smorl-training-regularizer.md": {
+    "title": "Multiobjective Q-Learning as a Sequence-Model Regularizer | Recommender Systems English Guide",
+    "description": "Multiobjective Q-Learning as a Sequence-Model Regularizer: Jointly train a shared sequence encoder with next-item cross-entropy and scalarized multiobjective Q…"
+  },
+  "locales/en/knowledge/concepts/ch30-sparse-credit-assignment.md": {
+    "title": "Attribution Limits for Sparse Delayed Feedback | Recommender Systems English Guide",
+    "description": "Attribution Limits for Sparse Delayed Feedback: Propagate delayed signals through temporal values or advantages, while distinguishing sparse feedback…"
+  },
+  "locales/en/knowledge/concepts/ch30-stable-fusion-operations.md": {
+    "title": "Data and Operational Stability of Fusion Policies | Recommender Systems English Guide",
+    "description": "Data and Operational Stability of Fusion Policies: Control feedback among sample construction, value estimation, action exploration, and policy updates so…"
+  },
+  "locales/en/knowledge/concepts/ch30-state-action-contract.md": {
+    "title": "Fusion-State Availability and Action Boundaries | Recommender Systems English Guide",
+    "description": "Fusion-State Availability and Action Boundaries: States specify observable information at decision time; actions specify the weights, formula parameters, or…"
+  },
+  "locales/en/knowledge/concepts/ch30-tscac-auxiliary-policy-anchor.md": {
+    "title": "Auxiliary Policy Anchors and Two-Stage Constrained Updates | Recommender Systems English Guide",
+    "description": "Auxiliary Policy Anchors and Two-Stage Constrained Updates: First learn policies for auxiliary objectives, then use their action preferences to constrain…"
+  },
+  "locales/en/knowledge/concepts/ch30-unex-cascade-replay.md": {
+    "title": "Reconstructing Cascade Information after Upstream Action Changes | Recommender Systems English Guide",
+    "description": "Reconstructing Cascade Information after Upstream Action Changes: Start from the first-stage observation, rebuild later-stage candidates, observations, and…"
+  },
+  "locales/en/knowledge/concepts/ch30-unex-gradient-reward-variance.md": {
+    "title": "Cascade Forward Execution, Gradient Stops, and Quantile Rewards | Recommender Systems English Guide",
+    "description": "Cascade Forward Execution, Gradient Stops, and Quantile Rewards: Preserve cascade forward execution while stopping specified downstream policy gradients, and…"
+  },
+  "locales/en/knowledge/concepts/ch30-xmtf-lowdim-hybrid.md": {
+    "title": "Low-Dimensional Policy Search and High-Dimensional Ranking Transfer | Recommender Systems English Guide",
+    "description": "Low-Dimensional Policy Search and High-Dimensional Ranking Transfer: Split a complex fusion network into a high-dimensional inner mapping and a small set of…"
+  },
+  "locales/en/knowledge/concepts/ch30-xmtf-monotonic-fusion.md": {
+    "title": "Checking Monotonicity in Learnable Fusion Functions | Recommender Systems English Guide",
+    "description": "Checking Monotonicity in Learnable Fusion Functions: At fixed user state, constrain personalized transformations of each task prediction to preserve ordering…"
   },
   "locales/en/knowledge/concepts/cofars-context-prototype-search.md": {
     "title": "CoFARS Context-Prototype Selection | Recommender Systems English Guide",

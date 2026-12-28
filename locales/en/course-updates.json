@@ -654,42 +654,6 @@
       "source_unit_sha256": "ae56e280d50005994c86c3e4e5fa0bdc9713dbfcfbc85fe8d080cad6fee1bee9"
     },
     {
-      "course": "graduate",
-      "unit": {
-        "id": "gr-10",
-        "week": 10,
-        "title": "Consistency and Watch-Time Distributions",
-        "chapters": [
-          22,
-          23
-        ],
-        "concepts": [
-          "consistency-modeling",
-          "duration-modeling",
-          "duration-distribution",
-          "duration-bucket-modeling",
-          "duration-threshold-labels",
-          "weighted-lr-duration",
-          "cread-restoration",
-          "d2co-noise",
-          "d2q-deconfounding",
-          "flowtime-personal-prior",
-          "tpm-progressive-regression"
-        ],
-        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch22 English PDF 1–30 (Chinese PDF 1–38).",
-        "deliverable": "Compare threshold, weighted, bucketed, and distribution modeling",
-        "acceptance": [
-          "Report calibration, content-length subgroups, and confidence intervals",
-          "Exclude content-length shortcuts"
-        ],
-        "questions": [
-          "Which objectives suit long-tail watch-time distributions?",
-          "How can gains be shown not to arise from content-length leakage?"
-        ]
-      },
-      "source_unit_sha256": "a18098cb56a9e31b6be50fe26243e1c84cfe911f222cc149e3b56991445b6aa3"
-    },
-    {
       "course": "new-engineer",
       "unit": {
         "id": "ne-04",
@@ -1076,6 +1040,42 @@
       "source_unit_sha256": "a8d8fd18f34f69f19f5733de30ccacc8fe32c10ee3c90e4b340105b71f1b9d2c"
     },
     {
+      "course": "graduate",
+      "unit": {
+        "id": "gr-10",
+        "week": 10,
+        "title": "Consistency and Watch-Time Distributions",
+        "chapters": [
+          22,
+          23
+        ],
+        "concepts": [
+          "consistency-modeling",
+          "duration-modeling",
+          "duration-distribution",
+          "duration-bucket-modeling",
+          "duration-threshold-labels",
+          "weighted-lr-duration",
+          "cread-restoration",
+          "d2co-noise",
+          "d2q-deconfounding",
+          "flowtime-personal-prior",
+          "tpm-progressive-regression"
+        ],
+        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch22 English PDF 1–30 (Chinese PDF 1–38).",
+        "deliverable": "Compare threshold, weighted, bucketed, and distribution modeling",
+        "acceptance": [
+          "Report calibration, content-length subgroups, and confidence intervals",
+          "Exclude content-length shortcuts"
+        ],
+        "questions": [
+          "Which objectives suit long-tail watch-time distributions?",
+          "How can gains be shown not to arise from content-length leakage?"
+        ]
+      },
+      "source_unit_sha256": "a18098cb56a9e31b6be50fe26243e1c84cfe911f222cc149e3b56991445b6aa3"
+    },
+    {
       "course": "new-engineer",
       "unit": {
         "id": "ne-11",
@@ -1084,7 +1084,8 @@
         "chapters": [
           22,
           23,
-          28
+          28,
+          30
         ],
         "concepts": [
           "consistency-modeling",
@@ -1100,20 +1101,66 @@
           "d2co-noise",
           "d2q-deconfounding",
           "flowtime-personal-prior",
-          "tpm-progressive-regression"
+          "tpm-progressive-regression",
+          "ch30-sequential-fusion-decisions",
+          "ch30-rl-assisted-model-training",
+          "ch30-primary-auxiliary-constraints",
+          "ch30-pareto-tradeoff-selection",
+          "ch30-cascade-policy-cooperation",
+          "ch30-reward-value-alignment",
+          "ch30-stable-fusion-operations",
+          "ch30-mdp-decision-horizon",
+          "ch30-state-action-contract",
+          "ch30-reward-horizon-contract",
+          "ch30-reward-scalarization-contract",
+          "ch30-sparse-credit-assignment",
+          "ch30-batchrl-action-support",
+          "ch30-batchrl-exploration-cycle",
+          "ch30-rmtl-task-critic-weighting",
+          "ch30-rlur-cross-session-value",
+          "ch30-rlur-normalization-exploration",
+          "ch30-tscac-auxiliary-policy-anchor",
+          "ch30-separate-critic-value-contract",
+          "ch30-xmtf-monotonic-fusion",
+          "ch30-xmtf-lowdim-hybrid",
+          "ch30-pareto-stationarity-boundary",
+          "ch30-paperec-position-weights",
+          "ch30-pantheon-representation-fusion",
+          "ch30-pantheon-iterative-pareto-search",
+          "ch30-smorl-training-regularizer",
+          "ch30-smorl-diversity-novelty-proxies",
+          "ch30-grade-group-relative-update",
+          "ch30-grade-dirichlet-exploration",
+          "ch30-grade-composite-reward",
+          "ch30-unex-cascade-replay",
+          "ch30-unex-gradient-reward-variance",
+          "ch30-session-join-terminal-integrity",
+          "ch30-action-collapse-release-control",
+          "ch30-critic-ranking-reliability"
         ],
-        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; ch22 English PDF 1–30 (Chinese PDF 1–38).",
-        "deliverable": "Design watch-time labels and a safe-exploration decision table",
+        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; ch22 English PDF 1–30 (Chinese PDF 1–38).; English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9).",
+        "deliverable": "Design watch-time labels and a safe-exploration decision table. For Chapter 30, include an intervention-location and check matrix for all 35 concept cards, an interface comparison of ten methods, a validation plan for fixed fusion, supervised dynamic fusion, and RL, and designs for handling false termination and action collapse.",
         "acceptance": [
           "Handle long-tail distributions, calibration, and outliers",
-          "Use rules or bandits when they suffice rather than introducing RL"
+          "Use rules or bandits when they suffice rather than introducing RL",
+          "Cover every macro and mechanism card, correctly separating RMTL/SMORL training improvements from direct fusion policies.",
+          "Align request, session, and cross-session return-visit windows; distinguish reward weights, fusion weights, and TSCAC primary–auxiliary return constraints.",
+          "Explain the soft nature of xMTF monotonicity losses and distinguish PAPERec gradient rewards from Pantheon’s rule-based IPPO.",
+          "Explain GRADE pretraining, within-group advantages, Dirichlet concentration, and composite rewards; check near-zero group variance and prior-reward bias.",
+          "After changing upstream actions, verify UNEX-RL downstream observation reconstruction; distinguish CIC forward execution from SG backward control.",
+          "Check join completeness, final-sample rates, critic rankings, and cohort actions; specify versions, timeouts, overload fallback, and rollback conditions."
         ],
         "questions": [
           "Why is ordinary regression insufficient for watch-time labels?",
-          "What are the necessary adoption and stopping conditions for RL?"
+          "What are the necessary adoption and stopping conditions for RL?",
+          "Why should RMTL and SMORL not be treated as online actors for fusion weights?",
+          "Why does RLUR discount at session boundaries, and why is return time a cost?",
+          "How do xMTF’s low-dimensional outer layer and high-dimensional inner layer divide responsibilities, and what can a soft monotonicity loss guarantee?",
+          "Which problems suit primary–auxiliary constraints, Pareto selection, and GRADE’s within-group comparison respectively?",
+          "How can join failures propagate through the critic and actor into action drift, and why can UNEX-RL not reuse historical downstream observations?"
         ]
       },
-      "source_unit_sha256": "5ce159da1102edfe8a3417f6a8cf1e9a2f7671b8334b6e0be4057569c2a0d84d"
+      "source_unit_sha256": "c766e303eea9be594005ef1b4c3edbba24a040508101748c9bac06996d1dd46b"
     },
     {
       "course": "new-engineer",
@@ -1146,7 +1193,8 @@
           23,
           24,
           25,
-          28
+          28,
+          30
         ],
         "concepts": [
           "recsys-funnel",
@@ -1181,21 +1229,61 @@
           "ch21-star-domain-state",
           "ch21-stem-forward-backward",
           "ch21-task-token-attention",
-          "ch21-uncertainty-loss-weight"
+          "ch21-uncertainty-loss-weight",
+          "ch30-sequential-fusion-decisions",
+          "ch30-rl-assisted-model-training",
+          "ch30-primary-auxiliary-constraints",
+          "ch30-pareto-tradeoff-selection",
+          "ch30-cascade-policy-cooperation",
+          "ch30-reward-value-alignment",
+          "ch30-stable-fusion-operations",
+          "ch30-mdp-decision-horizon",
+          "ch30-state-action-contract",
+          "ch30-reward-horizon-contract",
+          "ch30-reward-scalarization-contract",
+          "ch30-sparse-credit-assignment",
+          "ch30-batchrl-action-support",
+          "ch30-batchrl-exploration-cycle",
+          "ch30-rmtl-task-critic-weighting",
+          "ch30-rlur-cross-session-value",
+          "ch30-rlur-normalization-exploration",
+          "ch30-tscac-auxiliary-policy-anchor",
+          "ch30-separate-critic-value-contract",
+          "ch30-xmtf-monotonic-fusion",
+          "ch30-xmtf-lowdim-hybrid",
+          "ch30-pareto-stationarity-boundary",
+          "ch30-paperec-position-weights",
+          "ch30-pantheon-representation-fusion",
+          "ch30-pantheon-iterative-pareto-search",
+          "ch30-smorl-training-regularizer",
+          "ch30-smorl-diversity-novelty-proxies",
+          "ch30-grade-group-relative-update",
+          "ch30-grade-dirichlet-exploration",
+          "ch30-grade-composite-reward",
+          "ch30-unex-cascade-replay",
+          "ch30-unex-gradient-reward-variance",
+          "ch30-session-join-terminal-integrity",
+          "ch30-action-collapse-release-control",
+          "ch30-critic-ranking-reliability"
         ],
-        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21)",
-        "deliverable": "A runnable end-to-end design, two failure paths, and a retrospective",
+        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21); English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9).",
+        "deliverable": "A runnable end-to-end design, two failure paths, and a retrospective. Add method-selection evidence and a method-location index for all 35 Chapter 30 cards. Cover at least one fusion policy and one training or cascade extension, with transfer checks for reward maturity, false termination, value bias, and action collapse.",
         "acceptance": [
           "A third party can reproduce the work from its documentation",
           "Conclusions are traceable to PDFs, configuration, or output",
-          "Transfer the design to a new business setting"
+          "Transfer the design to a new business setting",
+          "Include all Chapter 30 macro and mechanism concepts, reuse the original capstone evidence chain, and cite PDF reading pages accurately.",
+          "Distinguish training improvements, fusion decisions, primary–auxiliary constraints, Pareto selection, and cascade cooperation; establish a strong non-RL baseline and falsifiable acceptance criteria for the chosen approach.",
+          "Include reward windows, behavioral support, candidate and parameter versions, serving budgets, failure fallback, and rollback in the transfer design; training convergence cannot replace actual business gains."
         ],
         "questions": [
           "Which single assumption creates the greatest system risk?",
-          "If QPS doubles, what fails first, and what evidence supports that prediction?"
+          "If QPS doubles, what fails first, and what evidence supports that prediction?",
+          "After changing business settings, which Chapter 30 action-interface or feedback-window assumption fails first?",
+          "If the final-sample rate becomes abnormal or critic value rankings are distorted, how can serving be protected and the credibility of policy promotion assessed?"
         ]
       },
-      "source_unit_sha256": "4b1b28c0a0fb4c5e5f2c4075a6f43a2a696111de9138cf53f777fa4adfc2f936"
+      "source_unit_sha256": "a5f37e747defc3e1597862c33d284f59d989ab9a99c6837fe7a1e97a793ca0f6"
     },
     {
       "course": "graduate",
@@ -1204,25 +1292,77 @@
         "week": 11,
         "title": "Reinforcement Learning and Safe Exploration",
         "chapters": [
-          28
+          28,
+          30
         ],
         "concepts": [
           "exploration",
           "safe-exploration",
-          "rl-recsys"
+          "rl-recsys",
+          "ch30-sequential-fusion-decisions",
+          "ch30-rl-assisted-model-training",
+          "ch30-primary-auxiliary-constraints",
+          "ch30-pareto-tradeoff-selection",
+          "ch30-cascade-policy-cooperation",
+          "ch30-reward-value-alignment",
+          "ch30-stable-fusion-operations",
+          "ch30-mdp-decision-horizon",
+          "ch30-state-action-contract",
+          "ch30-reward-horizon-contract",
+          "ch30-reward-scalarization-contract",
+          "ch30-sparse-credit-assignment",
+          "ch30-batchrl-action-support",
+          "ch30-batchrl-exploration-cycle",
+          "ch30-rmtl-task-critic-weighting",
+          "ch30-rlur-cross-session-value",
+          "ch30-rlur-normalization-exploration",
+          "ch30-tscac-auxiliary-policy-anchor",
+          "ch30-separate-critic-value-contract",
+          "ch30-xmtf-monotonic-fusion",
+          "ch30-xmtf-lowdim-hybrid",
+          "ch30-pareto-stationarity-boundary",
+          "ch30-paperec-position-weights",
+          "ch30-pantheon-representation-fusion",
+          "ch30-pantheon-iterative-pareto-search",
+          "ch30-smorl-training-regularizer",
+          "ch30-smorl-diversity-novelty-proxies",
+          "ch30-grade-group-relative-update",
+          "ch30-grade-dirichlet-exploration",
+          "ch30-grade-composite-reward",
+          "ch30-unex-cascade-replay",
+          "ch30-unex-gradient-reward-variance",
+          "ch30-session-join-terminal-integrity",
+          "ch30-action-collapse-release-control",
+          "ch30-critic-ranking-reliability"
         ],
-        "reading": "Readings: ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18",
-        "deliverable": "Define an MDP, non-RL baselines, and safety evaluation",
+        "reading": "Readings: ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9).",
+        "deliverable": "Define an MDP, non-RL baselines, and safety evaluation. Include a falsifiable-hypothesis matrix for all 35 Chapter 30 cards and equal-budget ablations of ten methods, covering reward windows, primary–auxiliary constraints, Pareto-theory limits, group-relative policies, and cascade replay; design transfer and failure experiments.",
         "acceptance": [
           "Define states, actions, rewards, termination, and the behavior policy",
-          "Do not claim deployability when offline evaluation is unreliable"
+          "Do not claim deployability when offline evaluation is unreliable",
+          "Cover 35 cards, 16 subsections, and ten method papers; compare strong baselines by intervention target while controlling candidates, features, label windows, capacity, and serving budgets.",
+          "Validate gains from RMTL dynamic loss weighting and SMORL training regularization separately; report serving branches, calibration, and multiobjective outcomes.",
+          "Compare BatchRL-MTF behavioral support and online exploration with RLUR’s separate values and cross-session discounting; state log-support and delayed-censoring assumptions.",
+          "Evaluate TSCAC using auxiliary returns and violation rates rather than treating KL proxies as business feasibility; verify multicritic additivity conditions.",
+          "Ablate xMTF monotonicity losses and inner/outer transfer; distinguish Pareto stationarity, local positive-weight optima, and online returns.",
+          "Compare PAPERec gradient policies with Pantheon evaluation-rule search, controlling score calibration and model versions.",
+          "Ablate GRADE group-relative advantages, reference constraints, concentration, and three reward types; report near-zero group variance, density ratios, and bias relative to actual metrics.",
+          "Ablate UNEX-RL CIC, SG, and CQR separately; test candidate recoverability, forward consistency, and preference limits of conditional reward transformations.",
+          "Inject false termination, value-ranking errors, and action collapse; report cohort confidence intervals, capacity assumptions, stopping conditions, and rollback."
         ],
         "questions": [
           "Why must the problem be a sequential decision?",
-          "How should exploration budgets and safety floors be set?"
+          "How should exploration budgets and safety floors be set?",
+          "How does a log-ordered MDP differ from the assumption that actions change the environment, and how can long-term-value interpretations of training improvements be falsified?",
+          "How should immature cross-session return labels and insufficient behavioral support be evaluated for RLUR and BatchRL-MTF?",
+          "What conditions permit linear additivity across critics, and how should TSCAC proxy and actual constraints be evaluated separately?",
+          "How can counterexamples test the limits of xMTF soft monotonicity losses and additive expressiveness?",
+          "Why do neither PAPERec gradient stationarity nor Pantheon local optima under positive weights prove online improvements in all objectives?",
+          "Is comparison of rewards within the same request in GRADE sufficient to support claims about long-term session returns?",
+          "Which distinct problems do CIC forward reconstruction and SG gradient stopping address, and can CQR alter cross-cohort value tradeoffs?"
         ]
       },
-      "source_unit_sha256": "28830a9617aa89ccba91737c9c13dfcd52b800d14fb603ef12d04a426c37ed50"
+      "source_unit_sha256": "0ac66c62324dd948e5b174bcf501d055e04d34a58225ff129336a370bb6f44aa"
     },
     {
       "course": "graduate",
@@ -1255,7 +1395,8 @@
           23,
           24,
           25,
-          28
+          28,
+          30
         ],
         "concepts": [
           "offline-online-evaluation",
@@ -1290,21 +1431,61 @@
           "ch21-star-domain-state",
           "ch21-stem-forward-backward",
           "ch21-task-token-attention",
-          "ch21-uncertainty-loss-weight"
+          "ch21-uncertainty-loss-weight",
+          "ch30-sequential-fusion-decisions",
+          "ch30-rl-assisted-model-training",
+          "ch30-primary-auxiliary-constraints",
+          "ch30-pareto-tradeoff-selection",
+          "ch30-cascade-policy-cooperation",
+          "ch30-reward-value-alignment",
+          "ch30-stable-fusion-operations",
+          "ch30-mdp-decision-horizon",
+          "ch30-state-action-contract",
+          "ch30-reward-horizon-contract",
+          "ch30-reward-scalarization-contract",
+          "ch30-sparse-credit-assignment",
+          "ch30-batchrl-action-support",
+          "ch30-batchrl-exploration-cycle",
+          "ch30-rmtl-task-critic-weighting",
+          "ch30-rlur-cross-session-value",
+          "ch30-rlur-normalization-exploration",
+          "ch30-tscac-auxiliary-policy-anchor",
+          "ch30-separate-critic-value-contract",
+          "ch30-xmtf-monotonic-fusion",
+          "ch30-xmtf-lowdim-hybrid",
+          "ch30-pareto-stationarity-boundary",
+          "ch30-paperec-position-weights",
+          "ch30-pantheon-representation-fusion",
+          "ch30-pantheon-iterative-pareto-search",
+          "ch30-smorl-training-regularizer",
+          "ch30-smorl-diversity-novelty-proxies",
+          "ch30-grade-group-relative-update",
+          "ch30-grade-dirichlet-exploration",
+          "ch30-grade-composite-reward",
+          "ch30-unex-cascade-replay",
+          "ch30-unex-gradient-reward-variance",
+          "ch30-session-join-terminal-integrity",
+          "ch30-action-collapse-release-control",
+          "ch30-critic-ranking-reliability"
         ],
-        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21)",
-        "deliverable": "A paper-style report, reproducible experiment package, failure cases, and deployment boundaries",
+        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21); English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9).",
+        "deliverable": "A paper-style report, reproducible experiment package, failure cases, and deployment boundaries. Add method-selection evidence and a method-location index for all 35 Chapter 30 cards. Cover at least one fusion policy and one training or cascade extension, with transfer checks for reward maturity, false termination, value bias, and action collapse.",
         "acceptance": [
           "A third party can reproduce the results, and conclusions include confidence intervals",
           "Separate book evidence, experimental findings, and inferences",
-          "Complete a transfer test under a new data distribution"
+          "Complete a transfer test under a new data distribution",
+          "Include all Chapter 30 macro and mechanism concepts, reuse the original capstone evidence chain, and cite PDF reading pages accurately.",
+          "Distinguish training improvements, fusion decisions, primary–auxiliary constraints, Pareto selection, and cascade cooperation; establish a strong non-RL baseline and falsifiable acceptance criteria for the chosen approach.",
+          "Include reward windows, behavioral support, candidate and parameter versions, serving budgets, failure fallback, and rollback in the transfer design; training convergence cannot replace actual business gains."
         ],
         "questions": [
           "Which conclusion is most sensitive to distribution shifts?",
-          "How do failed results change the original hypothesis?"
+          "How do failed results change the original hypothesis?",
+          "After changing business settings, which Chapter 30 action-interface or feedback-window assumption fails first?",
+          "If the final-sample rate becomes abnormal or critic value rankings are distorted, how can serving be protected and the credibility of policy promotion assessed?"
         ]
       },
-      "source_unit_sha256": "709dc5a1c8b031413bc1e72e1139b32eabdbb30444fbb85092bee1ed300a59a1"
+      "source_unit_sha256": "f4778a11758cdb05310e3548c0d5bdddb8c24d85006cd7b58e62bc8287d564a1"
     }
   ]
 }

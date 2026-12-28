@@ -1164,6 +1164,150 @@
     "knowledge/concepts/ch21-multi-task-optimization.md": {
       "path": "locales/en/knowledge/concepts/ch21-multi-task-optimization.md",
       "source_sha256": "7b9509f2f63b9a5b6606f9b11d187b00e219c5e07aad0c47c544029af6653cd1"
+    },
+    "knowledge/concepts/ch30-action-collapse-release-control.md": {
+      "path": "locales/en/knowledge/concepts/ch30-action-collapse-release-control.md",
+      "source_sha256": "5ece6bcea7053a8a799dfc2f4470757d0bc5693d9f1c3d6f02deb118bc0d1b18"
+    },
+    "knowledge/concepts/ch30-batchrl-action-support.md": {
+      "path": "locales/en/knowledge/concepts/ch30-batchrl-action-support.md",
+      "source_sha256": "59f097bf55c361396e8debfe78ddc56f5e09aaa5630aa52909ca979b6149d754"
+    },
+    "knowledge/concepts/ch30-batchrl-exploration-cycle.md": {
+      "path": "locales/en/knowledge/concepts/ch30-batchrl-exploration-cycle.md",
+      "source_sha256": "3439556fcad51072642d4499635960bce4befc5542cad4e36307ec6fcb055df1"
+    },
+    "knowledge/concepts/ch30-cascade-policy-cooperation.md": {
+      "path": "locales/en/knowledge/concepts/ch30-cascade-policy-cooperation.md",
+      "source_sha256": "d234d24d41fd7918fb0a722d997605951e4e958b7efe1ee13c1dcf64827e1402"
+    },
+    "knowledge/concepts/ch30-critic-ranking-reliability.md": {
+      "path": "locales/en/knowledge/concepts/ch30-critic-ranking-reliability.md",
+      "source_sha256": "5fb904f1cc06ac9293d6fa3c5ba799ef252f5e30fff9d48649354a64ef10c840"
+    },
+    "knowledge/concepts/ch30-grade-composite-reward.md": {
+      "path": "locales/en/knowledge/concepts/ch30-grade-composite-reward.md",
+      "source_sha256": "0c716fa95ebbc292eea43a4de4d3fef59f308183203c52b9e26edeb02c677ecc"
+    },
+    "knowledge/concepts/ch30-grade-dirichlet-exploration.md": {
+      "path": "locales/en/knowledge/concepts/ch30-grade-dirichlet-exploration.md",
+      "source_sha256": "3c7360a918a248bb813e1491eeb0dfd2a62e86776d16d1633c4c82d6b85d3188"
+    },
+    "knowledge/concepts/ch30-grade-group-relative-update.md": {
+      "path": "locales/en/knowledge/concepts/ch30-grade-group-relative-update.md",
+      "source_sha256": "5fe5971e37a15cb58c6865a22d538ff0f2172bfa70cdf38ed0b1453e8d63134f"
+    },
+    "knowledge/concepts/ch30-mdp-decision-horizon.md": {
+      "path": "locales/en/knowledge/concepts/ch30-mdp-decision-horizon.md",
+      "source_sha256": "ed45b7184a78e42faa2d3646c82d8ed4d5922d79bf56ffc20aaf6c6f1ada0152"
+    },
+    "knowledge/concepts/ch30-pantheon-iterative-pareto-search.md": {
+      "path": "locales/en/knowledge/concepts/ch30-pantheon-iterative-pareto-search.md",
+      "source_sha256": "7073a91ae41712c7ae53c6219c9f3705040b53967348c1d285a762818f287102"
+    },
+    "knowledge/concepts/ch30-pantheon-representation-fusion.md": {
+      "path": "locales/en/knowledge/concepts/ch30-pantheon-representation-fusion.md",
+      "source_sha256": "55902da1948309b30cc2210090e66a4224e192683d3324ca9773cb7c5477e8ef"
+    },
+    "knowledge/concepts/ch30-paperec-position-weights.md": {
+      "path": "locales/en/knowledge/concepts/ch30-paperec-position-weights.md",
+      "source_sha256": "99f5b559484e07031c72e1b2fffd0809d66097c114466ebf2985e6821c51a32b"
+    },
+    "knowledge/concepts/ch30-pareto-stationarity-boundary.md": {
+      "path": "locales/en/knowledge/concepts/ch30-pareto-stationarity-boundary.md",
+      "source_sha256": "949478fb943ee6775a71006c6d4793ce0c287327b60b07b3ed27135ba6d9e973"
+    },
+    "knowledge/concepts/ch30-pareto-tradeoff-selection.md": {
+      "path": "locales/en/knowledge/concepts/ch30-pareto-tradeoff-selection.md",
+      "source_sha256": "90e9092575cb7419dabf14443ab31cf80a5e2f28c53df3a2e7842b1b64f38e99"
+    },
+    "knowledge/concepts/ch30-primary-auxiliary-constraints.md": {
+      "path": "locales/en/knowledge/concepts/ch30-primary-auxiliary-constraints.md",
+      "source_sha256": "607bc616b8f0f945da6d1c8a1835d27a00dc62cc220a85876499e43484db5ab6"
+    },
+    "knowledge/concepts/ch30-reward-horizon-contract.md": {
+      "path": "locales/en/knowledge/concepts/ch30-reward-horizon-contract.md",
+      "source_sha256": "4d355066501ecd8d264acf1fab087ea6e602e84d9a0cbbc343e5f78d8c559bb1"
+    },
+    "knowledge/concepts/ch30-reward-scalarization-contract.md": {
+      "path": "locales/en/knowledge/concepts/ch30-reward-scalarization-contract.md",
+      "source_sha256": "d9a7c31edcca2a5a5599de27a1d99ea64bf5d7a943e32da5e66d60b1855df4f6"
+    },
+    "knowledge/concepts/ch30-reward-value-alignment.md": {
+      "path": "locales/en/knowledge/concepts/ch30-reward-value-alignment.md",
+      "source_sha256": "b1a41f3e6b34918604441ec451006fd78d5aa310e0f6422ae8aec527e3acb963"
+    },
+    "knowledge/concepts/ch30-rl-assisted-model-training.md": {
+      "path": "locales/en/knowledge/concepts/ch30-rl-assisted-model-training.md",
+      "source_sha256": "b950caf13f9244e361882c4e5b20fec34e58024f6f7c5c3b884efb791a0abcfd"
+    },
+    "knowledge/concepts/ch30-rlur-cross-session-value.md": {
+      "path": "locales/en/knowledge/concepts/ch30-rlur-cross-session-value.md",
+      "source_sha256": "f8638197b59b7f6379c091748c1039d1f01d4066c4a281960bf4a307890a9460"
+    },
+    "knowledge/concepts/ch30-rlur-normalization-exploration.md": {
+      "path": "locales/en/knowledge/concepts/ch30-rlur-normalization-exploration.md",
+      "source_sha256": "d37ae41dfafcd2ce92ad3a871621d2d57d58a3b99e66b1a20bd6929c936a2d65"
+    },
+    "knowledge/concepts/ch30-rmtl-task-critic-weighting.md": {
+      "path": "locales/en/knowledge/concepts/ch30-rmtl-task-critic-weighting.md",
+      "source_sha256": "2570d6762a673d5f0db49fa1c3e458efcc69ba46bf1e2d9b748d710ce0e1b97d"
+    },
+    "knowledge/concepts/ch30-separate-critic-value-contract.md": {
+      "path": "locales/en/knowledge/concepts/ch30-separate-critic-value-contract.md",
+      "source_sha256": "3d748d74575d723ecf738bdb2082cf71240b77d3b111b57aacca80b3345f64b7"
+    },
+    "knowledge/concepts/ch30-sequential-fusion-decisions.md": {
+      "path": "locales/en/knowledge/concepts/ch30-sequential-fusion-decisions.md",
+      "source_sha256": "9ac664ae46393126cea905edd60ed9679952f888b5b23d008b8ae35b5e5aa07c"
+    },
+    "knowledge/concepts/ch30-session-join-terminal-integrity.md": {
+      "path": "locales/en/knowledge/concepts/ch30-session-join-terminal-integrity.md",
+      "source_sha256": "0dcd6f468a41597691dc19211f0f9e85cab245aa5198fa8c174c243cdfe56ff0"
+    },
+    "knowledge/concepts/ch30-smorl-diversity-novelty-proxies.md": {
+      "path": "locales/en/knowledge/concepts/ch30-smorl-diversity-novelty-proxies.md",
+      "source_sha256": "1a0937fd08f14d7a8f0b37522d7903b3573a7b3be177d8bf95649c59c44ca681"
+    },
+    "knowledge/concepts/ch30-smorl-training-regularizer.md": {
+      "path": "locales/en/knowledge/concepts/ch30-smorl-training-regularizer.md",
+      "source_sha256": "4b89469eb20ec8ee3f482dd8cffdb2a59bc0bbda3b7292f45cfd1284fe561a51"
+    },
+    "knowledge/concepts/ch30-sparse-credit-assignment.md": {
+      "path": "locales/en/knowledge/concepts/ch30-sparse-credit-assignment.md",
+      "source_sha256": "713b99d0fa46656fac0fd4da83ee59a3e439c93fff41e055b904a147fc5b993e"
+    },
+    "knowledge/concepts/ch30-stable-fusion-operations.md": {
+      "path": "locales/en/knowledge/concepts/ch30-stable-fusion-operations.md",
+      "source_sha256": "b901c5eb1de567526ea0b7b64a57c807dee06b3bb8cf6f5895a317b9f6780e1e"
+    },
+    "knowledge/concepts/ch30-state-action-contract.md": {
+      "path": "locales/en/knowledge/concepts/ch30-state-action-contract.md",
+      "source_sha256": "ff6204c5490a94888869438baa669d46168d8260b213840056824cdf52dbda4f"
+    },
+    "knowledge/concepts/ch30-tscac-auxiliary-policy-anchor.md": {
+      "path": "locales/en/knowledge/concepts/ch30-tscac-auxiliary-policy-anchor.md",
+      "source_sha256": "fdf4a9d283712471e728dc70f9b995a1e814a5d4f7e7b4368f42480bef6d9761"
+    },
+    "knowledge/concepts/ch30-unex-cascade-replay.md": {
+      "path": "locales/en/knowledge/concepts/ch30-unex-cascade-replay.md",
+      "source_sha256": "7458cfa2b88e7100d53ad49901f5162125075dd405cb134658f1151e5f3f353c"
+    },
+    "knowledge/concepts/ch30-unex-gradient-reward-variance.md": {
+      "path": "locales/en/knowledge/concepts/ch30-unex-gradient-reward-variance.md",
+      "source_sha256": "1b3c7f444d994bc412482924b5f5e575400f5c61ed413b4e1e4faca210d698d9"
+    },
+    "knowledge/concepts/ch30-xmtf-lowdim-hybrid.md": {
+      "path": "locales/en/knowledge/concepts/ch30-xmtf-lowdim-hybrid.md",
+      "source_sha256": "fca3f03d7312087c887adfd739cc23c879999e9a7604d32119b73633f13bfc34"
+    },
+    "knowledge/concepts/ch30-xmtf-monotonic-fusion.md": {
+      "path": "locales/en/knowledge/concepts/ch30-xmtf-monotonic-fusion.md",
+      "source_sha256": "e828378dbd82c69f9678c4f53c78bcda405ef5ed8919220f501a3591dbabd04a"
+    },
+    "knowledge/chapters/ch30.md": {
+      "path": "locales/en/knowledge/chapters/ch30.md",
+      "source_sha256": "86000f024bb322f062f714f963ac2f7af697a7678993c1853ff405390c57a77a"
     }
   }
 }

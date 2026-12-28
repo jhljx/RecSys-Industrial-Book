@@ -20,7 +20,7 @@ GROUPS = {
     'funnel': ('Recommendation Funnel', 'Online decisions from candidate supply to the final list.'),
     'models': ('Core Models', 'Choose retrieval and ranking models within each stage’s budget.'),
     'engineering': ('Data and Serving', 'Keep features, training, inference, and retrieval available and consistent.'),
-    'frontiers': ('Challenges and Frontiers', 'Diagnose bias, model watch time, and introduce exploration carefully.'),
+    'frontiers': ('Challenges and Frontiers', 'Diagnose bias, model watch time, and learn exploration and multiobjective policies.'),
     'additional': ('Additional Chapters', 'Released chapters awaiting a permanent topic group.'),
 }
 

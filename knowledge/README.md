@@ -264,5 +264,40 @@
 | exploration | 探索与利用 | 28 | cold-start |
 | rl-recsys | 强化学习推荐 | 28 | exploration |
 | safe-exploration | 安全探索 | 28 | exploration |
+| ch30-action-collapse-release-control | 动作坍缩监控与策略更新控制 | 30 | ch30-stable-fusion-operations |
+| ch30-batchrl-action-support | 离线融合策略的行为支持约束 | 30 | ch30-sequential-fusion-decisions, ch30-state-action-contract |
+| ch30-batchrl-exploration-cycle | 离线策略与在线探索的数据闭环 | 30 | ch30-sequential-fusion-decisions |
+| ch30-cascade-policy-cooperation | 单向候选链路的策略协作 | 30 | rl-recsys |
+| ch30-critic-ranking-reliability | Critic价值排序与策略误导诊断 | 30 | ch30-stable-fusion-operations |
+| ch30-grade-composite-reward | 反馈、模型先验与格式奖励分工 | 30 | ch30-sequential-fusion-decisions, ch30-reward-value-alignment |
+| ch30-grade-dirichlet-exploration | 单纯形动作的Dirichlet探索 | 30 | ch30-sequential-fusion-decisions, ch30-state-action-contract |
+| ch30-grade-group-relative-update | 请求内组相对优势与受限策略更新 | 30 | ch30-sequential-fusion-decisions |
+| ch30-mdp-decision-horizon | 融合MDP的决策位置与时间尺度 | 30 | ch30-sequential-fusion-decisions |
+| ch30-pantheon-iterative-pareto-search | 模型迭代层的正权重搜索与分数校准 | 30 | ch30-pareto-tradeoff-selection |
+| ch30-pantheon-representation-fusion | 高维任务表征复用与梯度隔离 | 30 | ch30-pareto-tradeoff-selection |
+| ch30-paperec-position-weights | 列表位置级个性化权重与梯度奖励 | 30 | ch30-pareto-tradeoff-selection |
+| ch30-pareto-stationarity-boundary | Pareto驻点与业务最优的区别 | 30 | ch30-pareto-tradeoff-selection |
+| ch30-pareto-tradeoff-selection | 冲突目标的Pareto权衡与选解 | 30 | rl-recsys |
+| ch30-primary-auxiliary-constraints | 主目标优先与辅助收益约束 | 30 | rl-recsys |
+| ch30-reward-horizon-contract | 即时反馈与长期回报窗口 | 30 | ch30-reward-value-alignment, ch30-mdp-decision-horizon |
+| ch30-reward-scalarization-contract | 奖励尺度、标量化与约束选择 | 30 | ch30-reward-value-alignment |
+| ch30-reward-value-alignment | 多目标奖励与真实用户价值对齐 | 30 | rl-recsys |
+| ch30-rl-assisted-model-training | 强化学习辅助推荐模型训练 | 30 | rl-recsys |
+| ch30-rlur-cross-session-value | 跨Session留存与即时反馈双价值建模 | 30 | ch30-sequential-fusion-decisions, ch30-reward-horizon-contract |
+| ch30-rlur-normalization-exploration | 回访尺度归一化与状态新颖性探索 | 30 | ch30-sequential-fusion-decisions, ch30-reward-value-alignment |
+| ch30-rmtl-task-critic-weighting | 任务Critic驱动的动态训练权重 | 30 | ch30-rl-assisted-model-training |
+| ch30-separate-critic-value-contract | 分目标Critic与加权价值的条件 | 30 | ch30-primary-auxiliary-constraints, ch30-reward-value-alignment |
+| ch30-sequential-fusion-decisions | 面向连续反馈的个性化融合决策 | 30 | rl-recsys, contextual-fusion-weights |
+| ch30-session-join-terminal-integrity | Session拼接完整率与伪终止识别 | 30 | ch30-stable-fusion-operations |
+| ch30-smorl-diversity-novelty-proxies | 多样性与新颖性的奖励代理 | 30 | ch30-rl-assisted-model-training, ch30-reward-value-alignment |
+| ch30-smorl-training-regularizer | 多目标Q学习作为序列模型训练正则 | 30 | ch30-rl-assisted-model-training |
+| ch30-sparse-credit-assignment | 稀疏延迟反馈的归因边界 | 30 | ch30-reward-value-alignment |
+| ch30-stable-fusion-operations | 融合策略的数据与运行稳定性 | 30 | rl-recsys |
+| ch30-state-action-contract | 融合状态可用性与动作边界 | 30 | ch30-sequential-fusion-decisions |
+| ch30-tscac-auxiliary-policy-anchor | 辅助策略锚点与两阶段约束更新 | 30 | ch30-primary-auxiliary-constraints |
+| ch30-unex-cascade-replay | 上游动作改变后的级联信息重建 | 30 | ch30-cascade-policy-cooperation |
+| ch30-unex-gradient-reward-variance | 级联前向、梯度截断与分位奖励 | 30 | ch30-cascade-policy-cooperation, ch30-reward-value-alignment |
+| ch30-xmtf-lowdim-hybrid | 低维策略搜索与高维排序知识迁移 | 30 | ch30-sequential-fusion-decisions |
+| ch30-xmtf-monotonic-fusion | 可学习融合函数的单调性检查 | 30 | ch30-sequential-fusion-decisions |
 
 知识图谱机器可读版本见 [`graph.json`](graph.json)。

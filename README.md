@@ -24,7 +24,7 @@
 
 </div>
 
-**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 25 chapter PDFs (971 pages), a 260-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
+**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 26 chapter PDFs (1017 pages), a 295-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
 
 **《推荐系统：工业架构与核心算法》开源书稿 + 工业推荐系统教程 + AI-native 学习工作台**，由刘京欣编写。
 
@@ -36,7 +36,7 @@
 
 本书适合具备机器学习或推荐系统基础的研究生、推荐与算法工程师、架构师和技术研究者阅读。如果此前尚未接触相关领域，建议先学习机器学习与深度学习的基础知识，再结合本书逐步了解工业推荐系统。
 
-> **版本说明**：英文预览覆盖全部 25 份已发布 PDF（含前言）、260 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
+> **版本说明**：英文预览覆盖全部 26 份已发布 PDF（含前言）、295 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
 
 ## 从这里开始
 
@@ -73,7 +73,7 @@
 | 数据与服务 | 特征工程、离线服务、在线服务、向量检索 |
 | 进阶专题 | 推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化参数、多目标与多场景建模、多任务融合、强化学习场景 |
 
-知识地图连接 **25 章、260 张概念卡、287 条前置依赖**，并整理 **163 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
+知识地图连接 **26 章、295 张概念卡、332 条前置依赖**，并整理 **173 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
 
 ## AI Agent toolkit：检索、学习、复习与实践
 
@@ -142,9 +142,10 @@ python3 tools/install_skills.py --client claude
 | **第 24 章** | 个性化网络参数 | [中文](knowledge-map/reader.html#ch24&page=1) · [English](knowledge-map/en/reader.html#ch24&page=1) |
 | **第 25 章** | 多任务融合 | [中文](knowledge-map/reader.html#ch25&page=1) · [English](knowledge-map/en/reader.html#ch25&page=1) |
 | **第 28 章** | 强化学习推荐场景 | [中文](knowledge-map/reader.html#ch28&page=1) · [English](knowledge-map/en/reader.html#ch28&page=1) |
+| **第 30 章** | 强化学习多任务融合 | [中文](knowledge-map/reader.html#ch30&page=1) · [English](knowledge-map/en/reader.html#ch30&page=1) |
 
 <!-- released-status:start -->
-**公开发布快照**：25 份章节 PDF（含前言），共 971 个 PDF 页。已发布章节编号：0–12、15–25、28。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
+**公开发布快照**：26 份章节 PDF（含前言），共 1017 个 PDF 页。已发布章节编号：0–12、15–25、28、30。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
 <!-- released-status:end -->
 
 ## ✍️ 当前写作进度
@@ -171,13 +172,15 @@ python3 tools/install_skills.py --client claude
 | **第 25 章** | 多任务融合 | ✅ **已发布** |
 | **第 26 ~ 27 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 | **第 28 章** | 强化学习推荐场景 | ✅ **已发布** |
-| **第 29 ~ 38 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
+| **第 29 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
+| **第 30 章** | 强化学习多任务融合 | ✅ **已发布** |
+| **第 31 ~ 38 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 
 </details>
 
 ## 全书章节目录
 
-以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、26–27、29–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
+以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、26–27、29、31–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
 
 ### 第一部分 推荐系统基础
 
@@ -987,15 +990,30 @@ python3 tools/install_skills.py --client claude
     - 29.4 降级流量优化
     - 29.5 本章小结
 
-- **第 30 章 强化学习多目标融合**
-
-    - 30.1 RL 多目标优化
-    - 30.2 Reward 设计
-    - 30.3 Pareto 优化
-    - 30.4 UNEX-RL
-    - 30.5 xMTF
-    - 30.6 Pantheon
-    - 30.7 工业实践
+- [**第 30 章 强化学习多任务融合**](knowledge-map/reader.html#ch30&page=1)
+    - 30.1 RL 多目标融合建模
+        - 30.1.1 多任务融合的 MDP 建模
+        - 30.1.2 状态空间与动作空间设计
+    - 30.2 多目标 Reward 设计
+        - 30.2.1 即时反馈与长期价值 Reward
+        - 30.2.2 多目标 Reward 标量化
+        - 30.2.3 稀疏反馈与 Reward 归因
+    - 30.3 基于强化学习的多任务融合方法
+        - 30.3.1 BatchRL-MTF 模型
+        - 30.3.2 RMTL 模型
+        - 30.3.3 RLUR 模型
+        - 30.3.4 TSCAC 模型
+        - 30.3.5 xMTF 模型
+    - 30.4 多目标 Pareto 优化
+        - 30.4.1 多目标优化与 Pareto 最优
+        - 30.4.2 PAPERec 模型
+        - 30.4.3 Pantheon 模型
+    - 30.5 基于策略优化的个性化融合
+        - 30.5.1 SMORL 模型
+        - 30.5.2 GRADE 模型
+    - 30.6 多阶段强化学习融合扩展
+        - 30.6.1 UNEX-RL 模型
+    - 30.7 工业实践与发展方向
     - 30.8 本章小结
     - 30.9 参考文献
 

@@ -2,172 +2,59 @@
   "version": 1,
   "chapters": {
     "12": {
-      "pdf_sha256": "a6981c8466179e49b6600ac3b4b59a818cc0288bdea327c52faf5f3222378ae9",
+      "pdf_sha256": "93cc5d396a64a11e8302482986b275f9a1351ec0f888f9f77e986bcfe54d9339",
       "source_pdf_sha256": "8904617df96f6f702150c9fbc7dce551a9c91520fc4a240bd42399fea1e3f8ef"
     },
     "7": {
-      "pdf_sha256": "a8e8ba5a5d62e2b4a94519ad913131226f56f620e8f1c4128cb59ecfdc16ecc5",
+      "pdf_sha256": "82450dfc8c8c54c6dd9507dab860984c16373537a48c5dcb579cdf7210496258",
       "source_pdf_sha256": "d9a69e351e932ab956efdecf25fbb6aae8389ccb3ec91b10609c44986a6ba61e"
     },
     "9": {
-      "pdf_sha256": "8da10f2e5051524abfbc7878000f8baea53a4c6a10bcf5c04f2171eb6ae9185b",
+      "pdf_sha256": "a43b2a2807ff44c0967a945e4fcd84fe28c11d09b539df2068f11e19f9a226c5",
       "source_pdf_sha256": "dee6870f7858bf484f621069e37019d94e9bc6ac3109718e1bdaf483f0eb319c"
     },
     "10": {
-      "pdf_sha256": "18cd18d962a2d5e8736087f1604cb10dfed63ad0fc12a466c9ee2bc6322d1058",
+      "pdf_sha256": "3eb488303114fcda39dd57a6683469334f0aba2b5616a51319b92b83d8d8f29d",
       "source_pdf_sha256": "8ed7008c779e55a5beb40a198c1aee2b864ee091b63c1699995db642c6b456ad"
     },
     "11": {
-      "pdf_sha256": "37bc907d22bfc637e30e7ec0240c28e24963a6c624722541d4d9f4147670a9dd",
+      "pdf_sha256": "8b79d79ed1b02975a94364049760f3e250ea2dc5afe1eae422226458423eada7",
       "source_pdf_sha256": "98a2ddca1253c4f96410968e8b92fde98d8873261257edbc6aa9b8ee5702b3e8"
     },
     "15": {
-      "pdf_sha256": "1774af046bf13fd8702d7cf0b051db7805f0ea694e0f975be1ef7e3a7539606c",
+      "pdf_sha256": "46c37808fc41894f7779d435c9427eea5d80e3e3c809a077e34308e614dffde3",
       "source_pdf_sha256": "fcb74d3d99834f063c1c7cc10024f32f0357361dae04e3ab1d9f6759cb179029"
     },
     "23": {
-      "pdf_sha256": "23f2d3c1c7b2409a57c105fbbeb8c1cab8b4006270735d5dd27ca249ccefbcea",
+      "pdf_sha256": "2d7d73424891fbfe6a6a574efc32572d60434f83ca9e21fb36a0c54acf6372aa",
       "source_pdf_sha256": "a5df100d61f731ff4a2be25025081d9f09f55387a8461825ddf930a2953c7fc2"
     },
     "20": {
-      "pdf_sha256": "bdb0f3ed97a375e37a456c4ade6f4f6f51ca86f74e618eaec5fc464051a04770",
+      "pdf_sha256": "8369407954959f2d813060378f4221bd7806c626e6fdcde6b3dcd3b573220de4",
       "source_pdf_sha256": "ea79dd4d5cd217263f60589ba487cfbbcd443103d5a12bd7d64ebe15e98dfd52"
     },
     "24": {
-      "pdf_sha256": "ab02a979e93f982c6d943db88b896c39c37ac5e570dc1fa7277739ecd7017166",
+      "pdf_sha256": "d1f8e688b9c5821e62abb7942fecf7ed2b9d7a2bb6ea407433224e51b90c98e9",
       "source_pdf_sha256": "3a9769ee93604419e00f98803d5d32595fe5c9f1142ab434e341bad36befce64"
     },
     "25": {
-      "pdf_sha256": "66b0af66c84ac4c9353d8beeab948c906eb422033391164695acd6726797f566",
+      "pdf_sha256": "4634fd186b04a1f85205b2da1ed6e3e1ee862f1719a7e9589c904dbbc0e3a947",
       "source_pdf_sha256": "08f68b7e843e1224f1cfabd1fe7ca65d2fd3e8d262f28f42f9ded1468d8f2d5d"
     },
     "22": {
-      "pdf_sha256": "6c4f415e019482ff251a26aa07d012dcfa268cf706ba4a9263170e58263b4f0b",
+      "pdf_sha256": "e6f0a01655a59e9c2e19620d9d1fd81d94cb2bff773a76a249a42a031b715fcd",
       "source_pdf_sha256": "357ac315fcbebdea385fa0042541495a2ee40fbea95f7b1f4ce50b945b715f1a"
     },
     "21": {
-      "pdf_sha256": "2db5cb13936f31882cb6bdefe0426fea77f877c5380d2d5c0ce451569a6b92d2",
+      "pdf_sha256": "79117afb96769dfda1bb2f78c6072a204373ffe8fc10c9652dbfaea0952f6682",
       "source_pdf_sha256": "27f96959c44b2e5a6ed097067e8b85b9f374132a67fe97aeb18345be5355c812"
+    },
+    "30": {
+      "pdf_sha256": "74f3fa177649022068cefef8453a580258f6f561cfef8e0005785fd03f520eb2",
+      "source_pdf_sha256": "3189ce1045c53c0ac7e2d26670857390de89d92e4394f176ae343a7394b4c21d"
     }
   },
   "papers": [
-    {
-      "id": "wide-and-deep",
-      "chapter": 12,
-      "pages": [
-        7,
-        8
-      ],
-      "section": "12.4.1.1"
-    },
-    {
-      "id": "deepfm",
-      "chapter": 12,
-      "pages": [
-        11,
-        13
-      ],
-      "section": "12.4.1.3"
-    },
-    {
-      "id": "xdeepfm",
-      "chapter": 12,
-      "pages": [
-        13,
-        15
-      ],
-      "section": "12.4.1.4"
-    },
-    {
-      "id": "mmoe",
-      "chapter": 12,
-      "pages": [
-        23,
-        24
-      ],
-      "section": "12.4.2.1"
-    },
-    {
-      "id": "ple",
-      "chapter": 12,
-      "pages": [
-        24,
-        27
-      ],
-      "section": "12.4.2.2"
-    },
-    {
-      "id": "pnn",
-      "chapter": 12,
-      "pages": [
-        8,
-        11
-      ],
-      "section": "12.4.1.2"
-    },
-    {
-      "id": "dlrm",
-      "chapter": 12,
-      "pages": [
-        15,
-        17
-      ],
-      "section": "12.4.1.5"
-    },
-    {
-      "id": "deepmcp",
-      "chapter": 12,
-      "pages": [
-        17,
-        19
-      ],
-      "section": "12.4.1.6"
-    },
-    {
-      "id": "dfn",
-      "chapter": 12,
-      "pages": [
-        19,
-        22
-      ],
-      "section": "12.4.1.7"
-    },
-    {
-      "id": "transformer",
-      "chapter": 12,
-      "pages": [
-        29,
-        41
-      ],
-      "section": "12.4.3"
-    },
-    {
-      "id": "rope",
-      "chapter": 12,
-      "pages": [
-        36,
-        37
-      ],
-      "section": "12.4.3.4"
-    },
-    {
-      "id": "flashattention",
-      "chapter": 12,
-      "pages": [
-        37,
-        38
-      ],
-      "section": "12.4.3.5"
-    },
-    {
-      "id": "deepseekmoe",
-      "chapter": 12,
-      "pages": [
-        38,
-        40
-      ],
-      "section": "12.4.3.8"
-    },
     {
       "id": "mmr",
       "chapter": 7,
@@ -700,6 +587,123 @@
       "section": "11.5.2"
     },
     {
+      "id": "wide-and-deep",
+      "chapter": 12,
+      "pages": [
+        7,
+        8
+      ],
+      "section": "12.4.1.1"
+    },
+    {
+      "id": "pnn",
+      "chapter": 12,
+      "pages": [
+        8,
+        11
+      ],
+      "section": "12.4.1.2"
+    },
+    {
+      "id": "deepfm",
+      "chapter": 12,
+      "pages": [
+        11,
+        13
+      ],
+      "section": "12.4.1.3"
+    },
+    {
+      "id": "xdeepfm",
+      "chapter": 12,
+      "pages": [
+        13,
+        15
+      ],
+      "section": "12.4.1.4"
+    },
+    {
+      "id": "dlrm",
+      "chapter": 12,
+      "pages": [
+        15,
+        17
+      ],
+      "section": "12.4.1.5"
+    },
+    {
+      "id": "deepmcp",
+      "chapter": 12,
+      "pages": [
+        17,
+        19
+      ],
+      "section": "12.4.1.6"
+    },
+    {
+      "id": "dfn",
+      "chapter": 12,
+      "pages": [
+        19,
+        22
+      ],
+      "section": "12.4.1.7"
+    },
+    {
+      "id": "mmoe",
+      "chapter": 12,
+      "pages": [
+        23,
+        24
+      ],
+      "section": "12.4.2.1"
+    },
+    {
+      "id": "ple",
+      "chapter": 12,
+      "pages": [
+        24,
+        27
+      ],
+      "section": "12.4.2.2"
+    },
+    {
+      "id": "transformer",
+      "chapter": 12,
+      "pages": [
+        29,
+        41
+      ],
+      "section": "12.4.3"
+    },
+    {
+      "id": "rope",
+      "chapter": 12,
+      "pages": [
+        36,
+        37
+      ],
+      "section": "12.4.3.4"
+    },
+    {
+      "id": "flashattention",
+      "chapter": 12,
+      "pages": [
+        37,
+        38
+      ],
+      "section": "12.4.3.5"
+    },
+    {
+      "id": "deepseekmoe",
+      "chapter": 12,
+      "pages": [
+        38,
+        40
+      ],
+      "section": "12.4.3.8"
+    },
+    {
       "id": "dcn",
       "chapter": 15,
       "pages": [
@@ -788,78 +792,6 @@
         22
       ],
       "section": "15.5.10"
-    },
-    {
-      "id": "d2q",
-      "chapter": 23,
-      "pages": [
-        17,
-        19
-      ],
-      "section": "23.4.1"
-    },
-    {
-      "id": "dvr",
-      "chapter": 23,
-      "pages": [
-        19,
-        20
-      ],
-      "section": "23.4.2"
-    },
-    {
-      "id": "d2co",
-      "chapter": 23,
-      "pages": [
-        20,
-        22
-      ],
-      "section": "23.4.3"
-    },
-    {
-      "id": "cread",
-      "chapter": 23,
-      "pages": [
-        23,
-        24
-      ],
-      "section": "23.4.5"
-    },
-    {
-      "id": "tpm",
-      "chapter": 23,
-      "pages": [
-        24,
-        26
-      ],
-      "section": "23.4.6"
-    },
-    {
-      "id": "egmn",
-      "chapter": 23,
-      "pages": [
-        26,
-        28
-      ],
-      "section": "23.4.7"
-    },
-    {
-      "id": "generative-regression-duration",
-      "chapter": 23,
-      "pages": [
-        28,
-        30
-      ],
-      "section": "23.5.1"
-    },
-    {
-      "id": "flowtime",
-      "chapter": 23,
-      "pages": [
-        30,
-        32
-      ],
-      "section": "23.5.2"
     },
     {
       "id": "ch20-infonce-density-ratio",
@@ -1112,150 +1044,6 @@
         64
       ],
       "section": "20.7.2"
-    },
-    {
-      "id": "ch24-poso",
-      "chapter": 24,
-      "pages": [
-        1,
-        6
-      ],
-      "section": "24.1"
-    },
-    {
-      "id": "ch24-apg",
-      "chapter": 24,
-      "pages": [
-        6,
-        8
-      ],
-      "section": "24.2"
-    },
-    {
-      "id": "ch24-pepnet",
-      "chapter": 24,
-      "pages": [
-        8,
-        11
-      ],
-      "section": "24.3"
-    },
-    {
-      "id": "ch24-appnet",
-      "chapter": 24,
-      "pages": [
-        11,
-        15
-      ],
-      "section": "24.4"
-    },
-    {
-      "id": "ch25-intel",
-      "chapter": 25,
-      "pages": [
-        9,
-        13
-      ],
-      "section": "25.6.1"
-    },
-    {
-      "id": "ch25-umre",
-      "chapter": 25,
-      "pages": [
-        13,
-        17
-      ],
-      "section": "25.6.2"
-    },
-    {
-      "id": "ch25-emer",
-      "chapter": 25,
-      "pages": [
-        17,
-        20
-      ],
-      "section": "25.6.3"
-    },
-    {
-      "id": "ch25-harmonrank",
-      "chapter": 25,
-      "pages": [
-        20,
-        24
-      ],
-      "section": "25.6.4"
-    },
-    {
-      "id": "ch22-ecmm",
-      "chapter": 22,
-      "pages": [
-        3,
-        4
-      ],
-      "section": "22.1.2.1"
-    },
-    {
-      "id": "ch22-asmol",
-      "chapter": 22,
-      "pages": [
-        4,
-        6
-      ],
-      "section": "22.1.2.2"
-    },
-    {
-      "id": "ch22-copr",
-      "chapter": 22,
-      "pages": [
-        7,
-        9
-      ],
-      "section": "22.1.3.1"
-    },
-    {
-      "id": "ch22-grace",
-      "chapter": 22,
-      "pages": [
-        9,
-        11
-      ],
-      "section": "22.1.3.2"
-    },
-    {
-      "id": "ch22-ranktower",
-      "chapter": 22,
-      "pages": [
-        11,
-        14
-      ],
-      "section": "22.1.4.1"
-    },
-    {
-      "id": "ch22-hccp",
-      "chapter": 22,
-      "pages": [
-        14,
-        17
-      ],
-      "section": "22.1.4.2"
-    },
-    {
-      "id": "ch22-cs3",
-      "chapter": 22,
-      "pages": [
-        17,
-        19
-      ],
-      "section": "22.1.5.1"
-    },
-    {
-      "id": "ch22-unirec",
-      "chapter": 22,
-      "pages": [
-        19,
-        23
-      ],
-      "section": "22.1.5.2"
     },
     {
       "id": "ch21-snr",
@@ -1517,6 +1305,312 @@
         120
       ],
       "section": "21.5.2.3"
+    },
+    {
+      "id": "ch22-ecmm",
+      "chapter": 22,
+      "pages": [
+        3,
+        4
+      ],
+      "section": "22.1.2.1"
+    },
+    {
+      "id": "ch22-asmol",
+      "chapter": 22,
+      "pages": [
+        4,
+        6
+      ],
+      "section": "22.1.2.2"
+    },
+    {
+      "id": "ch22-copr",
+      "chapter": 22,
+      "pages": [
+        7,
+        9
+      ],
+      "section": "22.1.3.1"
+    },
+    {
+      "id": "ch22-grace",
+      "chapter": 22,
+      "pages": [
+        9,
+        11
+      ],
+      "section": "22.1.3.2"
+    },
+    {
+      "id": "ch22-ranktower",
+      "chapter": 22,
+      "pages": [
+        11,
+        14
+      ],
+      "section": "22.1.4.1"
+    },
+    {
+      "id": "ch22-hccp",
+      "chapter": 22,
+      "pages": [
+        14,
+        17
+      ],
+      "section": "22.1.4.2"
+    },
+    {
+      "id": "ch22-cs3",
+      "chapter": 22,
+      "pages": [
+        17,
+        19
+      ],
+      "section": "22.1.5.1"
+    },
+    {
+      "id": "ch22-unirec",
+      "chapter": 22,
+      "pages": [
+        19,
+        23
+      ],
+      "section": "22.1.5.2"
+    },
+    {
+      "id": "d2q",
+      "chapter": 23,
+      "pages": [
+        17,
+        19
+      ],
+      "section": "23.4.1"
+    },
+    {
+      "id": "dvr",
+      "chapter": 23,
+      "pages": [
+        19,
+        20
+      ],
+      "section": "23.4.2"
+    },
+    {
+      "id": "d2co",
+      "chapter": 23,
+      "pages": [
+        20,
+        22
+      ],
+      "section": "23.4.3"
+    },
+    {
+      "id": "cread",
+      "chapter": 23,
+      "pages": [
+        23,
+        24
+      ],
+      "section": "23.4.5"
+    },
+    {
+      "id": "tpm",
+      "chapter": 23,
+      "pages": [
+        24,
+        26
+      ],
+      "section": "23.4.6"
+    },
+    {
+      "id": "egmn",
+      "chapter": 23,
+      "pages": [
+        26,
+        28
+      ],
+      "section": "23.4.7"
+    },
+    {
+      "id": "generative-regression-duration",
+      "chapter": 23,
+      "pages": [
+        28,
+        30
+      ],
+      "section": "23.5.1"
+    },
+    {
+      "id": "flowtime",
+      "chapter": 23,
+      "pages": [
+        30,
+        32
+      ],
+      "section": "23.5.2"
+    },
+    {
+      "id": "ch24-poso",
+      "chapter": 24,
+      "pages": [
+        1,
+        6
+      ],
+      "section": "24.1"
+    },
+    {
+      "id": "ch24-apg",
+      "chapter": 24,
+      "pages": [
+        6,
+        8
+      ],
+      "section": "24.2"
+    },
+    {
+      "id": "ch24-pepnet",
+      "chapter": 24,
+      "pages": [
+        8,
+        11
+      ],
+      "section": "24.3"
+    },
+    {
+      "id": "ch24-appnet",
+      "chapter": 24,
+      "pages": [
+        11,
+        15
+      ],
+      "section": "24.4"
+    },
+    {
+      "id": "ch25-intel",
+      "chapter": 25,
+      "pages": [
+        9,
+        13
+      ],
+      "section": "25.6.1"
+    },
+    {
+      "id": "ch25-umre",
+      "chapter": 25,
+      "pages": [
+        13,
+        17
+      ],
+      "section": "25.6.2"
+    },
+    {
+      "id": "ch25-emer",
+      "chapter": 25,
+      "pages": [
+        17,
+        20
+      ],
+      "section": "25.6.3"
+    },
+    {
+      "id": "ch25-harmonrank",
+      "chapter": 25,
+      "pages": [
+        20,
+        24
+      ],
+      "section": "25.6.4"
+    },
+    {
+      "id": "ch30-batchrl-mtf",
+      "chapter": 30,
+      "pages": [
+        7,
+        10
+      ],
+      "section": "30.3.1"
+    },
+    {
+      "id": "ch30-rmtl",
+      "chapter": 30,
+      "pages": [
+        10,
+        14
+      ],
+      "section": "30.3.2"
+    },
+    {
+      "id": "ch30-rlur",
+      "chapter": 30,
+      "pages": [
+        14,
+        16
+      ],
+      "section": "30.3.3"
+    },
+    {
+      "id": "ch30-tscac",
+      "chapter": 30,
+      "pages": [
+        16,
+        19
+      ],
+      "section": "30.3.4"
+    },
+    {
+      "id": "ch30-xmtf",
+      "chapter": 30,
+      "pages": [
+        19,
+        23
+      ],
+      "section": "30.3.5"
+    },
+    {
+      "id": "ch30-paperec",
+      "chapter": 30,
+      "pages": [
+        24,
+        27
+      ],
+      "section": "30.4.2"
+    },
+    {
+      "id": "ch30-pantheon",
+      "chapter": 30,
+      "pages": [
+        28,
+        30
+      ],
+      "section": "30.4.3"
+    },
+    {
+      "id": "ch30-smorl",
+      "chapter": 30,
+      "pages": [
+        31,
+        33
+      ],
+      "section": "30.5.1"
+    },
+    {
+      "id": "ch30-grade",
+      "chapter": 30,
+      "pages": [
+        33,
+        36
+      ],
+      "section": "30.5.2"
+    },
+    {
+      "id": "ch30-unex-rl",
+      "chapter": 30,
+      "pages": [
+        36,
+        38
+      ],
+      "section": "30.6.1"
     }
   ]
 }
