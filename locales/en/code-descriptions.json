@@ -1290,24 +1290,76 @@
       "source_description_sha256": "87ccefed5740bd38734bfe45e78488e7168bd648872ee98208a2860aa3116fac"
     },
     "ch30 强化学习多任务融合/code/multi_critic.py": {
-      "description": "Independent tabular critics, fusion actions, projected dual updates and explicit finite-policy guardrails for a synthetic two-request environment.",
-      "source_description_sha256": "259486b25972e71b2c2f99ea573306dd80d90d3ef8f02722f1492361fb8f9072"
+      "description": "Auxiliary foundations: independent tabular critics, scalarization and finite-policy projected dual constraints.",
+      "source_description_sha256": "c4fd5e1ca3ce3c0562887e42729fb0544fc1aa4757b4057b09d76d5eaa887f0b"
     },
     "ch30 强化学习多任务融合/code/pareto_group.py": {
-      "description": "Two-task minimum-norm gradient coordination, common-descent backtracking, Dirichlet exploration and clipped categorical group-relative updates.",
-      "source_description_sha256": "550da8230271300d42a7363192cad04b274101181a30c4fb2c5ef829ad753f06"
+      "description": "Auxiliary foundations: minimum-norm gradients, Dirichlet samples and categorical group-relative updates.",
+      "source_description_sha256": "20ea6359afb248b64240d7228f786eae455486d9dd3706065dbb3971e6d583f6"
     },
     "ch30 强化学习多任务融合/code/reward_mdp.py": {
-      "description": "Reward scaling, conserved delayed credit, true terminal masks, cross-session discounting and censored joins with synthetic feedback.",
-      "source_description_sha256": "710ceb1bffdfa667b003259b984a6f48d277c3e9807ea0d76eea5df97e3e33be"
+      "description": "Auxiliary foundations: reward scale, conserved credit, cross-session discounting and terminal masks.",
+      "source_description_sha256": "5eba4dc93045a628bbde39f5dc2cd95610bd66dfd4f41e24f06a429a2ff2aee4"
     },
     "ch30 强化学习多任务融合/code/test_mechanisms.py": {
-      "description": "Fifteen mathematical and boundary tests for terminal masks, independent critic targets, dual signs, feasibility, Pareto descent and group exploration.",
-      "source_description_sha256": "5a91150ad95b5cc0ddc15591689ff12464a338f8c30bc31836833b32b0a8381a"
+      "description": "Foundation tests for termination, credit conservation, feasibility and common descent.",
+      "source_description_sha256": "cef40ec3c2c2f1ed4421bd268f7269880c527e633c1055a021d6190e97e2049c"
     },
     "ch30 强化学习多任务融合/code/verify_all.py": {
-      "description": "Twelve isolated normal and rejected CLI paths with timeout limits, JSON assertions and the mechanism test suite.",
-      "source_description_sha256": "fe9fe0a7908e997801090dabc5e773fe2fbc6c5c4e1098e12bc62240b8fa16c7"
+      "description": "Isolated normal and rejected paper runs, actual JSON validation and mathematical test suite.",
+      "source_description_sha256": "0f5e12d22fef9cba1cfa7c983e7bcade648347be98e8d6aa55b7efc508f86340"
+    },
+    "ch30 强化学习多任务融合/code/batchrl_mtf.py": {
+      "description": "Conditional action VAE, bounded BCQ perturbation, twin-Q training, PLE diagnostics and mixed exploration.",
+      "source_description_sha256": "8f316e483963c7fac24927faea7867e15934443b6a1239a31983278bba147c4a"
+    },
+    "ch30 强化学习多任务融合/code/common.py": {
+      "description": "Strict request tensors, NPZ input, synthetic logs, target updates, NDCG and LambdaLoss.",
+      "source_description_sha256": "59431bcb3beaf175848df65e0c364763af41309d1e1aa9be91bc65b2864ccb29"
+    },
+    "ch30 强化学习多任务融合/code/grade.py": {
+      "description": "LambdaLoss initialization, continuous Dirichlet exploration, grouped clipped policy updates and composite ranking rewards.",
+      "source_description_sha256": "e6c74a1577e16c9b9a99740bfe120e3584b44325424eb1b02592b1f6186ba391"
+    },
+    "ch30 强化学习多任务融合/code/pantheon.py": {
+      "description": "Frozen MMoE task embeddings, strict all-objective IPPO acceptance and training-only moment calibration.",
+      "source_description_sha256": "01df87479c9c45960f0f27d32073470d792beaf943aef5c244a27dc8a961234a"
+    },
+    "ch30 强化学习多任务融合/code/paperec.py": {
+      "description": "List-conditioned actor and objective networks, per-example gradient-norm rewards and sequential slate inference.",
+      "source_description_sha256": "4f1a79c2f0aea661cbdb59c7f4ad8d4892af00851ae27dc05669c46fe7c88da5"
+    },
+    "ch30 强化学习多任务融合/code/prepare_data.py": {
+      "description": "Explicit-successor JSONL preprocessing that rejects censored tails and existing output files.",
+      "source_description_sha256": "a1b0bbd1404c8fea4c8594e71f145064a563868c4e10941ca1d5d2d67b5a156b"
+    },
+    "ch30 强化学习多任务融合/code/rlur.py": {
+      "description": "Activity policies, matured return normalization, separate retention critics and fixed-target RND exploration.",
+      "source_description_sha256": "dd2b29e7a618bf01f7887dc3784a2e0d8c8762e34a4f7b61ea29975135902f5a"
+    },
+    "ch30 强化学习多任务融合/code/rmtl.py": {
+      "description": "Session replay, pretrained two-task actor, negative-BCE task critics and dynamic supervised loss weights.",
+      "source_description_sha256": "0bb9ed90abb458111b3a4a64af994843366c0520e50ad6263cf669fd109ebdb1"
+    },
+    "ch30 强化学习多任务融合/code/smorl.py": {
+      "description": "GRU recommendation with a supervised serving head and scalarized accuracy, diversity and novelty Q regularization.",
+      "source_description_sha256": "55c780bf69ff7dfc34f62cb1ce1fdcda53ed627a68bfcdbcbaef4cf838bcb7ba"
+    },
+    "ch30 强化学习多任务融合/code/test_papers.py": {
+      "description": "Paper-specific mathematical, gradient, frozen-model, input-validation and boundary tests.",
+      "source_description_sha256": "6ee25e997d5832640449eec7a67b02c429673258614568136907336affdec086"
+    },
+    "ch30 强化学习多任务融合/code/tscac.py": {
+      "description": "Two-stage auxiliary policies, independent critics, geometric-density projection and deterministic anchor optimization.",
+      "source_description_sha256": "a85de12d511f3b1dd7a553cb4ea07d423eb636226666582ac62ed7334e89c3aa"
+    },
+    "ch30 强化学习多任务融合/code/unex_rl.py": {
+      "description": "Cascading observation reconstruction, global critic, explicit downstream gradient ablation and category-quantile rewards.",
+      "source_description_sha256": "15057bd670a1449d054998ceac929a908fb4660d4eddc900b1d8ef6af561341d"
+    },
+    "ch30 强化学习多任务融合/code/xmtf.py": {
+      "description": "State-conditioned monotonic fusion cells, low-dimensional outer RL and teacher-to-student ranking transfer.",
+      "source_description_sha256": "9d204b189b80520c424094676934ff108952e941459efb28a758dc23b9e00461"
     }
   },
   "page_sources": {

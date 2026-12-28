@@ -121,11 +121,55 @@
   },
   "ch30 强化学习多任务融合/code/README.en.md": {
     "title": "Chapter 30: reinforcement learning for multi-task fusion｜推荐系统：工业架构与核心算法",
-    "description": "Chapter 30: reinforcement learning for multi-task fusion：Three CPU-only examples teach modeling and optimization mechanics with MOCK synthetic data. They are…"
+    "description": "Chapter 30: reinforcement learning for multi-task fusion：Ten independent paper implementations cover every deeply discussed method and all 24 numbered headings."
   },
   "ch30 强化学习多任务融合/code/README.md": {
-    "title": "第30章：强化学习多任务融合教学代码｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
-    "description": "第30章：强化学习多任务融合教学代码：三个独立、CPU 可运行的示例将建模、价值估计与策略更新串联起来。全部反馈、状态、预测分数和用户偏好均为 MOCK 合成数据。这些是机制教学与参数实验，不是论文复现，也不提供线上效果结论。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩…"
+    "title": "第30章：强化学习多任务融合代码｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "第30章：强化学习多任务融合代码：本目录为本书第30章的逐论文算法实现，覆盖全部10篇深入讲解论文及24个编号标题。每篇有独立模型、训练/优化、推理评估和说明文件；共用数据工具与基础机制仍保留。完整对应见 paper-coverage.json，英文说明见 README.en.md。 阅读时结合本页主题与相关章节导航…"
+  },
+  "ch30 强化学习多任务融合/code/batchrl_mtf.md": {
+    "title": "BatchRL-MTF：独立算法实现｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "BatchRL-MTF：独立算法实现：对应本书 §30.3.1，论文：Multi-task fusion via reinforcement learning for long-term user satisfaction in recommender systems。引用键 zhang2022multi。"
+  },
+  "ch30 强化学习多任务融合/code/grade.md": {
+    "title": "GRADE：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "GRADE：独立算法实现：对应本书 §30.5.2，论文：GRADE: Personalized Multi-Task Fusion via Group-relative Reinforcement Learning with Adaptive Dirichlet Exploration。引用键 hong2026gr…"
+  },
+  "ch30 强化学习多任务融合/code/pantheon.md": {
+    "title": "Pantheon：独立算法实现｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "Pantheon：独立算法实现：对应本书 §30.4.3，论文：Pantheon: Personalized multi-objective ensemble sort via iterative pareto policy optimization。引用键 cao2025pantheon。 阅读时结合本页主题与相关…"
+  },
+  "ch30 强化学习多任务融合/code/paperec.md": {
+    "title": "PAPERec：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "PAPERec：独立算法实现：对应本书 §30.4.2，论文：Personalized approximate pareto-efficient recommendation。引用键 xie2021personalized。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展…"
+  },
+  "ch30 强化学习多任务融合/code/rlur.md": {
+    "title": "RLUR：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "RLUR：独立算法实现：对应本书 §30.3.3，论文：Reinforcing user retention in a billion scale short video recommender system。引用键 cai2023reinforcing。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码…"
+  },
+  "ch30 强化学习多任务融合/code/rmtl.md": {
+    "title": "RMTL：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "RMTL：独立算法实现：对应本书 §30.3.2，论文：Multi-task recommendations with reinforcement learning。引用键 liu2023multi。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖…"
+  },
+  "ch30 强化学习多任务融合/code/smorl.md": {
+    "title": "SMORL：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "SMORL：独立算法实现：对应本书 §30.5.1，论文：Choosing the best of both worlds: Diverse and novel recommendations through multi-objective reinforcement learning。引用键 stamenkovic…"
+  },
+  "ch30 强化学习多任务融合/code/tscac.md": {
+    "title": "TSCAC：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "TSCAC：独立算法实现：对应本书 §30.3.4，论文：Two-stage constrained actor-critic for short video recommendation。引用键 cai2023two。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分…"
+  },
+  "ch30 强化学习多任务融合/code/unex_rl.md": {
+    "title": "UNEX-RL：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "UNEX-RL：独立算法实现：对应本书 §30.6.1，论文：Unex-rl: reinforcing long-term rewards in multi-stage recommender systems with unidirectional execution。引用键 zhang2024unex。"
+  },
+  "ch30 强化学习多任务融合/code/verification.md": {
+    "title": "本地验证记录｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "本地验证记录：以下数字是本次实际运行结果，默认输入均为 MOCK。它们证明执行、数值与梯度路径有效，不代表原论文实验或生产收益。没有使用真实业务数据。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本…"
+  },
+  "ch30 强化学习多任务融合/code/xmtf.md": {
+    "title": "xMTF：独立算法实现｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "xMTF：独立算法实现：对应本书 §30.3.5，论文：xmtf: A formula-free model for reinforcement-learning-based multi-task fusion in recommender systems。引用键 cao2025xmtf。 阅读时结合本页主题与相关章…"
   },
   "docs/agent-guide.md": {
     "title": "Agent 使用指南｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",

@@ -1,0 +1,820 @@
+{
+  "version": 1,
+  "chapter": 30,
+  "sections": [
+    {
+      "section": "30.1",
+      "kind": "overview",
+      "explanation": "子节的独立算法实现构成本概述的代码覆盖",
+      "papers": [],
+      "sources": []
+    },
+    {
+      "section": "30.1.1",
+      "kind": "foundation",
+      "explanation": "基础机制及对应论文的具体实例",
+      "papers": [],
+      "sources": [
+        "reward_mdp.py"
+      ]
+    },
+    {
+      "section": "30.1.2",
+      "kind": "foundation",
+      "explanation": "基础机制及对应论文的具体实例",
+      "papers": [
+        "liu2023multi"
+      ],
+      "sources": [
+        "rmtl.py",
+        "common.py"
+      ]
+    },
+    {
+      "section": "30.2",
+      "kind": "overview",
+      "explanation": "子节的独立算法实现构成本概述的代码覆盖",
+      "papers": [],
+      "sources": []
+    },
+    {
+      "section": "30.2.1",
+      "kind": "foundation",
+      "explanation": "基础机制及对应论文的具体实例",
+      "papers": [
+        "cai2023reinforcing",
+        "zhang2022multi"
+      ],
+      "sources": [
+        "batchrl_mtf.py",
+        "rlur.py"
+      ]
+    },
+    {
+      "section": "30.2.2",
+      "kind": "foundation",
+      "explanation": "基础机制及对应论文的具体实例",
+      "papers": [],
+      "sources": [
+        "multi_critic.py"
+      ]
+    },
+    {
+      "section": "30.2.3",
+      "kind": "foundation",
+      "explanation": "基础机制及对应论文的具体实例",
+      "papers": [],
+      "sources": [
+        "reward_mdp.py"
+      ]
+    },
+    {
+      "section": "30.3",
+      "kind": "overview",
+      "explanation": "子节的独立算法实现构成本概述的代码覆盖",
+      "papers": [],
+      "sources": []
+    },
+    {
+      "section": "30.3.1",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "zhang2022multi"
+      ],
+      "sources": [
+        "batchrl_mtf.py"
+      ]
+    },
+    {
+      "section": "30.3.2",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "liu2023multi"
+      ],
+      "sources": [
+        "rmtl.py"
+      ]
+    },
+    {
+      "section": "30.3.3",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "cai2023reinforcing"
+      ],
+      "sources": [
+        "rlur.py"
+      ]
+    },
+    {
+      "section": "30.3.4",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "cai2023two"
+      ],
+      "sources": [
+        "tscac.py"
+      ]
+    },
+    {
+      "section": "30.3.5",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "cao2025xmtf"
+      ],
+      "sources": [
+        "xmtf.py"
+      ]
+    },
+    {
+      "section": "30.4",
+      "kind": "overview",
+      "explanation": "子节的独立算法实现构成本概述的代码覆盖",
+      "papers": [],
+      "sources": []
+    },
+    {
+      "section": "30.4.1",
+      "kind": "foundation",
+      "explanation": "基础机制及对应论文的具体实例",
+      "papers": [],
+      "sources": [
+        "pareto_group.py"
+      ]
+    },
+    {
+      "section": "30.4.2",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "xie2021personalized"
+      ],
+      "sources": [
+        "paperec.py"
+      ]
+    },
+    {
+      "section": "30.4.3",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "cao2025pantheon"
+      ],
+      "sources": [
+        "pantheon.py"
+      ]
+    },
+    {
+      "section": "30.5",
+      "kind": "overview",
+      "explanation": "子节的独立算法实现构成本概述的代码覆盖",
+      "papers": [],
+      "sources": []
+    },
+    {
+      "section": "30.5.1",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "stamenkovic2022choosing"
+      ],
+      "sources": [
+        "smorl.py"
+      ]
+    },
+    {
+      "section": "30.5.2",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "hong2026grade"
+      ],
+      "sources": [
+        "grade.py"
+      ]
+    },
+    {
+      "section": "30.6",
+      "kind": "overview",
+      "explanation": "子节的独立算法实现构成本概述的代码覆盖",
+      "papers": [],
+      "sources": []
+    },
+    {
+      "section": "30.6.1",
+      "kind": "paper",
+      "explanation": "独立论文模型、数据、训练和推理评估",
+      "papers": [
+        "zhang2024unex"
+      ],
+      "sources": [
+        "unex_rl.py"
+      ]
+    },
+    {
+      "section": "30.7",
+      "kind": "discussion",
+      "explanation": "工业约束与研究方向讨论；没有独立论文算法或真实业务接入",
+      "papers": [],
+      "sources": []
+    },
+    {
+      "section": "30.8",
+      "kind": "discussion",
+      "explanation": "本章结论归纳；对应方法见前述逐论文源码",
+      "papers": [],
+      "sources": []
+    }
+  ],
+  "papers": [
+    {
+      "citation": "zhang2022multi",
+      "title": "Multi-task fusion via reinforcement learning for long-term user satisfaction in recommender systems",
+      "sections": [
+        "30.2.1",
+        "30.3.1"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "batchrl_mtf.py"
+        ],
+        "data": [
+          "batchrl_mtf.py",
+          "common.py"
+        ],
+        "train": [
+          "batchrl_mtf.py"
+        ],
+        "evaluate": [
+          "batchrl_mtf.py"
+        ]
+      },
+      "readme": "batchrl_mtf.md",
+      "differences": [
+        "使用 [MOCK] 全反馈请求，压缩历史为 8 维状态；没有原始生产日志及原论文实验结果。",
+        "采用严格 min twin-Q 的保守目标；未逐项重建原文所有 min/max 混合系数和探索流量实验。",
+        "CVAE latent=8，MLP hidden=32，候选数=10；PLE 是单层小模型。",
+        "PLE 预估训练与历史 replay 分数分离；没有线上采集、服务接入或周期性全量重训。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "batchrl_mtf.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "batchrl_mtf.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "liu2023multi",
+      "title": "Multi-task recommendations with reinforcement learning",
+      "sections": [
+        "30.1.2",
+        "30.3.2"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "rmtl.py"
+        ],
+        "data": [
+          "rmtl.py",
+          "common.py"
+        ],
+        "train": [
+          "rmtl.py"
+        ],
+        "evaluate": [
+          "rmtl.py"
+        ]
+      },
+      "readme": "rmtl.md",
+      "differences": [
+        "采用 Shared-Bottom 双 Tower 实例，不声称重现 ESMM/MMoE/PLE 三种骨干的全部实验。",
+        "原文部分平均 TD 梯度/Actor 符号写法存在歧义；采用稳定逐样本 TD MSE 和最大化 Q 的梯度下降目标。",
+        "以 -softplus 替代原实现 -ReLU，保持非正 Q 并避免负半轴死梯度。",
+        "预训练/冻结拟合均有明确步数预算，不能把固定步数称为 Critic 已收敛；默认 lambda=0.7。",
+        "真实数据必须提供 next_selected_item [N,8]；不能通过跨用户滚动数组猜测下一 item。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "rmtl.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "rmtl.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "cai2023reinforcing",
+      "title": "Reinforcing user retention in a billion scale short video recommender system",
+      "sections": [
+        "30.2.1",
+        "30.3.3"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "rlur.py"
+        ],
+        "data": [
+          "rlur.py",
+          "common.py"
+        ],
+        "train": [
+          "rlur.py"
+        ],
+        "evaluate": [
+          "rlur.py"
+        ]
+      },
+      "readme": "rlur.md",
+      "differences": [
+        "正则密度为确定性 Actor 的固定 Gaussian 扩展，behavior=N(0.5,0.15) 是 [MOCK] 假设；真实实验需替换为已记录或训练估计的行为密度。",
+        "按书中指数权重公式实现；对有正有负的 Actor 目标，该权重并不保证减少偏离行为策略样本的影响。",
+        "gap 截断、分母下限和指数上限为数值稳定处理；不提供原始 billion-scale 留存效果。",
+        "用 history 均值及小型 MLP 替代生产序列特征；训练集分位数不读取测试数据。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "rlur.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "rlur.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "cai2023two",
+      "title": "Two-stage constrained actor-critic for short video recommendation",
+      "sections": [
+        "30.3.4"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "tscac.py"
+        ],
+        "data": [
+          "tscac.py",
+          "common.py"
+        ],
+        "train": [
+          "tscac.py"
+        ],
+        "evaluate": [
+          "tscac.py"
+        ]
+      },
+      "readme": "tscac.md",
+      "differences": [
+        "连续 4 维融合动作对应原文工业确定性扩展；不是 KuaiRand 离散 video-ID 离线实验。",
+        "likelihood 的 Gaussian std=0.1、[MOCK] behavior std=0.15、importance clipping，以及显式 KL/动态双变量都是教学适配。",
+        "各目标暂用相同 gamma=0.95；session_end 作为 session MDP 的终止。",
+        "KL 接近只提供策略限制诊断；不能声称原始累计收益下界或有限步 KL 可行性已被保证。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "tscac.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "normal",
+          "argv": [
+            "tscac.py",
+            "--steps",
+            "30",
+            "--actor-mode",
+            "deterministic"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "tscac.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "cao2025xmtf",
+      "title": "xmtf: A formula-free model for reinforcement-learning-based multi-task fusion in recommender systems",
+      "sections": [
+        "30.3.5"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "xmtf.py"
+        ],
+        "data": [
+          "xmtf.py",
+          "common.py"
+        ],
+        "train": [
+          "xmtf.py"
+        ],
+        "evaluate": [
+          "xmtf.py"
+        ]
+      },
+      "readme": "xmtf.md",
+      "differences": [
+        "原论文 ACM 全文抓取失败；核心组件按本书该节展开实现，保留 DOI 供对照，未声称官方代码等价。",
+        "内层 MLP 单调性由 loss 鼓励，有限 penalty 不代表全局单调保证；外层导数保证仅适用于这里的非负多项式。",
+        "固定日志预估值、压缩状态、4 维动作、MLP hidden=32；没有复现生产训练调度、线上模型或论文全套消融。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "xmtf.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "xmtf.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "xie2021personalized",
+      "title": "Personalized approximate pareto-efficient recommendation",
+      "sections": [
+        "30.4.2"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "paperec.py"
+        ],
+        "data": [
+          "paperec.py",
+          "common.py"
+        ],
+        "train": [
+          "paperec.py"
+        ],
+        "evaluate": [
+          "paperec.py"
+        ]
+      },
+      "readme": "paperec.md",
+      "differences": [
+        "原论文 ACM 全文抓取失败；模型与梯度奖励按本书展开，未对官方实现作等价承诺。",
+        "PCritic 采用 signed output 替代书中 ReLU：负梯度范数奖励不适合只能输出非负值的 Critic。",
+        "Actor 更新采用 DDPG，避免确定性 Actor 下未定义的 log-density 梯度；attention context 包含 prefix items 以保留 item 依赖。",
+        "两个目标为 labels 的任务0/2；watch 已离散化到 [0,1]。默认候选12->列表5，原文更大 slate 未原样复现。",
+        "为逐样本梯度成本将有效minibatch上限设8；训练覆盖首项到最后位置。空列表GRU初始状态由user/history投影产生，是明确工程适配。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "paperec.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "paperec.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "cao2025pantheon",
+      "title": "Pantheon: Personalized multi-objective ensemble sort via iterative pareto policy optimization",
+      "sections": [
+        "30.4.3"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "pantheon.py"
+        ],
+        "data": [
+          "pantheon.py",
+          "common.py"
+        ],
+        "train": [
+          "pantheon.py"
+        ],
+        "evaluate": [
+          "pantheon.py"
+        ]
+      },
+      "readme": "pantheon.md",
+      "differences": [
+        "小型单层 MMoE、4 任务、CPU minibatch 替代工业流式任务表示；没有生产 embedding 服务。",
+        "fit/adapt 的监督请求按时间顺序切分，不训练跨切分 RL transition；GAUC 使用 done 给出的轨迹组。",
+        "矩校准是正仿射分数变换，通常保持候选排序，不能把它解释为新的排序增益。",
+        "没有声称有限 IPPO 轮数已经到达 Pareto front；测试不复用 adapt 作为最终评估。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "pantheon.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "pantheon.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "stamenkovic2022choosing",
+      "title": "Choosing the best of both worlds: Diverse and novel recommendations through multi-objective reinforcement learning",
+      "sections": [
+        "30.5.1"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "smorl.py"
+        ],
+        "data": [
+          "smorl.py",
+          "common.py"
+        ],
+        "train": [
+          "smorl.py"
+        ],
+        "evaluate": [
+          "smorl.py"
+        ]
+      },
+      "readme": "smorl.md",
+      "differences": [
+        "[MOCK] catalog=12/history=5，固定随机 diversity embedding 替代原文单独预训练的 embedding；不声称复现原始 diversity 数值。",
+        "真实 NPZ 采用独立序列 schema，不能把普通 request NPZ 直接传入；train/test 必须共享同一 catalog 与固定 embedding。",
+        "默认预测动作和 logged-action 消融含义不同；日志动作模式不应被报告为论文默认设置。",
+        "权重=[1,0.3,0.3]、embedding16、GRU32、gamma0.95，均是明确教学配置。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "smorl.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "normal",
+          "argv": [
+            "smorl.py",
+            "--steps",
+            "30",
+            "--reward-action",
+            "logged"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "smorl.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "hong2026grade",
+      "title": "GRADE: Personalized Multi-Task Fusion via Group-relative Reinforcement Learning with Adaptive Dirichlet Exploration",
+      "sections": [
+        "30.5.2"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "grade.py"
+        ],
+        "data": [
+          "grade.py",
+          "common.py"
+        ],
+        "train": [
+          "grade.py"
+        ],
+        "evaluate": [
+          "grade.py"
+        ]
+      },
+      "readme": "grade.md",
+      "differences": [
+        "采用预印本 v2，对应本书 WWW2026 方法；预印本时间与正式发表年份不同。",
+        "默认 group_size=8，原文20可用 --group-size 20；period默认50000，验收 --period 20 仅用于实际跑过浓度周期。",
+        "任务3用预估 relevance 构建 GPM posterior，其余任务用已观测标签；prior 用稠密预测，不能把 prior 当观测奖励。",
+        "动作均值加1e-4 smoothing，log-ratio有数值上限；format gate按原文tau=0.4，两种相对比例取0.5为教学配置；候选、状态、轮数缩小。",
+        "没有复现原始实验数据、成本口径或线上收益；这里的 continuous density 不能与旧 categorical toy 示例混为一谈。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "grade.py",
+            "--steps",
+            "30",
+            "--period",
+            "20",
+            "--group-size",
+            "20"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "grade.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "zhang2024unex",
+      "title": "Unex-rl: reinforcing long-term rewards in multi-stage recommender systems with unidirectional execution",
+      "sections": [
+        "30.6.1"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "unex_rl.py"
+        ],
+        "data": [
+          "unex_rl.py",
+          "common.py"
+        ],
+        "train": [
+          "unex_rl.py"
+        ],
+        "evaluate": [
+          "unex_rl.py"
+        ]
+      },
+      "readme": "unex_rl.md",
+      "differences": [
+        "[MOCK] 三阶段12->8->5->3，4维动作(0,1)，共享预估分数；原文3维动作上限2、阶段独立 FM/DSSM/DeepFM 未原样重建。",
+        "硬 top-k 索引不可微，不伪造其梯度；CIC 是连续输入/动作路径上的分段梯度。",
+        "CQR category 必须由真实用户与 item 组构成；默认 activity/state proxy 只用于 [MOCK] 演示，不是原始用户分群。",
+        "默认展示完整 CIC 梯度；--stop-gradient 为原文 SG 变体，二者均验收。",
+        "MLP hidden32/Adam0.001/小 replay 与原文 TensorFlow 大规模训练配置不同，没有真实多阶段系统集成。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "unex_rl.py",
+            "--steps",
+            "30"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "normal",
+          "argv": [
+            "unex_rl.py",
+            "--steps",
+            "30",
+            "--stop-gradient"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "unex_rl.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    }
+  ]
+}

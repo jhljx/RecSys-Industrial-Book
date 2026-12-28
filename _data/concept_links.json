@@ -452,7 +452,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 7,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/9f9d222d3494d5e57629.html",
     "summary": "BatchRL-MTF的CVAE负责生成历史分布附近的候选，扰动网络提供局部改善，双Q取较小值缓解过估计。三者不能补足完全未覆盖的动作反馈。"
   },
   "ch30-batchrl-exploration-cycle": {
@@ -460,7 +460,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 10,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/9f9d222d3494d5e57629.html",
     "summary": "随机探索扩展覆盖，局部噪声细化已有策略；BatchRL-MTF采用天级更新和近期轨迹训练，是一种训练与服务分离的具体方案，不能照搬为通用更新频率。"
   },
   "ch30-cascade-policy-cooperation": {
@@ -468,7 +468,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 40,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/b974fd1e23c1467512b3.html",
     "summary": "多阶段协作的核心是候选与观测随上游动作变化，而非增加智能体数量。UNEX-RL通过按顺序重建链路保持训练与执行关系；共享奖励只提供共同目标，不能单独修复回放不一致。"
   },
   "ch30-critic-ranking-reliability": {
@@ -484,7 +484,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 39,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/270545a3204527a8ddad.html",
     "summary": "GRADE利用先验补足稀疏反馈、格式软奖励限制极化；GPM相关性在该设计中使用预估分数，不能把全部post分量统一称为真实用户标签。"
   },
   "ch30-grade-dirichlet-exploration": {
@@ -492,7 +492,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 38,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/fea4b0bb55f762bbb0a5.html",
+    "code": "/knowledge-map/code/270545a3204527a8ddad.html",
     "summary": "Dirichlet符合权重几何约束，浓度控制探索强度；均值等于策略输出不表示每个样本都接近它，也不阻止低浓度时接近单目标极端。"
   },
   "ch30-grade-group-relative-update": {
@@ -500,7 +500,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 36,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/fea4b0bb55f762bbb0a5.html",
+    "code": "/knowledge-map/code/270545a3204527a8ddad.html",
     "summary": "GRADE先用多目标LambdaLoss预训练，再用GRPO微调；组比较避免额外Critic，但不能因此宣称已准确估计Session或跨Session长期回报。"
   },
   "ch30-mdp-decision-horizon": {
@@ -508,7 +508,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 1,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/451118a4217870975cc6.html",
     "summary": "请求级动作不等于请求级优化目标；同一次权重决策可以按Session或跨Session回报评价。动作作用位置和终止语义必须同时给出。"
   },
   "ch30-pantheon-iterative-pareto-search": {
@@ -516,7 +516,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 32,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/fea4b0bb55f762bbb0a5.html",
+    "code": "/knowledge-map/code/b8f75c68f332b200d432.html",
     "summary": "Pantheon的IPPO是评估驱动的规则搜索，不是PPO裁剪目标或Actor-Critic策略网络。严格正权重的局部最优结论，也不保证一次训练得到更优线上Pareto解。"
   },
   "ch30-pantheon-representation-fusion": {
@@ -524,7 +524,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 30,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/b8f75c68f332b200d432.html",
     "summary": "Pantheon利用高维表征避免只接收pXTR的压缩信息；统一分数参与各任务损失，不能当作每个行为概率都已校准的独立预测。"
   },
   "ch30-paperec-position-weights": {
@@ -532,7 +532,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 26,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/fea4b0bb55f762bbb0a5.html",
+    "code": "/knowledge-map/code/994c926d7e657ccaadd1.html",
     "summary": "PAPERec交替更新权重策略和单目标模型，权重同时参与训练损失与线上目标分数融合。其奖励侧重梯度平衡，不直接等同用户后验收益。"
   },
   "ch30-pareto-stationarity-boundary": {
@@ -556,7 +556,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 5,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/fd7dbdcb7fd75adeff6c.html",
     "summary": "主辅关系明确时，约束建模比固定加权更能表达业务意图；TSCAC以辅助策略限制主策略偏离，但策略接近程度仍须与真实辅助收益一起验收。"
   },
   "ch30-reward-horizon-contract": {
@@ -588,7 +588,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 11,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/9f9d222d3494d5e57629.html",
     "summary": "RMTL用任务Critic调节BCE训练权重；SMORL用多目标Q学习正则化序列编码器。它们属于训练层改进，应与直接生成线上融合权重的方案分开选型。"
   },
   "ch30-rlur-cross-session-value": {
@@ -596,7 +596,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 15,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/2a31631d889122cec90f.html",
     "summary": "RLUR希望缩短离开到再次返回的时间；Session内折扣为1，跨Session才折扣。留存Critic与即时Critic分开，避免把时间成本和行为收益混成同方向奖励。"
   },
   "ch30-rlur-normalization-exploration": {
@@ -604,7 +604,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 16,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/2a31631d889122cec90f.html",
     "summary": "归一化针对用户间成本尺度差异，RND针对状态覆盖；两者均是辅助机制，预测参考时间和新颖状态都不等于真实满意度。"
   },
   "ch30-rmtl-task-critic-weighting": {
@@ -628,7 +628,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 7,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/9f9d222d3494d5e57629.html",
     "summary": "先确定时间尺度，再选择动作表达：BatchRL-MTF偏向Session内权重，RLUR延伸至跨Session回访，xMTF扩展融合函数，GRADE采用组内相对比较。四者共享融合决策问题，训练机制与价值信号各有边界。"
   },
   "ch30-session-join-terminal-integrity": {
@@ -644,7 +644,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 35,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/c4a0431bbeef31e22e55.html",
     "summary": "SMORL多样性相对最近点击物品，新颖性依据Top-1预测物品的流行度；两者均不等于用户真正未见或整个列表的体验。"
   },
   "ch30-smorl-training-regularizer": {
@@ -652,7 +652,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 34,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/c4a0431bbeef31e22e55.html",
     "summary": "SMORL的RL分支在训练中融入准确性、多样性和新颖性目标，在线Top-k来自自监督分支；不是线上另加一个RL融合权重Actor。"
   },
   "ch30-sparse-credit-assignment": {
@@ -684,7 +684,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 17,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "/knowledge-map/code/e55a72b5a4be877e78c9.html",
+    "code": "/knowledge-map/code/fd7dbdcb7fd75adeff6c.html",
     "summary": "TSCAC随机策略使用KL约束，确定性扩展使用动作相似度；本章请求级基本动作对应推荐视频，不能直接把它改述为必然输出融合系数。"
   },
   "ch30-unex-cascade-replay": {
@@ -692,7 +692,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 40,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/b974fd1e23c1467512b3.html",
     "summary": "UNEX-RL的CIC同时处理回放观测依赖与级联影响；重新生成上游动作后继续使用历史下游观测，会造成动作与环境不匹配。"
   },
   "ch30-unex-gradient-reward-variance": {
@@ -708,7 +708,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 23,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/06b415a58f69f341c902.html",
     "summary": "xMTF让Actor搜索每任务少量外层参数，再用完整融合结果的Pairwise关系训练内层。迁移标签来自模型排序，不是新的真实用户反馈。"
   },
   "ch30-xmtf-monotonic-fusion": {
@@ -716,7 +716,7 @@
     "pdf": "/ch30 强化学习多任务融合/第三十章-强化学习多任务融合.pdf",
     "page": 21,
     "chapter_map": "/knowledge/chapters/ch30.html",
-    "code": "",
+    "code": "/knowledge-map/code/06b415a58f69f341c902.html",
     "summary": "xMTF用MFC学习非线性单变量变换，并以Pairwise损失惩罚顺序违反。训练损失约束是软约束，不能表述为网络结构提供严格全域单调保证。"
   },
   "cofars-context-prototype-search": {

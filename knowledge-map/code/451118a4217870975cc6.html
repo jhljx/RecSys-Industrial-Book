@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>reward_mdp 源码讲解｜第 30 章强化学习多任务融合 · 推荐系统工业实践｜章节阅读与学习指南</title>
-<meta name="description" content="阅读第 30 章强化学习多任务融合的教学源码 reward_mdp.py：§30.1.1；§30.2.1–30.2.3；§30.3.3 RLUR；§30.7 | Reward 尺度、延迟事件归因守恒、真实终止 mask、跨 Session 折扣。页面展示源码、结构入口与章节说明；书中论断请核对已发布 PDF。">
+<meta name="description" content="阅读第 30 章强化学习多任务融合的教学源码 reward_mdp.py：基础：Reward尺度、延迟归因、跨Session折扣与终止掩码。页面展示源码、结构入口与章节说明；书中论断请核对已发布 PDF。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出…">
 <link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/code/451118a4217870975cc6.html">
 <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../code.css">
 <script src="../site-links.js" defer></script><script src="../code.js?v=bilingual-code-1" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
@@ -11,7 +11,7 @@
 <div class="overline">CH 30 / SOURCE EXAMPLE</div><h1>reward_mdp.py</h1>
 <p class="source-path">ch30 强化学习多任务融合/code/reward_mdp.py</p>
 <div class="detail-links"><a href="../../knowledge/chapters/ch30.html">章节阅读地图 ↗</a><a href="../../ch30%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch30%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/reward_mdp.py">原始源码 ↗</a><a href="../reader.html#ch30">阅读第 30 章 PDF ↗</a></div>
-<section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>reward_mdp.py | §30.1.1；§30.2.1–30.2.3；§30.3.3 RLUR；§30.7 | Reward 尺度、延迟事件归因守恒、真实终止 mask、跨 Session 折扣与缺失拼接隔离。</p><p>[MOCK] Reward scaling, delayed credit, terminal masks and session discounts.
+<section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>reward_mdp.py | 基础：Reward尺度、延迟归因、跨Session折扣与终止掩码</p><p>[MOCK] Reward scaling, delayed credit, terminal masks and session discounts.
 
 CPU-only teaching mechanics, not a paper reproduction or causal estimator.</p>
 <p class="boundary-note">上面来自章节 README 或源码自身的说明，不是自动验证的运行结果，也不能代替 PDF 的书中论断。讲解时请结合实际代码、输入输出与原书页码。</p></section>

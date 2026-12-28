@@ -1,92 +1,117 @@
-# 第30章：强化学习多任务融合教学代码
+# 第30章：强化学习多任务融合代码
 
-三个独立、CPU 可运行的示例将建模、价值估计与策略更新串联起来。全部反馈、状态、预测分数和用户偏好均为 **[MOCK] 合成数据**。这些是机制教学与参数实验，不是论文复现，也不提供线上效果结论。
+本目录为本书第30章的**逐论文算法实现**，覆盖全部10篇深入讲解论文及24个编号标题。每篇有独立模型、训练/优化、推理评估和说明文件；共用数据工具与基础机制仍保留。完整对应见 [paper-coverage.json](paper-coverage.json)，英文说明见 [README.en.md](README.en.md)。
 
-本说明按第30章最终章节结构提供节次定位。已核对2026-12-28本次主工作流更新的中文章节 PDF，以下页码均为**章节 PDF 从1起算的页序**；英文 PDF 页序仍待独立校对，不能套用中文页码。阅读依据为本章公开 PDF；本目录不保存章节正文。
+默认实验全部使用 **[MOCK] 合成数据**。代码用于检查算法构成和训练路径；尚未复现原论文的原始实验指标，也没有接入线上推荐系统。网络、候选数量、训练预算及公式歧义的处理分别写在每篇说明中；自动运行通过不能作为原论文等价性的证据。
 
-中文定位：§30.1.1 起于第1页；§30.2.1 / 30.2.2 / 30.2.3 分别起于第4 / 5 / 6页；§30.3.2 RMTL / 30.3.3 RLUR / 30.3.4 TSCAC 分别起于第11 / 15 / 17页；§30.4.1 / 30.4.2 PAPERec 起于第25 / 26页；§30.5.2 GRADE 起于第36页；§30.7 起于第43页。中文排版或PDF内容再次更新时须重新校对这些定位。
-
-## 文件与本书依据
-
-| 文件 | 对应节次 | 教学内容 |
-| --- | --- | --- |
-| reward_mdp.py | §30.1.1；§30.2.1–30.2.3；§30.3.3 RLUR；§30.7 | Reward 尺度、延迟事件归因守恒、真实终止 mask、跨 Session 折扣与缺失拼接隔离。 |
-| multi_critic.py | §30.1.2；§30.2.2；§30.3.2 RMTL；§30.3.3 RLUR；§30.3.4 TSCAC | 独立目标 Critic、融合动作与反馈分离、主目标和辅助下限、非负对偶更新与有限策略可行性检查。 |
-| pareto_group.py | §30.4.1–30.4.2 PAPERec；§30.5.2 GRADE | 两目标最小范数梯度、共同下降与驻点、Dirichlet 探索、组相对优势及裁剪策略更新。 |
-| test_mechanisms.py | 上述核心机制 | 15项数学、训练和边界测试：终止、独立价值、对偶符号、可行性、共同下降、组归一化与浓度。 |
-| verify_all.py | 运行验证 | 独立进程运行12个正常/拒绝场景，检查退出码和 JSON，再执行机制测试。 |
-
-另见 [README.en.md](README.en.md) 的英文简明说明。[code-descriptions.en.json](code-descriptions.en.json) 提供每个源码的英文描述和中文目录描述校验摘要；统一发布的 `--sync-code` 流程校验后将其合并到站点语言索引，dry-run 不写公开文件。
-
-## 快速运行
-
-Python 3.10+，仅标准库，无需安装依赖、网络下载或 GPU。进入本 `code/` 目录后执行：
+## 安装和运行
 
 ```bash
-python3 -B reward_mdp.py
-python3 -B multi_critic.py
-python3 -B pareto_group.py
-python3 -B verify_all.py
+python3 -m venv /tmp/ch30-venv
+source /tmp/ch30-venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 -B batchrl_mtf.py --steps 30
+python3 -B verify_all.py --report /tmp/ch30-verification.json
 python3 -B -m unittest discover -s . -p 'test*.py'
 ```
 
-`-B` 避免生成字节码缓存；脚本输出 JSON，非法输入输出原因并返回退出码2。默认固定种子42；所有程序只在内存训练，不写模型、数据或日志文件。验证器为每个 CLI 设置15秒超时，测试设置30秒超时。
+Python 3.10+、NumPy 1.24+、PyTorch 2.2+，CPU 即可运行。不下载数据、模型或调用外部服务。进入本 code 目录后执行命令；逐论文脚本不依赖私有书稿或仓库根目录。
 
-## 输入、输出与工程决策
+## 逐论文源码与说明
 
-`reward_mdp.py` 的输入是三次合成交互及一个延迟事件，输出原始/变换观看 Reward、归因份额、留存成本与 TD target。观看秒数经过 `log1p` 后按固定参考60秒缩放并截断；固定参考是教学配置，不用验证数据重新估计。回访间隔按参考时间归一化、分母保护并截断，其含义是**成本越小越好**，不能与观看 Reward 同方向最大化。
+| 文件 | 小节/方法与实现 | 详细说明 |
+|---|---|---|
+| batchrl_mtf.py | §30.3.1 BatchRL-MTF：Conditional action VAE, bounded BCQ perturbation, twin-Q training, PLE diagnostics and mixed exploration. | [BatchRL-MTF](batchrl_mtf.md) |
+| rmtl.py | §30.3.2 RMTL：Session replay, pretrained two-task actor, negative-BCE task critics and dynamic supervised loss weights. | [RMTL](rmtl.md) |
+| rlur.py | §30.3.3 RLUR：Activity policies, matured return normalization, separate retention critics and fixed-target RND exploration. | [RLUR](rlur.md) |
+| tscac.py | §30.3.4 TSCAC：Two-stage auxiliary policies, independent critics, geometric-density projection and deterministic anchor optimization. | [TSCAC](tscac.md) |
+| xmtf.py | §30.3.5 xMTF：State-conditioned monotonic fusion cells, low-dimensional outer RL and teacher-to-student ranking transfer. | [xMTF](xmtf.md) |
+| paperec.py | §30.4.2 PAPERec：List-conditioned actor and objective networks, per-example gradient-norm rewards and sequential slate inference. | [PAPERec](paperec.md) |
+| pantheon.py | §30.4.3 Pantheon：Frozen MMoE task embeddings, strict all-objective IPPO acceptance and training-only moment calibration. | [Pantheon](pantheon.md) |
+| smorl.py | §30.5.1 SMORL：GRU recommendation with a supervised serving head and scalarized accuracy, diversity and novelty Q regularization. | [SMORL](smorl.md) |
+| grade.py | §30.5.2 GRADE：LambdaLoss initialization, continuous Dirichlet exploration, grouped clipped policy updates and composite ranking rewards. | [GRADE](grade.md) |
+| unex_rl.py | §30.6.1 UNEX-RL：Cascading observation reconstruction, global critic, explicit downstream gradient ablation and category-quantile rewards. | [UNEX-RL](unex_rl.md) |
 
-`allocate_delayed` 用人为 eligibility 分配一个事件，保证份额总和等于事件值。它演示的是记账式归因；不得同时将同一事件完整计入每次请求再叠加分配量。这个启发式没有因果识别能力。零 eligibility 明确拒绝，不伪造归因。
-
-`Transition` 独立记录 `session_end` 与 `terminated`：默认 Session 内折扣1，跨 Session 折扣 `gamma`；只有真实 MDP 终止才屏蔽下一状态价值。请求折扣模式则每次使用 `gamma`。非终止缺失下一状态表示样本拼接未成熟或异常，必须隔离；脚本不会把它解释成用户离开。真正终止时允许不存在下一状态。
-
-`multi_critic.py` 有两次请求、三种融合动作 `[1,0] / [0.5,0.5] / [0,1]` 和每次三个候选。上游合成预测用于排序，独立合成反馈作为两个目标的奖励。两个独立表格 Critic 分别估计观看与互动收益；批次冻结目标表，使用0.2步长更新。当前演示数据覆盖每个状态动作，下一状态采用已知均衡行为动作，而非偷偷对各目标各自选择不同后继策略。
-
-主目标最大化观看累计收益，辅助互动累计收益须达到 `--floor`。对偶变量按 `max(0, dual + rate*(floor-auxiliary))` 更新。输出训练期间违规次数、学习提案和最终策略。**有限轮对偶训练可能违规或震荡**；最终选择明确枚举9种策略，在这个已知小环境内选出满足约束且主目标最大的策略。它不是线上约束保证，也不是TSCAC的两阶段KL约束或RMTL的动态BCE权重实现。独立任务表不包含深层共享编码器，也不等同于降低过估计的双Q。
-
-`pareto_group.py` 的第一部分输入两个二次目标的真实解析梯度，精确求解两任务单纯形上的最小范数凸组合，以其负平方范数展示Pareto相关 Reward。有限更新从步长4开始，最多20次回溯，只有所有目标不恶化且至少一项改善时才接受；组合梯度为零时保持原点。此机制不证明全局Pareto最优，也不包含PAPERec的列表编码、Actor-Critic与长期位置决策。
-
-第二部分按Dirichlet分布生成8个固定融合动作，随后在动作库上训练Categorical策略。每轮从同一策略采样一组动作，对其合成偏好效用做均值/标准差归一化，四个更新epoch保持旧策略概率固定，优化裁剪概率比代理目标。全同奖励返回零优势并不更新。它是**组相对优势与探索的教学组合**，不学习连续Dirichlet浓度或均值，不包含GRADE的LambdaLoss预训练、真实NDCG、先验/格式奖励或参考策略KL正则。
-
-## 参数实验与失败路径
-
-```bash
-python3 -B reward_mdp.py --gamma 0.5 --mode request
-python3 -B multi_critic.py --floor 0
-python3 -B multi_critic.py --floor 1.8
-python3 -B pareto_group.py --concentration 2
-python3 -B pareto_group.py --concentration 80
-python3 -B pareto_group.py --scenario stationary
-python3 -B pareto_group.py --scenario tied
-```
-
-较高互动下限会降低可获得的观看收益；不要隐藏学习提案与实际可行选择的差异。较小浓度增加动作库探索范围，但单次有限采样的效用变化不能用于证明浓度优劣。修改 `--seed`、`--steps`、`--group-size` 可观察采样误差、更新与裁剪频次；默认组大小12，允许2–1000，步数允许1–10000。
-
-以下命令**预期退出码2**，用于暴露边界，不应以成功结果处理：
+每个脚本都先训练，再在独立 heldout 数据上推理/评估，末行返回实际 JSON。普通参数：`--steps 30 --samples 256 --batch-size 32 --seed 42`；`--steps` 表示每个阶段的循环次数，多阶段总 optimizer 更新更多。增加步数可以扩展训练预算，不能据此声称收敛。
 
 ```bash
-python3 -B reward_mdp.py --scenario missing-next
-python3 -B reward_mdp.py --scenario zero-credit
-python3 -B multi_critic.py --floor 5
-python3 -B pareto_group.py --concentration 0
-python3 -B pareto_group.py --group-size 1
+python3 -B rmtl.py --steps 30 --weight-scale 0.7
+python3 -B rlur.py --steps 30 --regularization 0.1
+python3 -B tscac.py --steps 30 --actor-mode likelihood
+python3 -B tscac.py --steps 30 --actor-mode deterministic
+python3 -B xmtf.py --steps 30 --mono-weight 0.5
+python3 -B paperec.py --steps 30 --list-length 5
+python3 -B pantheon.py --steps 30 --rounds 3
+python3 -B smorl.py --steps 30 --reward-action predicted
+python3 -B smorl.py --steps 30 --reward-action logged
+python3 -B grade.py --steps 30 --group-size 20 --period 20
+python3 -B unex_rl.py --steps 30
+python3 -B unex_rl.py --steps 30 --stop-gradient
 ```
 
-## 已运行验证
+GRADE 默认浓度周期50000；这里缩短到20只为验收时跨过浓度变化，不是原始完整训练配置。旧 `pareto_group.py` 的离散 toy 更新只是基础辅助，不能代替 GRADE 的连续 Dirichlet 密度优化。
 
-2026-12-28，Python标准库/CPU实际运行 `python3 -B verify_all.py`：12个CLI场景均满足预期退出码，15项机制测试通过。验证包括真实运行三个训练/计算入口，不能由语法检查代替。
+## 数据与预处理
 
-| 实验 | 实际结果 |
-| --- | --- |
-| 默认 Reward/MDP | 观看变换约 `[0.267245,0.740602,1]`；延迟份额和1；TD targets `[2.2,2.1,0.5]`，终止mask通过。 |
-| 约束下限0 | 策略 `[0,0]`，观看/互动累计收益 `[1.81,0.28]`。 |
-| 约束下限1.2 | 最终 `[1,1]`，收益 `[1.285,1.375]`；训练37轮提案违规。 |
-| 约束下限1.8 | 最终 `[2,2]`，收益 `[0.43,1.855]`；学习提案 `[2,1]`，须经过有限策略检查。 |
-| 下限5 | 明确拒绝：最大可达互动收益1.855，退出2。 |
-| Pareto共同下降 | 两项损失 `[2.5,2.5] → [0.5,0.5]`；3次回溯，接受步长1。 |
-| 浓度2 / 8 / 80 | 合成期望效用分别 `0.887700→0.965941` / `0.928579→0.996422` / `0.928019→0.956082`。 |
-| 同奖励策略组 | 30轮零优势，策略概率保持8项均匀分布。 |
+`common.py` 定义不可缺字段的 Requests schema。默认维度 state=8、candidate=12、task=4、item_feature=8、history=5；扩展维度需同步修改模型与数据契约。真实数据使用无 pickle 的 NPZ，所有数值必须有限：
 
-## 待业务确认
+| 字段 | Shape | 含义/校验 |
+|---|---|---|
+| state / next_state | [N,8] | 当前/后继请求状态；next_state 必须来自明确后继 |
+| scores | [N,12,4] | 已记录预估值，严格在(0,1) |
+| labels | [N,12,4] | 各任务候选反馈，在[0,1]；只按 observed 使用 |
+| observed | [N,12,4] | 0/1曝光可观测掩码，不补未曝光负样本 |
+| items | [N,12,8] | 当前候选特征 |
+| history | [N,5,8] | 历史特征 |
+| action | [N,4] | 日志融合动作，严格在(0,1)；RMTL另构造预测动作 |
+| feedback | [N,4] | 日志动作产生的请求级反馈；任务语义须与方法对齐 |
+| done | [N] | 0/1真实轨迹终止，不能由文件结束推断 |
+| session_end / mature | [N] | 0/1 Session结束、回访标签成熟度 |
+| gap | [N] | 非负回访间隔，归一化仅拟合训练集 |
+| activity | [N] | 活跃度组0/1整数 |
+| chosen | [N] | 日志选择item的0..11整数；该item所有任务需可观测 |
 
-真实业务需要独立确定奖励成熟时间、Session/MDP边界、用户群划分、行为策略支持范围、主目标与约束阈值、版本化归一化、延迟归因口径及离线评估。这些示例规模是两状态/三动作或8项动作库，不提供生产流量、延迟、容量、部署或效果验证。英文正式拆章PDF为41页，已独立校对定位并写入README.en.md；中文PDF再次变化时须复核已有定位。
+单文件 `--data logs.npz` 沿显式 done 边界切分；独立 `--data train.npz --test-data test.npz` 使用上游预划分文件。上游须保证按用户/时间隔离、状态与后继一致、任务/模型版本一致，不能用相邻行冒充跨用户后继。
+
+RMTL 额外需要 `next_selected_item [N,8]`；UNEX-RL 需要 `next_scores [N,12,4]`、`stage_actions [N,stages,4]`、`stage_reward [N]`、`cqr_category [N]`。preparer 生成明确后继的前两种上下文，联合阶段动作/reward/category 必须来自真实日志；缺少时拒绝执行。
+
+SMORL 使用不同的 item-ID 序列 NPZ：`sequence/next_sequence [N,5]`、`action/target/done [N]`、`diversity_embedding [12,16]`。ID 必须为0..11整数，done必须0/1，固定 diversity embedding 在训练和测试一致。它不接受普通 Requests NPZ。
+
+PAPERec 训练 slate 的任务0/2至少有 list_length 个已观测候选；未达要求拒绝。普通 request 演示的任务轴是可交换教学代理：RMTL取labels0/1作CTR/CTCVR，PAPERec取0/2作click/离散watch，TSCAC取feedback0作连续watch主目标；真实数据必须按方法预处理，不能把合成代理解释为统一的业务标签。
+
+```bash
+python3 -B prepare_data.py --mock --samples 256 --output /tmp/ch30-train.npz
+python3 -B prepare_data.py --input /path/requests.jsonl --output /path/new-logs.npz
+python3 -B rmtl.py --data /path/train.npz --test-data /path/test.npz --steps 30
+```
+
+JSONL 每行包含 `user_id/session_id/timestamp/terminated` 与上表除自动后继字段外的请求数据；`terminated` 必须显式 boolean，可提供 `return_mature`。按 user/timestamp 排序，非终止样本必须有同用户严格更晚的后继；不完整尾部拒绝。`next_state/done/session_end/mature/gap/next_selected_item/next_scores` 由preparer构造。输出已存在时拒绝覆盖。NPZ也可由上游直接生成。
+
+## 基础机制与验证文件
+
+| 文件 | 作用 |
+|---|---|
+| common.py | 严格请求张量、NPZ输入、[MOCK]日志、目标网络、NDCG与LambdaLoss |
+| prepare_data.py | 显式终止/后继的JSONL预处理，拒绝截尾数据与覆盖输出 |
+| reward_mdp.py | 基础：Reward尺度、延迟归因、跨Session折扣与终止掩码 |
+| multi_critic.py | 基础：独立表格Critic、标量化、有限策略约束与投影双变量 |
+| pareto_group.py | 基础：最小范数梯度协调、Dirichlet采样与离散组相对更新 |
+| test_papers.py | 逐论文数学关系、梯度/冻结路径、数据校验与边界测试 |
+| test_mechanisms.py | 基础机制的终止、归因、可行性与共同下降测试 |
+| verify_all.py | 在临时目录执行全部论文正常/边界分支、真实JSON核验与单元测试 |
+
+§30.1.1、30.2.3对应Reward/MDP基础；§30.2.2对应独立Critic与标量化；§30.4.1对应Pareto梯度协调。概述章节由子节论文实现承担，§30.7工业讨论和§30.8小结明确按discussion说明，不伪造业务集成。重复引用映射到全部出现小节。
+
+`paper-coverage.json` 包含每个标题与引用的精确对应、各论文四类源码角色、差异、正常和拒绝命令。`verify_all.py` 在临时代码副本中执行当前代码，核验有限metrics、正训练步数及正parameter_delta，随后运行数学/梯度测试；不复用旧成功报告。每条论文命令最多120秒。
+
+`--checkpoint /tmp/model.pt` 可保存本次config和模型state_dict；按对应模型类/配置恢复，不包含独立推理CLI。目标网络、归一化器和训练统计的恢复应按具体方法补齐后用于后续实验；目前checkpoint仅用于模型参数检查，不承诺完整断点续训或真实部署。
+
+## 语义与实验边界
+
+每篇说明列出公式对应、训练顺序和未实现项。xMTF/PAPERec的ACM原始全文抓取失败，算法以本书对应节为依据，来源保留DOI；其余可获取预印本用于交叉核对。不声称已审查所有作者源码。
+
+重点检查：负BCE与Q符号、RLUR回访成熟度/跨Session折扣、TSCAC辅助Anchor与KL残差、xMTF单调loss与外层导数、PAPERec当前模型逐请求梯度、Pantheon全部目标严格改善、SMORL共同next action、GRADE真实连续密度与固定old policy样本、UNEX从root重建下游和明确SG路径。
+
+当前工程选择是有界CPU教学运行：Adam、梯度裁剪、有限超时、明确输入拒绝和JSON诊断。真实数据集、原论文完整超参数、行为策略密度、业务奖励与原始指标仍需实验侧提供；代码不替代生产容量/延迟评估或因果OPE。所有默认数据标记[MOCK]。
+
+本次本地运行记录见 [verification.md](verification.md)：13条正常分支、10条拒绝分支、最终源码45项测试，以及逐篇参数变化和评估诊断。
