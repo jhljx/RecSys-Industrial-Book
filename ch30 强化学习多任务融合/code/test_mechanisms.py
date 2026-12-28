@@ -3,9 +3,9 @@ import math
 import random
 import unittest
 
-from reward_mdp import Transition, allocate_delayed, normalize_watch, retention_cost, td_target
-from multi_critic import dual_update, fit_critics, policy_return, reward, train
-from pareto_group import advantages, clipped_coefficient, dirichlet, dot, group_search, min_norm, pareto_demo
+from ch01_reward_critic.reward_mdp import Transition, allocate_delayed, normalize_watch, retention_cost, td_target
+from ch01_reward_critic.multi_critic import dual_update, fit_critics, policy_return, reward, train
+from ch03_pareto.pareto_group import advantages, clipped_coefficient, dirichlet, dot, group_search, min_norm, pareto_demo
 
 
 class RewardTests(unittest.TestCase):

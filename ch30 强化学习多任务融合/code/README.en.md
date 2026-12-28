@@ -1,34 +1,73 @@
-# Chapter 30: reinforcement learning for multi-task fusion
+# ch30 Reinforcement learning for multi-task fusion — Code examples
 
 Ten independent paper implementations cover every deeply discussed method and all 24 numbered headings. Each module owns its model, training, inference/evaluation and detailed paper notes. [paper-coverage.json](paper-coverage.json) is the executable coverage contract. See [README.md](README.md) for the full input schema and method-specific deviations.
 
 All default datasets are **[MOCK] synthetic teaching fixtures**. Successful runs establish the exercised algorithm paths, not original experimental results, production readiness or equivalence to authors' implementations. Each paper note lists the differences explicitly.
 
-## Setup and execution
+## Directory structure
+
+The five numbered groups cover reward/critic foundations, RL fusion models, Pareto optimization, reward shaping and joint optimization. Shared input tools and tests stay at `code/` root. Paper notes accompany their model. Directory numbers indicate reading order; the correspondence table supplies actual book sections. Run every command from `code/`.
+
+```text
+code/
+├── ch01_reward_critic/
+│   ├── reward_mdp.py
+│   └── multi_critic.py
+├── ch02_rl_fusion/
+│   ├── batchrl_mtf.py
+│   ├── batchrl_mtf.md
+│   ├── rmtl.py
+│   ├── rmtl.md
+│   ├── rlur.py
+│   ├── rlur.md
+│   ├── tscac.py
+│   ├── tscac.md
+│   ├── xmtf.py
+│   └── xmtf.md
+├── ch03_pareto/
+│   ├── pareto_group.py
+│   ├── paperec.py
+│   ├── paperec.md
+│   ├── pantheon.py
+│   └── pantheon.md
+├── ch04_reward_shaping/
+│   ├── smorl.py
+│   ├── smorl.md
+│   ├── grade.py
+│   └── grade.md
+├── ch05_joint_optimization/
+│   ├── unex_rl.py
+│   └── unex_rl.md
+├── common.py / prepare_data.py
+├── verify_all.py / test_papers.py / test_mechanisms.py
+└── requirements.txt / paper-coverage.json
+```
+
+## Quick start
 
 Python 3.10+, NumPy 1.24+, PyTorch 2.2+; CPU only, no downloaded datasets or external services.
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 -B batchrl_mtf.py --steps 30
+python3 -B ch02_rl_fusion/batchrl_mtf.py --steps 30
 python3 -B verify_all.py --report /tmp/ch30-verification.json
 python3 -B -m unittest discover -s . -p 'test*.py'
 ```
 
-## Paper modules
+## Book-to-code correspondence
 
 | Source | Section and algorithm | Detailed notes |
 |---|---|---|
-| batchrl_mtf.py | 30.3.1 BatchRL-MTF: Conditional action VAE, bounded BCQ perturbation, twin-Q training, PLE diagnostics and mixed exploration. | [BatchRL-MTF](batchrl_mtf.md) |
-| rmtl.py | 30.3.2 RMTL: Session replay, pretrained two-task actor, negative-BCE task critics and dynamic supervised loss weights. | [RMTL](rmtl.md) |
-| rlur.py | 30.3.3 RLUR: Activity policies, matured return normalization, separate retention critics and fixed-target RND exploration. | [RLUR](rlur.md) |
-| tscac.py | 30.3.4 TSCAC: Two-stage auxiliary policies, independent critics, geometric-density projection and deterministic anchor optimization. | [TSCAC](tscac.md) |
-| xmtf.py | 30.3.5 xMTF: State-conditioned monotonic fusion cells, low-dimensional outer RL and teacher-to-student ranking transfer. | [xMTF](xmtf.md) |
-| paperec.py | 30.4.2 PAPERec: List-conditioned actor and objective networks, per-example gradient-norm rewards and sequential slate inference. | [PAPERec](paperec.md) |
-| pantheon.py | 30.4.3 Pantheon: Frozen MMoE task embeddings, strict all-objective IPPO acceptance and training-only moment calibration. | [Pantheon](pantheon.md) |
-| smorl.py | 30.5.1 SMORL: GRU recommendation with a supervised serving head and scalarized accuracy, diversity and novelty Q regularization. | [SMORL](smorl.md) |
-| grade.py | 30.5.2 GRADE: LambdaLoss initialization, continuous Dirichlet exploration, grouped clipped policy updates and composite ranking rewards. | [GRADE](grade.md) |
-| unex_rl.py | 30.6.1 UNEX-RL: Cascading observation reconstruction, global critic, explicit downstream gradient ablation and category-quantile rewards. | [UNEX-RL](unex_rl.md) |
+| ch02_rl_fusion/batchrl_mtf.py | 30.3.1 BatchRL-MTF: Conditional action VAE, bounded BCQ perturbation, twin-Q training, PLE diagnostics and mixed exploration. | [BatchRL-MTF](ch02_rl_fusion/batchrl_mtf.md) |
+| ch02_rl_fusion/rmtl.py | 30.3.2 RMTL: Session replay, pretrained two-task actor, negative-BCE task critics and dynamic supervised loss weights. | [RMTL](ch02_rl_fusion/rmtl.md) |
+| ch02_rl_fusion/rlur.py | 30.3.3 RLUR: Activity policies, matured return normalization, separate retention critics and fixed-target RND exploration. | [RLUR](ch02_rl_fusion/rlur.md) |
+| ch02_rl_fusion/tscac.py | 30.3.4 TSCAC: Two-stage auxiliary policies, independent critics, geometric-density projection and deterministic anchor optimization. | [TSCAC](ch02_rl_fusion/tscac.md) |
+| ch02_rl_fusion/xmtf.py | 30.3.5 xMTF: State-conditioned monotonic fusion cells, low-dimensional outer RL and teacher-to-student ranking transfer. | [xMTF](ch02_rl_fusion/xmtf.md) |
+| ch03_pareto/paperec.py | 30.4.2 PAPERec: List-conditioned actor and objective networks, per-example gradient-norm rewards and sequential slate inference. | [PAPERec](ch03_pareto/paperec.md) |
+| ch03_pareto/pantheon.py | 30.4.3 Pantheon: Frozen MMoE task embeddings, strict all-objective IPPO acceptance and training-only moment calibration. | [Pantheon](ch03_pareto/pantheon.md) |
+| ch04_reward_shaping/smorl.py | 30.5.1 SMORL: GRU recommendation with a supervised serving head and scalarized accuracy, diversity and novelty Q regularization. | [SMORL](ch04_reward_shaping/smorl.md) |
+| ch04_reward_shaping/grade.py | 30.5.2 GRADE: LambdaLoss initialization, continuous Dirichlet exploration, grouped clipped policy updates and composite ranking rewards. | [GRADE](ch04_reward_shaping/grade.md) |
+| ch05_joint_optimization/unex_rl.py | 30.6.1 UNEX-RL: Cascading observation reconstruction, global critic, explicit downstream gradient ablation and category-quantile rewards. | [UNEX-RL](ch05_joint_optimization/unex_rl.md) |
 
 Shared CLI: `--steps`, `--samples`, `--batch-size`, `--seed`, `--data`, `--test-data`, `--checkpoint`. Every module trains before evaluating a separate heldout set. Steps count iterations per phase, not total optimizer updates. The last stdout line is actual JSON with finite metrics, positive configured training steps and the measured L2 parameter change.
 
@@ -45,7 +84,7 @@ SMORL has a separate fixed-catalog schema: sequence/next_sequence [N,5], integer
 ```bash
 python3 -B prepare_data.py --mock --output /tmp/ch30-requests.npz
 python3 -B prepare_data.py --input /path/requests.jsonl --output /path/new-requests.npz
-python3 -B rmtl.py --data /path/train.npz --test-data /path/test.npz --steps 30
+python3 -B ch02_rl_fusion/rmtl.py --data /path/train.npz --test-data /path/test.npz --steps 30
 ```
 
 JSONL requires user_id, session_id, timestamp, explicit boolean terminated and request fields. Preprocessing rejects a nonterminal user tail with no successor and refuses existing output paths. Real task definitions, model versions and behavior-policy densities must match the selected paper. Synthetic task proxies are not business data.
@@ -56,9 +95,9 @@ JSONL requires user_id, session_id, timestamp, explicit boolean terminated and r
 |---|---|
 | common.py | Strict request tensors, NPZ input, synthetic logs, target updates, NDCG and LambdaLoss. |
 | prepare_data.py | Explicit-successor JSONL preprocessing that rejects censored tails and existing output files. |
-| reward_mdp.py | Auxiliary foundations: reward scale, conserved credit, cross-session discounting and terminal masks. |
-| multi_critic.py | Auxiliary foundations: independent tabular critics, scalarization and finite-policy projected dual constraints. |
-| pareto_group.py | Auxiliary foundations: minimum-norm gradients, Dirichlet samples and categorical group-relative updates. |
+| ch01_reward_critic/reward_mdp.py | Auxiliary foundations: reward scale, conserved credit, cross-session discounting and terminal masks. |
+| ch01_reward_critic/multi_critic.py | Auxiliary foundations: independent tabular critics, scalarization and finite-policy projected dual constraints. |
+| ch03_pareto/pareto_group.py | Auxiliary foundations: minimum-norm gradients, Dirichlet samples and categorical group-relative updates. |
 | test_papers.py | Paper-specific mathematical, gradient, frozen-model, input-validation and boundary tests. |
 | test_mechanisms.py | Foundation tests for termination, credit conservation, feasibility and common descent. |
 | verify_all.py | Isolated normal and rejected paper runs, actual JSON validation and mathematical test suite. |

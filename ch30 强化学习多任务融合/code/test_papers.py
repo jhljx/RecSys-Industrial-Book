@@ -8,16 +8,16 @@ from torch.nn import functional as F
 from torch.distributions import Dirichlet
 
 import common
-import batchrl_mtf as bcq
-import rmtl
-import rlur
-import tscac
-import xmtf
-import paperec
-import pantheon
-import smorl
-import grade
-import unex_rl
+from ch02_rl_fusion import batchrl_mtf as bcq
+from ch02_rl_fusion import rmtl
+from ch02_rl_fusion import rlur
+from ch02_rl_fusion import tscac
+from ch02_rl_fusion import xmtf
+from ch03_pareto import paperec
+from ch03_pareto import pantheon
+from ch04_reward_shaping import smorl
+from ch04_reward_shaping import grade
+from ch05_joint_optimization import unex_rl
 import prepare_data
 
 

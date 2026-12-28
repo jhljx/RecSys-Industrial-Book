@@ -15,7 +15,7 @@
       "explanation": "基础机制及对应论文的具体实例",
       "papers": [],
       "sources": [
-        "reward_mdp.py"
+        "ch01_reward_critic/reward_mdp.py"
       ]
     },
     {
@@ -26,7 +26,7 @@
         "liu2023multi"
       ],
       "sources": [
-        "rmtl.py",
+        "ch02_rl_fusion/rmtl.py",
         "common.py"
       ]
     },
@@ -46,8 +46,8 @@
         "zhang2022multi"
       ],
       "sources": [
-        "batchrl_mtf.py",
-        "rlur.py"
+        "ch02_rl_fusion/batchrl_mtf.py",
+        "ch02_rl_fusion/rlur.py"
       ]
     },
     {
@@ -56,7 +56,7 @@
       "explanation": "基础机制及对应论文的具体实例",
       "papers": [],
       "sources": [
-        "multi_critic.py"
+        "ch01_reward_critic/multi_critic.py"
       ]
     },
     {
@@ -65,7 +65,7 @@
       "explanation": "基础机制及对应论文的具体实例",
       "papers": [],
       "sources": [
-        "reward_mdp.py"
+        "ch01_reward_critic/reward_mdp.py"
       ]
     },
     {
@@ -83,7 +83,7 @@
         "zhang2022multi"
       ],
       "sources": [
-        "batchrl_mtf.py"
+        "ch02_rl_fusion/batchrl_mtf.py"
       ]
     },
     {
@@ -94,7 +94,7 @@
         "liu2023multi"
       ],
       "sources": [
-        "rmtl.py"
+        "ch02_rl_fusion/rmtl.py"
       ]
     },
     {
@@ -105,7 +105,7 @@
         "cai2023reinforcing"
       ],
       "sources": [
-        "rlur.py"
+        "ch02_rl_fusion/rlur.py"
       ]
     },
     {
@@ -116,7 +116,7 @@
         "cai2023two"
       ],
       "sources": [
-        "tscac.py"
+        "ch02_rl_fusion/tscac.py"
       ]
     },
     {
@@ -127,7 +127,7 @@
         "cao2025xmtf"
       ],
       "sources": [
-        "xmtf.py"
+        "ch02_rl_fusion/xmtf.py"
       ]
     },
     {
@@ -143,7 +143,7 @@
       "explanation": "基础机制及对应论文的具体实例",
       "papers": [],
       "sources": [
-        "pareto_group.py"
+        "ch03_pareto/pareto_group.py"
       ]
     },
     {
@@ -154,7 +154,7 @@
         "xie2021personalized"
       ],
       "sources": [
-        "paperec.py"
+        "ch03_pareto/paperec.py"
       ]
     },
     {
@@ -165,7 +165,7 @@
         "cao2025pantheon"
       ],
       "sources": [
-        "pantheon.py"
+        "ch03_pareto/pantheon.py"
       ]
     },
     {
@@ -183,7 +183,7 @@
         "stamenkovic2022choosing"
       ],
       "sources": [
-        "smorl.py"
+        "ch04_reward_shaping/smorl.py"
       ]
     },
     {
@@ -194,7 +194,7 @@
         "hong2026grade"
       ],
       "sources": [
-        "grade.py"
+        "ch04_reward_shaping/grade.py"
       ]
     },
     {
@@ -212,7 +212,7 @@
         "zhang2024unex"
       ],
       "sources": [
-        "unex_rl.py"
+        "ch05_joint_optimization/unex_rl.py"
       ]
     },
     {
@@ -242,20 +242,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "batchrl_mtf.py"
+          "ch02_rl_fusion/batchrl_mtf.py"
         ],
         "data": [
-          "batchrl_mtf.py",
+          "ch02_rl_fusion/batchrl_mtf.py",
           "common.py"
         ],
         "train": [
-          "batchrl_mtf.py"
+          "ch02_rl_fusion/batchrl_mtf.py"
         ],
         "evaluate": [
-          "batchrl_mtf.py"
+          "ch02_rl_fusion/batchrl_mtf.py"
         ]
       },
-      "readme": "batchrl_mtf.md",
+      "readme": "ch02_rl_fusion/batchrl_mtf.md",
       "differences": [
         "使用 [MOCK] 全反馈请求，压缩历史为 8 维状态；没有原始生产日志及原论文实验结果。",
         "采用严格 min twin-Q 的保守目标；未逐项重建原文所有 min/max 混合系数和探索流量实验。",
@@ -266,7 +266,7 @@
         {
           "kind": "normal",
           "argv": [
-            "batchrl_mtf.py",
+            "ch02_rl_fusion/batchrl_mtf.py",
             "--steps",
             "30"
           ],
@@ -276,7 +276,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "batchrl_mtf.py",
+            "ch02_rl_fusion/batchrl_mtf.py",
             "--steps",
             "0"
           ],
@@ -297,20 +297,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "rmtl.py"
+          "ch02_rl_fusion/rmtl.py"
         ],
         "data": [
-          "rmtl.py",
+          "ch02_rl_fusion/rmtl.py",
           "common.py"
         ],
         "train": [
-          "rmtl.py"
+          "ch02_rl_fusion/rmtl.py"
         ],
         "evaluate": [
-          "rmtl.py"
+          "ch02_rl_fusion/rmtl.py"
         ]
       },
-      "readme": "rmtl.md",
+      "readme": "ch02_rl_fusion/rmtl.md",
       "differences": [
         "采用 Shared-Bottom 双 Tower 实例，不声称重现 ESMM/MMoE/PLE 三种骨干的全部实验。",
         "原文部分平均 TD 梯度/Actor 符号写法存在歧义；采用稳定逐样本 TD MSE 和最大化 Q 的梯度下降目标。",
@@ -322,7 +322,7 @@
         {
           "kind": "normal",
           "argv": [
-            "rmtl.py",
+            "ch02_rl_fusion/rmtl.py",
             "--steps",
             "30"
           ],
@@ -332,7 +332,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "rmtl.py",
+            "ch02_rl_fusion/rmtl.py",
             "--steps",
             "0"
           ],
@@ -353,20 +353,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "rlur.py"
+          "ch02_rl_fusion/rlur.py"
         ],
         "data": [
-          "rlur.py",
+          "ch02_rl_fusion/rlur.py",
           "common.py"
         ],
         "train": [
-          "rlur.py"
+          "ch02_rl_fusion/rlur.py"
         ],
         "evaluate": [
-          "rlur.py"
+          "ch02_rl_fusion/rlur.py"
         ]
       },
-      "readme": "rlur.md",
+      "readme": "ch02_rl_fusion/rlur.md",
       "differences": [
         "正则密度为确定性 Actor 的固定 Gaussian 扩展，behavior=N(0.5,0.15) 是 [MOCK] 假设；真实实验需替换为已记录或训练估计的行为密度。",
         "按书中指数权重公式实现；对有正有负的 Actor 目标，该权重并不保证减少偏离行为策略样本的影响。",
@@ -377,7 +377,7 @@
         {
           "kind": "normal",
           "argv": [
-            "rlur.py",
+            "ch02_rl_fusion/rlur.py",
             "--steps",
             "30"
           ],
@@ -387,7 +387,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "rlur.py",
+            "ch02_rl_fusion/rlur.py",
             "--steps",
             "0"
           ],
@@ -407,20 +407,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "tscac.py"
+          "ch02_rl_fusion/tscac.py"
         ],
         "data": [
-          "tscac.py",
+          "ch02_rl_fusion/tscac.py",
           "common.py"
         ],
         "train": [
-          "tscac.py"
+          "ch02_rl_fusion/tscac.py"
         ],
         "evaluate": [
-          "tscac.py"
+          "ch02_rl_fusion/tscac.py"
         ]
       },
-      "readme": "tscac.md",
+      "readme": "ch02_rl_fusion/tscac.md",
       "differences": [
         "连续 4 维融合动作对应原文工业确定性扩展；不是 KuaiRand 离散 video-ID 离线实验。",
         "likelihood 的 Gaussian std=0.1、[MOCK] behavior std=0.15、importance clipping，以及显式 KL/动态双变量都是教学适配。",
@@ -431,7 +431,7 @@
         {
           "kind": "normal",
           "argv": [
-            "tscac.py",
+            "ch02_rl_fusion/tscac.py",
             "--steps",
             "30"
           ],
@@ -441,7 +441,7 @@
         {
           "kind": "normal",
           "argv": [
-            "tscac.py",
+            "ch02_rl_fusion/tscac.py",
             "--steps",
             "30",
             "--actor-mode",
@@ -453,7 +453,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "tscac.py",
+            "ch02_rl_fusion/tscac.py",
             "--steps",
             "0"
           ],
@@ -473,20 +473,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "xmtf.py"
+          "ch02_rl_fusion/xmtf.py"
         ],
         "data": [
-          "xmtf.py",
+          "ch02_rl_fusion/xmtf.py",
           "common.py"
         ],
         "train": [
-          "xmtf.py"
+          "ch02_rl_fusion/xmtf.py"
         ],
         "evaluate": [
-          "xmtf.py"
+          "ch02_rl_fusion/xmtf.py"
         ]
       },
-      "readme": "xmtf.md",
+      "readme": "ch02_rl_fusion/xmtf.md",
       "differences": [
         "原论文 ACM 全文抓取失败；核心组件按本书该节展开实现，保留 DOI 供对照，未声称官方代码等价。",
         "内层 MLP 单调性由 loss 鼓励，有限 penalty 不代表全局单调保证；外层导数保证仅适用于这里的非负多项式。",
@@ -496,7 +496,7 @@
         {
           "kind": "normal",
           "argv": [
-            "xmtf.py",
+            "ch02_rl_fusion/xmtf.py",
             "--steps",
             "30"
           ],
@@ -506,7 +506,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "xmtf.py",
+            "ch02_rl_fusion/xmtf.py",
             "--steps",
             "0"
           ],
@@ -526,20 +526,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "paperec.py"
+          "ch03_pareto/paperec.py"
         ],
         "data": [
-          "paperec.py",
+          "ch03_pareto/paperec.py",
           "common.py"
         ],
         "train": [
-          "paperec.py"
+          "ch03_pareto/paperec.py"
         ],
         "evaluate": [
-          "paperec.py"
+          "ch03_pareto/paperec.py"
         ]
       },
-      "readme": "paperec.md",
+      "readme": "ch03_pareto/paperec.md",
       "differences": [
         "原论文 ACM 全文抓取失败；模型与梯度奖励按本书展开，未对官方实现作等价承诺。",
         "PCritic 采用 signed output 替代书中 ReLU：负梯度范数奖励不适合只能输出非负值的 Critic。",
@@ -551,7 +551,7 @@
         {
           "kind": "normal",
           "argv": [
-            "paperec.py",
+            "ch03_pareto/paperec.py",
             "--steps",
             "30"
           ],
@@ -561,7 +561,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "paperec.py",
+            "ch03_pareto/paperec.py",
             "--steps",
             "0"
           ],
@@ -581,20 +581,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "pantheon.py"
+          "ch03_pareto/pantheon.py"
         ],
         "data": [
-          "pantheon.py",
+          "ch03_pareto/pantheon.py",
           "common.py"
         ],
         "train": [
-          "pantheon.py"
+          "ch03_pareto/pantheon.py"
         ],
         "evaluate": [
-          "pantheon.py"
+          "ch03_pareto/pantheon.py"
         ]
       },
-      "readme": "pantheon.md",
+      "readme": "ch03_pareto/pantheon.md",
       "differences": [
         "小型单层 MMoE、4 任务、CPU minibatch 替代工业流式任务表示；没有生产 embedding 服务。",
         "fit/adapt 的监督请求按时间顺序切分，不训练跨切分 RL transition；GAUC 使用 done 给出的轨迹组。",
@@ -605,7 +605,7 @@
         {
           "kind": "normal",
           "argv": [
-            "pantheon.py",
+            "ch03_pareto/pantheon.py",
             "--steps",
             "30"
           ],
@@ -615,7 +615,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "pantheon.py",
+            "ch03_pareto/pantheon.py",
             "--steps",
             "0"
           ],
@@ -635,20 +635,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "smorl.py"
+          "ch04_reward_shaping/smorl.py"
         ],
         "data": [
-          "smorl.py",
+          "ch04_reward_shaping/smorl.py",
           "common.py"
         ],
         "train": [
-          "smorl.py"
+          "ch04_reward_shaping/smorl.py"
         ],
         "evaluate": [
-          "smorl.py"
+          "ch04_reward_shaping/smorl.py"
         ]
       },
-      "readme": "smorl.md",
+      "readme": "ch04_reward_shaping/smorl.md",
       "differences": [
         "[MOCK] catalog=12/history=5，固定随机 diversity embedding 替代原文单独预训练的 embedding；不声称复现原始 diversity 数值。",
         "真实 NPZ 采用独立序列 schema，不能把普通 request NPZ 直接传入；train/test 必须共享同一 catalog 与固定 embedding。",
@@ -659,7 +659,7 @@
         {
           "kind": "normal",
           "argv": [
-            "smorl.py",
+            "ch04_reward_shaping/smorl.py",
             "--steps",
             "30"
           ],
@@ -669,7 +669,7 @@
         {
           "kind": "normal",
           "argv": [
-            "smorl.py",
+            "ch04_reward_shaping/smorl.py",
             "--steps",
             "30",
             "--reward-action",
@@ -681,7 +681,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "smorl.py",
+            "ch04_reward_shaping/smorl.py",
             "--steps",
             "0"
           ],
@@ -701,20 +701,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "grade.py"
+          "ch04_reward_shaping/grade.py"
         ],
         "data": [
-          "grade.py",
+          "ch04_reward_shaping/grade.py",
           "common.py"
         ],
         "train": [
-          "grade.py"
+          "ch04_reward_shaping/grade.py"
         ],
         "evaluate": [
-          "grade.py"
+          "ch04_reward_shaping/grade.py"
         ]
       },
-      "readme": "grade.md",
+      "readme": "ch04_reward_shaping/grade.md",
       "differences": [
         "采用预印本 v2，对应本书 WWW2026 方法；预印本时间与正式发表年份不同。",
         "默认 group_size=8，原文20可用 --group-size 20；period默认50000，验收 --period 20 仅用于实际跑过浓度周期。",
@@ -726,7 +726,7 @@
         {
           "kind": "normal",
           "argv": [
-            "grade.py",
+            "ch04_reward_shaping/grade.py",
             "--steps",
             "30",
             "--period",
@@ -740,7 +740,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "grade.py",
+            "ch04_reward_shaping/grade.py",
             "--steps",
             "0"
           ],
@@ -760,20 +760,20 @@
       "mode": "training",
       "sources": {
         "model": [
-          "unex_rl.py"
+          "ch05_joint_optimization/unex_rl.py"
         ],
         "data": [
-          "unex_rl.py",
+          "ch05_joint_optimization/unex_rl.py",
           "common.py"
         ],
         "train": [
-          "unex_rl.py"
+          "ch05_joint_optimization/unex_rl.py"
         ],
         "evaluate": [
-          "unex_rl.py"
+          "ch05_joint_optimization/unex_rl.py"
         ]
       },
-      "readme": "unex_rl.md",
+      "readme": "ch05_joint_optimization/unex_rl.md",
       "differences": [
         "[MOCK] 三阶段12->8->5->3，4维动作(0,1)，共享预估分数；原文3维动作上限2、阶段独立 FM/DSSM/DeepFM 未原样重建。",
         "硬 top-k 索引不可微，不伪造其梯度；CIC 是连续输入/动作路径上的分段梯度。",
@@ -785,7 +785,7 @@
         {
           "kind": "normal",
           "argv": [
-            "unex_rl.py",
+            "ch05_joint_optimization/unex_rl.py",
             "--steps",
             "30"
           ],
@@ -795,7 +795,7 @@
         {
           "kind": "normal",
           "argv": [
-            "unex_rl.py",
+            "ch05_joint_optimization/unex_rl.py",
             "--steps",
             "30",
             "--stop-gradient"
@@ -806,7 +806,7 @@
         {
           "kind": "boundary",
           "argv": [
-            "unex_rl.py",
+            "ch05_joint_optimization/unex_rl.py",
             "--steps",
             "0"
           ],

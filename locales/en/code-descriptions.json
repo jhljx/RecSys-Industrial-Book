@@ -1289,77 +1289,77 @@
       "description": "Independent subprocess verification of all 30 method scripts and 36 variants.",
       "source_description_sha256": "87ccefed5740bd38734bfe45e78488e7168bd648872ee98208a2860aa3116fac"
     },
-    "ch30 强化学习多任务融合/code/multi_critic.py": {
-      "description": "Auxiliary foundations: independent tabular critics, scalarization and finite-policy projected dual constraints.",
-      "source_description_sha256": "c4fd5e1ca3ce3c0562887e42729fb0544fc1aa4757b4057b09d76d5eaa887f0b"
-    },
-    "ch30 强化学习多任务融合/code/pareto_group.py": {
-      "description": "Auxiliary foundations: minimum-norm gradients, Dirichlet samples and categorical group-relative updates.",
-      "source_description_sha256": "20ea6359afb248b64240d7228f786eae455486d9dd3706065dbb3971e6d583f6"
-    },
-    "ch30 强化学习多任务融合/code/reward_mdp.py": {
-      "description": "Auxiliary foundations: reward scale, conserved credit, cross-session discounting and terminal masks.",
-      "source_description_sha256": "5eba4dc93045a628bbde39f5dc2cd95610bd66dfd4f41e24f06a429a2ff2aee4"
-    },
     "ch30 强化学习多任务融合/code/test_mechanisms.py": {
       "description": "Foundation tests for termination, credit conservation, feasibility and common descent.",
-      "source_description_sha256": "cef40ec3c2c2f1ed4421bd268f7269880c527e633c1055a021d6190e97e2049c"
+      "source_description_sha256": "ff5b502d3426772e968965ff0e64e7a8941bd9e64b030671fd46f51ba10a42a5"
     },
     "ch30 强化学习多任务融合/code/verify_all.py": {
       "description": "Isolated normal and rejected paper runs, actual JSON validation and mathematical test suite.",
-      "source_description_sha256": "0f5e12d22fef9cba1cfa7c983e7bcade648347be98e8d6aa55b7efc508f86340"
-    },
-    "ch30 强化学习多任务融合/code/batchrl_mtf.py": {
-      "description": "Conditional action VAE, bounded BCQ perturbation, twin-Q training, PLE diagnostics and mixed exploration.",
-      "source_description_sha256": "8f316e483963c7fac24927faea7867e15934443b6a1239a31983278bba147c4a"
+      "source_description_sha256": "e5b0379455dd1d5b63082e3f0892969d56fa192078504a0f3be2b3970b3e0b52"
     },
     "ch30 强化学习多任务融合/code/common.py": {
       "description": "Strict request tensors, NPZ input, synthetic logs, target updates, NDCG and LambdaLoss.",
-      "source_description_sha256": "59431bcb3beaf175848df65e0c364763af41309d1e1aa9be91bc65b2864ccb29"
-    },
-    "ch30 强化学习多任务融合/code/grade.py": {
-      "description": "LambdaLoss initialization, continuous Dirichlet exploration, grouped clipped policy updates and composite ranking rewards.",
-      "source_description_sha256": "e6c74a1577e16c9b9a99740bfe120e3584b44325424eb1b02592b1f6186ba391"
-    },
-    "ch30 强化学习多任务融合/code/pantheon.py": {
-      "description": "Frozen MMoE task embeddings, strict all-objective IPPO acceptance and training-only moment calibration.",
-      "source_description_sha256": "01df87479c9c45960f0f27d32073470d792beaf943aef5c244a27dc8a961234a"
-    },
-    "ch30 强化学习多任务融合/code/paperec.py": {
-      "description": "List-conditioned actor and objective networks, per-example gradient-norm rewards and sequential slate inference.",
-      "source_description_sha256": "4f1a79c2f0aea661cbdb59c7f4ad8d4892af00851ae27dc05669c46fe7c88da5"
+      "source_description_sha256": "c3d2535e162f49557b5dd755ae829918339192a5d672e5d77a9232ec43839cac"
     },
     "ch30 强化学习多任务融合/code/prepare_data.py": {
       "description": "Explicit-successor JSONL preprocessing that rejects censored tails and existing output files.",
-      "source_description_sha256": "a1b0bbd1404c8fea4c8594e71f145064a563868c4e10941ca1d5d2d67b5a156b"
-    },
-    "ch30 强化学习多任务融合/code/rlur.py": {
-      "description": "Activity policies, matured return normalization, separate retention critics and fixed-target RND exploration.",
-      "source_description_sha256": "dd2b29e7a618bf01f7887dc3784a2e0d8c8762e34a4f7b61ea29975135902f5a"
-    },
-    "ch30 强化学习多任务融合/code/rmtl.py": {
-      "description": "Session replay, pretrained two-task actor, negative-BCE task critics and dynamic supervised loss weights.",
-      "source_description_sha256": "0bb9ed90abb458111b3a4a64af994843366c0520e50ad6263cf669fd109ebdb1"
-    },
-    "ch30 强化学习多任务融合/code/smorl.py": {
-      "description": "GRU recommendation with a supervised serving head and scalarized accuracy, diversity and novelty Q regularization.",
-      "source_description_sha256": "55c780bf69ff7dfc34f62cb1ce1fdcda53ed627a68bfcdbcbaef4cf838bcb7ba"
+      "source_description_sha256": "02d9547c343badb143ffead3d337c94f4ebd00c4d3a9343ef69c4881c3ae88e0"
     },
     "ch30 强化学习多任务融合/code/test_papers.py": {
       "description": "Paper-specific mathematical, gradient, frozen-model, input-validation and boundary tests.",
-      "source_description_sha256": "6ee25e997d5832640449eec7a67b02c429673258614568136907336affdec086"
+      "source_description_sha256": "71dc5eb3e4cc33b837451f443e29cc552a9ce4f3845a7b105a9bfff1d9f42314"
     },
-    "ch30 强化学习多任务融合/code/tscac.py": {
+    "ch30 强化学习多任务融合/code/ch01_reward_critic/multi_critic.py": {
+      "description": "Auxiliary foundations: independent tabular critics, scalarization and finite-policy projected dual constraints.",
+      "source_description_sha256": "6aff63cf0bbbd9cdf0c7275ec0f293e88c30c134d58eae51829355794a0148ef"
+    },
+    "ch30 强化学习多任务融合/code/ch01_reward_critic/reward_mdp.py": {
+      "description": "Auxiliary foundations: reward scale, conserved credit, cross-session discounting and terminal masks.",
+      "source_description_sha256": "6f556dff4a6da08188c5cdff0ad5bdd6bb9a56b10be55bdf4c388245be3f2e1c"
+    },
+    "ch30 强化学习多任务融合/code/ch02_rl_fusion/batchrl_mtf.py": {
+      "description": "Conditional action VAE, bounded BCQ perturbation, twin-Q training, PLE diagnostics and mixed exploration.",
+      "source_description_sha256": "adff0fbd6ac6731628fbb8b6ab609735d1be9dcd0a480ebf54accfa904e89f64"
+    },
+    "ch30 强化学习多任务融合/code/ch02_rl_fusion/rlur.py": {
+      "description": "Activity policies, matured return normalization, separate retention critics and fixed-target RND exploration.",
+      "source_description_sha256": "867261071b68dd1d16f5214c28ecb72322da5e23f9271b0fbffdc8870b94ce59"
+    },
+    "ch30 强化学习多任务融合/code/ch02_rl_fusion/rmtl.py": {
+      "description": "Session replay, pretrained two-task actor, negative-BCE task critics and dynamic supervised loss weights.",
+      "source_description_sha256": "0e89ab2d409faeb35377b302d13e8787f2581c526ab9b58fe97121a50ffe92d0"
+    },
+    "ch30 强化学习多任务融合/code/ch02_rl_fusion/tscac.py": {
       "description": "Two-stage auxiliary policies, independent critics, geometric-density projection and deterministic anchor optimization.",
-      "source_description_sha256": "a85de12d511f3b1dd7a553cb4ea07d423eb636226666582ac62ed7334e89c3aa"
+      "source_description_sha256": "d13244f651fe3bb80d37a07cc2c43756115c8e0a03025b25a8641e9ba9f4b7e5"
     },
-    "ch30 强化学习多任务融合/code/unex_rl.py": {
-      "description": "Cascading observation reconstruction, global critic, explicit downstream gradient ablation and category-quantile rewards.",
-      "source_description_sha256": "15057bd670a1449d054998ceac929a908fb4660d4eddc900b1d8ef6af561341d"
-    },
-    "ch30 强化学习多任务融合/code/xmtf.py": {
+    "ch30 强化学习多任务融合/code/ch02_rl_fusion/xmtf.py": {
       "description": "State-conditioned monotonic fusion cells, low-dimensional outer RL and teacher-to-student ranking transfer.",
-      "source_description_sha256": "9d204b189b80520c424094676934ff108952e941459efb28a758dc23b9e00461"
+      "source_description_sha256": "05683f8d1ffc19bc42ab66e9a7b83795946e093f6562943c4aa0364b57d70cb6"
+    },
+    "ch30 强化学习多任务融合/code/ch03_pareto/pantheon.py": {
+      "description": "Frozen MMoE task embeddings, strict all-objective IPPO acceptance and training-only moment calibration.",
+      "source_description_sha256": "6c0592ceded131e80792df228d238a0a23f5eb65a7c7482b19248f8d50addcc5"
+    },
+    "ch30 强化学习多任务融合/code/ch03_pareto/paperec.py": {
+      "description": "List-conditioned actor and objective networks, per-example gradient-norm rewards and sequential slate inference.",
+      "source_description_sha256": "3aef4c44546fbc56ef4c95b6863fb147028348801db6f57a4a111b7b216867a3"
+    },
+    "ch30 强化学习多任务融合/code/ch03_pareto/pareto_group.py": {
+      "description": "Auxiliary foundations: minimum-norm gradients, Dirichlet samples and categorical group-relative updates.",
+      "source_description_sha256": "4b601d8f25cfe584ed8ff47d294b8d97a18d618f64c56c5c1d96fae508271d08"
+    },
+    "ch30 强化学习多任务融合/code/ch04_reward_shaping/grade.py": {
+      "description": "LambdaLoss initialization, continuous Dirichlet exploration, grouped clipped policy updates and composite ranking rewards.",
+      "source_description_sha256": "368bd882c95ab337e9f339dc220a0b8c4541239de7e0a9f0cbce8bdc45a5468d"
+    },
+    "ch30 强化学习多任务融合/code/ch04_reward_shaping/smorl.py": {
+      "description": "GRU recommendation with a supervised serving head and scalarized accuracy, diversity and novelty Q regularization.",
+      "source_description_sha256": "29491e5cc04e650560e8166a081824dad34627aa80c768e8040d6bb836a12c13"
+    },
+    "ch30 强化学习多任务融合/code/ch05_joint_optimization/unex_rl.py": {
+      "description": "Cascading observation reconstruction, global critic, explicit downstream gradient ablation and category-quantile rewards.",
+      "source_description_sha256": "57020ca95ad306efebc865fa3f6716ec7d274d4afd8c2483389dc9ae89ba1c69"
     }
   },
   "page_sources": {

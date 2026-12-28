@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "moves": [
+    {
+      "from": "reward_mdp.py",
+      "to": "ch01_reward_critic/reward_mdp.py",
+      "sha256": "ab90079f87fcac928975287bec1009c705c6261ec1786abcf6964499e0e0d519"
+    },
+    {
+      "from": "multi_critic.py",
+      "to": "ch01_reward_critic/multi_critic.py",
+      "sha256": "c2359bdfc038a10b604fb1582ab0eb20ed2e17a59bd0737dd5e357dd99a7b33e"
+    },
+    {
+      "from": "batchrl_mtf.py",
+      "to": "ch02_rl_fusion/batchrl_mtf.py",
+      "sha256": "7737660f03e8f1134fbd3a2abe2f9308de38fde917b9716b92821b454292348f"
+    },
+    {
+      "from": "batchrl_mtf.md",
+      "to": "ch02_rl_fusion/batchrl_mtf.md",
+      "sha256": "fcc22357409cae4c202f4b8108a3ee1ad716d14407346d6fe0ffe1de77ee1293"
+    },
+    {
+      "from": "rmtl.py",
+      "to": "ch02_rl_fusion/rmtl.py",
+      "sha256": "107097a162269be45f09a95f898121322728649b94b39521e2b4a19d96d83df1"
+    },
+    {
+      "from": "rmtl.md",
+      "to": "ch02_rl_fusion/rmtl.md",
+      "sha256": "be8e7e50bd86f5caf94679cffc74274638278107cc934ea1b9511a40957a3806"
+    },
+    {
+      "from": "rlur.py",
+      "to": "ch02_rl_fusion/rlur.py",
+      "sha256": "d4b89bfe0c227860f3b034120d9559df2e81af51fd1043decae1806fbe12059e"
+    },
+    {
+      "from": "rlur.md",
+      "to": "ch02_rl_fusion/rlur.md",
+      "sha256": "154db4b59e7028424f452e94e2f324e9e95bb7a7921aea1321e4779a4e37c714"
+    },
+    {
+      "from": "tscac.py",
+      "to": "ch02_rl_fusion/tscac.py",
+      "sha256": "091765403824c0d0fe4772c157d4e9325722599e7ea44e6e83ef25403f674190"
+    },
+    {
+      "from": "tscac.md",
+      "to": "ch02_rl_fusion/tscac.md",
+      "sha256": "b0a49a17a5962a7b4e5c4dd7df01838de670326099939b894ceadb33007084aa"
+    },
+    {
+      "from": "xmtf.py",
+      "to": "ch02_rl_fusion/xmtf.py",
+      "sha256": "778dee7659b9ccd336103808b8a095e1c38e256552dcdfcf32219017c1d53524"
+    },
+    {
+      "from": "xmtf.md",
+      "to": "ch02_rl_fusion/xmtf.md",
+      "sha256": "1e89026b844f433c7727a7d0ac0f8d22d11653bf95946d87339ad7c5cd1d37e7"
+    },
+    {
+      "from": "pareto_group.py",
+      "to": "ch03_pareto/pareto_group.py",
+      "sha256": "b628894f48866705c4ac1f114a47f4ff1cdcc908845701c0107413fb32b991e9"
+    },
+    {
+      "from": "paperec.py",
+      "to": "ch03_pareto/paperec.py",
+      "sha256": "f6998d3962908e0add72c6bbfb4b74a5c09822af482c2c666cea6539fb28e51f"
+    },
+    {
+      "from": "paperec.md",
+      "to": "ch03_pareto/paperec.md",
+      "sha256": "2e01d157c421ec51f0cd0474482eae62fd0bdc9730bd5604c8ef1e0822cfa4c5"
+    },
+    {
+      "from": "pantheon.py",
+      "to": "ch03_pareto/pantheon.py",
+      "sha256": "3dc86847736956c56375a814ebb0158ebb3e1aad0de44efedf0b45782b38c462"
+    },
+    {
+      "from": "pantheon.md",
+      "to": "ch03_pareto/pantheon.md",
+      "sha256": "71b900fe50eb8f044c0351faa7e8440581cf64a5b987177bfc32b23a4daefe86"
+    },
+    {
+      "from": "smorl.py",
+      "to": "ch04_reward_shaping/smorl.py",
+      "sha256": "018b63bf6d8e8cdab09ab9c7f603c5760f66fff9f2e1a9ee5eb8196aa30613ce"
+    },
+    {
+      "from": "smorl.md",
+      "to": "ch04_reward_shaping/smorl.md",
+      "sha256": "e8ec34931979e9fdc1445719c8fc9a3768c75369f9579b71dcdaaab4b9929a14"
+    },
+    {
+      "from": "grade.py",
+      "to": "ch04_reward_shaping/grade.py",
+      "sha256": "0a0b3303a1ad20eea087ef36d0fd74adc6369e9badebfa6d148cb7b550815261"
+    },
+    {
+      "from": "grade.md",
+      "to": "ch04_reward_shaping/grade.md",
+      "sha256": "60e8b9072316728a76473582b30ba1ea7c0afea5efe997907168f0ed0aa9cdf6"
+    },
+    {
+      "from": "unex_rl.py",
+      "to": "ch05_joint_optimization/unex_rl.py",
+      "sha256": "46ea242663c879231944e592e0c086e1cda18100db04210bba123ea048da629a"
+    },
+    {
+      "from": "unex_rl.md",
+      "to": "ch05_joint_optimization/unex_rl.md",
+      "sha256": "b4eca18fc237ab144126216fa0775bd79453e9a9bd8ebedda53963316f2f9e46"
+    }
+  ]
+}

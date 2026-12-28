@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>prepare_data 源码讲解｜第 30 章强化学习多任务融合 · 推荐系统工业实践｜章节阅读与学习指南</title>
-<meta name="description" content="阅读第 30 章强化学习多任务融合的教学源码 prepare_data.py：显式终止/后继的JSONL预处理，拒绝截尾数据与覆盖输出。页面展示源码、结构入口与章节说明；书中论断请核对已发布 PDF。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖…">
+<meta name="description" content="阅读第 30 章强化学习多任务融合的教学源码 prepare_data.py：显式终止与后继的 JSONL 预处理，拒绝截尾数据和覆盖输出。页面展示源码、结构入口与章节说明；书中论断请核对已发布 PDF。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出…">
 <link rel="canonical" href="https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/code/a5b975d6d3db70685804.html">
 <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../code.css">
 <script src="../site-links.js" defer></script><script src="../code.js?v=bilingual-code-1" defer></script><script src="../language-data.js" defer></script><script src="../language.js" defer></script></head><body>
@@ -11,7 +11,7 @@
 <div class="overline">CH 30 / SOURCE EXAMPLE</div><h1>prepare_data.py</h1>
 <p class="source-path">ch30 强化学习多任务融合/code/prepare_data.py</p>
 <div class="detail-links"><a href="../../knowledge/chapters/ch30.html">章节阅读地图 ↗</a><a href="../../ch30%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/README.md">章节代码说明 ↗</a><a href="../../ch30%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/code/prepare_data.py">原始源码 ↗</a><a href="../reader.html#ch30">阅读第 30 章 PDF ↗</a></div>
-<section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>prepare_data.py | 显式终止/后继的JSONL预处理，拒绝截尾数据与覆盖输出</p><p>Convert explicit request JSONL into versioned NPZ, or export [MOCK] fixtures.
+<section class="code-intro" aria-labelledby="overview"><h2 id="overview">这个示例讲什么</h2><p>prepare_data.py  显式终止与后继的 JSONL 预处理，拒绝截尾数据和覆盖输出</p><p>Convert explicit request JSONL into versioned NPZ, or export [MOCK] fixtures.
 
 No sample gets a terminal flag merely because a log file ended. Incomplete
 nonterminal successors are rejected rather than silently converted to done=1.</p>
