@@ -171,6 +171,18 @@
     "title": "本地验证记录｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 阅读依据、教学代码与学习指南",
     "description": "本地验证记录：以下数字是本次实际运行结果，默认输入均为 MOCK。它们证明执行、数值与梯度路径有效，不代表原论文实验或生产收益。没有使用真实业务数据。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本…"
   },
+  "ch33 探索与利用/code/README.en.md": {
+    "title": "ch33 Exploration and Exploitation — Code Examples｜推荐系统：工业架构与核心算法",
+    "description": "ch33 Exploration and Exploitation — Code Examples：MOCK Synthetic clicks and requests only. Run from code/ using Python 3.10+ and NumPy. Check the cited PDF…"
+  },
+  "ch33 探索与利用/code/README.md": {
+    "title": "ch33 探索与利用 — 代码示例｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "ch33 探索与利用 — 代码示例：MOCK 使用合成请求和点击数据。以下命令从 code/ 运行，需要 Python 3.10+ 和 NumPy。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书…"
+  },
+  "ch33 探索与利用/code/ch03_two_stage/README.md": {
+    "title": "Two-stage IPS · §33.5.3｜推荐系统：工业架构与核心算法｜已发布 PDF 与章节学习指南",
+    "description": "Two-stage IPS · §33.5.3：Jiaqi Ma et al., Off-policy Learning in Two-stage Recommender Systems, WWW 2020, pp. 463–473. 论文检索 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
+  },
   "docs/agent-guide.md": {
     "title": "Agent 使用指南｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
     "description": "Agent 使用指南：本仓库把发布 PDF 作为权威正文，把 knowledge/ 作为导航层，把命令行工具和 Skills 作为工作流层。无需 MCP、数据库或云端知识库。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已…"
@@ -213,7 +225,7 @@
   },
   "knowledge/chapters/README.md": {
     "title": "章节知识地图｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 阅读依据、教学代码与学习指南",
-    "description": "章节知识地图：这里按发布的 26 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+    "description": "章节知识地图：这里按发布的 27 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
   },
   "knowledge/chapters/ch00.md": {
     "title": "第 0 章前言阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
@@ -318,6 +330,10 @@
   "knowledge/chapters/ch30.md": {
     "title": "第 30 章强化学习多任务融合阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 与章节学习指南",
     "description": "第 30 章《强化学习多任务融合》阅读地图：30.1 RL 多目标融合建模、30.2 多目标 Reward 设计、30.3 基于强化学习的多任务融合方法 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码…"
+  },
+  "knowledge/chapters/ch33.md": {
+    "title": "第 33 章探索与利用阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 与章节学习指南",
+    "description": "第 33 章《探索与利用》阅读地图： 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教…"
   },
   "knowledge/concepts/ab-experiment.md": {
     "title": "A/B 实验｜第 3 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
@@ -714,6 +730,66 @@
   "knowledge/concepts/ch30-xmtf-monotonic-fusion.md": {
     "title": "可学习融合函数的单调性检查｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
     "description": "可学习融合函数的单调性检查：xMTF用MFC学习非线性单变量变换，并以Pairwise损失惩罚顺序违反。训练损失约束是软约束，不能表述为网络结构提供严格全域单调保证。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+  },
+  "knowledge/concepts/ch33-bonus.md": {
+    "title": "探索加分的尺度｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "探索加分的尺度：相同加分在分数间距不同的请求里可能引起完全不同的换位。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 P…"
+  },
+  "knowledge/concepts/ch33-budget.md": {
+    "title": "探索流量的上线边界｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "探索流量的上线边界：候选入池不等于用户承担了试探成本，应按约定的实际曝光口径扣账。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所…"
+  },
+  "knowledge/concepts/ch33-epsilon.md": {
+    "title": "随机探索的混合概率｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "随机探索的混合概率：唯一领先者也可能被随机选中，不能只记录进入探索分支的概率。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已…"
+  },
+  "knowledge/concepts/ch33-exposure.md": {
+    "title": "跨阶段曝光决策｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "跨阶段曝光决策：同一物品面对的竞争集合不同，即使召回机会不变，最终收益也可能改变。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所…"
+  },
+  "knowledge/concepts/ch33-feedback.md": {
+    "title": "动作粒度与反馈归因｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "动作粒度与反馈归因：列表点击受到相邻物品和位置影响；转化窗口未满时，标签仍待确定。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所…"
+  },
+  "knowledge/concepts/ch33-horizon.md": {
+    "title": "跨请求探索的评价周期｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "跨请求探索的评价周期：一次跳过可能帮助后续请求排除无关兴趣，单次收益无法衡量这种改善。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖条件与适用边界。"
+  },
+  "knowledge/concepts/ch33-logging.md": {
+    "title": "可回放的探索日志｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "可回放的探索日志：记录随机分支入口概率仍可能漏掉相同动作经其他路径入选的机会。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已…"
+  },
+  "knowledge/concepts/ch33-personal.md": {
+    "title": "个性化探索对象选择｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "个性化探索对象选择：全局样本多并不意味着当前特征方向已有充分信息；相似用户的观测可以提供约束。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖条件与适用…"
+  },
+  "knowledge/concepts/ch33-posterior.md": {
+    "title": "后验采样与冷启动｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "后验采样与冷启动：新内容的首批曝光受先验影响；确认有效曝光并等到观察期结束后才能累计未点击。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖条件与适用边…"
+  },
+  "knowledge/concepts/ch33-quota.md": {
+    "title": "粗排探索配额｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "粗排探索配额：固定总量下每个新增位置都可能挤出一个高分项。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核…"
+  },
+  "knowledge/concepts/ch33-retrieval.md": {
+    "title": "探索候选的入池机会｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "探索候选的入池机会：入口只改变被看见的可能性；后续过滤可能抹去全部增量。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布…"
+  },
+  "knowledge/concepts/ch33-sampling.md": {
+    "title": "候选集合采样与梯度方差｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "候选集合采样与梯度方差：随机集合不含日志物品时排序概率为零；固定该物品可减少无效计算，但额外候选的梯度仍有波动。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输…"
+  },
+  "knowledge/concepts/ch33-support.md": {
+    "title": "离策略评估的可识别范围｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "离策略评估的可识别范围：先判定新策略所选动作在相同请求下是否有正的历史选择概率，再考虑怎样控制权重方差。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖…"
+  },
+  "knowledge/concepts/ch33-ucb.md": {
+    "title": "置信补偿与历史有效性｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "置信补偿与历史有效性：新垂类获得试验机会取决于其上界能否超过当前领先者，曝光少本身不保证高价值。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖条件与适…"
+  },
+  "knowledge/concepts/ch33-value.md": {
+    "title": "探索的信息价值｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "探索的信息价值：即使用户反应波动很大，更多数据也未必改变当前排序；优先检验样本不足造成的认知不确定性。 阅读第 33 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖条…"
   },
   "knowledge/concepts/cofars-context-prototype-search.md": {
     "title": "CoFARS 上下文原型筛选｜第 20 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
@@ -1659,6 +1735,10 @@
     "title": "Reinforcement Learning for Multi-Task Fusion | Recommender Systems English Guide",
     "description": "Read the English chapter reading map for Reinforcement Learning for Multi-Task Fusion, with PDF references, decision questions, and separate engineering…"
   },
+  "locales/en/knowledge/chapters/ch33.md": {
+    "title": "Exploration and Exploitation | Recommender Systems English Guide",
+    "description": "Read the English chapter reading map for Exploration and Exploitation, with PDF references, decision questions, and separate engineering guidance. Check the…"
+  },
   "locales/en/knowledge/concepts/ab-experiment.md": {
     "title": "A/B Experiments | Recommender Systems English Guide",
     "description": "A/B Experiments: A/B experimentation randomly assigns traffic to strategy groups and compares outcomes under consistent metric definitions. Randomization…"
@@ -2054,6 +2134,66 @@
   "locales/en/knowledge/concepts/ch30-xmtf-monotonic-fusion.md": {
     "title": "Checking Monotonicity in Learnable Fusion Functions | Recommender Systems English Guide",
     "description": "Checking Monotonicity in Learnable Fusion Functions: At fixed user state, constrain personalized transformations of each task prediction to preserve ordering…"
+  },
+  "locales/en/knowledge/concepts/ch33-bonus.md": {
+    "title": "Scaling exploration bonuses | Recommender Systems English Guide",
+    "description": "Scaling exploration bonuses: Express trial value in units comparable to ranking scores. - Compare rank changes with actual displays by request. Check the cited…"
+  },
+  "locales/en/knowledge/concepts/ch33-budget.md": {
+    "title": "Traffic limits for rollout | Recommender Systems English Guide",
+    "description": "Traffic limits for rollout: Set trial size and stopping rules with budgets and experience metrics. - Rehearse budget exhaustion, negative feedback limits and…"
+  },
+  "locales/en/knowledge/concepts/ch33-epsilon.md": {
+    "title": "Mixture probabilities in random exploration | Recommender Systems English Guide",
+    "description": "Mixture probabilities in random exploration: Add the probabilities of all paths leading to each action. - For three eligible items compare total probabilities…"
+  },
+  "locales/en/knowledge/concepts/ch33-exposure.md": {
+    "title": "Exposure decisions across stages | Recommender Systems English Guide",
+    "description": "Exposure decisions across stages: Trace a display through generation and conditional ranking. - Freeze ranking, vary rivals and compare inclusion, conditional…"
+  },
+  "locales/en/knowledge/concepts/ch33-feedback.md": {
+    "title": "Action granularity and attribution | Recommender Systems English Guide",
+    "description": "Action granularity and attribution: Specify which slot, item or policy changes and when the outcome is known. - Hold other slots fixed and separate unseen…"
+  },
+  "locales/en/knowledge/concepts/ch33-horizon.md": {
+    "title": "Evaluation across requests | Recommender Systems English Guide",
+    "description": "Evaluation across requests: Choose a horizon based on how a trial affects future opportunities. - Keep a user holdout and separate immediate cost from…"
+  },
+  "locales/en/knowledge/concepts/ch33-logging.md": {
+    "title": "Replayable exploration logs | Recommender Systems English Guide",
+    "description": "Replayable exploration logs: Preserve candidates, policy, selection probability and feedback times. - Recompute final probabilities and check deduplication…"
+  },
+  "locales/en/knowledge/concepts/ch33-personal.md": {
+    "title": "Personalizing exploration | Recommender Systems English Guide",
+    "description": "Personalizing exploration: Choose trials using joint request, item and user features. - Compare predictions, bonuses and latency for the same candidates across…"
+  },
+  "locales/en/knowledge/concepts/ch33-posterior.md": {
+    "title": "Posterior sampling at cold start | Recommender Systems English Guide",
+    "description": "Posterior sampling at cold start: Draw a reward parameter per candidate and compare the samples. - Compare priors and observed rates by author and position."
+  },
+  "locales/en/knowledge/concepts/ch33-quota.md": {
+    "title": "Exploration quotas in pre-ranking | Recommender Systems English Guide",
+    "description": "Exploration quotas in pre-ranking: Reserve a limited number of places at truncation. - Sweep quotas and track displaced scores, survival and measured costs."
+  },
+  "locales/en/knowledge/concepts/ch33-retrieval.md": {
+    "title": "Admission to exploratory retrieval | Recommender Systems English Guide",
+    "description": "Admission to exploratory retrieval: Provide a controlled route for items missed by standard channels. - Trace incremental items through deduplication, filters…"
+  },
+  "locales/en/knowledge/concepts/ch33-sampling.md": {
+    "title": "Candidate sampling and gradient variance | Recommender Systems English Guide",
+    "description": "Candidate sampling and gradient variance: Approximate the sum over candidate configurations with draws. - Enumerate a small catalog and compare direct draws…"
+  },
+  "locales/en/knowledge/concepts/ch33-support.md": {
+    "title": "Where off-policy evaluation is identifiable | Recommender Systems English Guide",
+    "description": "Where off-policy evaluation is identifiable: Use logging coverage to delimit estimable policy values. - Report unsupported mass, maximum weights, effective…"
+  },
+  "locales/en/knowledge/concepts/ch33-ucb.md": {
+    "title": "Confidence bonuses and history | Recommender Systems English Guide",
+    "description": "Confidence bonuses and history: Combine mean reward with an allowance for uncertainty. - Check initialization and replay both stationary and shifting interests."
+  },
+  "locales/en/knowledge/concepts/ch33-value.md": {
+    "title": "Information value of exploration | Recommender Systems English Guide",
+    "description": "Information value of exploration: New observations reduce errors that could alter a choice. - Compare intervals and ranks before and after extra impressions…"
   },
   "locales/en/knowledge/concepts/cofars-context-prototype-search.md": {
     "title": "CoFARS Context-Prototype Selection | Recommender Systems English Guide",

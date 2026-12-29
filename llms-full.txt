@@ -12,7 +12,7 @@ For a book claim, cite the language, chapter PDF filename and exact PDF page usi
 
 ## Complete public knowledge navigation
 
-The indexes below cover all 305 current concepts and 26 released chapters. Selected questions and concepts later in this file are examples, not the full topic coverage. The current concept catalog is curated coverage, not every fact in the book.
+The indexes below cover all 320 current concepts and 27 released chapters. Selected questions and concepts later in this file are examples, not the full topic coverage. The current concept catalog is curated coverage, not every fact in the book.
 
 - [Chinese complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html)
 - [English complete chapter and concept index](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html)
@@ -60,6 +60,7 @@ Each chapter index contains its reading map, concept guides and available teachi
 | 25 | 多任务融合 | Multi-Task Fusion | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch25) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch25) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch25%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E7%AB%A0-%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch25.pdf#page=1) |
 | 28 | 强化学习推荐场景 | Reinforcement Learning Applications in Recommendation | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch28) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch28) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch28%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%8E%A8%E8%8D%90%E5%9C%BA%E6%99%AF/%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%85%AB%E7%AB%A0-%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E6%8E%A8%E8%8D%90%E5%9C%BA%E6%99%AF.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch28.pdf#page=1) |
 | 30 | 强化学习多任务融合 | Reinforcement Learning for Multi-Task Fusion | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch30) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch30) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch30%20%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88/%E7%AC%AC%E4%B8%89%E5%8D%81%E7%AB%A0-%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%A4%9A%E4%BB%BB%E5%8A%A1%E8%9E%8D%E5%90%88.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch30.pdf#page=1) |
+| 33 | 探索与利用 | Exploration and Exploitation | [中文](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/catalog.html#ch33) · [English](https://jhljx.github.io/RecSys-Industrial-Book/knowledge-map/en/catalog.html#ch33) | [中文 PDF](https://jhljx.github.io/RecSys-Industrial-Book/ch33%20%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%88%A9%E7%94%A8/%E7%AC%AC%E4%B8%89%E5%8D%81%E4%B8%89%E7%AB%A0-%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%88%A9%E7%94%A8.pdf#page=1) · [English preview PDF](https://jhljx.github.io/RecSys-Industrial-Book/editions/en/ch33.pdf#page=1) |
 
 ## Learning paths
 

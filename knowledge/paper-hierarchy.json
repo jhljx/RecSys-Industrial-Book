@@ -448,6 +448,14 @@
           "ch30-unex-rl"
         ]
       }
+    ],
+    "33": [
+      {
+        "concept": "ch33-exposure",
+        "papers": [
+          "ch33-two-stage-ips"
+        ]
+      }
     ]
   }
 }

@@ -791,6 +791,126 @@
     "code": "/knowledge-map/en/code/ca19f22a492584f4bb71.html",
     "summary": "xMTF learns nonlinear univariate transformations through MFC and penalizes order violations with a pairwise loss. This is a soft training constraint, not a strict architectural guarantee of global monotonicity."
   },
+  "ch33-bonus": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "The same increment can cause very different swaps depending on score gaps."
+  },
+  "ch33-budget": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Pool entry alone incurs no visible cost. Debit according to actual display rules."
+  },
+  "ch33-epsilon": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "The greedy winner can also be sampled randomly. Branch probability alone is insufficient."
+  },
+  "ch33-exposure": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Changing competitors can change reward even at fixed inclusion probability."
+  },
+  "ch33-feedback": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Position and neighbors affect clicks. An open conversion window leaves the label pending."
+  },
+  "ch33-horizon": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "A skip may eliminate irrelevant interests later. Immediate reward misses this gain."
+  },
+  "ch33-logging": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 9,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Logging only the random branch misses other routes to the same action."
+  },
+  "ch33-personal": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 4,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "High global counts may leave one feature direction uncertain. Similar users can provide evidence."
+  },
+  "ch33-posterior": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Priors shape initial exposure. Count a miss only after a valid display and a closed observation window."
+  },
+  "ch33-quota": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "An added item may displace a high scorer at fixed capacity."
+  },
+  "ch33-retrieval": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 8,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Downstream filtering may remove every additional candidate."
+  },
+  "ch33-sampling": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 6,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Anchoring the logged item avoids zero ranking terms but rival gradients can still fluctuate."
+  },
+  "ch33-support": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Check positive logging probability wherever the target acts before addressing variance."
+  },
+  "ch33-ucb": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "A new category competes on its upper bound. Few impressions alone imply no quality advantage."
+  },
+  "ch33-value": {
+    "chapter": 33,
+    "pdf": "/editions/en/ch33.pdf",
+    "page": 1,
+    "chapter_map": "/locales/en/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "Noisy reactions need not change the ranking. Prioritize uncertainty due to limited observations."
+  },
   "cofars-context-prototype-search": {
     "chapter": 20,
     "pdf": "/editions/en/ch20.pdf",

@@ -309,5 +309,20 @@
 | ch30-unex-gradient-reward-variance | 级联前向、梯度截断与分位奖励 | 30 | ch30-cascade-policy-cooperation, ch30-reward-value-alignment |
 | ch30-xmtf-lowdim-hybrid | 低维策略搜索与高维排序知识迁移 | 30 | ch30-sequential-fusion-decisions |
 | ch30-xmtf-monotonic-fusion | 可学习融合函数的单调性检查 | 30 | ch30-sequential-fusion-decisions |
+| ch33-bonus | 探索加分的尺度 | 33 | ch33-personal |
+| ch33-budget | 探索流量的上线边界 | 33 | ch33-horizon |
+| ch33-epsilon | 随机探索的混合概率 | 33 | ch33-value |
+| ch33-exposure | 跨阶段曝光决策 | 33 | ch33-support |
+| ch33-feedback | 动作粒度与反馈归因 | 33 | ch33-value |
+| ch33-horizon | 跨请求探索的评价周期 | 33 | ch33-feedback |
+| ch33-logging | 可回放的探索日志 | 33 | ch33-support |
+| ch33-personal | 个性化探索对象选择 | 33 | ch33-value |
+| ch33-posterior | 后验采样与冷启动 | 33 | ch33-feedback |
+| ch33-quota | 粗排探索配额 | 33 | ch33-retrieval |
+| ch33-retrieval | 探索候选的入池机会 | 33 | ch33-exposure |
+| ch33-sampling | 候选集合采样与梯度方差 | 33 | ch33-exposure |
+| ch33-support | 离策略评估的可识别范围 | 33 | ch33-feedback |
+| ch33-ucb | 置信补偿与历史有效性 | 33 | ch33-value |
+| ch33-value | 探索的信息价值 | 33 | exploration |
 
 知识图谱机器可读版本见 [`graph.json`](graph.json)。

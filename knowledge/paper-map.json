@@ -2373,6 +2373,21 @@
         "ch30-unex-cascade-replay",
         "ch30-unex-gradient-reward-variance"
       ]
+    },
+    {
+      "id": "ch33-two-stage-ips",
+      "method": "Two-stage IPS",
+      "title": "Off-policy Learning in Two-stage Recommender Systems",
+      "chapter": 33,
+      "pages": [
+        6,
+        9
+      ],
+      "concepts": [
+        "ch33-exposure",
+        "ch33-support",
+        "ch33-sampling"
+      ]
     }
   ]
 }

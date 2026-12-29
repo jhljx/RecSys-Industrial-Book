@@ -12,7 +12,7 @@
       "pdf": "editions/en/ch00.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           2,
           3
@@ -33,7 +33,7 @@
       "pdf": "editions/en/ch01.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           20,
           29
@@ -54,7 +54,7 @@
       "pdf": "editions/en/ch02.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           30,
           44
@@ -75,7 +75,7 @@
       "pdf": "editions/en/ch03.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           45,
           52
@@ -96,7 +96,7 @@
       "pdf": "editions/en/ch04.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           53,
           64
@@ -117,7 +117,7 @@
       "pdf": "editions/en/ch05.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           65,
           80
@@ -138,7 +138,7 @@
       "pdf": "editions/en/ch06.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           81,
           98
@@ -159,7 +159,7 @@
       "pdf": "editions/en/ch07.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           99,
           117
@@ -180,7 +180,7 @@
       "pdf": "editions/en/ch08.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           118,
           138
@@ -201,7 +201,7 @@
       "pdf": "editions/en/ch09.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           139,
           165
@@ -222,7 +222,7 @@
       "pdf": "editions/en/ch10.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           166,
           264
@@ -243,7 +243,7 @@
       "pdf": "editions/en/ch11.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           265,
           304
@@ -264,7 +264,7 @@
       "pdf": "editions/en/ch12.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           305,
           355
@@ -285,7 +285,7 @@
       "pdf": "editions/en/ch15.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           356,
           385
@@ -306,7 +306,7 @@
       "pdf": "editions/en/ch16.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           386,
           454
@@ -327,7 +327,7 @@
       "pdf": "editions/en/ch17.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           455,
           470
@@ -348,7 +348,7 @@
       "pdf": "editions/en/ch18.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           471,
           512
@@ -369,7 +369,7 @@
       "pdf": "editions/en/ch19.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           513,
           523
@@ -390,7 +390,7 @@
       "pdf": "editions/en/ch20.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           524,
           590
@@ -411,7 +411,7 @@
       "pdf": "editions/en/ch21.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           591,
           712
@@ -432,7 +432,7 @@
       "pdf": "editions/en/ch22.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           713,
           742
@@ -453,7 +453,7 @@
       "pdf": "editions/en/ch23.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           743,
           777
@@ -474,7 +474,7 @@
       "pdf": "editions/en/ch24.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           778,
           793
@@ -495,7 +495,7 @@
       "pdf": "editions/en/ch25.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           794,
           819
@@ -516,7 +516,7 @@
       "pdf": "editions/en/ch28.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           820,
           830
@@ -537,7 +537,7 @@
       "pdf": "editions/en/ch30.pdf",
       "pagination": {
         "mode": "volume-split",
-        "volume_sha256": "e4b9245187884ec524dc76fa25c09e2fbf989ce7e3ac598ce203d067d295bc4f",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
         "volume_pdf_pages": [
           831,
           871
@@ -547,6 +547,27 @@
           "852"
         ],
         "pdf_pages": 41
+      }
+    },
+    {
+      "number": 33,
+      "title": "Exploration and Exploitation",
+      "source_pdf": "ch33 探索与利用/第三十三章-探索与利用.pdf",
+      "source_sha256": "a78a7b94ca7eb8103861d21252c6685a298b70f3d92183d6840b26f27558d748",
+      "status": "preview",
+      "pdf": "editions/en/ch33.pdf",
+      "pagination": {
+        "mode": "volume-split",
+        "volume_sha256": "c58bc22e413c7d32193f7380109bfb2e914150fb53bf7ae53e9f9769ba3e5cc2",
+        "volume_pdf_pages": [
+          872,
+          881
+        ],
+        "printed_pages": [
+          "853",
+          "862"
+        ],
+        "pdf_pages": 10
       }
     }
   ]

@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "chapter": 33,
+  "sections": [
+    {
+      "section": "33.1",
+      "kind": "algorithm",
+      "explanation": "Explore-Exploit问题：比较累计遗憾",
+      "papers": [],
+      "sources": [
+        "ch01_bandits/bandits.py"
+      ]
+    },
+    {
+      "section": "33.1.1",
+      "kind": "algorithm",
+      "explanation": "问题定义与推荐场景：计算期望收益差",
+      "papers": [],
+      "sources": [
+        "ch01_bandits/bandits.py"
+      ]
+    },
+    {
+      "section": "33.1.2",
+      "kind": "algorithm",
+      "explanation": "奖励、动作与反馈的边界：仅回填曝光动作",
+      "papers": [],
+      "sources": [
+        "ch01_bandits/bandits.py"
+      ]
+    },
+    {
+      "section": "33.2",
+      "kind": "algorithm",
+      "explanation": "ε-Greedy：混合概率采样",
+      "papers": [],
+      "sources": [
+        "ch01_bandits/bandits.py"
+      ]
+    },
+    {
+      "section": "33.3",
+      "kind": "algorithm",
+      "explanation": "UCB：零观测初始化与上界",
+      "papers": [],
+      "sources": [
+        "ch01_bandits/bandits.py"
+      ]
+    },
+    {
+      "section": "33.4",
+      "kind": "algorithm",
+      "explanation": "Thompson Sampling：Beta 后验更新",
+      "papers": [],
+      "sources": [
+        "ch01_bandits/bandits.py"
+      ]
+    },
+    {
+      "section": "33.5",
+      "kind": "algorithm",
+      "explanation": "Contextual Bandit：特征交互",
+      "papers": [],
+      "sources": [
+        "ch02_contextual/contextual.py"
+      ]
+    },
+    {
+      "section": "33.5.1",
+      "kind": "algorithm",
+      "explanation": "线性上下文模型与个性化探索：共享岭回归",
+      "papers": [],
+      "sources": [
+        "ch02_contextual/contextual.py"
+      ]
+    },
+    {
+      "section": "33.5.2",
+      "kind": "algorithm",
+      "explanation": "日志策略与离策略评估：支持集与有效样本量",
+      "papers": [],
+      "sources": [
+        "ch02_contextual/contextual.py"
+      ]
+    },
+    {
+      "section": "33.5.3",
+      "kind": "paper",
+      "explanation": "两阶段推荐系统的离策略学习：固定排序器的策略梯度",
+      "papers": [
+        "ma2020off"
+      ],
+      "sources": [
+        "ch03_two_stage/two_stage.py"
+      ]
+    },
+    {
+      "section": "33.6",
+      "kind": "algorithm",
+      "explanation": "工业界探索策略：逐请求检查曝光",
+      "papers": [],
+      "sources": [
+        "ch04_pipeline/pipeline.py"
+      ]
+    },
+    {
+      "section": "33.6.1",
+      "kind": "algorithm",
+      "explanation": "召回阶段：随机召回与探索召回通道：合格池随机通道",
+      "papers": [],
+      "sources": [
+        "ch04_pipeline/pipeline.py"
+      ]
+    },
+    {
+      "section": "33.6.2",
+      "kind": "algorithm",
+      "explanation": "粗排阶段：候选集随机采样配额：保留随机候选",
+      "papers": [],
+      "sources": [
+        "ch04_pipeline/pipeline.py"
+      ]
+    },
+    {
+      "section": "33.6.3",
+      "kind": "algorithm",
+      "explanation": "粗排与精排：在最终排序分上进行探索：不确定性加分",
+      "papers": [],
+      "sources": [
+        "ch04_pipeline/pipeline.py"
+      ]
+    },
+    {
+      "section": "33.6.4",
+      "kind": "algorithm",
+      "explanation": "混排透出与跨请求强化学习：保留混排槽位，跨请求长期优化仅讨论",
+      "papers": [],
+      "sources": [
+        "ch04_pipeline/pipeline.py"
+      ]
+    },
+    {
+      "section": "33.6.5",
+      "kind": "algorithm",
+      "explanation": "受约束流量、数据闭环与上线：预算耗尽退回基线",
+      "papers": [],
+      "sources": [
+        "ch04_pipeline/pipeline.py"
+      ]
+    },
+    {
+      "section": "33.7",
+      "kind": "discussion",
+      "explanation": "总结探索效果的评估边界，无新增算法",
+      "papers": [],
+      "sources": []
+    }
+  ],
+  "papers": [
+    {
+      "citation": "ma2020off",
+      "title": "Off-policy Learning in Two-stage Recommender Systems",
+      "sections": [
+        "33.5.3"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch03_two_stage/two_stage.py"
+        ],
+        "data": [
+          "ch03_two_stage/two_stage.py"
+        ],
+        "train": [
+          "ch03_two_stage/two_stage.py"
+        ],
+        "evaluate": [
+          "ch03_two_stage/two_stage.py"
+        ]
+      },
+      "readme": "ch03_two_stage/README.md",
+      "differences": [
+        "[MOCK] 合成曝光日志，线性 Softmax 和两个有放回的候选槽位，固定概率排序器，未复现原论文线上实验。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch03_two_stage/two_stage.py",
+            "--steps",
+            "20"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch03_two_stage/two_stage.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    }
+  ]
+}

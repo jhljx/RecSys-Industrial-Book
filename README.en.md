@@ -31,7 +31,7 @@ To help readers turn that understanding into practice, the repository also provi
 
 The book is intended for graduate students, recommendation and algorithm engineers, architects, and technical researchers with a foundation in machine learning or recommender systems. Readers new to the field are encouraged to study the basics of machine learning and deep learning first, then use the book to build their understanding of industrial recommendation systems.
 
-> **Edition status:** English translation previews cover all 26 released chapter PDFs, including the preface, 305 concept cards and 24 course units across two twelve-week courses. English explanations accompany 340 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
+> **Edition status:** English translation previews cover all 27 released chapter PDFs, including the preface, 320 concept cards and 24 course units across two twelve-week courses. English explanations accompany 345 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
 
 ## Start here
 
@@ -66,7 +66,7 @@ Collected editions concatenate the released chapters in order and include chapte
 | Data and infrastructure | Features, offline services, online serving and vector retrieval |
 | Advanced topics | Bias, user interests and sequences, pipeline consistency, watch-time prediction, personalized parameters, multi-objective and multi-scenario modeling, multi-task fusion and reinforcement learning |
 
-The companion map connects 26 chapters, 305 concept cards, 342 prerequisite edges and 173 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
+The companion map connects 27 chapters, 320 concept cards, 357 prerequisite edges and 174 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
 
 ## AI Agent toolkit: search, learn, review and practice
 
@@ -140,7 +140,7 @@ See the [English Local Agent guide](knowledge-map/en/agent.html#start) for setup
 
 ### Visual knowledge map and PDF reader
 
-The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 305 concept cards, 342 prerequisite edges and a separate map of 173 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
+The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 320 concept cards, 357 prerequisite edges and a separate map of 174 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
 
 The [English reader](knowledge-map/en/reader.html) offers the same chapter sidebar, previous/next controls and page jump as the Chinese reader. For example, `reader.html#ch20&page=4` opens the English SimCLR discussion. The embedded viewer requests `view=FitH`; browser support varies, so direct PDF links remain available.
 
@@ -194,6 +194,7 @@ The table lists the same released chapter files as the Chinese overview. Chapter
 | 25 | Multi-Task Fusion | [Read PDF](knowledge-map/en/reader.html#ch25&page=1) | [Reading map](locales/en/knowledge/chapters/ch25.md) |
 | 28 | Reinforcement Learning Applications in Recommendation | [Read PDF](knowledge-map/en/reader.html#ch28&page=1) | [Reading map](locales/en/knowledge/chapters/ch28.md) |
 | 30 | Reinforcement Learning for Multi-Task Fusion | [Read PDF](knowledge-map/en/reader.html#ch30&page=1) | [Reading map](locales/en/knowledge/chapters/ch30.md) |
+| 33 | Exploration and Exploitation | [Read PDF](knowledge-map/en/reader.html#ch33&page=1) | [Reading map](locales/en/knowledge/chapters/ch33.md) |
 
 Each reading map provides the released chapter's section-level structure and PDF-page checkpoints. The publication status and full chapter plan are listed below.
 
@@ -223,7 +224,9 @@ Status follows standalone chapter PDFs in this repository; it does not infer wri
 | **28** | Reinforcement learning applications in recommendation | ✅ **Published** |
 | **29** | No standalone chapter PDFs released yet | 📋 **Not released** |
 | **30** | Reinforcement Learning for Multi-Task Fusion | ✅ **Published** |
-| **31–38** | No standalone chapter PDFs released yet | 📋 **Not released** |
+| **31–32** | No standalone chapter PDFs released yet | 📋 **Not released** |
+| **33** | Exploration and Exploitation | ✅ **Published** |
+| **34–38** | No standalone chapter PDFs released yet | 📋 **Not released** |
 
 </details>
 
@@ -1088,17 +1091,26 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 32.5 Optimizing Mixed Ranking across Business Verticals
     - 32.6 Chapter Summary
 
-- **Chapter 33. Exploration and Exploitation** — Not released
+- [**Chapter 33. Exploration and Exploitation**](knowledge-map/en/reader.html#ch33&page=1)
 
-    - 33.1 The Exploration–Exploitation Problem
+    - 33.1 The Exploration–Exploitation Trade-off
+        - 33.1.1 Problem Definition and Recommendation Settings
+        - 33.1.2 What Actions and Feedback Can Tell Us
     - 33.2 ε-Greedy
     - 33.3 UCB
     - 33.4 Thompson Sampling
     - 33.5 Contextual Bandit
-    - 33.6 Exploration Strategies in Industry
-    - 33.7 Chapter Summary
-
-### Part 7. Multimodal and Generative Recommendation
+        - 33.5.1 Linear Models for Personalized Exploration
+        - 33.5.2 Logging Policies and Off-Policy Evaluation
+        - 33.5.3 Off-Policy Learning in Two-Stage Recommender Systems
+    - 33.6 Exploration in Production
+        - 33.6.1 Random Retrieval and Exploration Channels
+        - 33.6.2 Exploration Quotas in Pre-Ranking
+        - 33.6.3 Exploration Bonuses in Pre-Ranking and Ranking
+        - 33.6.4 Blending and Decisions Across Requests
+        - 33.6.5 Traffic Limits, Feedback and Rollout
+    - 33.7 Summary
+    - 33.8 Bibliography
 
 - **Chapter 34. Multimodal Recommendation** — Not released
 

@@ -113,6 +113,15 @@
       "ltr-fusion-supervision",
       "ch25-personalized-fusion-decisions",
       "ch25-ranking-supervision-alignment"
+    ],
+    "33": [
+      "ch33-value",
+      "ch33-feedback",
+      "ch33-personal",
+      "ch33-support",
+      "ch33-exposure",
+      "ch33-horizon",
+      "ch33-budget"
     ]
   }
 }

@@ -791,6 +791,126 @@
     "code": "/knowledge-map/code/ca19f22a492584f4bb71.html",
     "summary": "xMTF用MFC学习非线性单变量变换，并以Pairwise损失惩罚顺序违反。训练损失约束是软约束，不能表述为网络结构提供严格全域单调保证。"
   },
+  "ch33-bonus": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 10,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "相同加分在分数间距不同的请求里可能引起完全不同的换位。"
+  },
+  "ch33-budget": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 11,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "候选入池不等于用户承担了试探成本，应按约定的实际曝光口径扣账。"
+  },
+  "ch33-epsilon": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 3,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "唯一领先者也可能被随机选中，不能只记录进入探索分支的概率。"
+  },
+  "ch33-exposure": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 6,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "同一物品面对的竞争集合不同，即使召回机会不变，最终收益也可能改变。"
+  },
+  "ch33-feedback": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 2,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "列表点击受到相邻物品和位置影响；转化窗口未满时，标签仍待确定。"
+  },
+  "ch33-horizon": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 11,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "一次跳过可能帮助后续请求排除无关兴趣，单次收益无法衡量这种改善。"
+  },
+  "ch33-logging": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 11,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "记录随机分支入口概率仍可能漏掉相同动作经其他路径入选的机会。"
+  },
+  "ch33-personal": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 5,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "全局样本多并不意味着当前特征方向已有充分信息；相似用户的观测可以提供约束。"
+  },
+  "ch33-posterior": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 4,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "新内容的首批曝光受先验影响；确认有效曝光并等到观察期结束后才能累计未点击。"
+  },
+  "ch33-quota": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 10,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "固定总量下每个新增位置都可能挤出一个高分项。"
+  },
+  "ch33-retrieval": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 10,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "入口只改变被看见的可能性；后续过滤可能抹去全部增量。"
+  },
+  "ch33-sampling": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 7,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "随机集合不含日志物品时排序概率为零；固定该物品可减少无效计算，但额外候选的梯度仍有波动。"
+  },
+  "ch33-support": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 6,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "先判定新策略所选动作在相同请求下是否有正的历史选择概率，再考虑怎样控制权重方差。"
+  },
+  "ch33-ucb": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 3,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "新垂类获得试验机会取决于其上界能否超过当前领先者，曝光少本身不保证高价值。"
+  },
+  "ch33-value": {
+    "chapter": 33,
+    "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",
+    "page": 1,
+    "chapter_map": "/knowledge/chapters/ch33.html",
+    "code": "",
+    "summary": "即使用户反应波动很大，更多数据也未必改变当前排序；优先检验样本不足造成的认知不确定性。"
+  },
   "cofars-context-prototype-search": {
     "chapter": 20,
     "pdf": "/ch20 用户兴趣与序列建模/第二十章-用户兴趣与序列建模.pdf",

@@ -24,7 +24,7 @@
 
 </div>
 
-**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 26 chapter PDFs (1017 pages), a 305-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
+**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 27 chapter PDFs (1029 pages), a 320-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
 
 **《推荐系统：工业架构与核心算法》开源书稿 + 工业推荐系统教程 + AI-native 学习工作台**，由刘京欣编写。
 
@@ -36,7 +36,7 @@
 
 本书适合具备机器学习或推荐系统基础的研究生、推荐与算法工程师、架构师和技术研究者阅读。如果此前尚未接触相关领域，建议先学习机器学习与深度学习的基础知识，再结合本书逐步了解工业推荐系统。
 
-> **版本说明**：英文预览覆盖全部 26 份已发布 PDF（含前言）、305 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
+> **版本说明**：英文预览覆盖全部 27 份已发布 PDF（含前言）、320 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
 
 ## 从这里开始
 
@@ -73,7 +73,7 @@
 | 数据与服务 | 特征工程、离线服务、在线服务、向量检索 |
 | 进阶专题 | 推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化参数、多目标与多场景建模、多任务融合、强化学习场景 |
 
-知识地图连接 **26 章、305 张概念卡、342 条前置依赖**，并整理 **173 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
+知识地图连接 **27 章、320 张概念卡、357 条前置依赖**，并整理 **174 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
 
 ## AI Agent toolkit：检索、学习、复习与实践
 
@@ -143,9 +143,10 @@ python3 tools/install_skills.py --client claude
 | **第 25 章** | 多任务融合 | [中文](knowledge-map/reader.html#ch25&page=1) · [English](knowledge-map/en/reader.html#ch25&page=1) |
 | **第 28 章** | 强化学习推荐场景 | [中文](knowledge-map/reader.html#ch28&page=1) · [English](knowledge-map/en/reader.html#ch28&page=1) |
 | **第 30 章** | 强化学习多任务融合 | [中文](knowledge-map/reader.html#ch30&page=1) · [English](knowledge-map/en/reader.html#ch30&page=1) |
+| **第 33 章** | 探索与利用 | [中文](knowledge-map/reader.html#ch33&page=1) · [English](knowledge-map/en/reader.html#ch33&page=1) |
 
 <!-- released-status:start -->
-**公开发布快照**：26 份章节 PDF（含前言），共 1017 个 PDF 页。已发布章节编号：0–12、15–25、28、30。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
+**公开发布快照**：27 份章节 PDF（含前言），共 1029 个 PDF 页。已发布章节编号：0–12、15–25、28、30、33。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
 <!-- released-status:end -->
 
 ## ✍️ 当前写作进度
@@ -174,13 +175,15 @@ python3 tools/install_skills.py --client claude
 | **第 28 章** | 强化学习推荐场景 | ✅ **已发布** |
 | **第 29 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 | **第 30 章** | 强化学习多任务融合 | ✅ **已发布** |
-| **第 31 ~ 38 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
+| **第 31 ~ 32 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
+| **第 33 章** | 探索与利用 | ✅ **已发布** |
+| **第 34 ~ 38 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 
 </details>
 
 ## 全书章节目录
 
-以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、26–27、29、31–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
+以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、26–27、29、31–32、34–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
 
 ### 第一部分 推荐系统基础
 
@@ -1037,17 +1040,25 @@ python3 tools/install_skills.py --client claude
     - 32.5 多业务混排优化
     - 32.6 本章小结
 
-- **第 33 章 探索与利用**
-
-    - 33.1 Explore-Exploit 问题
+- [**第 33 章 探索与利用**](knowledge-map/reader.html#ch33&page=1)
+    - 33.1 Explore-Exploit问题
+        - 33.1.1 问题定义与推荐场景
+        - 33.1.2 奖励、动作与反馈的边界
     - 33.2 ε-Greedy
     - 33.3 UCB
     - 33.4 Thompson Sampling
     - 33.5 Contextual Bandit
+        - 33.5.1 线性上下文模型与个性化探索
+        - 33.5.2 日志策略与离策略评估
+        - 33.5.3 两阶段推荐系统的离策略学习
     - 33.6 工业界探索策略
+        - 33.6.1 召回阶段：随机召回与探索召回通道
+        - 33.6.2 粗排阶段：候选集随机采样配额
+        - 33.6.3 粗排与精排：在最终排序分上进行探索
+        - 33.6.4 混排透出与跨请求强化学习
+        - 33.6.5 受约束流量、数据闭环与上线
     - 33.7 本章小结
-
-### 第七部分 多模态与生成式推荐
+    - 33.8 参考文献
 
 - **第 34 章 多模态推荐**
 

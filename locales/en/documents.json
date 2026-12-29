@@ -1348,6 +1348,70 @@
     "knowledge/concepts/ch25-ranking-supervision-alignment.md": {
       "path": "locales/en/knowledge/concepts/ch25-ranking-supervision-alignment.md",
       "source_sha256": "0db16cee9aea6190f813717f62e31380f29e4d005fceadaa0bb14bb5173be371"
+    },
+    "knowledge/concepts/ch33-bonus.md": {
+      "path": "locales/en/knowledge/concepts/ch33-bonus.md",
+      "source_sha256": "0f785811891017a439ac4124c78c7b5ad8fc26a810e421f8b9eee3b6fa75f25e"
+    },
+    "knowledge/concepts/ch33-budget.md": {
+      "path": "locales/en/knowledge/concepts/ch33-budget.md",
+      "source_sha256": "9a82f4ca5d70e3106b28dd511cd5e9ce84b7dcf066f9d89e3d726304634ce14d"
+    },
+    "knowledge/concepts/ch33-epsilon.md": {
+      "path": "locales/en/knowledge/concepts/ch33-epsilon.md",
+      "source_sha256": "67f439d8d1a47c5f61bd30577c4fb54ca9e52bca7d91d2d77530298b3298c8d2"
+    },
+    "knowledge/concepts/ch33-exposure.md": {
+      "path": "locales/en/knowledge/concepts/ch33-exposure.md",
+      "source_sha256": "22e7209d511ed61c3247583bb9f25f83e0f851f2bc45e6935bdd8d3e864d64c4"
+    },
+    "knowledge/concepts/ch33-feedback.md": {
+      "path": "locales/en/knowledge/concepts/ch33-feedback.md",
+      "source_sha256": "c8266553acbfa3f02398fd75a6b726dbdbae202b676d7e479c8674c0ae0d0133"
+    },
+    "knowledge/concepts/ch33-horizon.md": {
+      "path": "locales/en/knowledge/concepts/ch33-horizon.md",
+      "source_sha256": "ff3ee75d7b2fa555366b0ea93dc0503a97522a6c11ef5f6fa38ea28d3815f53f"
+    },
+    "knowledge/concepts/ch33-logging.md": {
+      "path": "locales/en/knowledge/concepts/ch33-logging.md",
+      "source_sha256": "fba9afebc43e57cf68b1832a391d4cb7bff45324942eb8231a9f4a2e07a06c59"
+    },
+    "knowledge/concepts/ch33-personal.md": {
+      "path": "locales/en/knowledge/concepts/ch33-personal.md",
+      "source_sha256": "9c962a84f8b3dfdb7e1de4f48724605c89f70720aa0d35af1b498a83f06de56e"
+    },
+    "knowledge/concepts/ch33-posterior.md": {
+      "path": "locales/en/knowledge/concepts/ch33-posterior.md",
+      "source_sha256": "a8defa9341b8736b3c62b999aed6fe21a8aa287062b3d025f5c5f113adb2106a"
+    },
+    "knowledge/concepts/ch33-quota.md": {
+      "path": "locales/en/knowledge/concepts/ch33-quota.md",
+      "source_sha256": "55eb79c704d6f10609240e6b373ce188a70c024189cb61f402e426bc0c7e2407"
+    },
+    "knowledge/concepts/ch33-retrieval.md": {
+      "path": "locales/en/knowledge/concepts/ch33-retrieval.md",
+      "source_sha256": "eb57dd6f96d02c67f09f81c27e1285702b57ba38325646e88e4cdb24b6cdcf8f"
+    },
+    "knowledge/concepts/ch33-sampling.md": {
+      "path": "locales/en/knowledge/concepts/ch33-sampling.md",
+      "source_sha256": "da202d3ca90ed91d5582e23fbf67954c8be0d05c43a63fffdef70b71fda439d5"
+    },
+    "knowledge/concepts/ch33-support.md": {
+      "path": "locales/en/knowledge/concepts/ch33-support.md",
+      "source_sha256": "2639fba81440604668b0bb6b60ccc2b64cbea505befac92986b309893c8cd597"
+    },
+    "knowledge/concepts/ch33-ucb.md": {
+      "path": "locales/en/knowledge/concepts/ch33-ucb.md",
+      "source_sha256": "559e19c84b25aa1e5acebec135e83dae2bfa21ce90308d82d853c36a9f0f629c"
+    },
+    "knowledge/concepts/ch33-value.md": {
+      "path": "locales/en/knowledge/concepts/ch33-value.md",
+      "source_sha256": "8867599437f6db6ddc09ca50e4acbc432d809ea07b181f8f65ba7b885ad79c49"
+    },
+    "knowledge/chapters/ch33.md": {
+      "path": "locales/en/knowledge/chapters/ch33.md",
+      "source_sha256": "deb7b4112f5d6419f0b323d07fef0fb318ab857ad4db8f29caa5f5bc503b1e3c"
     }
   }
 }

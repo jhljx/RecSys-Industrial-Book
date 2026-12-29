@@ -305,7 +305,22 @@
     "ch30-unex-cascade-replay",
     "ch30-unex-gradient-reward-variance",
     "ch30-xmtf-lowdim-hybrid",
-    "ch30-xmtf-monotonic-fusion"
+    "ch30-xmtf-monotonic-fusion",
+    "ch33-bonus",
+    "ch33-budget",
+    "ch33-epsilon",
+    "ch33-exposure",
+    "ch33-feedback",
+    "ch33-horizon",
+    "ch33-logging",
+    "ch33-personal",
+    "ch33-posterior",
+    "ch33-quota",
+    "ch33-retrieval",
+    "ch33-sampling",
+    "ch33-support",
+    "ch33-ucb",
+    "ch33-value"
   ],
   "edges": [
     [
@@ -1675,6 +1690,66 @@
     [
       "ch30-sequential-fusion-decisions",
       "ch30-xmtf-monotonic-fusion"
+    ],
+    [
+      "ch33-personal",
+      "ch33-bonus"
+    ],
+    [
+      "ch33-horizon",
+      "ch33-budget"
+    ],
+    [
+      "ch33-value",
+      "ch33-epsilon"
+    ],
+    [
+      "ch33-support",
+      "ch33-exposure"
+    ],
+    [
+      "ch33-value",
+      "ch33-feedback"
+    ],
+    [
+      "ch33-feedback",
+      "ch33-horizon"
+    ],
+    [
+      "ch33-support",
+      "ch33-logging"
+    ],
+    [
+      "ch33-value",
+      "ch33-personal"
+    ],
+    [
+      "ch33-feedback",
+      "ch33-posterior"
+    ],
+    [
+      "ch33-retrieval",
+      "ch33-quota"
+    ],
+    [
+      "ch33-exposure",
+      "ch33-retrieval"
+    ],
+    [
+      "ch33-exposure",
+      "ch33-sampling"
+    ],
+    [
+      "ch33-feedback",
+      "ch33-support"
+    ],
+    [
+      "ch33-value",
+      "ch33-ucb"
+    ],
+    [
+      "exploration",
+      "ch33-value"
     ]
   ]
 }

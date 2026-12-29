@@ -2,56 +2,60 @@
   "version": 1,
   "chapters": {
     "12": {
-      "pdf_sha256": "93cc5d396a64a11e8302482986b275f9a1351ec0f888f9f77e986bcfe54d9339",
+      "pdf_sha256": "7bdda76121decd8c1afe5800f9e5642d62dabe6b855f8d20d3b9188e857248c6",
       "source_pdf_sha256": "8904617df96f6f702150c9fbc7dce551a9c91520fc4a240bd42399fea1e3f8ef"
     },
     "7": {
-      "pdf_sha256": "82450dfc8c8c54c6dd9507dab860984c16373537a48c5dcb579cdf7210496258",
+      "pdf_sha256": "1c22fdfe18e0f9937b28c50ef051572b7596c2c3ca84f858b21e05e5f3b41234",
       "source_pdf_sha256": "d9a69e351e932ab956efdecf25fbb6aae8389ccb3ec91b10609c44986a6ba61e"
     },
     "9": {
-      "pdf_sha256": "a43b2a2807ff44c0967a945e4fcd84fe28c11d09b539df2068f11e19f9a226c5",
+      "pdf_sha256": "27d2b6fa10f2b40b0dcf6e1c02cbbfe5c65a4952e6e4bcdc9dca744296b3b2a8",
       "source_pdf_sha256": "dee6870f7858bf484f621069e37019d94e9bc6ac3109718e1bdaf483f0eb319c"
     },
     "10": {
-      "pdf_sha256": "3eb488303114fcda39dd57a6683469334f0aba2b5616a51319b92b83d8d8f29d",
+      "pdf_sha256": "a966d0b635b14aba636236111195f0cbbb92fec639010eb84df01a906507532d",
       "source_pdf_sha256": "8ed7008c779e55a5beb40a198c1aee2b864ee091b63c1699995db642c6b456ad"
     },
     "11": {
-      "pdf_sha256": "8b79d79ed1b02975a94364049760f3e250ea2dc5afe1eae422226458423eada7",
+      "pdf_sha256": "3165e15c6aefee11150326df0a2c2f5188f9cc455016af66c97847d9f3ff41a3",
       "source_pdf_sha256": "98a2ddca1253c4f96410968e8b92fde98d8873261257edbc6aa9b8ee5702b3e8"
     },
     "15": {
-      "pdf_sha256": "46c37808fc41894f7779d435c9427eea5d80e3e3c809a077e34308e614dffde3",
+      "pdf_sha256": "78ad7e9be2ed30d7dfb45974400cab17f532a14f684a2b61718684517f6387c4",
       "source_pdf_sha256": "fcb74d3d99834f063c1c7cc10024f32f0357361dae04e3ab1d9f6759cb179029"
     },
     "23": {
-      "pdf_sha256": "2d7d73424891fbfe6a6a574efc32572d60434f83ca9e21fb36a0c54acf6372aa",
+      "pdf_sha256": "a8c92f7e7ebe1bae32086f6fad0318f235e811d77e167e81baf4a6493367b216",
       "source_pdf_sha256": "a5df100d61f731ff4a2be25025081d9f09f55387a8461825ddf930a2953c7fc2"
     },
     "20": {
-      "pdf_sha256": "8369407954959f2d813060378f4221bd7806c626e6fdcde6b3dcd3b573220de4",
+      "pdf_sha256": "e81155d25d008f1f34c3c2b3f02267c35b6d1087d36aa374c0f97334b3bddcc7",
       "source_pdf_sha256": "ea79dd4d5cd217263f60589ba487cfbbcd443103d5a12bd7d64ebe15e98dfd52"
     },
     "24": {
-      "pdf_sha256": "d1f8e688b9c5821e62abb7942fecf7ed2b9d7a2bb6ea407433224e51b90c98e9",
+      "pdf_sha256": "f0469bd1c1b773c8bb578b2b543f4e5675e066fa3144981cbfabbf0e129218a4",
       "source_pdf_sha256": "3a9769ee93604419e00f98803d5d32595fe5c9f1142ab434e341bad36befce64"
     },
     "25": {
-      "pdf_sha256": "4634fd186b04a1f85205b2da1ed6e3e1ee862f1719a7e9589c904dbbc0e3a947",
+      "pdf_sha256": "44df01a70e5c4d04816460549c85829ffc6cbaee07c0ac449973cd4b6eb2f9b4",
       "source_pdf_sha256": "08f68b7e843e1224f1cfabd1fe7ca65d2fd3e8d262f28f42f9ded1468d8f2d5d"
     },
     "22": {
-      "pdf_sha256": "e6f0a01655a59e9c2e19620d9d1fd81d94cb2bff773a76a249a42a031b715fcd",
+      "pdf_sha256": "c9a2b42bdde9e294065ca696c2f9e465f11bcc58262f5e1250a2a1ea4ed6fff9",
       "source_pdf_sha256": "357ac315fcbebdea385fa0042541495a2ee40fbea95f7b1f4ce50b945b715f1a"
     },
     "21": {
-      "pdf_sha256": "79117afb96769dfda1bb2f78c6072a204373ffe8fc10c9652dbfaea0952f6682",
+      "pdf_sha256": "ec634f18cea5f9588d6a56a48d0c00845f02736249204c0f322620cbc246e2f9",
       "source_pdf_sha256": "27f96959c44b2e5a6ed097067e8b85b9f374132a67fe97aeb18345be5355c812"
     },
     "30": {
-      "pdf_sha256": "74f3fa177649022068cefef8453a580258f6f561cfef8e0005785fd03f520eb2",
+      "pdf_sha256": "ac31463f609ce6629bd0ddce2f6da0734618e2f0168ff0f9d3cec7b965317cac",
       "source_pdf_sha256": "3189ce1045c53c0ac7e2d26670857390de89d92e4394f176ae343a7394b4c21d"
+    },
+    "33": {
+      "pdf_sha256": "cd00a0faa5cf6a6e8c46ea1c2fe488cd4416cefbd505e9cd3a891bd2371234dd",
+      "source_pdf_sha256": "a78a7b94ca7eb8103861d21252c6685a298b70f3d92183d6840b26f27558d748"
     }
   },
   "papers": [
@@ -1611,6 +1615,15 @@
         38
       ],
       "section": "30.6.1"
+    },
+    {
+      "id": "ch33-two-stage-ips",
+      "chapter": 33,
+      "section": "33.5.3",
+      "pages": [
+        5,
+        8
+      ]
     }
   ]
 }

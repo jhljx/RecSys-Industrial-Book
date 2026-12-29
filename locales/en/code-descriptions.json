@@ -1360,6 +1360,26 @@
     "ch30 强化学习多任务融合/code/ch05_joint_optimization/unex_rl.py": {
       "description": "Cascading observation reconstruction, global critic, explicit downstream gradient ablation and category-quantile rewards.",
       "source_description_sha256": "57020ca95ad306efebc865fa3f6716ec7d274d4afd8c2483389dc9ae89ba1c69"
+    },
+    "ch33 探索与利用/code/ch01_bandits/bandits.py": {
+      "description": "Compare epsilon-greedy, UCB1 and posterior sampling by cumulative regret",
+      "source_description_sha256": "fe3ee962e0c681b7d1cf7095eae1e84fdaf8b50978993a228ff462d0232f916b"
+    },
+    "ch33 探索与利用/code/ch02_contextual/contextual.py": {
+      "description": "Train shared LinUCB and evaluate a frozen policy with IPS, SNIPS and effective sample size",
+      "source_description_sha256": "2b3262df5e124bc1fd20433e7b73722c0ee68a7645da0193e13020de4fa46a47"
+    },
+    "ch33 探索与利用/code/ch03_two_stage/two_stage.py": {
+      "description": "Compare CE and one- and two-stage IPS with a fixed ranker",
+      "source_description_sha256": "5c458d98acd352003cb83fda947c6d1f77a2f20adf143d078df1ab50c80f2bac"
+    },
+    "ch33 探索与利用/code/ch04_pipeline/pipeline.py": {
+      "description": "Trace an exploration channel through quotas, bonuses, blending and budget fallback",
+      "source_description_sha256": "2876984cadefb0087a9a1684d110dc30d153e0f1d31620f308f10399b1c6fe9a"
+    },
+    "ch33 探索与利用/code/verify_all.py": {
+      "description": "Check exposure accounting, IPS support, sampled gradients and budget fallback",
+      "source_description_sha256": "2e4d9bc865e20024aa8b5fd3c120cae35f8f50b0c6220ba07df358266823e592"
     }
   },
   "page_sources": {
