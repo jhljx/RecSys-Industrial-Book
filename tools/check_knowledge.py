@@ -16,7 +16,10 @@ def citation_pointers(source_text: str) -> list[tuple[str, int, int]]:
     for match in CITATION.finditer(source_text):
         next_match = CITATION.search(source_text, match.end())
         clause = source_text[match.end():next_match.start() if next_match else len(source_text)]
-        page = PAGE.search(clause)
+        # Accept any number of disjoint ranges; later subsection pointers must
+        # not supersede the first citation just because it lists three ranges.
+        page = re.search(r"PDF\s*第\s*(\d+)(?:\s*[–-]\s*(\d+))?"
+                         r"(?:\s*、\s*\d+(?:\s*[–-]\s*\d+)?)*\s*页", clause)
         if page:
             pointers.append((match.group(1), int(page.group(1)), int(page.group(2) or page.group(1))))
     return pointers

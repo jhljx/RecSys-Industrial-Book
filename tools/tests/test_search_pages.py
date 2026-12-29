@@ -3,6 +3,8 @@ from __future__ import annotations
 import sys
 import json
 import unittest
+import tempfile
+from unittest.mock import patch
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
@@ -95,17 +97,39 @@ class SearchPagesTest(unittest.TestCase):
         self.assertNotIn("| **第 20 ~ 38 章**", readme)
 
     def test_concept_layout_links_are_from_published_navigation(self):
-        import json
         generated = build_search_pages.concept_links()
         committed = json.loads((ROOT / "_data/concept_links.json").read_text(encoding="utf-8"))
         self.assertEqual(generated, committed)
-        self.assertEqual(58, committed["two-tower"]["page"])
-        self.assertEqual(2, committed["duration-modeling"]["page"])
-        self.assertEqual(19, committed["lsh-retrieval"]["page"])
         self.assertTrue(committed["two-tower"]["chapter_map"].endswith("ch10.html"))
         self.assertTrue((ROOT / committed["two-tower"]["code"].lstrip("/")).is_file())
-        self.assertEqual(5, committed["consistency-modeling"]["chapter"])
-        self.assertEqual(2, committed["consistency-modeling"]["page"])
+
+    def test_concept_links_follow_changed_source_citations(self):
+        # Controlled fixture coordinates can change without editing assertions
+        # about any real book chapter's current pagination.
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            chapters = root / "knowledge/chapters"
+            concepts = root / "knowledge/concepts"
+            chapters.mkdir(parents=True)
+            concepts.mkdir()
+            (root / "fixture.pdf").touch()
+            (chapters / "ch01.md").write_text(
+                "---\nchapter: 1\ntitle: Fixture\npdf: fixture.pdf\n---\n", encoding="utf-8")
+            for name, content in (("graph", {"edges": []}),
+                                  ("paper-map", {"papers": []}), ("aliases", {})):
+                (root / f"knowledge/{name}.json").write_text(json.dumps(content), encoding="utf-8")
+            with patch.object(build_search_pages, "build", return_value={
+                    "concepts": [{"id": "fixture", "summary": "Fixture summary"}]}):
+                for page in (7, 19):
+                    with self.subTest(page=page):
+                        (concepts / "fixture.md").write_text(
+                            "---\nid: fixture\ntitle: Fixture\nchapter: 1\n---\n"
+                            f"## 本书依据\n《fixture.pdf》，PDF 第 {page}–{page + 1}、30–31、40–41 页。\n"
+                            "对应小节：PDF 第 50 页起。\n", encoding="utf-8")
+                        entry = build_search_pages.concept_links(root)["fixture"]
+                        self.assertEqual(page, entry["page"])
+                        self.assertEqual("/fixture.pdf", entry["pdf"])
+                        self.assertEqual("/knowledge/chapters/ch01.html", entry["chapter_map"])
 
 
 if __name__ == "__main__":

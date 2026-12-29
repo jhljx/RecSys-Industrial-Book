@@ -1002,7 +1002,7 @@
   "duration-modeling": {
     "chapter": 23,
     "pdf": "/ch23 时长预估建模/第二十三章-时长预估建模.pdf",
-    "page": 25,
+    "page": 2,
     "chapter_map": "/knowledge/chapters/ch23.html",
     "code": "/knowledge-map/code/95a9321cf312ab4b587a.html",
     "summary": "时长目标具有长尾、截断和内容时长依赖，不能直接按普通回归问题处理；阈值二分类、Weighted LR 与离散分桶是不同标签/损失路径，不应把加权二分类当成阈值或分桶的后续步骤。"
