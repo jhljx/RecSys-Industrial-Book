@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlparse
 
 from check_knowledge import pdf_page_count
+from reading_checkpoints import checkpoints
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "knowledge-map/data.js"
@@ -17,7 +18,7 @@ GROUPS = [
     ("funnel", "推荐漏斗", "从候选供给到最终列表的在线决策链", [4, 5, 6, 7, 8, 9]),
     ("models", "核心模型", "在各层预算约束下选择召回、粗排与精排模型、多目标与多场景、链路一致性、个性化参数和多任务融合", [10, 11, 12, 21, 22, 24, 25]),
     ("engineering", "数据与服务", "让特征、训练、推理和检索保持可用与一致", [15, 16, 17, 18]),
-    ("frontiers", "问题与前沿", "诊断偏差、建模时长，学习探索与多目标策略", [19, 20, 23, 28, 30, 33]),
+    ("frontiers", "问题与前沿", "诊断偏差、建模时长，学习探索与多目标策略", [19, 20, 23, 28, 30, 31, 33]),
 ]
 
 
@@ -151,16 +152,7 @@ def build(root: Path = ROOT) -> dict:
         pdf = metadata["pdf"]
         if not (root / pdf).is_file():
             raise ValueError(f"missing PDF: {pdf}")
-        rows = []
-        for line in text.splitlines():
-            if not line.startswith("| ") or "PDF 页" in line or "---" in line:
-                continue
-            cells = [cell.strip() for cell in line.strip("| ").split("|")]
-            if len(cells) == 4 and re.search(r"\d", cells[1]):
-                rows.append({"section": cells[0], "pages": cells[1], "question": cells[2], "check": cells[3]})
-        if number == 0:
-            focus = re.findall(r"^\|\s*([\d–-]+)\s*\|\s*([^|]+)\|\s*([^|]+)\|", text, re.M)
-            rows = [{"section": title.strip(), "pages": pages.strip(), "question": takeaway.strip(), "check": "区分算法、架构、工程约束与业务权衡。"} for pages, title, takeaway in focus]
+        rows = checkpoints(text, number)
         chapters.append({"number": number, "title": metadata["title"], "group": group,
                          "pdf": "../" + quote(pdf, safe="/"), "map": "../knowledge/chapters/" + path.name,
                          "sections": rows})

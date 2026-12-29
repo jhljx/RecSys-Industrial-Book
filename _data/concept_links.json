@@ -791,6 +791,254 @@
     "code": "/knowledge-map/code/ca19f22a492584f4bb71.html",
     "summary": "xMTF用MFC学习非线性单变量变换，并以Pairwise损失惩罚顺序违反。训练损失约束是软约束，不能表述为网络结构提供严格全域单调保证。"
   },
+  "ch31-action": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 5,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "记录的动作必须能还原用户看到的结果。"
+  },
+  "ch31-bcd": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 23,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/d8a9966b4e886e01ef04.html",
+    "summary": "门槛过高会退化为模仿。"
+  },
+  "ch31-channel": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 49,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/b87b22b84eae8c54b010.html",
+    "summary": "频道点击、物品质量和曝光公平存在不同的统计分母。"
+  },
+  "ch31-clock": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 49,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "高层折扣应反映实际持续时间。"
+  },
+  "ch31-deeppage": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 13,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/798e2262f40870eb71a9.html",
+    "summary": "交换布局可能改变整体价值。"
+  },
+  "ch31-deers": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 6,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/bf3ef5fcc8d2878a88d6.html",
+    "summary": "成对差异补充单条时序差分信号。"
+  },
+  "ch31-dt4ier": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 43,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/f2c4b1db8ed1411116bd.html",
+    "summary": "两个高目标可能在日志中从未同时出现。"
+  },
+  "ch31-episode": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 2,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "超时会截断延迟反馈。"
+  },
+  "ch31-explore": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 36,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/2bded83d3fb0a23a01a8.html",
+    "summary": "相同幅度的参数噪声可能造成完全不同的列表换位。"
+  },
+  "ch31-feedback": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 3,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/bf3ef5fcc8d2878a88d6.html",
+    "summary": "跳过可能来自位置或疲劳，模拟器也可能把曝光偏差学成兴趣。"
+  },
+  "ch31-gems": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 27,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/32f86529e83541decf3c.html",
+    "summary": "冻结解码器限定了策略可达的组合。"
+  },
+  "ch31-hac": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 39,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/2bded83d3fb0a23a01a8.html",
+    "summary": "离散选择可能丢失连续策略变化。"
+  },
+  "ch31-hifi": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 66,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/b87b22b84eae8c54b010.html",
+    "summary": "约束违背时增大代价权重。"
+  },
+  "ch31-horizon": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 36,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/d82343824be88be6e1db.html",
+    "summary": "观察窗结束时未回访的用户可能只是尚未到达回访时刻。"
+  },
+  "ch31-hrlrec": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 57,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/c4110159eb6755b5873f.html",
+    "summary": "频道偏好不能替代物品相关性。"
+  },
+  "ch31-intent": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 49,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/e37b481c53d71ca9ab82.html",
+    "summary": "子目标持续太久会错过兴趣转移，过短则接近单层策略。"
+  },
+  "ch31-layout": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 5,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/769f3c3297e218c5d36b.html",
+    "summary": "选择互斥时可以按选择概率分解，连续消费则需要额外刻画依赖。"
+  },
+  "ch31-lird": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 10,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/769f3c3297e218c5d36b.html",
+    "summary": "首位选择会改变后续可用集合。"
+  },
+  "ch31-mahrl": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 53,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/e37b481c53d71ca9ab82.html",
+    "summary": "内在奖励可能挤占真实收益。"
+  },
+  "ch31-mooc": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 50,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/b4fb4ca08b1cf2ebf482.html",
+    "summary": "筛选收益应相对原画像衡量。"
+  },
+  "ch31-nsi": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 60,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/38cb7d65e55f19accaa1.html",
+    "summary": "单项冷门不等于整单多样。"
+  },
+  "ch31-profile": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 49,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/b4fb4ca08b1cf2ebf482.html",
+    "summary": "对当前目标无关的历史仍可能对下一目标有用。"
+  },
+  "ch31-prp": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 63,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/d26131cd740cdc5473a8.html",
+    "summary": "偶然到访不一定反映稳定兴趣。"
+  },
+  "ch31-recomind": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 32,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/d676968fd30ee3d9a63b.html",
+    "summary": "策略会主动放大模拟器高估的动作。"
+  },
+  "ch31-serving": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 71,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "超时重入不应继承旧目标。"
+  },
+  "ch31-shpi": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 37,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/d82343824be88be6e1db.html",
+    "summary": "真实终止和人为截断使用不同掩码。"
+  },
+  "ch31-slateq": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 19,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/d34e49b239ed3e3256a6.html",
+    "summary": "加入竞争项会改变原物品的选择概率。"
+  },
+  "ch31-state": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 3,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "同样的最近一次点击可能对应不同意图。"
+  },
+  "ch31-support": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 6,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/32f86529e83541decf3c.html",
+    "summary": "搜索遗漏的动作无法由后续价值网络补回；行为支持与几何邻近不是同一条件。"
+  },
+  "ch31-uoep": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 46,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/49b644ec173036c1b55a.html",
+    "summary": "低收益群体的改善会被总均值遮盖。"
+  },
+  "ch31-wolpertinger": {
+    "chapter": 31,
+    "pdf": "/ch31 Session推荐与层次化决策/第三十一章-Session推荐与层次化决策.pdf",
+    "page": 29,
+    "chapter_map": "/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/code/9df10c439f18839b45d6.html",
+    "summary": "索引召回决定精排上限。"
+  },
   "ch33-bonus": {
     "chapter": 33,
     "pdf": "/ch33 探索与利用/第三十三章-探索与利用.pdf",

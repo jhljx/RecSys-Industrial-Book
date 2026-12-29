@@ -2388,6 +2388,258 @@
         "ch33-support",
         "ch33-sampling"
       ]
+    },
+    {
+      "id": "ch31-deers-method",
+      "method": "DEERS",
+      "title": "Recommendations with Negative Feedback via Pairwise Deep Reinforcement Learning",
+      "chapter": 31,
+      "pages": [
+        6,
+        10
+      ],
+      "concepts": [
+        "ch31-feedback",
+        "ch31-deers"
+      ]
+    },
+    {
+      "id": "ch31-lird-method",
+      "method": "LIRD",
+      "title": "Deep Reinforcement Learning for List-wise Recommendations",
+      "chapter": 31,
+      "pages": [
+        10,
+        13
+      ],
+      "concepts": [
+        "ch31-layout",
+        "ch31-lird"
+      ]
+    },
+    {
+      "id": "ch31-deeppage-method",
+      "method": "DeepPage",
+      "title": "Deep Reinforcement Learning for Page-wise Recommendations",
+      "chapter": 31,
+      "pages": [
+        13,
+        19
+      ],
+      "concepts": [
+        "ch31-layout",
+        "ch31-deeppage"
+      ]
+    },
+    {
+      "id": "ch31-slateq-method",
+      "method": "SlateQ",
+      "title": "SlateQ: A Tractable Decomposition for Reinforcement Learning with Recommendation Sets",
+      "chapter": 31,
+      "pages": [
+        19,
+        23
+      ],
+      "concepts": [
+        "ch31-layout",
+        "ch31-slateq"
+      ]
+    },
+    {
+      "id": "ch31-bcd-method",
+      "method": "BCD4Rec",
+      "title": "Batch-Constrained Distributional Reinforcement Learning for Session-based Recommendation",
+      "chapter": 31,
+      "pages": [
+        23,
+        27
+      ],
+      "concepts": [
+        "ch31-support",
+        "ch31-bcd"
+      ]
+    },
+    {
+      "id": "ch31-gems-method",
+      "method": "GeMS",
+      "title": "Generative Slate Recommendation with Reinforcement Learning",
+      "chapter": 31,
+      "pages": [
+        27,
+        29
+      ],
+      "concepts": [
+        "ch31-support",
+        "ch31-gems"
+      ]
+    },
+    {
+      "id": "ch31-wolpertinger-method",
+      "method": "SlateWolpertinger",
+      "title": "Scalable Deep Q-Learning for Session-Based Slate Recommendation",
+      "chapter": 31,
+      "pages": [
+        29,
+        32
+      ],
+      "concepts": [
+        "ch31-support",
+        "ch31-wolpertinger"
+      ]
+    },
+    {
+      "id": "ch31-recomind-method",
+      "method": "RecoMind",
+      "title": "RecoMind: A Reinforcement Learning Framework for Optimizing In-Session User Satisfaction in Recommendation Systems",
+      "chapter": 31,
+      "pages": [
+        32,
+        36
+      ],
+      "concepts": [
+        "ch31-feedback",
+        "ch31-recomind"
+      ]
+    },
+    {
+      "id": "ch31-shpi-method",
+      "method": "SHPI",
+      "title": "Improving Long-Term Metrics in Recommendation Systems using Short-Horizon Reinforcement Learning",
+      "chapter": 31,
+      "pages": [
+        37,
+        39
+      ],
+      "concepts": [
+        "ch31-horizon",
+        "ch31-shpi"
+      ]
+    },
+    {
+      "id": "ch31-hac-method",
+      "method": "HAC",
+      "title": "Exploration and Regularization of the Latent Action Space in Recommendation",
+      "chapter": 31,
+      "pages": [
+        39,
+        43
+      ],
+      "concepts": [
+        "ch31-explore",
+        "ch31-hac"
+      ]
+    },
+    {
+      "id": "ch31-dt4ier-method",
+      "method": "DT4IER",
+      "title": "Sequential Recommendation for Optimizing Both Immediate Feedback and Long-term Retention",
+      "chapter": 31,
+      "pages": [
+        43,
+        46
+      ],
+      "concepts": [
+        "ch31-horizon",
+        "ch31-dt4ier"
+      ]
+    },
+    {
+      "id": "ch31-uoep-method",
+      "method": "UOEP",
+      "title": "Reinforcing Long-Term Performance in Recommender Systems with User-Oriented Exploration Policy",
+      "chapter": 31,
+      "pages": [
+        46,
+        49
+      ],
+      "concepts": [
+        "ch31-explore",
+        "ch31-uoep"
+      ]
+    },
+    {
+      "id": "ch31-mooc-method",
+      "method": "MOOC-HRL",
+      "title": "Hierarchical Reinforcement Learning for Course Recommendation in MOOCs",
+      "chapter": 31,
+      "pages": [
+        50,
+        53
+      ],
+      "concepts": [
+        "ch31-profile",
+        "ch31-mooc"
+      ]
+    },
+    {
+      "id": "ch31-mahrl-method",
+      "method": "MaHRL",
+      "title": "MaHRL: Multi-goals Abstraction Based Deep Hierarchical Reinforcement Learning for Recommendations",
+      "chapter": 31,
+      "pages": [
+        53,
+        57
+      ],
+      "concepts": [
+        "ch31-intent",
+        "ch31-mahrl"
+      ]
+    },
+    {
+      "id": "ch31-hrlrec-method",
+      "method": "HRL-Rec",
+      "title": "Hierarchical Reinforcement Learning for Integrated Recommendation",
+      "chapter": 31,
+      "pages": [
+        57,
+        60
+      ],
+      "concepts": [
+        "ch31-channel",
+        "ch31-hrlrec"
+      ]
+    },
+    {
+      "id": "ch31-nsi-method",
+      "method": "NSI-HRL",
+      "title": "Hierarchical Reinforcement Learning for Modeling User Novelty-Seeking Intent in Recommender Systems",
+      "chapter": 31,
+      "pages": [
+        60,
+        63
+      ],
+      "concepts": [
+        "ch31-intent",
+        "ch31-nsi"
+      ]
+    },
+    {
+      "id": "ch31-prp-method",
+      "method": "HRL-PRP",
+      "title": "Hierarchical Reinforcement Learning for Point of Interest Recommendation",
+      "chapter": 31,
+      "pages": [
+        63,
+        66
+      ],
+      "concepts": [
+        "ch31-profile",
+        "ch31-prp"
+      ]
+    },
+    {
+      "id": "ch31-hifi-method",
+      "method": "HiFI",
+      "title": "HiFI: Hierarchical Fairness-aware Integrated Ranking with Constrained Reinforcement Learning",
+      "chapter": 31,
+      "pages": [
+        66,
+        71
+      ],
+      "concepts": [
+        "ch31-channel",
+        "ch31-hifi"
+      ]
     }
   ]
 }

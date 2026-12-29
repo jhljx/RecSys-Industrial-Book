@@ -1,0 +1,1276 @@
+{
+  "version": 1,
+  "chapter": 31,
+  "papers": [
+    {
+      "citation": "zhao2018recommendations",
+      "title": "Recommendations with Negative Feedback via Pairwise Deep Reinforcement Learning",
+      "sections": [
+        "31.2.1"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/deers.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/deers.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/deers.py"
+        ]
+      },
+      "readme": "ch02_in_session/deers.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "用正负掩码 GRU 和近邻异反馈代替真实同类竞争日志。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/deers.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/deers.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "zhao2017deep",
+      "title": "Deep Reinforcement Learning for List-wise Recommendations",
+      "sections": [
+        "31.2.2"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/lird.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/lird.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/lird.py"
+        ]
+      },
+      "readme": "ch02_in_session/lird.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "使用直通梯度近似离散去重，按位置折扣合成效用替代行为模拟器。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/lird.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/lird.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "zhao2018deep",
+      "title": "Deep Reinforcement Learning for Page-wise Recommendations",
+      "sections": [
+        "31.1.3",
+        "31.2.3"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/deeppage.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/deeppage.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/deeppage.py"
+        ]
+      },
+      "readme": "ch02_in_session/deeppage.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "只保留 2×2 布局、单步页面更新与首格检索，不模拟滚动。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/deeppage.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/deeppage.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "ie2019slateq",
+      "title": "SlateQ: A Tractable Decomposition for Reinforcement Learning with Recommendation Sets",
+      "sections": [
+        "31.1.3",
+        "31.2.4"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/slateq.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/slateq.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/slateq.py"
+        ]
+      },
+      "readme": "ch02_in_session/slateq.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "枚举二元集合，不选择价值固定为零；合成日志只标第一项点击。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/slateq.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/slateq.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "garg2020batch",
+      "title": "Batch-Constrained Distributional Reinforcement Learning for Session-based Recommendation",
+      "sections": [
+        "31.2.5"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/bcd.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/bcd.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/bcd.py"
+        ]
+      },
+      "readme": "ch02_in_session/bcd.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "状态直接使用偏好向量，行为网络与 IQN 同步训练。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/bcd.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/bcd.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "deffayet2023generative",
+      "title": "Generative Slate Recommendation with Reinforcement Learning",
+      "sections": [
+        "31.2.6"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/gems.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/gems.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/gems.py"
+        ]
+      },
+      "readme": "ch02_in_session/gems.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "先训练列表和点击重构，再用后验均值做离线 TD，省略在线采样。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/gems.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/gems.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "singha2023scalable",
+      "title": "Scalable Deep Q-Learning for Session-Based Slate Recommendation",
+      "sections": [
+        "31.2.7"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/wolpertinger.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/wolpertinger.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/wolpertinger.py"
+        ]
+      },
+      "readme": "ch02_in_session/wolpertinger.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "精确取六近邻，用高价值组合质心监督原型。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/wolpertinger.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/wolpertinger.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "ayed2025recomind",
+      "title": "RecoMind: A Reinforcement Learning Framework for Optimizing In-Session User Satisfaction in Recommendation Systems",
+      "sections": [
+        "31.2.8"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch02_in_session/recomind.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch02_in_session/recomind.py"
+        ],
+        "evaluate": [
+          "ch02_in_session/recomind.py"
+        ]
+      },
+      "readme": "ch02_in_session/recomind.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "单机三步期望反馈代替分布式采样与生产模拟器。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch02_in_session/recomind.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch02_in_session/recomind.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "mazoure2021improving",
+      "title": "Improving Long-Term Metrics in Recommendation Systems using Short-Horizon Reinforcement Learning",
+      "sections": [
+        "31.1.1",
+        "31.3.1"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch03_cross_session/shpi.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch03_cross_session/shpi.py"
+        ],
+        "evaluate": [
+          "ch03_cross_session/shpi.py"
+        ]
+      },
+      "readme": "ch03_cross_session/shpi.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "两步均匀日志，截断权重为 5，以固定状态收益近似参考价值。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch03_cross_session/shpi.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch03_cross_session/shpi.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "liu2023exploration",
+      "title": "Exploration and Regularization of the Latent Action Space in Recommendation",
+      "sections": [
+        "31.3.2"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch03_cross_session/hac.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch03_cross_session/hac.py"
+        ],
+        "evaluate": [
+          "ch03_cross_session/hac.py"
+        ]
+      },
+      "readme": "ch03_cross_session/hac.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "单层注意力与均值逆映射；目标分支使用简化状态。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch03_cross_session/hac.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch03_cross_session/hac.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "liu2024sequential",
+      "title": "Sequential Recommendation for Optimizing Both Immediate Feedback and Long-term Retention",
+      "sections": [
+        "31.3.3"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch03_cross_session/dt4ier.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch03_cross_session/dt4ier.py"
+        ],
+        "evaluate": [
+          "ch03_cross_session/dt4ier.py"
+        ]
+      },
+      "readme": "ch03_cross_session/dt4ier.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "把四个位置视作短轨迹，以非终止代理留存，仅为因果掩码示例。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch03_cross_session/dt4ier.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch03_cross_session/dt4ier.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "zhang2024reinforcing",
+      "title": "Reinforcing Long-Term Performance in Recommender Systems with User-Oriented Exploration Policy",
+      "sections": [
+        "31.3.4"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch03_cross_session/uoep.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch03_cross_session/uoep.py"
+        ],
+        "evaluate": [
+          "ch03_cross_session/uoep.py"
+        ]
+      },
+      "readme": "ch03_cross_session/uoep.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "三个风险水平、离散物品策略、固定离线回放，省略在线采集。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch03_cross_session/uoep.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch03_cross_session/uoep.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "zhang2019hierarchical",
+      "title": "Hierarchical Reinforcement Learning for Course Recommendation in MOOCs",
+      "sections": [
+        "31.4.2"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch04_hierarchical/mooc.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch04_hierarchical/mooc.py"
+        ],
+        "evaluate": [
+          "ch04_hierarchical/mooc.py"
+        ]
+      },
+      "readme": "ch04_hierarchical/mooc.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "用目标点积注意力和一次采样估计筛选收益，不使用完整课程序列网络。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch04_hierarchical/mooc.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch04_hierarchical/mooc.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "zhao2020mahrl",
+      "title": "MaHRL: Multi-goals Abstraction Based Deep Hierarchical Reinforcement Learning for Recommendations",
+      "sections": [
+        "31.4.3"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch04_hierarchical/mahrl.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch04_hierarchical/mahrl.py"
+        ],
+        "evaluate": [
+          "ch04_hierarchical/mahrl.py"
+        ]
+      },
+      "readme": "ch04_hierarchical/mahrl.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "用日志分段均值近似历史子目标，共用离线批次。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch04_hierarchical/mahrl.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch04_hierarchical/mahrl.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "xie2021hierarchical",
+      "title": "Hierarchical Reinforcement Learning for Integrated Recommendation",
+      "sections": [
+        "31.4.4"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch04_hierarchical/hrlrec.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch04_hierarchical/hrlrec.py"
+        ],
+        "evaluate": [
+          "ch04_hierarchical/hrlrec.py"
+        ]
+      },
+      "readme": "ch04_hierarchical/hrlrec.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "单步策略梯度和行为交叉熵代替多步价值学习与相似度惩罚。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch04_hierarchical/hrlrec.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch04_hierarchical/hrlrec.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "li2023hierarchical",
+      "title": "Hierarchical Reinforcement Learning for Modeling User Novelty-Seeking Intent in Recommender Systems",
+      "sections": [
+        "31.4.5"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch04_hierarchical/nsi.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch04_hierarchical/nsi.py"
+        ],
+        "evaluate": [
+          "ch04_hierarchical/nsi.py"
+        ]
+      },
+      "readme": "ch04_hierarchical/nsi.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "三个离散探索等级与四步合成评分，使用策略梯度。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch04_hierarchical/nsi.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch04_hierarchical/nsi.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "xiao2024hierarchical",
+      "title": "Hierarchical Reinforcement Learning for Point of Interest Recommendation",
+      "sections": [
+        "31.4.6"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch04_hierarchical/prp.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch04_hierarchical/prp.py"
+        ],
+        "evaluate": [
+          "ch04_hierarchical/prp.py"
+        ]
+      },
+      "readme": "ch04_hierarchical/prp.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "六条历史、单轨迹采样，预热后联合更新而非多轮交替。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch04_hierarchical/prp.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch04_hierarchical/prp.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "liu2024hifi",
+      "title": "HiFI: Hierarchical Fairness-aware Integrated Ranking with Constrained Reinforcement Learning",
+      "sections": [
+        "31.4.7"
+      ],
+      "status": "implemented",
+      "mode": "training",
+      "sources": {
+        "model": [
+          "ch04_hierarchical/hifi.py"
+        ],
+        "data": [
+          "replay.py"
+        ],
+        "train": [
+          "ch04_hierarchical/hifi.py"
+        ],
+        "evaluate": [
+          "ch04_hierarchical/hifi.py"
+        ]
+      },
+      "readme": "ch04_hierarchical/hifi.md",
+      "differences": [
+        "[MOCK] 16 个固定物品，32 个样本一批；合成反馈与缩小网络不复现论文指标。",
+        "四频道固定供给，以列表内同频道占比作代价，省略真实配额和曝光历史。"
+      ],
+      "runs": [
+        {
+          "kind": "normal",
+          "argv": [
+            "ch04_hierarchical/hifi.py",
+            "--steps",
+            "32"
+          ],
+          "timeout": 120,
+          "expected_exit": 0
+        },
+        {
+          "kind": "boundary",
+          "argv": [
+            "ch04_hierarchical/hifi.py",
+            "--steps",
+            "0"
+          ],
+          "timeout": 30,
+          "expected_exit": 2,
+          "output_contains": "steps must be positive"
+        }
+      ]
+    },
+    {
+      "citation": "afsar2022reinforcement",
+      "status": "background",
+      "reason": "综述用于引入序贯决策问题，无独立算法专节。",
+      "sections": [
+        "31.1"
+      ]
+    },
+    {
+      "citation": "lu2016partially",
+      "status": "background",
+      "reason": "用于解释兴趣的部分可观测性。",
+      "sections": [
+        "31.1.2"
+      ]
+    },
+    {
+      "citation": "wu2021partially",
+      "status": "background",
+      "reason": "对话偏好估计作为部分观测示例。",
+      "sections": [
+        "31.1.2"
+      ]
+    },
+    {
+      "citation": "wu2019session",
+      "status": "background",
+      "reason": "用作行为策略的序列编码背景。",
+      "sections": [
+        "31.2.5"
+      ]
+    },
+    {
+      "citation": "li2017neural",
+      "status": "background",
+      "reason": "课程历史编码的可选骨干。",
+      "sections": [
+        "31.4.2"
+      ]
+    },
+    {
+      "citation": "he2018nais",
+      "status": "background",
+      "reason": "地点聚合引用的注意力基线。",
+      "sections": [
+        "31.4.6"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section": "31.1",
+      "kind": "overview",
+      "explanation": "Session级交互决策建模：结合轨迹示例与专节阅读",
+      "papers": [
+        "afsar2022reinforcement"
+      ],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.1.1",
+      "kind": "overview",
+      "explanation": "Session交互过程与决策目标：结合轨迹示例与专节阅读",
+      "papers": [
+        "mazoure2021improving"
+      ],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.1.2",
+      "kind": "overview",
+      "explanation": "基于MDP的Session级决策建模：结合轨迹示例与专节阅读",
+      "papers": [
+        "lu2016partially",
+        "wu2021partially"
+      ],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.1.3",
+      "kind": "overview",
+      "explanation": "推荐动作粒度与用户反馈建模：结合轨迹示例与专节阅读",
+      "papers": [
+        "ie2019slateq",
+        "zhao2018deep"
+      ],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.2",
+      "kind": "overview",
+      "explanation": "Session内的强化学习策略优化：结合轨迹示例与专节阅读",
+      "papers": [],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.2.1",
+      "kind": "paper",
+      "explanation": "DEERS模型：对应独立训练与评估入口",
+      "papers": [
+        "zhao2018recommendations"
+      ],
+      "sources": [
+        "ch02_in_session/deers.py"
+      ]
+    },
+    {
+      "section": "31.2.2",
+      "kind": "paper",
+      "explanation": "LIRD模型：对应独立训练与评估入口",
+      "papers": [
+        "zhao2017deep"
+      ],
+      "sources": [
+        "ch02_in_session/lird.py"
+      ]
+    },
+    {
+      "section": "31.2.3",
+      "kind": "paper",
+      "explanation": "DeepPage模型：对应独立训练与评估入口",
+      "papers": [
+        "zhao2018deep"
+      ],
+      "sources": [
+        "ch02_in_session/deeppage.py"
+      ]
+    },
+    {
+      "section": "31.2.4",
+      "kind": "paper",
+      "explanation": "SlateQ模型：对应独立训练与评估入口",
+      "papers": [
+        "ie2019slateq"
+      ],
+      "sources": [
+        "ch02_in_session/slateq.py"
+      ]
+    },
+    {
+      "section": "31.2.5",
+      "kind": "paper",
+      "explanation": "BCD4Rec模型：对应独立训练与评估入口",
+      "papers": [
+        "garg2020batch",
+        "wu2019session"
+      ],
+      "sources": [
+        "ch02_in_session/bcd.py"
+      ]
+    },
+    {
+      "section": "31.2.6",
+      "kind": "paper",
+      "explanation": "GeMS模型：对应独立训练与评估入口",
+      "papers": [
+        "deffayet2023generative"
+      ],
+      "sources": [
+        "ch02_in_session/gems.py"
+      ]
+    },
+    {
+      "section": "31.2.7",
+      "kind": "paper",
+      "explanation": "SlateWolpertinger模型：对应独立训练与评估入口",
+      "papers": [
+        "singha2023scalable"
+      ],
+      "sources": [
+        "ch02_in_session/wolpertinger.py"
+      ]
+    },
+    {
+      "section": "31.2.8",
+      "kind": "paper",
+      "explanation": "RecoMind模型：对应独立训练与评估入口",
+      "papers": [
+        "ayed2025recomind"
+      ],
+      "sources": [
+        "ch02_in_session/recomind.py"
+      ]
+    },
+    {
+      "section": "31.3",
+      "kind": "overview",
+      "explanation": "跨Session的长期收益与留存优化：结合轨迹示例与专节阅读",
+      "papers": [],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.3.1",
+      "kind": "paper",
+      "explanation": "SHPI模型：对应独立训练与评估入口",
+      "papers": [
+        "mazoure2021improving"
+      ],
+      "sources": [
+        "ch03_cross_session/shpi.py"
+      ]
+    },
+    {
+      "section": "31.3.2",
+      "kind": "paper",
+      "explanation": "HAC模型：对应独立训练与评估入口",
+      "papers": [
+        "liu2023exploration"
+      ],
+      "sources": [
+        "ch03_cross_session/hac.py"
+      ]
+    },
+    {
+      "section": "31.3.3",
+      "kind": "paper",
+      "explanation": "DT4IER模型：对应独立训练与评估入口",
+      "papers": [
+        "liu2024sequential"
+      ],
+      "sources": [
+        "ch03_cross_session/dt4ier.py"
+      ]
+    },
+    {
+      "section": "31.3.4",
+      "kind": "paper",
+      "explanation": "UOEP模型：对应独立训练与评估入口",
+      "papers": [
+        "zhang2024reinforcing"
+      ],
+      "sources": [
+        "ch03_cross_session/uoep.py"
+      ]
+    },
+    {
+      "section": "31.4",
+      "kind": "overview",
+      "explanation": "层次化强化学习与多时间尺度决策：结合轨迹示例与专节阅读",
+      "papers": [],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.4.1",
+      "kind": "overview",
+      "explanation": "层次化决策的基本建模：结合轨迹示例与专节阅读",
+      "papers": [],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.4.2",
+      "kind": "paper",
+      "explanation": "MOOC-HRL模型：对应独立训练与评估入口",
+      "papers": [
+        "li2017neural",
+        "zhang2019hierarchical"
+      ],
+      "sources": [
+        "ch04_hierarchical/mooc.py"
+      ]
+    },
+    {
+      "section": "31.4.3",
+      "kind": "paper",
+      "explanation": "MaHRL模型：对应独立训练与评估入口",
+      "papers": [
+        "zhao2020mahrl"
+      ],
+      "sources": [
+        "ch04_hierarchical/mahrl.py"
+      ]
+    },
+    {
+      "section": "31.4.4",
+      "kind": "paper",
+      "explanation": "HRL-Rec模型：对应独立训练与评估入口",
+      "papers": [
+        "xie2021hierarchical"
+      ],
+      "sources": [
+        "ch04_hierarchical/hrlrec.py"
+      ]
+    },
+    {
+      "section": "31.4.5",
+      "kind": "paper",
+      "explanation": "NSI-HRL模型：对应独立训练与评估入口",
+      "papers": [
+        "li2023hierarchical"
+      ],
+      "sources": [
+        "ch04_hierarchical/nsi.py"
+      ]
+    },
+    {
+      "section": "31.4.6",
+      "kind": "paper",
+      "explanation": "HRL-PRP模型：对应独立训练与评估入口",
+      "papers": [
+        "he2018nais",
+        "xiao2024hierarchical"
+      ],
+      "sources": [
+        "ch04_hierarchical/prp.py"
+      ]
+    },
+    {
+      "section": "31.4.7",
+      "kind": "paper",
+      "explanation": "HiFI模型：对应独立训练与评估入口",
+      "papers": [
+        "liu2024hifi"
+      ],
+      "sources": [
+        "ch04_hierarchical/hifi.py"
+      ]
+    },
+    {
+      "section": "31.5",
+      "kind": "overview",
+      "explanation": "工业实践：结合轨迹示例与专节阅读",
+      "papers": [],
+      "sources": [
+        "ch01_session/session.py"
+      ]
+    },
+    {
+      "section": "31.6",
+      "kind": "discussion",
+      "explanation": "本章小结：结合轨迹示例与专节阅读",
+      "papers": [],
+      "sources": []
+    }
+  ]
+}

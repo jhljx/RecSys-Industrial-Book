@@ -1380,6 +1380,94 @@
     "ch33 探索与利用/code/verify_all.py": {
       "description": "Check exposure accounting, IPS support, sampled gradients and budget fallback",
       "source_description_sha256": "2e4d9bc865e20024aa8b5fd3c120cae35f8f50b0c6220ba07df358266823e592"
+    },
+    "ch31 Session推荐与层次化决策/code/ch01_session/session.py": {
+      "description": "Segment visits and compute discounted option returns",
+      "source_description_sha256": "cccab1072919834b2b3dc7af0c01abc8b15abf84753e957ec55bfaecf891d26f"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/bcd.py": {
+      "description": "Constrain implicit quantile learning by behavior support",
+      "source_description_sha256": "5e32acf2a8b9c6d4de747bae1d2981835dff62a9c7c337aacf5d9ff12e8ad435"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/deeppage.py": {
+      "description": "Encode spatial layouts and decode a two-by-two page",
+      "source_description_sha256": "dd80a4d9534744d6ca869f213158d3ac8c747e0284cc7c5eebc43a731c5e38b5"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/deers.py": {
+      "description": "Separate positive and negative histories and regularize competing Q values",
+      "source_description_sha256": "9699f6a08df660a2a1a9efc5e8e198d7015c860ef7f4d69cff0332c439b1cc1f"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/gems.py": {
+      "description": "Pretrain a variational slate decoder before latent control",
+      "source_description_sha256": "ec3545f9c77413dc9dd4ef4b1a3781a1bd38f41febed2853b0da7703be73bfb9"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/lird.py": {
+      "description": "Generate disjoint slots with a list actor and a discounted reward",
+      "source_description_sha256": "8052e02fc35e5bc53df0692988d14e05dae4bb5247759508e0ab62a9a8654587"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/recomind.py": {
+      "description": "Roll out predicted feedback and exit hazards",
+      "source_description_sha256": "56fe93e85996abbd278d224de74550bff4c7900dc5cd88fde50e09dbca39b084"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/slateq.py": {
+      "description": "Compare pairs under a single-choice model with a no-click option",
+      "source_description_sha256": "787ce77c39c4a71f1f938b0549a85688dd826445b0814e942451bb588bcf38ce"
+    },
+    "ch31 Session推荐与层次化决策/code/ch02_in_session/wolpertinger.py": {
+      "description": "Retrieve nearby items and rerank pairs by expected value",
+      "source_description_sha256": "be1d83169356a614728c07296d82864562aceb1f05d2d0b0d9794ff98b4b5080"
+    },
+    "ch31 Session推荐与层次化决策/code/ch03_cross_session/dt4ier.py": {
+      "description": "Condition a causal sequence on two return targets",
+      "source_description_sha256": "e61f229d4fb192fa81fe8f7a90c5f73a2ab219a975aee5aacb3ac8716075c63e"
+    },
+    "ch31 Session推荐与层次化决策/code/ch03_cross_session/hac.py": {
+      "description": "Align latent actions with pooled displayed items",
+      "source_description_sha256": "1c163b6a5fc9cf49bc5b3414a7ca9f14d682de35c0c85c4b7b850a1b82457582"
+    },
+    "ch31 Session推荐与层次化决策/code/ch03_cross_session/shpi.py": {
+      "description": "Correct short windows with a reference tail value",
+      "source_description_sha256": "f183422590fc9b35e161ae6b88d5e5082c0ef45e7846325744640c2bdbd52c91"
+    },
+    "ch31 Session推荐与层次化决策/code/ch03_cross_session/uoep.py": {
+      "description": "Train a population at different tail-risk levels",
+      "source_description_sha256": "76e183ef0488580e87050eef8907f25b066df17f22a1bac04b8bce6e2aa76a95"
+    },
+    "ch31 Session推荐与层次化决策/code/ch04_hierarchical/hifi.py": {
+      "description": "Fit channel costs and item critics with constrained regression",
+      "source_description_sha256": "87d2e013d30dd0ed4b1b86d516e4a2619ba22399ec8daa0f2abab5c74e0a0229"
+    },
+    "ch31 Session推荐与层次化决策/code/ch04_hierarchical/hrlrec.py": {
+      "description": "Select channels before optimizing item novelty and relevance",
+      "source_description_sha256": "ca1bfc860d4b5f1e7e37cea7bc3fe1aa7940f87fbcbb3de08d790dcad65cc00e"
+    },
+    "ch31 Session推荐与层次化决策/code/ch04_hierarchical/mahrl.py": {
+      "description": "Train two time scales with goal alignment rewards",
+      "source_description_sha256": "a27dae4771d023722b9ade1fea583f42efd30805158c5379a2ffdbf1d66a71ed"
+    },
+    "ch31 Session推荐与层次化决策/code/ch04_hierarchical/mooc.py": {
+      "description": "Gate course history revision and sample event masks",
+      "source_description_sha256": "7b3a4d5c5fc89a2029e8aa1bf054ba1186abbd7d50a3f59863391256f3579a3d"
+    },
+    "ch31 Session推荐与层次化决策/code/ch04_hierarchical/nsi.py": {
+      "description": "Separate session exploration from local novelty",
+      "source_description_sha256": "a7433f76c0bf2cd3a074aa7c911803c134caf7721726f89de4063ace4e1a5bb7"
+    },
+    "ch31 Session推荐与层次化决策/code/ch04_hierarchical/prp.py": {
+      "description": "Learn target-aware visit filtering with an intrinsic bonus",
+      "source_description_sha256": "ebc098c1a806471ec12a8b1dfa98d9f89d30b51988b2b98e8e6d843e69433713"
+    },
+    "ch31 Session推荐与层次化决策/code/replay.py": {
+      "description": "Generate synthetic replay batches and evaluate held-out choices",
+      "source_description_sha256": "925934a2b0cea878c8fb7bfbcfee81a9056b762699305329f0bf6adba2894251"
+    },
+    "ch31 Session推荐与层次化决策/code/test_mechanisms.py": {
+      "description": "Check session resets, prefix states, discounts and replay invariants",
+      "source_description_sha256": "d58891aa2e8aba7c46a51844501aee259892b58a0e3c7d612b22f7308b7a7212"
+    },
+    "ch31 Session推荐与层次化决策/code/verify_all.py": {
+      "description": "Run training and invalid-input checks for each paper",
+      "source_description_sha256": "6f9d484ad30e8981ca15fdd5e532db62356c03af9a508492aa61e501ebff225c"
     }
   },
   "page_sources": {

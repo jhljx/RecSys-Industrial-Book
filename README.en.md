@@ -31,7 +31,7 @@ To help readers turn that understanding into practice, the repository also provi
 
 The book is intended for graduate students, recommendation and algorithm engineers, architects, and technical researchers with a foundation in machine learning or recommender systems. Readers new to the field are encouraged to study the basics of machine learning and deep learning first, then use the book to build their understanding of industrial recommendation systems.
 
-> **Edition status:** English translation previews cover all 27 released chapter PDFs, including the preface, 320 concept cards and 24 course units across two twelve-week courses. English explanations accompany 345 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
+> **Edition status:** English translation previews cover all 28 released chapter PDFs, including the preface, 351 concept cards and 24 course units across two twelve-week courses. English explanations accompany 367 public source examples. The PDFs await author and technical review; Chinese is the translation reference. English and Chinese PDFs have independent page numbers. Planned chapters are not included in downloads.
 
 ## Start here
 
@@ -66,7 +66,7 @@ Collected editions concatenate the released chapters in order and include chapte
 | Data and infrastructure | Features, offline services, online serving and vector retrieval |
 | Advanced topics | Bias, user interests and sequences, pipeline consistency, watch-time prediction, personalized parameters, multi-objective and multi-scenario modeling, multi-task fusion and reinforcement learning |
 
-The companion map connects 27 chapters, 320 concept cards, 357 prerequisite edges and 174 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
+The companion map connects 28 chapters, 351 concept cards, 387 prerequisite edges and 192 paper methods. Cards guide reading and cite the PDFs; the chapter PDFs contain the book itself.
 
 ## AI Agent toolkit: search, learn, review and practice
 
@@ -140,7 +140,7 @@ See the [English Local Agent guide](knowledge-map/en/agent.html#start) for setup
 
 ### Visual knowledge map and PDF reader
 
-The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 320 concept cards, 357 prerequisite edges and a separate map of 174 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
+The [English knowledge map](knowledge-map/en/map.html) organizes the published chapters into five groups, with 351 concept cards, 387 prerequisite edges and a separate map of 192 paper methods. Choose an engineering question, follow prerequisites and open the relevant English chapter or concept evidence. The [static index](knowledge-map/en/catalog.html) supports navigation without JavaScript.
 
 The [English reader](knowledge-map/en/reader.html) offers the same chapter sidebar, previous/next controls and page jump as the Chinese reader. For example, `reader.html#ch20&page=4` opens the English SimCLR discussion. The embedded viewer requests `view=FitH`; browser support varies, so direct PDF links remain available.
 
@@ -194,6 +194,7 @@ The table lists the same released chapter files as the Chinese overview. Chapter
 | 25 | Multi-Task Fusion | [Read PDF](knowledge-map/en/reader.html#ch25&page=1) | [Reading map](locales/en/knowledge/chapters/ch25.md) |
 | 28 | Reinforcement Learning Applications in Recommendation | [Read PDF](knowledge-map/en/reader.html#ch28&page=1) | [Reading map](locales/en/knowledge/chapters/ch28.md) |
 | 30 | Reinforcement Learning for Multi-Task Fusion | [Read PDF](knowledge-map/en/reader.html#ch30&page=1) | [Reading map](locales/en/knowledge/chapters/ch30.md) |
+| 31 | Session-Level Reinforcement Learning and Hierarchical Decision Making | [Read PDF](knowledge-map/en/reader.html#ch31&page=1) | [Reading map](locales/en/knowledge/chapters/ch31.md) |
 | 33 | Exploration and Exploitation | [Read PDF](knowledge-map/en/reader.html#ch33&page=1) | [Reading map](locales/en/knowledge/chapters/ch33.md) |
 
 Each reading map provides the released chapter's section-level structure and PDF-page checkpoints. The publication status and full chapter plan are listed below.
@@ -224,7 +225,8 @@ Status follows standalone chapter PDFs in this repository; it does not infer wri
 | **28** | Reinforcement learning applications in recommendation | ✅ **Published** |
 | **29** | No standalone chapter PDFs released yet | 📋 **Not released** |
 | **30** | Reinforcement Learning for Multi-Task Fusion | ✅ **Published** |
-| **31–32** | No standalone chapter PDFs released yet | 📋 **Not released** |
+| **31** | Session-Level Reinforcement Learning and Hierarchical Decision Making | ✅ **Published** |
+| **32** | No standalone chapter PDFs released yet | 📋 **Not released** |
 | **33** | Exploration and Exploitation | ✅ **Published** |
 | **34–38** | No standalone chapter PDFs released yet | 📋 **Not released** |
 
@@ -1071,16 +1073,37 @@ The outline below matches the Chinese README at chapter, section and subsection 
     - 30.8 Chapter Summary
     - 30.9 Bibliography
 
-- **Chapter 31. Session Recommendation and Hierarchical Decision-Making** — Not released
+- [**Chapter 31. Session-Level Reinforcement Learning and Hierarchical Decision Making**](knowledge-map/en/reader.html#ch31&page=1)
 
-    - 31.1 Session Recommendation
-    - 31.2 Session RL
-    - 31.3 RLUR
-    - 31.4 Hierarchical Reinforcement Learning
-    - 31.5 HRL-Rec
-    - 31.6 HiFI
-    - 31.7 Industrial Practice
-    - 31.8 Chapter Summary
+    - 31.1 Modeling Decisions Within a Session
+        - 31.1.1 Session Interactions and Decision Objectives
+        - 31.1.2 Modeling Session Decisions as an MDP
+        - 31.1.3 Action Granularity and User Feedback
+    - 31.2 Optimizing Reinforcement Learning Policies Within a Session
+        - 31.2.1 DEERS
+        - 31.2.2 LIRD
+        - 31.2.3 DeepPage
+        - 31.2.4 SlateQ
+        - 31.2.5 BCD4Rec
+        - 31.2.6 GeMS
+        - 31.2.7 SlateWolpertinger
+        - 31.2.8 RecoMind
+    - 31.3 Optimizing Long-Term Returns and Retention Across Sessions
+        - 31.3.1 SHPI
+        - 31.3.2 HAC
+        - 31.3.3 DT4IER
+        - 31.3.4 UOEP
+    - 31.4 Hierarchical Reinforcement Learning and Decisions Across Time Scales
+        - 31.4.1 Modeling Hierarchical Decisions
+        - 31.4.2 MOOC-HRL
+        - 31.4.3 MaHRL
+        - 31.4.4 HRL-Rec
+        - 31.4.5 NSI-HRL
+        - 31.4.6 HRL-PRP
+        - 31.4.7 HiFI
+    - 31.5 Industrial Practice
+    - 31.6 Chapter Summary
+    - 31.7 Bibliography
 
 - **Chapter 32. Reinforcement Learning for Reranking and Mixed Ranking** — Not released
 

@@ -24,7 +24,7 @@
 
 </div>
 
-**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 27 chapter PDFs (1029 pages), a 320-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
+**An open book and hands-on tutorial on industrial recommender systems (industrial recommendation system)** — covering candidate retrieval, coarse ranking, ranking, reranking and mixed ranking, plus feature engineering, offline/online serving, vector search, data consistency, duration prediction, multi-task learning, generative recommendation and reinforcement learning, etc. Now it ships with 28 chapter PDFs (1105 pages), a 351-card knowledge map, a 12-week curriculum and a local AI study agent. By 刘京欣.
 
 **《推荐系统：工业架构与核心算法》开源书稿 + 工业推荐系统教程 + AI-native 学习工作台**，由刘京欣编写。
 
@@ -36,7 +36,7 @@
 
 本书适合具备机器学习或推荐系统基础的研究生、推荐与算法工程师、架构师和技术研究者阅读。如果此前尚未接触相关领域，建议先学习机器学习与深度学习的基础知识，再结合本书逐步了解工业推荐系统。
 
-> **版本说明**：英文预览覆盖全部 27 份已发布 PDF（含前言）、320 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
+> **版本说明**：英文预览覆盖全部 28 份已发布 PDF（含前言）、351 张概念卡及 24 个课程单元，并提供英文代码说明和 Agent 指南。英文 PDF 尚待作者与技术审阅；中文为翻译核对参考版本，两种语言的 PDF 页码独立。未发布章节不包含在下载包中。
 
 ## 从这里开始
 
@@ -73,7 +73,7 @@
 | 数据与服务 | 特征工程、离线服务、在线服务、向量检索 |
 | 进阶专题 | 推荐偏差、用户兴趣与序列建模、链路一致性、时长预估、个性化参数、多目标与多场景建模、多任务融合、强化学习场景 |
 
-知识地图连接 **27 章、320 张概念卡、357 条前置依赖**，并整理 **174 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
+知识地图连接 **28 章、351 张概念卡、387 条前置依赖**，并整理 **192 个代表论文方法**。概念卡提供简短导读、原书页码和工程检查点，完整正文以章节 PDF 为准。
 
 ## AI Agent toolkit：检索、学习、复习与实践
 
@@ -143,10 +143,11 @@ python3 tools/install_skills.py --client claude
 | **第 25 章** | 多任务融合 | [中文](knowledge-map/reader.html#ch25&page=1) · [English](knowledge-map/en/reader.html#ch25&page=1) |
 | **第 28 章** | 强化学习推荐场景 | [中文](knowledge-map/reader.html#ch28&page=1) · [English](knowledge-map/en/reader.html#ch28&page=1) |
 | **第 30 章** | 强化学习多任务融合 | [中文](knowledge-map/reader.html#ch30&page=1) · [English](knowledge-map/en/reader.html#ch30&page=1) |
+| **第 31 章** | Session级RL推荐与层次化决策 | [中文](knowledge-map/reader.html#ch31&page=1) · [English](knowledge-map/en/reader.html#ch31&page=1) |
 | **第 33 章** | 探索与利用 | [中文](knowledge-map/reader.html#ch33&page=1) · [English](knowledge-map/en/reader.html#ch33&page=1) |
 
 <!-- released-status:start -->
-**公开发布快照**：27 份章节 PDF（含前言），共 1029 个 PDF 页。已发布章节编号：0–12、15–25、28、30、33。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
+**公开发布快照**：28 份章节 PDF（含前言），共 1105 个 PDF 页。已发布章节编号：0–12、15–25、28、30–31、33。这里仅统计仓库公开 PDF，不推断未发布章节的写作进度。
 <!-- released-status:end -->
 
 ## ✍️ 当前写作进度
@@ -175,7 +176,8 @@ python3 tools/install_skills.py --client claude
 | **第 28 章** | 强化学习推荐场景 | ✅ **已发布** |
 | **第 29 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 | **第 30 章** | 强化学习多任务融合 | ✅ **已发布** |
-| **第 31 ~ 32 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
+| **第 31 章** | Session级RL推荐与层次化决策 | ✅ **已发布** |
+| **第 32 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 | **第 33 章** | 探索与利用 | ✅ **已发布** |
 | **第 34 ~ 38 章** | 尚未发布独立章节 PDF | 📋 **未发布** |
 
@@ -183,7 +185,7 @@ python3 tools/install_skills.py --client claude
 
 ## 全书章节目录
 
-以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、26–27、29、31–32、34–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
+以下保留全书规划目录，最终卷册划分和章节标题以正式发布为准。第 13、14、26–27、29、32、34–38 章尚无公开的独立章节 PDF；第 23、28 章已有公开 PDF。已发布章节入口见上方表格。
 
 ### 第一部分 推荐系统基础
 
@@ -1020,16 +1022,36 @@ python3 tools/install_skills.py --client claude
     - 30.8 本章小结
     - 30.9 参考文献
 
-- **第 31 章 Session 推荐与层次决策**
-
-    - 31.1 Session 推荐
-    - 31.2 Session RL
-    - 31.3 RLUR
-    - 31.4 层次强化学习
-    - 31.5 HRL-Rec
-    - 31.6 HiFI
-    - 31.7 工业实践
-    - 31.8 本章小结
+- [**第 31 章 Session级RL推荐与层次化决策**](knowledge-map/reader.html#ch31&page=1)
+    - 31.1 Session级交互决策建模
+        - 31.1.1 Session交互过程与决策目标
+        - 31.1.2 基于MDP的Session级决策建模
+        - 31.1.3 推荐动作粒度与用户反馈建模
+    - 31.2 Session内的强化学习策略优化
+        - 31.2.1 DEERS模型
+        - 31.2.2 LIRD模型
+        - 31.2.3 DeepPage模型
+        - 31.2.4 SlateQ模型
+        - 31.2.5 BCD4Rec模型
+        - 31.2.6 GeMS模型
+        - 31.2.7 SlateWolpertinger模型
+        - 31.2.8 RecoMind模型
+    - 31.3 跨Session的长期收益与留存优化
+        - 31.3.1 SHPI模型
+        - 31.3.2 HAC模型
+        - 31.3.3 DT4IER模型
+        - 31.3.4 UOEP模型
+    - 31.4 层次化强化学习与多时间尺度决策
+        - 31.4.1 层次化决策的基本建模
+        - 31.4.2 MOOC-HRL模型
+        - 31.4.3 MaHRL模型
+        - 31.4.4 HRL-Rec模型
+        - 31.4.5 NSI-HRL模型
+        - 31.4.6 HRL-PRP模型
+        - 31.4.7 HiFI模型
+    - 31.5 工业实践
+    - 31.6 本章小结
+    - 31.7 参考文献
 
 - **第 32 章 重排与混排中的强化学习**
 

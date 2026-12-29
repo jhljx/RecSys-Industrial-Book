@@ -122,6 +122,21 @@
       "ch33-exposure",
       "ch33-horizon",
       "ch33-budget"
+    ],
+    "31": [
+      "ch31-episode",
+      "ch31-state",
+      "ch31-action",
+      "ch31-clock",
+      "ch31-feedback",
+      "ch31-layout",
+      "ch31-support",
+      "ch31-horizon",
+      "ch31-explore",
+      "ch31-profile",
+      "ch31-intent",
+      "ch31-channel",
+      "ch31-serving"
     ]
   }
 }

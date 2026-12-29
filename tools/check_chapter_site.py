@@ -89,6 +89,8 @@ def _check_chapter(root: Path, number: int, data: dict, english: dict) -> dict[s
         rows = [row for row in current["chapters"] if row["number"] == number]
         if len(rows) != 1:
             raise ValueError(f"{label} interactive map omits chapter {number}")
+        if not rows[0].get("sections"):
+            raise ValueError(f"{label} chapter {number} has no reading checkpoints")
         if {row["id"] for row in current["concepts"] if row["chapter"] == number} != cards:
             raise ValueError(f"{label} interactive map has incomplete chapter {number} concepts")
         if {row["id"] for row in current["papers"] if row["chapter"] == number} != papers:

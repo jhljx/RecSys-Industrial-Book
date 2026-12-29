@@ -791,6 +791,254 @@
     "code": "/knowledge-map/en/code/ca19f22a492584f4bb71.html",
     "summary": "xMTF learns nonlinear univariate transformations through MFC and penalizes order violations with a pairwise loss. This is a soft training constraint, not a strict architectural guarantee of global monotonicity."
   },
+  "ch31-action": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "The log must reconstruct what the user saw."
+  },
+  "ch31-bcd": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 27,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/d8a9966b4e886e01ef04.html",
+    "summary": "A strict cutoff can reduce the policy to imitation."
+  },
+  "ch31-channel": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 59,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/b87b22b84eae8c54b010.html",
+    "summary": "Channel clicks, item quality and exposure fairness use different denominators."
+  },
+  "ch31-clock": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 60,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "Discount high-level returns by actual duration."
+  },
+  "ch31-deeppage": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 16,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/798e2262f40870eb71a9.html",
+    "summary": "Layout can change total value."
+  },
+  "ch31-deers": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/bf3ef5fcc8d2878a88d6.html",
+    "summary": "Pairwise differences complement temporal-difference signals."
+  },
+  "ch31-dt4ier": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 52,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/f2c4b1db8ed1411116bd.html",
+    "summary": "The logs may never contain both high targets together."
+  },
+  "ch31-episode": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 2,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "Timeouts can truncate delayed feedback."
+  },
+  "ch31-explore": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 44,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/2bded83d3fb0a23a01a8.html",
+    "summary": "Equal parameter noise can induce very different slate changes."
+  },
+  "ch31-feedback": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/bf3ef5fcc8d2878a88d6.html",
+    "summary": "Position and fatigue can cause skips; a simulator may mistake exposure bias for interest."
+  },
+  "ch31-gems": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 32,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/32f86529e83541decf3c.html",
+    "summary": "A frozen decoder limits reachable combinations."
+  },
+  "ch31-hac": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 48,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/2bded83d3fb0a23a01a8.html",
+    "summary": "Discrete selection can erase continuous changes."
+  },
+  "ch31-hifi": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 82,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/b87b22b84eae8c54b010.html",
+    "summary": "Increase cost weights when constraints are violated."
+  },
+  "ch31-horizon": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 44,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/d82343824be88be6e1db.html",
+    "summary": "An absent return at the observation cutoff may simply be delayed."
+  },
+  "ch31-hrlrec": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 69,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/c4110159eb6755b5873f.html",
+    "summary": "Channel preference cannot replace item relevance."
+  },
+  "ch31-intent": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 60,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/e37b481c53d71ca9ab82.html",
+    "summary": "Long intervals miss shifts in interest; very short ones resemble a flat policy."
+  },
+  "ch31-layout": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 5,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/769f3c3297e218c5d36b.html",
+    "summary": "Exclusive choice permits probability weighting; sequential consumption requires additional dependencies."
+  },
+  "ch31-lird": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 12,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/769f3c3297e218c5d36b.html",
+    "summary": "The first choice changes the remaining set."
+  },
+  "ch31-mahrl": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 65,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/e37b481c53d71ca9ab82.html",
+    "summary": "Intrinsic rewards may crowd out real gains."
+  },
+  "ch31-mooc": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 61,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/b4fb4ca08b1cf2ebf482.html",
+    "summary": "Measure improvement against the original profile."
+  },
+  "ch31-nsi": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 74,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/38cb7d65e55f19accaa1.html",
+    "summary": "One unpopular item does not make a diverse slate."
+  },
+  "ch31-profile": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 59,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/b4fb4ca08b1cf2ebf482.html",
+    "summary": "History irrelevant to this target can help with the next."
+  },
+  "ch31-prp": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 78,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/d26131cd740cdc5473a8.html",
+    "summary": "Incidental visits may not reflect stable interests."
+  },
+  "ch31-recomind": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 39,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/d676968fd30ee3d9a63b.html",
+    "summary": "The policy can exploit overestimated actions."
+  },
+  "ch31-serving": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 88,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "Returning after a timeout should not restore an obsolete goal."
+  },
+  "ch31-shpi": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 44,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/d82343824be88be6e1db.html",
+    "summary": "True termination and artificial truncation require different masks."
+  },
+  "ch31-slateq": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 22,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/d34e49b239ed3e3256a6.html",
+    "summary": "Adding a competitor shifts the selection probabilities of existing items."
+  },
+  "ch31-state": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 3,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "",
+    "summary": "Identical recent clicks can reflect different intents."
+  },
+  "ch31-support": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 7,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/32f86529e83541decf3c.html",
+    "summary": "A critic cannot recover omitted actions, and proximity does not imply behavioral support."
+  },
+  "ch31-uoep": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 56,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/49b644ec173036c1b55a.html",
+    "summary": "Mean returns can obscure changes for low-return users."
+  },
+  "ch31-wolpertinger": {
+    "chapter": 31,
+    "pdf": "/editions/en/ch31.pdf",
+    "page": 35,
+    "chapter_map": "/locales/en/knowledge/chapters/ch31.html",
+    "code": "/knowledge-map/en/code/9df10c439f18839b45d6.html",
+    "summary": "Index recall limits downstream ranking."
+  },
   "ch33-bonus": {
     "chapter": 33,
     "pdf": "/editions/en/ch33.pdf",

@@ -171,6 +171,86 @@
     "title": "本地验证记录｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 阅读依据、教学代码与学习指南",
     "description": "本地验证记录：以下数字是本次实际运行结果，默认输入均为 MOCK。它们证明执行、数值与梯度路径有效，不代表原论文实验或生产收益。没有使用真实业务数据。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本…"
   },
+  "ch31 Session推荐与层次化决策/code/README.en.md": {
+    "title": "Chapter 31 — Session-Level Reinforcement Learning and Hierarchical Decision Making｜推荐系统：工业架构与核心算法",
+    "description": "Chapter 31 — Session-Level Reinforcement Learning and Hierarchical Decision Making：Start with session boundaries (§31.1), then explore within-session control (…"
+  },
+  "ch31 Session推荐与层次化决策/code/README.md": {
+    "title": "ch31 Session级RL推荐与层次化决策 — 代码示例｜推荐系统：工业架构与核心算法｜阅读指南",
+    "description": "ch31 Session级RL推荐与层次化决策 — 代码示例：本目录按第 31 章的四个建模主题组织。先从一条访问轨迹理解状态与终止条件，再分别运行会话内策略（8 篇）、跨会话优化（4 篇）和层次化决策（6 篇）。完整映射见 paper-coverage.json，英文入口见 README.en.md。"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/bcd.md": {
+    "title": "BCD4Rec模型：行为支持下的回报分布｜推荐系统：工业架构与核心算法｜已发布 PDF 与章节学习指南",
+    "description": "BCD4Rec模型：行为支持下的回报分布：来源：Batch-Constrained Distributional Reinforcement Learning for Session-based Recommendation（garg2020batch），第 31.2.5 节。 阅读时结合本页主题与相关章节导航，按所…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/deeppage.md": {
+    "title": "DeepPage模型：页面空间关联｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "DeepPage模型：页面空间关联：来源：Deep Reinforcement Learning for Page-wise Recommendations（zhao2018deep），第 31.2.3 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/deers.md": {
+    "title": "DEERS模型：双路反馈与成对价值｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "DEERS模型：双路反馈与成对价值：来源：Recommendations with Negative Feedback via Pairwise Deep Reinforcement Learning（zhao2018recommendations），第 31.2.1 节。 阅读时结合本页主题与相关章节导航，按所引已…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/gems.md": {
+    "title": "GeMS模型：生成式列表解码｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "GeMS模型：生成式列表解码：来源：Generative Slate Recommendation with Reinforcement Learning（deffayet2023generative），第 31.2.6 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/lird.md": {
+    "title": "LIRD模型：逐位置权重生成｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "LIRD模型：逐位置权重生成：来源：Deep Reinforcement Learning for List-wise Recommendations（zhao2017deep），第 31.2.2 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/recomind.md": {
+    "title": "RecoMind模型：模拟器的多步误差｜推荐系统：工业架构与核心算法｜已发布 PDF 与章节学习指南",
+    "description": "RecoMind模型：模拟器的多步误差：来源：RecoMind: A Reinforcement Learning Framework for Optimizing In-Session User Satisfaction in Recommendation Systems（ayed2025recomind），第 3…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/slateq.md": {
+    "title": "SlateQ模型：条件选择价值分解｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "SlateQ模型：条件选择价值分解：来源：SlateQ: A Tractable Decomposition for Reinforcement Learning with Recommendation Sets（ie2019slateq），第 31.2.4 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PD…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch02_in_session/wolpertinger.md": {
+    "title": "SlateWolpertinger模型：原型动作近邻搜索｜推荐系统：工业架构与核心算法｜章节阅读与学习指南",
+    "description": "SlateWolpertinger模型：原型动作近邻搜索：来源：Scalable Deep Q-Learning for Session-Based Slate Recommendation（singha2023scalable），第 31.2.7 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch03_cross_session/dt4ier.md": {
+    "title": "DT4IER模型：双回报条件序列｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "DT4IER模型：双回报条件序列：来源：Sequential Recommendation for Optimizing Both Immediate Feedback and Long-term Retention（liu2024sequential），第 31.3.3 节。 阅读时结合本页主题与相关章节导航，按所…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch03_cross_session/hac.md": {
+    "title": "HAC模型：潜在动作与实际列表对齐｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "HAC模型：潜在动作与实际列表对齐：来源：Exploration and Regularization of the Latent Action Space in Recommendation（liu2023exploration），第 31.3.2 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch03_cross_session/shpi.md": {
+    "title": "SHPI模型：短视窗末端补偿｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 与章节学习指南",
+    "description": "SHPI模型：短视窗末端补偿：来源：Improving Long-Term Metrics in Recommendation Systems using Short-Horizon Reinforcement Learning（mazoure2021improving），第 31.3.1 节。 阅读时结合本页主题与…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch03_cross_session/uoep.md": {
+    "title": "UOEP模型：分位风险与多策略探索｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "UOEP模型：分位风险与多策略探索：来源：Reinforcing Long-Term Performance in Recommender Systems with User-Oriented Exploration Policy（zhang2024reinforcing），第 31.3.4 节。 阅读时结合本页主题…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch04_hierarchical/hifi.md": {
+    "title": "HiFI模型：曝光约束与动态乘子｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "HiFI模型：曝光约束与动态乘子：来源：HiFI: Hierarchical Fairness-aware Integrated Ranking with Constrained Reinforcement Learning（liu2024hifi），第 31.4.7 节。 阅读时结合本页主题与相关章节导航，按所引已…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch04_hierarchical/hrlrec.md": {
+    "title": "HRL-Rec模型：频道条件下的选品｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "HRL-Rec模型：频道条件下的选品：来源：Hierarchical Reinforcement Learning for Integrated Recommendation（xie2021hierarchical），第 31.4.4 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch04_hierarchical/mahrl.md": {
+    "title": "MaHRL模型：多目标抽象与内在奖励｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "MaHRL模型：多目标抽象与内在奖励：来源：MaHRL: Multi-goals Abstraction Based Deep Hierarchical Reinforcement Learning for Recommendations（zhao2020mahrl），第 31.4.3 节。 阅读时结合本页主题与相关…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch04_hierarchical/mooc.md": {
+    "title": "MOOC-HRL模型：课程画像修正｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "MOOC-HRL模型：课程画像修正：来源：Hierarchical Reinforcement Learning for Course Recommendation in MOOCs（zhang2019hierarchical），第 31.4.2 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对…"
+  },
+  "ch31 Session推荐与层次化决策/code/ch04_hierarchical/nsi.md": {
+    "title": "NSI-HRL模型：分层新颖性意图｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "NSI-HRL模型：分层新颖性意图：来源：Hierarchical Reinforcement Learning for Modeling User Novelty-Seeking Intent in Recommender Systems（li2023hierarchical），第 31.4.5 节。"
+  },
+  "ch31 Session推荐与层次化决策/code/ch04_hierarchical/prp.md": {
+    "title": "HRL-PRP模型：地点历史去噪｜推荐系统：工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
+    "description": "HRL-PRP模型：地点历史去噪：来源：Hierarchical Reinforcement Learning for Point of Interest Recommendation（xiao2024hierarchical），第 31.4.6 节。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对…"
+  },
   "ch33 探索与利用/code/README.en.md": {
     "title": "ch33 Exploration and Exploitation — Code Examples｜推荐系统：工业架构与核心算法",
     "description": "ch33 Exploration and Exploitation — Code Examples：MOCK Synthetic clicks and requests only. Run from code/ using Python 3.10+ and NumPy. Check the cited PDF…"
@@ -225,7 +305,7 @@
   },
   "knowledge/chapters/README.md": {
     "title": "章节知识地图｜推荐系统工业架构与核心算法公开文档与学习实践指南｜已发布 PDF 阅读依据、教学代码与学习指南",
-    "description": "章节知识地图：这里按发布的 27 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+    "description": "章节知识地图：这里按发布的 28 章 PDF 提供细粒度导航。每页包含章节主线、节级页码、关键问题、工程检查点和学习产出；它们不是正文转录，也不能替代 PDF。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
   },
   "knowledge/chapters/ch00.md": {
     "title": "第 0 章前言阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 阅读依据、教学代码与学习指南",
@@ -331,9 +411,13 @@
     "title": "第 30 章强化学习多任务融合阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 与章节学习指南",
     "description": "第 30 章《强化学习多任务融合》阅读地图：30.1 RL 多目标融合建模、30.2 多目标 Reward 设计、30.3 基于强化学习的多任务融合方法 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码…"
   },
+  "knowledge/chapters/ch31.md": {
+    "title": "第 31 章Session级RL推荐与层次化决策阅读地图与学习要点｜推荐系统工业架构与核心算法｜阅读指南",
+    "description": "第 31 章《Session级RL推荐与层次化决策》阅读地图：31.1 Session级交互决策建模、31.1.1 Session交互过程与决策目标、31.1.2 基于MDP的Session级决策建模 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。"
+  },
   "knowledge/chapters/ch33.md": {
     "title": "第 33 章探索与利用阅读地图与学习要点｜推荐系统工业架构与核心算法｜已发布 PDF 与章节学习指南",
-    "description": "第 33 章《探索与利用》阅读地图： 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教…"
+    "description": "第 33 章《探索与利用》阅读地图：33.1 Explore-Exploit问题、33.2 ε-Greedy、33.3 UCB 按已发布 PDF 页码定位阅读焦点，结合概念导航与学习产出核查理解，区分本书依据、代码演示和工程扩展。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工…"
   },
   "knowledge/concepts/ab-experiment.md": {
     "title": "A/B 实验｜第 3 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
@@ -730,6 +814,130 @@
   "knowledge/concepts/ch30-xmtf-monotonic-fusion.md": {
     "title": "可学习融合函数的单调性检查｜第 30 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜阅读指南",
     "description": "可学习融合函数的单调性检查：xMTF用MFC学习非线性单变量变换，并以Pairwise损失惩罚顺序违反。训练损失约束是软约束，不能表述为网络结构提供严格全域单调保证。 阅读第 30 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+  },
+  "knowledge/concepts/ch31-action.md": {
+    "title": "推荐动作粒度｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "推荐动作粒度：记录的动作必须能还原用户看到的结果。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依…"
+  },
+  "knowledge/concepts/ch31-bcd.md": {
+    "title": "行为支持下的回报分布｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "行为支持下的回报分布：门槛过高会退化为模仿。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教…"
+  },
+  "knowledge/concepts/ch31-channel.md": {
+    "title": "多频道曝光分配｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "多频道曝光分配：频道点击、物品质量和曝光公平存在不同的统计分母。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+  },
+  "knowledge/concepts/ch31-clock.md": {
+    "title": "上下层决策周期｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "上下层决策周期：高层折扣应反映实际持续时间。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教…"
+  },
+  "knowledge/concepts/ch31-deeppage.md": {
+    "title": "页面空间关联｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "页面空间关联：交换布局可能改变整体价值。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示…"
+  },
+  "knowledge/concepts/ch31-deers.md": {
+    "title": "双路反馈与成对价值｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "双路反馈与成对价值：成对差异补充单条时序差分信号。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依…"
+  },
+  "knowledge/concepts/ch31-dt4ier.md": {
+    "title": "双回报条件序列｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "双回报条件序列：两个高目标可能在日志中从未同时出现。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书…"
+  },
+  "knowledge/concepts/ch31-episode.md": {
+    "title": "会话切分与累计回报｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "会话切分与累计回报：超时会截断延迟反馈。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示…"
+  },
+  "knowledge/concepts/ch31-explore.md": {
+    "title": "策略探索与用户风险｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "策略探索与用户风险：相同幅度的参数噪声可能造成完全不同的列表换位。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF…"
+  },
+  "knowledge/concepts/ch31-feedback.md": {
+    "title": "会话反馈与状态更新｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "会话反馈与状态更新：跳过可能来自位置或疲劳，模拟器也可能把曝光偏差学成兴趣。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发…"
+  },
+  "knowledge/concepts/ch31-gems.md": {
+    "title": "生成式列表解码｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "生成式列表解码：冻结解码器限定了策略可达的组合。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
+  },
+  "knowledge/concepts/ch31-hac.md": {
+    "title": "潜在动作与实际列表对齐｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "潜在动作与实际列表对齐：离散选择可能丢失连续策略变化。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本…"
+  },
+  "knowledge/concepts/ch31-hifi.md": {
+    "title": "曝光约束与动态乘子｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "曝光约束与动态乘子：约束违背时增大代价权重。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教…"
+  },
+  "knowledge/concepts/ch31-horizon.md": {
+    "title": "跨会话价值与留存归因｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "跨会话价值与留存归因：观察窗结束时未回访的用户可能只是尚未到达回访时刻。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布…"
+  },
+  "knowledge/concepts/ch31-hrlrec.md": {
+    "title": "频道条件下的选品｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "频道条件下的选品：频道偏好不能替代物品相关性。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；…"
+  },
+  "knowledge/concepts/ch31-intent.md": {
+    "title": "多时间尺度的意图控制｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "多时间尺度的意图控制：子目标持续太久会错过兴趣转移，过短则接近单层策略。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布…"
+  },
+  "knowledge/concepts/ch31-layout.md": {
+    "title": "组合动作与展示布局｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "组合动作与展示布局：选择互斥时可以按选择概率分解，连续消费则需要额外刻画依赖。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已…"
+  },
+  "knowledge/concepts/ch31-lird.md": {
+    "title": "逐位置权重生成｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "逐位置权重生成：首位选择会改变后续可用集合。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教…"
+  },
+  "knowledge/concepts/ch31-mahrl.md": {
+    "title": "多目标抽象与内在奖励｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "多目标抽象与内在奖励：内在奖励可能挤占真实收益。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
+  },
+  "knowledge/concepts/ch31-mooc.md": {
+    "title": "课程画像修正｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "课程画像修正：筛选收益应相对原画像衡量。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示…"
+  },
+  "knowledge/concepts/ch31-nsi.md": {
+    "title": "分层新颖性意图｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "分层新颖性意图：单项冷门不等于整单多样。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示…"
+  },
+  "knowledge/concepts/ch31-profile.md": {
+    "title": "目标相关的历史筛选｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "目标相关的历史筛选：对当前目标无关的历史仍可能对下一目标有用。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页…"
+  },
+  "knowledge/concepts/ch31-prp.md": {
+    "title": "地点历史去噪｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "地点历史去噪：偶然到访不一定反映稳定兴趣。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学…"
+  },
+  "knowledge/concepts/ch31-recomind.md": {
+    "title": "模拟器的多步误差｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "模拟器的多步误差：策略会主动放大模拟器高估的动作。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依…"
+  },
+  "knowledge/concepts/ch31-serving.md": {
+    "title": "会话策略缓存生命周期｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "会话策略缓存生命周期：超时重入不应继承旧目标。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；…"
+  },
+  "knowledge/concepts/ch31-shpi.md": {
+    "title": "短视窗末端补偿｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "短视窗末端补偿：真实终止和人为截断使用不同掩码。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据…"
+  },
+  "knowledge/concepts/ch31-slateq.md": {
+    "title": "条件选择价值分解｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "条件选择价值分解：加入竞争项会改变原物品的选择概率。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书…"
+  },
+  "knowledge/concepts/ch31-state.md": {
+    "title": "部分可观测状态｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
+    "description": "部分可观测状态：同样的最近一次点击可能对应不同意图。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书…"
+  },
+  "knowledge/concepts/ch31-support.md": {
+    "title": "大动作空间的搜索与约束｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "大动作空间的搜索与约束：搜索遗漏的动作无法由后续价值网络补回；行为支持与几何邻近不是同一条件。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示例和工程扩展需分别检查输入输出、依赖条件与适用…"
+  },
+  "knowledge/concepts/ch31-uoep.md": {
+    "title": "分位风险与多策略探索｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "分位风险与多策略探索：低收益群体的改善会被总均值遮盖。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本…"
+  },
+  "knowledge/concepts/ch31-wolpertinger.md": {
+    "title": "原型动作近邻搜索｜第 31 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜章节阅读与学习指南",
+    "description": "原型动作近邻搜索：索引召回决定精排上限。 阅读第 31 章关联概念卡，按所引已发布 PDF 页码核对本书依据，并查看适用条件与工程取舍。 结合知识地图、章节 PDF 和本地工具理解适用条件与实践边界，书中论断以已发布 PDF 原页为准。 阅读时结合本页主题与相关章节导航，按所引已发布 PDF 页码核对本书依据；教学示…"
   },
   "knowledge/concepts/ch33-bonus.md": {
     "title": "探索加分的尺度｜第 33 章概念解析与 PDF 阅读依据 · 推荐系统工业实践｜已发布 PDF 与章节学习指南",
@@ -1735,6 +1943,10 @@
     "title": "Reinforcement Learning for Multi-Task Fusion | Recommender Systems English Guide",
     "description": "Read the English chapter reading map for Reinforcement Learning for Multi-Task Fusion, with PDF references, decision questions, and separate engineering…"
   },
+  "locales/en/knowledge/chapters/ch31.md": {
+    "title": "Session-Level Reinforcement Learning and Hierarchical Decision Making | Recommender Systems English Guide",
+    "description": "Read the English chapter reading map for Session-Level Reinforcement Learning and Hierarchical Decision Making, with PDF references, decision questions, and…"
+  },
   "locales/en/knowledge/chapters/ch33.md": {
     "title": "Exploration and Exploitation | Recommender Systems English Guide",
     "description": "Read the English chapter reading map for Exploration and Exploitation, with PDF references, decision questions, and separate engineering guidance. Check the…"
@@ -2134,6 +2346,130 @@
   "locales/en/knowledge/concepts/ch30-xmtf-monotonic-fusion.md": {
     "title": "Checking Monotonicity in Learnable Fusion Functions | Recommender Systems English Guide",
     "description": "Checking Monotonicity in Learnable Fusion Functions: At fixed user state, constrain personalized transformations of each task prediction to preserve ordering…"
+  },
+  "locales/en/knowledge/concepts/ch31-action.md": {
+    "title": "Action granularity | Recommender Systems English Guide",
+    "description": "Action granularity: An action can specify an item, an ordered slate or an entire page layout. - Compare scores, delivery and visible impressions slot by slot."
+  },
+  "locales/en/knowledge/concepts/ch31-bcd.md": {
+    "title": "Return distributions under behavior support | Recommender Systems English Guide",
+    "description": "Return distributions under behavior support: Filter actions by behavior probability before comparing their return distributions. - Sweep the relative cutoff…"
+  },
+  "locales/en/knowledge/concepts/ch31-channel.md": {
+    "title": "Exposure allocation across channels | Recommender Systems English Guide",
+    "description": "Exposure allocation across channels: Separate allocation across channels from selection within each channel, with distinct feedback and constraints. - Replay…"
+  },
+  "locales/en/knowledge/concepts/ch31-clock.md": {
+    "title": "Decision intervals across levels | Recommender Systems English Guide",
+    "description": "Decision intervals across levels: A high-level action governs several low-level steps. - Recompute the final segment reward after early exit. Check the cited…"
+  },
+  "locales/en/knowledge/concepts/ch31-deeppage.md": {
+    "title": "Spatial dependencies on a page | Recommender Systems English Guide",
+    "description": "Spatial dependencies on a page: A 2D convolution pools neighboring cells while the policy generates a page representation. - Hold the items fixed and swap rows…"
+  },
+  "locales/en/knowledge/concepts/ch31-deers.md": {
+    "title": "Dual feedback streams and pairwise values | Recommender Systems English Guide",
+    "description": "Dual feedback streams and pairwise values: Encode positive and negative histories separately and compare competing items within a category. - Check that a skip…"
+  },
+  "locales/en/knowledge/concepts/ch31-dt4ier.md": {
+    "title": "Sequence modeling with two return targets | Recommender Systems English Guide",
+    "description": "Sequence modeling with two return targets: Condition the next action on both immediate feedback and retention targets. - Sweep the two targets for a fixed…"
+  },
+  "locales/en/knowledge/concepts/ch31-episode.md": {
+    "title": "Session boundaries and cumulative return | Recommender Systems English Guide",
+    "description": "Session boundaries and cumulative return: Session boundaries determine which requests share a return. - Compare trajectory lengths under app lifecycle and…"
+  },
+  "locales/en/knowledge/concepts/ch31-explore.md": {
+    "title": "Exploration and user risk | Recommender Systems English Guide",
+    "description": "Exploration and user risk: Choose which actions to perturb and which users bear the cost. - Compare reorder rates and lower-tail returns by historical return…"
+  },
+  "locales/en/knowledge/concepts/ch31-feedback.md": {
+    "title": "Session feedback and state updates | Recommender Systems English Guide",
+    "description": "Session feedback and state updates: Update observable state after impressions while separating preference shifts from noise. - Compare skip and exit rates by…"
+  },
+  "locales/en/knowledge/concepts/ch31-gems.md": {
+    "title": "Generative slate decoding | Recommender Systems English Guide",
+    "description": "Generative slate decoding: Pretrain a variational model on impressions and clicks, then optimize in latent space. - Measure reconstruction accuracy separately…"
+  },
+  "locales/en/knowledge/concepts/ch31-hac.md": {
+    "title": "Aligning latent actions with delivered slates | Recommender Systems English Guide",
+    "description": "Aligning latent actions with delivered slates: A shared critic evaluates hyper-actions and inverse mappings of actual slates. - Perturb each representation…"
+  },
+  "locales/en/knowledge/concepts/ch31-hifi.md": {
+    "title": "Exposure constraints and adaptive multipliers | Recommender Systems English Guide",
+    "description": "Exposure constraints and adaptive multipliers: The channel policy adjusts advantages for costs while the item policy optimizes clicks. - Tighten budgets and…"
+  },
+  "locales/en/knowledge/concepts/ch31-horizon.md": {
+    "title": "Cross-session value and retention attribution | Recommender Systems English Guide",
+    "description": "Cross-session value and retention attribution: Estimate future visit value by distinguishing session end from lifetime termination. - Recompute retention on…"
+  },
+  "locales/en/knowledge/concepts/ch31-hrlrec.md": {
+    "title": "Channel-conditioned selection | Recommender Systems English Guide",
+    "description": "Channel-conditioned selection: Choose a source before balancing relevance and diversity among available items. - Fix the channel sequence and measure…"
+  },
+  "locales/en/knowledge/concepts/ch31-intent.md": {
+    "title": "Intent control across time scales | Recommender Systems English Guide",
+    "description": "Intent control across time scales: A slow policy selects a goal and a fast policy uses immediate feedback to pursue it. - Fix the low-level policy and vary the…"
+  },
+  "locales/en/knowledge/concepts/ch31-layout.md": {
+    "title": "Combinatorial actions and display layout | Recommender Systems English Guide",
+    "description": "Combinatorial actions and display layout: Value feasible combinations of items, order and positions jointly. - Swap the first and last slots and measure click…"
+  },
+  "locales/en/knowledge/concepts/ch31-lird.md": {
+    "title": "Position-specific weight generation | Recommender Systems English Guide",
+    "description": "Position-specific weight generation: The policy emits vectors that retrieve unused items in sequence. - Give two slots the same top item and See details."
+  },
+  "locales/en/knowledge/concepts/ch31-mahrl.md": {
+    "title": "Multiple goals and intrinsic rewards | Recommender Systems English Guide",
+    "description": "Multiple goals and intrinsic rewards: The upper policy proposes goals and the lower policy learns from goal matching and external feedback. - Replay goal…"
+  },
+  "locales/en/knowledge/concepts/ch31-mooc.md": {
+    "title": "Course profile revision | Recommender Systems English Guide",
+    "description": "Course profile revision: Decide whether to revise the history before retaining or dropping individual courses. - Compare target course log likelihood before…"
+  },
+  "locales/en/knowledge/concepts/ch31-nsi.md": {
+    "title": "Hierarchical novelty intent | Recommender Systems English Guide",
+    "description": "Hierarchical novelty intent: Session-level exploration guides interaction-level novelty choices. - Report mean rating, intra-list distance and local novelty…"
+  },
+  "locales/en/knowledge/concepts/ch31-profile.md": {
+    "title": "Target-dependent history filtering | Recommender Systems English Guide",
+    "description": "Target-dependent history filtering: Decide whether to revise the profile and which events should inform prediction. - Compare mistaken removals and prediction…"
+  },
+  "locales/en/knowledge/concepts/ch31-prp.md": {
+    "title": "Denoising location histories | Recommender Systems English Guide",
+    "description": "Denoising location histories: Revise visits conditioned on the target location before pooling preferences. - Inject out-of-town visits and compare masks and…"
+  },
+  "locales/en/knowledge/concepts/ch31-recomind.md": {
+    "title": "Multi-step simulator errors | Recommender Systems English Guide",
+    "description": "Multi-step simulator errors: Train a critic on interactions rolled out by a feedback simulator. - Compare exit rates and reward errors by rollout depth against…"
+  },
+  "locales/en/knowledge/concepts/ch31-serving.md": {
+    "title": "Session policy cache lifecycle | Recommender Systems English Guide",
+    "description": "Session policy cache lifecycle: Scope high-level decisions by user, session and policy version. - Replay out-of-order requests and version changes to verify…"
+  },
+  "locales/en/knowledge/concepts/ch31-shpi.md": {
+    "title": "Continuation values at short horizons | Recommender Systems English Guide",
+    "description": "Continuation values at short horizons: Bootstrap from a reference policy at truncation. - Fix the prefix and compare action rankings with and without the tail…"
+  },
+  "locales/en/knowledge/concepts/ch31-slateq.md": {
+    "title": "Value decomposition under conditional choice | Recommender Systems English Guide",
+    "description": "Value decomposition under conditional choice: Weight long-term item values by choice probabilities. - Enumerate small slates and include no choice in the…"
+  },
+  "locales/en/knowledge/concepts/ch31-state.md": {
+    "title": "Partially observable state | Recommender Systems English Guide",
+    "description": "Partially observable state: Use pre-decision history to approximate hidden interests. - Rebuild features without future events and check prediction drift."
+  },
+  "locales/en/knowledge/concepts/ch31-support.md": {
+    "title": "Search and constraints in large action spaces | Recommender Systems English Guide",
+    "description": "Search and constraints in large action spaces: Restrict candidates before scoring or map latent vectors to slates. - Enumerate optimal small-pool slates and…"
+  },
+  "locales/en/knowledge/concepts/ch31-uoep.md": {
+    "title": "Quantile risk and policy ensembles | Recommender Systems English Guide",
+    "description": "Quantile risk and policy ensembles: Policies target different return quantiles while a shared value model selects actions. - Track selection rates and…"
+  },
+  "locales/en/knowledge/concepts/ch31-wolpertinger.md": {
+    "title": "Nearest neighbors of prototype actions | Recommender Systems English Guide",
+    "description": "Nearest neighbors of prototype actions: Retrieve neighbors of a continuous prototype and construct slates using choice probabilities and values. - Compare the…"
   },
   "locales/en/knowledge/concepts/ch33-bonus.md": {
     "title": "Scaling exploration bonuses | Recommender Systems English Guide",

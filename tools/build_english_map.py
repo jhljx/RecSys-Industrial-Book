@@ -12,6 +12,7 @@ import re
 from urllib.parse import quote
 
 from build_knowledge_map import build, frontmatter, section
+from reading_checkpoints import checkpoints, check_pair
 from build_english_evidence import concept_evidence, paper_evidence
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,6 +41,7 @@ def dataset(root: Path = ROOT) -> dict:
         edition = editions[n]
         chapter.update(title=edition['title'], sourcePdf=chapter['pdf'], translated=False)
         key = f'knowledge/chapters/ch{n:02d}.md'
+        source_rows = chapter['sections']
         chapter['sections'] = []
         if key not in registry:
             chapter['map'] = './untranslated.html?source=' + quote(key, safe='')
@@ -50,10 +52,8 @@ def dataset(root: Path = ROOT) -> dict:
         text = (root / registry[key]['path']).read_text()
         chapter.update(map='../../' + registry[key]['path'], translated=True)
         chapter['pdf'] = '../../' + quote(edition['pdf'], safe='/')
-        for line in text.splitlines():
-            cells = [s.strip() for s in line.strip('| ').split('|')]
-            if line.startswith('| ') and len(cells) == 5 and re.search(r'\d', cells[1]):
-                chapter['sections'].append(dict(section=cells[0], pages=cells[1], question=cells[3], check=cells[4]))
+        chapter['sections'] = checkpoints(text, n, english=True)
+        check_pair(n, source_rows, chapter['sections'])
     headings = {'definition': ('Definition',), 'summary': ('Core judgment', 'Key judgment'),
                 'check': ('Engineering checks',), 'source': ('Book evidence',),
                 'tradeoffs': ('Applicability and tradeoffs', 'Applicability and trade-offs'),

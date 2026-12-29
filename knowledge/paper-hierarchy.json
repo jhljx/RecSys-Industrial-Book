@@ -456,6 +456,66 @@
           "ch33-two-stage-ips"
         ]
       }
+    ],
+    "31": [
+      {
+        "concept": "ch31-feedback",
+        "papers": [
+          "ch31-deers-method",
+          "ch31-recomind-method"
+        ]
+      },
+      {
+        "concept": "ch31-layout",
+        "papers": [
+          "ch31-lird-method",
+          "ch31-deeppage-method",
+          "ch31-slateq-method"
+        ]
+      },
+      {
+        "concept": "ch31-support",
+        "papers": [
+          "ch31-bcd-method",
+          "ch31-gems-method",
+          "ch31-wolpertinger-method"
+        ]
+      },
+      {
+        "concept": "ch31-horizon",
+        "papers": [
+          "ch31-shpi-method",
+          "ch31-dt4ier-method"
+        ]
+      },
+      {
+        "concept": "ch31-explore",
+        "papers": [
+          "ch31-hac-method",
+          "ch31-uoep-method"
+        ]
+      },
+      {
+        "concept": "ch31-profile",
+        "papers": [
+          "ch31-mooc-method",
+          "ch31-prp-method"
+        ]
+      },
+      {
+        "concept": "ch31-intent",
+        "papers": [
+          "ch31-mahrl-method",
+          "ch31-nsi-method"
+        ]
+      },
+      {
+        "concept": "ch31-channel",
+        "papers": [
+          "ch31-hrlrec-method",
+          "ch31-hifi-method"
+        ]
+      }
     ]
   }
 }

@@ -1139,6 +1139,7 @@
           25,
           28,
           30,
+          31,
           33
         ],
         "concepts": [
@@ -1224,9 +1225,40 @@
           "ch33-bonus",
           "ch33-horizon",
           "ch33-budget",
-          "ch33-logging"
+          "ch33-logging",
+          "ch31-feedback",
+          "ch31-layout",
+          "ch31-support",
+          "ch31-horizon",
+          "ch31-explore",
+          "ch31-profile",
+          "ch31-intent",
+          "ch31-channel",
+          "ch31-episode",
+          "ch31-state",
+          "ch31-action",
+          "ch31-deers",
+          "ch31-lird",
+          "ch31-deeppage",
+          "ch31-slateq",
+          "ch31-bcd",
+          "ch31-gems",
+          "ch31-wolpertinger",
+          "ch31-recomind",
+          "ch31-shpi",
+          "ch31-hac",
+          "ch31-dt4ier",
+          "ch31-uoep",
+          "ch31-clock",
+          "ch31-mooc",
+          "ch31-mahrl",
+          "ch31-hrlrec",
+          "ch31-nsi",
+          "ch31-prp",
+          "ch31-hifi",
+          "ch31-serving"
         ],
-        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21); English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8).",
+        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21); English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8). English preview: ch31.pdf, PDF pages 1–93 (trajectories and actions 1–7, session policies 7–44, retention 44–59, hierarchical policies 59–88, practice and summary 88–93).",
         "deliverable": "A runnable end-to-end design, two failure paths, and a retrospective. Add method-selection evidence and a method-location index for all 35 Chapter 30 cards. Cover at least one fusion policy and one training or cascade extension, with transfer checks for reward maturity, false termination, value bias, and action collapse.; Budget drill",
         "acceptance": [
           "A third party can reproduce the work from its documentation",
@@ -1235,17 +1267,19 @@
           "Include all Chapter 30 macro and mechanism concepts, reuse the original capstone evidence chain, and cite PDF reading pages accurately.",
           "Distinguish training improvements, fusion decisions, primary–auxiliary constraints, Pareto selection, and cascade cooperation; establish a strong non-RL baseline and falsifiable acceptance criteria for the chosen approach.",
           "Include reward windows, behavioral support, candidate and parameter versions, serving budgets, failure fallback, and rollback in the transfer design; training convergence cannot replace actual business gains.",
-          "Trace admission through budget debit."
+          "Trace admission through budget debit.",
+          "Submit a session design covering cache invalidation, policy rollback and retention windows."
         ],
         "questions": [
           "Which single assumption creates the greatest system risk?",
           "If QPS doubles, what fails first, and what evidence supports that prediction?",
           "After changing business settings, which Chapter 30 action-interface or feedback-window assumption fails first?",
           "If the final-sample rate becomes abnormal or critic value rankings are distorted, how can serving be protected and the credibility of policy promotion assessed?",
-          "How does the baseline resume when the budget runs out?"
+          "How does the baseline resume when the budget runs out?",
+          "How can we verify that a goal does not leak into the next visit?"
         ]
       },
-      "source_unit_sha256": "05e352eb84cdc95f54b3ae748a142137a7e6fe3007058370c772117f4040fccb"
+      "source_unit_sha256": "45577de2d4e775bbba11012b57325e4f26035a93b09839cc3fc83e635441a2c3"
     },
     {
       "course": "graduate",
@@ -1256,6 +1290,7 @@
         "chapters": [
           28,
           30,
+          31,
           33
         ],
         "concepts": [
@@ -1311,9 +1346,40 @@
           "ch33-bonus",
           "ch33-horizon",
           "ch33-budget",
-          "ch33-logging"
+          "ch33-logging",
+          "ch31-feedback",
+          "ch31-layout",
+          "ch31-support",
+          "ch31-horizon",
+          "ch31-explore",
+          "ch31-profile",
+          "ch31-intent",
+          "ch31-channel",
+          "ch31-episode",
+          "ch31-state",
+          "ch31-action",
+          "ch31-deers",
+          "ch31-lird",
+          "ch31-deeppage",
+          "ch31-slateq",
+          "ch31-bcd",
+          "ch31-gems",
+          "ch31-wolpertinger",
+          "ch31-recomind",
+          "ch31-shpi",
+          "ch31-hac",
+          "ch31-dt4ier",
+          "ch31-uoep",
+          "ch31-clock",
+          "ch31-mooc",
+          "ch31-mahrl",
+          "ch31-hrlrec",
+          "ch31-nsi",
+          "ch31-prp",
+          "ch31-hifi",
+          "ch31-serving"
         ],
-        "reading": "Readings: ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8).",
+        "reading": "Readings: ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8). English preview: ch31.pdf, PDF pages 1–93 (trajectories and actions 1–7, session policies 7–44, retention 44–59, hierarchical policies 59–88, practice and summary 88–93).",
         "deliverable": "Define an MDP, non-RL baselines, and safety evaluation. Include a falsifiable-hypothesis matrix for all 35 Chapter 30 cards and equal-budget ablations of ten methods, covering reward windows, primary–auxiliary constraints, Pareto-theory limits, group-relative policies, and cascade replay; design transfer and failure experiments.; Off-policy evaluation",
         "acceptance": [
           "Define states, actions, rewards, termination, and the behavior policy",
@@ -1327,7 +1393,8 @@
           "Ablate GRADE group-relative advantages, reference constraints, concentration, and three reward types; report near-zero group variance, density ratios, and bias relative to actual metrics.",
           "Ablate UNEX-RL CIC, SG, and CQR separately; test candidate recoverability, forward consistency, and preference limits of conditional reward transformations.",
           "Inject false termination, value-ranking errors, and action collapse; report cohort confidence intervals, capacity assumptions, stopping conditions, and rollback.",
-          "Report effective sample size and errors for IPS and SNIPS."
+          "Report effective sample size and errors for IPS and SNIPS.",
+          "Compare slate value errors in single- and multiple-choice settings and design a termination-mask ablation."
         ],
         "questions": [
           "Why must the problem be a sequential decision?",
@@ -1339,10 +1406,11 @@
           "Why do neither PAPERec gradient stationarity nor Pantheon local optima under positive weights prove online improvements in all objectives?",
           "Is comparison of rewards within the same request in GRADE sufficient to support claims about long-term session returns?",
           "Which distinct problems do CIC forward reconstruction and SG gradient stopping address, and can CQR alter cross-cohort value tradeoffs?",
-          "Can we estimate value without support?"
+          "Can we estimate value without support?",
+          "What assumptions distinguish short-horizon bootstrapping from conditioning on two returns?"
         ]
       },
-      "source_unit_sha256": "c46f02314a1ac6b76fc6fc709850ddf096d2322d7db55eb9db6625b5391fd731"
+      "source_unit_sha256": "cad93cb4086edc4ad0304fed905b57d01e4184a74d82c4d0548aeda9e89b7dff"
     },
     {
       "course": "graduate",
@@ -1377,6 +1445,7 @@
           25,
           28,
           30,
+          31,
           33
         ],
         "concepts": [
@@ -1462,9 +1531,40 @@
           "ch33-bonus",
           "ch33-horizon",
           "ch33-budget",
-          "ch33-logging"
+          "ch33-logging",
+          "ch31-feedback",
+          "ch31-layout",
+          "ch31-support",
+          "ch31-horizon",
+          "ch31-explore",
+          "ch31-profile",
+          "ch31-intent",
+          "ch31-channel",
+          "ch31-episode",
+          "ch31-state",
+          "ch31-action",
+          "ch31-deers",
+          "ch31-lird",
+          "ch31-deeppage",
+          "ch31-slateq",
+          "ch31-bcd",
+          "ch31-gems",
+          "ch31-wolpertinger",
+          "ch31-recomind",
+          "ch31-shpi",
+          "ch31-hac",
+          "ch31-dt4ier",
+          "ch31-uoep",
+          "ch31-clock",
+          "ch31-mooc",
+          "ch31-mahrl",
+          "ch31-hrlrec",
+          "ch31-nsi",
+          "ch31-prp",
+          "ch31-hifi",
+          "ch31-serving"
         ],
-        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21); English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8).",
+        "reading": "ch00 English PDF pages 1–2; ch01 English PDF pages 1–10; ch02 English PDF pages 1–15; ch03 English PDF pages 1–8; ch04 English PDF pages 1–12; ch05 English PDF pages 1–16; ch06 English PDF pages 1–18; ch07 English PDF pages 1–19; ch08 English PDF pages 1–21; ch09 English PDF pages 1–27; ch10 English PDF pages 1–99; ch11 English PDF pages 1–40; ch12 English PDF pages 1–51; ch15 English PDF pages 1–30; ch16 English PDF pages 1–69; ch17 English PDF pages 1–16; ch18 English PDF pages 1–42; ch19 English PDF pages 1–11; ch20 English PDF pages 1–67; ch21 English PDF pages 1–122; ch22 English PDF pages 1–30; ch23 English PDF pages 1–35; ch24 English PDF pages 1–16; ch25 English PDF pages 1–26; ch28 English PDF pages 1–11 (reread according to evidence gaps; prioritize task relationships, scenario adaptation and gradient conflicts in Chapter 21); English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8). English preview: ch31.pdf, PDF pages 1–93 (trajectories and actions 1–7, session policies 7–44, retention 44–59, hierarchical policies 59–88, practice and summary 88–93).",
         "deliverable": "A paper-style report, reproducible experiment package, failure cases, and deployment boundaries. Add method-selection evidence and a method-location index for all 35 Chapter 30 cards. Cover at least one fusion policy and one training or cascade extension, with transfer checks for reward maturity, false termination, value bias, and action collapse.; Two-stage gradient ablation",
         "acceptance": [
           "A third party can reproduce the results, and conclusions include confidence intervals",
@@ -1473,17 +1573,19 @@
           "Include all Chapter 30 macro and mechanism concepts, reuse the original capstone evidence chain, and cite PDF reading pages accurately.",
           "Distinguish training improvements, fusion decisions, primary–auxiliary constraints, Pareto selection, and cascade cooperation; establish a strong non-RL baseline and falsifiable acceptance criteria for the chosen approach.",
           "Include reward windows, behavioral support, candidate and parameter versions, serving budgets, failure fallback, and rollback in the transfer design; training convergence cannot replace actual business gains.",
-          "Vary the draw count and compare gradient variance with ranking frozen."
+          "Vary the draw count and compare gradient variance with ranking frozen.",
+          "Submit a session design covering cache invalidation, policy rollback and retention windows."
         ],
         "questions": [
           "Which conclusion is most sensitive to distribution shifts?",
           "How do failed results change the original hypothesis?",
           "After changing business settings, which Chapter 30 action-interface or feedback-window assumption fails first?",
           "If the final-sample rate becomes abnormal or critic value rankings are distorted, how can serving be protected and the credibility of policy promotion assessed?",
-          "How do rivals change display probabilities?"
+          "How do rivals change display probabilities?",
+          "How can we verify that a goal does not leak into the next visit?"
         ]
       },
-      "source_unit_sha256": "6e00a35233fd285988f82b91c7827eac337ce77126853b00b6bfc85ef9522664"
+      "source_unit_sha256": "ab7a198291c264451e39f36309cbef8dd9e476f542e8066b500baed866db296d"
     },
     {
       "course": "new-engineer",
@@ -1496,6 +1598,7 @@
           23,
           28,
           30,
+          31,
           33
         ],
         "concepts": [
@@ -1563,9 +1666,40 @@
           "ch33-bonus",
           "ch33-horizon",
           "ch33-budget",
-          "ch33-logging"
+          "ch33-logging",
+          "ch31-feedback",
+          "ch31-layout",
+          "ch31-support",
+          "ch31-horizon",
+          "ch31-explore",
+          "ch31-profile",
+          "ch31-intent",
+          "ch31-channel",
+          "ch31-episode",
+          "ch31-state",
+          "ch31-action",
+          "ch31-deers",
+          "ch31-lird",
+          "ch31-deeppage",
+          "ch31-slateq",
+          "ch31-bcd",
+          "ch31-gems",
+          "ch31-wolpertinger",
+          "ch31-recomind",
+          "ch31-shpi",
+          "ch31-hac",
+          "ch31-dt4ier",
+          "ch31-uoep",
+          "ch31-clock",
+          "ch31-mooc",
+          "ch31-mahrl",
+          "ch31-hrlrec",
+          "ch31-nsi",
+          "ch31-prp",
+          "ch31-hifi",
+          "ch31-serving"
         ],
-        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; ch22 English PDF 1–30 (Chinese PDF 1–38).; English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8).",
+        "reading": "Readings: ch23 English PDF 1–35 (thresholds 1–9, Weighted LR 9–13, bins 13–17, methods 17–32); Chinese PDF 1–48; ch28 English PDF 1–11 (applications 2–9, discussion and challenges 9–11); Chinese PDF 1–18; ch22 English PDF 1–30 (Chinese PDF 1–38).; English preview: `ch30.pdf`, PDF pages 1–41 (Chapter 30); modeling: PDF pages 1–4 (Section 30.1); rewards: PDF pages 4–6 (Section 30.2); five fusion methods: PDF pages 7–23 (Section 30.3); Pareto optimization: PDF pages 23–30 (Section 30.4); SMORL and GRADE: PDF pages 30–36 (Section 30.5); cascade cooperation: PDF pages 36–38 (Section 30.6); industrial practice: PDF pages 39–40 (Section 30.7); summary: PDF pages 40 (Section 30.8); references: PDF pages 40–41 (Section 30.9). English preview: ch33.pdf, PDF pages 1–10 (Sections 33.1–33.8). English preview: ch31.pdf, PDF pages 1–93 (trajectories and actions 1–7, session policies 7–44, retention 44–59, hierarchical policies 59–88, practice and summary 88–93).",
         "deliverable": "Design watch-time labels and a safe-exploration decision table. For Chapter 30, include an intervention-location and check matrix for all 35 concept cards, an interface comparison of ten methods, a validation plan for fixed fusion, supervised dynamic fusion, and RL, and designs for handling false termination and action collapse.; Exploration log schema",
         "acceptance": [
           "Handle long-tail distributions, calibration, and outliers",
@@ -1576,7 +1710,8 @@
           "Explain GRADE pretraining, within-group advantages, Dirichlet concentration, and composite rewards; check near-zero group variance and prior-reward bias.",
           "After changing upstream actions, verify UNEX-RL downstream observation reconstruction; distinguish CIC forward execution from SG backward control.",
           "Check join completeness, final-sample rates, critic rankings, and cohort actions; specify versions, timeouts, overload fallback, and rollback conditions.",
-          "Verify action probabilities and mature labels."
+          "Verify action probabilities and mature labels.",
+          "Replay a skip and an exit, marking state updates, actions, rewards and cache cleanup."
         ],
         "questions": [
           "Why is ordinary regression insufficient for watch-time labels?",
@@ -1586,10 +1721,11 @@
           "How do xMTF’s low-dimensional outer layer and high-dimensional inner layer divide responsibilities, and what can a soft monotonicity loss guarantee?",
           "Which problems suit primary–auxiliary constraints, Pareto selection, and GRADE’s within-group comparison respectively?",
           "How can join failures propagate through the critic and actor into action drift, and why can UNEX-RL not reuse historical downstream observations?",
-          "Why does branch probability differ from display probability?"
+          "Why does branch probability differ from display probability?",
+          "How does a skip affect the next request, and what persists after exit?"
         ]
       },
-      "source_unit_sha256": "53e297eb2c131d600326c6fe4164d74f138770e102400391efdf551ac7d3588c"
+      "source_unit_sha256": "a4a08b485af5dc8779510ed6663225e5a0bb8cf9295500c432eba6edcaff3750"
     }
   ]
 }

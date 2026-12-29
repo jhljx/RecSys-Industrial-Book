@@ -2,60 +2,64 @@
   "version": 1,
   "chapters": {
     "12": {
-      "pdf_sha256": "7bdda76121decd8c1afe5800f9e5642d62dabe6b855f8d20d3b9188e857248c6",
-      "source_pdf_sha256": "fcad2556ab150232ff6575853b1e3984676a008aa670fc5ae0c149b197a7f9b9"
+      "pdf_sha256": "6cab6d7d8d73a1a4b0e3b9aaec66e4a1ccd7172120044dc61a3098383c9a3dfa",
+      "source_pdf_sha256": "3f93cc4c443f933709632e934d7a6278fc4e954194d8bd13b0a86fc1453b1aeb"
     },
     "7": {
-      "pdf_sha256": "1c22fdfe18e0f9937b28c50ef051572b7596c2c3ca84f858b21e05e5f3b41234",
-      "source_pdf_sha256": "51a6eee6ffdc318cbeefca2b01f73945704540faeb335f69ab18d345ec8abac6"
+      "pdf_sha256": "364cdbf88be509052cdbed95813e600bf5c54b8a65f013645902b7951c9c855b",
+      "source_pdf_sha256": "13deef2789416a11f8a1c290370bc2059fe0faf8deee2e602d2fd30a64ce536e"
     },
     "9": {
-      "pdf_sha256": "27d2b6fa10f2b40b0dcf6e1c02cbbfe5c65a4952e6e4bcdc9dca744296b3b2a8",
-      "source_pdf_sha256": "9c14b7847db7ea514df60a6ecac12d708c3206d47041cc75a1712c5ec0fbcad8"
+      "pdf_sha256": "605b91d45db123a2b522978b1e3c98413ca6be57a127f270781f20ebd4053069",
+      "source_pdf_sha256": "d9e40627478f28fcb54305933f567ae0f2abe8000962651ee2617e6410a15126"
     },
     "10": {
-      "pdf_sha256": "a966d0b635b14aba636236111195f0cbbb92fec639010eb84df01a906507532d",
-      "source_pdf_sha256": "7f78192365ff29b5734fb4f722d246d4a1fc8489400774ec26e7566db005dd37"
+      "pdf_sha256": "f0fa35c9781f5c190a9b440da366d622325aaf2db837a5a35a9763ef7b40dc65",
+      "source_pdf_sha256": "8454d4977abf5cb7619248389029797d063086e6f31cc0832330e86f11fe61fe"
     },
     "11": {
-      "pdf_sha256": "3165e15c6aefee11150326df0a2c2f5188f9cc455016af66c97847d9f3ff41a3",
-      "source_pdf_sha256": "2431cdc5a619c451f5f1f8ca5b156a9061ce9e34128783ae193773bda10c0a9e"
+      "pdf_sha256": "0ba04aa4de195011a0232872c4084154c64256fb068a314ec1b49cf647a55454",
+      "source_pdf_sha256": "63790f32ddb253f0751b7d9cb8d49587c06d7eb0366b437e84c8d89ee631765a"
     },
     "15": {
-      "pdf_sha256": "78ad7e9be2ed30d7dfb45974400cab17f532a14f684a2b61718684517f6387c4",
-      "source_pdf_sha256": "7d9bdf9327b3ef47fec57d813f6ce8416a900469de4fb5d253b04ddf60cb8c4a"
+      "pdf_sha256": "b9eeabefaae26e8156f8b85a0c6f9f9fb06237053beec954c36dd8eb59f3154f",
+      "source_pdf_sha256": "57cb54282edf43b673fb41c18abac78c322cc5915fd412c91e4e57fa171c174b"
     },
     "23": {
-      "pdf_sha256": "a8c92f7e7ebe1bae32086f6fad0318f235e811d77e167e81baf4a6493367b216",
-      "source_pdf_sha256": "d02a7eb1992744c77999d8b6bd647ae9e76a905a139798bfe57c270abc4cdeaa"
+      "pdf_sha256": "6eab5bffe36782ce0004c6769cc4f78920cfdefb3a9f88bf1d3bbe7ab60c9252",
+      "source_pdf_sha256": "64bce0e94edd7ff1cf8219ebf74e3e90bccf9846022933607932a14d44504f9d"
     },
     "20": {
-      "pdf_sha256": "e81155d25d008f1f34c3c2b3f02267c35b6d1087d36aa374c0f97334b3bddcc7",
-      "source_pdf_sha256": "31982251f893e0a4250820647eb2cf8a550fbedb97b6db2b1adde8009c6f164f"
+      "pdf_sha256": "24cfa3b5957fab5910f6303ba3e10419a9f5951779a41277cb3b6253ff3a070d",
+      "source_pdf_sha256": "83dac9367daaacc0583e5eab5fc4b1a66d5b91bc24acd0e2a30184ae8bd59504"
     },
     "24": {
-      "pdf_sha256": "f0469bd1c1b773c8bb578b2b543f4e5675e066fa3144981cbfabbf0e129218a4",
-      "source_pdf_sha256": "29c5654dda162d5aa571282c1438260b0ff13bd6519e62fe1a8b99c1f21fb5cf"
+      "pdf_sha256": "b375a7be96530af1789f7353ca87d897668b75fb189621263999166431083d6c",
+      "source_pdf_sha256": "0b120dd209a9178606005724ba6a4c32287bfe7b59da7dc02e230323b522ebc5"
     },
     "25": {
-      "pdf_sha256": "44df01a70e5c4d04816460549c85829ffc6cbaee07c0ac449973cd4b6eb2f9b4",
-      "source_pdf_sha256": "d95b80cec2b4dbe159fbe57d4024a8cf18b70acad687f776c605365b87ce85c5"
+      "pdf_sha256": "0a2c88e9dc05ae457577924e4ca12c40d30545b19c189ef839bb7fb95dc4e559",
+      "source_pdf_sha256": "c795d80b7cceb15fc9c8239595654b4e6c3ac660fbb8ebf6cab1dc1dff8c8a57"
     },
     "22": {
-      "pdf_sha256": "c9a2b42bdde9e294065ca696c2f9e465f11bcc58262f5e1250a2a1ea4ed6fff9",
-      "source_pdf_sha256": "f7b219695290e92395adc9334d6a09365725c85ed323a17006cff039b146b018"
+      "pdf_sha256": "11849d31a9195a6f81bf1a69ad4d65d9fb49a031e545bcf84b9e43eb7e7f867a",
+      "source_pdf_sha256": "adf7d3745c4cfdecafddbd8f3077f5d1ce406454762a3da530401ad8bdf930e7"
     },
     "21": {
-      "pdf_sha256": "ec634f18cea5f9588d6a56a48d0c00845f02736249204c0f322620cbc246e2f9",
-      "source_pdf_sha256": "989229f9e8217f368f3aa80dac2be1b5f7e2053995cef9332b98c29e9d4eecb6"
+      "pdf_sha256": "8273577d21c6972b97b940e37dfae2972bb09d9a9681b891c5eb7c724b7576b9",
+      "source_pdf_sha256": "e8086eadf29576b56405c1af916785f2c9710be4ec5c56cfea9395e2b3fe84d7"
     },
     "30": {
-      "pdf_sha256": "ac31463f609ce6629bd0ddce2f6da0734618e2f0168ff0f9d3cec7b965317cac",
-      "source_pdf_sha256": "40f109a74dfe5aa5005bf4192fe79e08eed103583c09528f7f0acec3eb5fcdaa"
+      "pdf_sha256": "24e6445e269e6955c7e866ca6478f73ebd7343f55900ef29633938723031f922",
+      "source_pdf_sha256": "738257ac745f3640db158c3f1f3edd22cb22cfba7b633b8be05efd587dd993eb"
     },
     "33": {
-      "pdf_sha256": "cd00a0faa5cf6a6e8c46ea1c2fe488cd4416cefbd505e9cd3a891bd2371234dd",
-      "source_pdf_sha256": "a78a7b94ca7eb8103861d21252c6685a298b70f3d92183d6840b26f27558d748"
+      "pdf_sha256": "a90e00b2b7503f632022b9ee3c02bb6dc15594fb3183edee9a75d4fdb227689b",
+      "source_pdf_sha256": "a16d34b0cfd11648cd2c06b8257f2c1fb649231ae64a44c4abe6f37bc091e5a4"
+    },
+    "31": {
+      "pdf_sha256": "d60a250a927efe993bbecf342f24e3b24ddf5a0dfafec6f0b8cac00f665e180e",
+      "source_pdf_sha256": "4b54b6e76a8850fc91b4fa2757ebbf6751e117094071acb851847fcb1b3408ea"
     }
   },
   "papers": [
@@ -1615,6 +1619,168 @@
         38
       ],
       "section": "30.6.1"
+    },
+    {
+      "id": "ch31-deers-method",
+      "chapter": 31,
+      "pages": [
+        7,
+        12
+      ],
+      "section": "31.2.1"
+    },
+    {
+      "id": "ch31-lird-method",
+      "chapter": 31,
+      "pages": [
+        12,
+        16
+      ],
+      "section": "31.2.2"
+    },
+    {
+      "id": "ch31-deeppage-method",
+      "chapter": 31,
+      "pages": [
+        16,
+        22
+      ],
+      "section": "31.2.3"
+    },
+    {
+      "id": "ch31-slateq-method",
+      "chapter": 31,
+      "pages": [
+        22,
+        27
+      ],
+      "section": "31.2.4"
+    },
+    {
+      "id": "ch31-bcd-method",
+      "chapter": 31,
+      "pages": [
+        27,
+        32
+      ],
+      "section": "31.2.5"
+    },
+    {
+      "id": "ch31-gems-method",
+      "chapter": 31,
+      "pages": [
+        32,
+        35
+      ],
+      "section": "31.2.6"
+    },
+    {
+      "id": "ch31-wolpertinger-method",
+      "chapter": 31,
+      "pages": [
+        35,
+        39
+      ],
+      "section": "31.2.7"
+    },
+    {
+      "id": "ch31-recomind-method",
+      "chapter": 31,
+      "pages": [
+        39,
+        44
+      ],
+      "section": "31.2.8"
+    },
+    {
+      "id": "ch31-shpi-method",
+      "chapter": 31,
+      "pages": [
+        44,
+        48
+      ],
+      "section": "31.3.1"
+    },
+    {
+      "id": "ch31-hac-method",
+      "chapter": 31,
+      "pages": [
+        48,
+        52
+      ],
+      "section": "31.3.2"
+    },
+    {
+      "id": "ch31-dt4ier-method",
+      "chapter": 31,
+      "pages": [
+        52,
+        56
+      ],
+      "section": "31.3.3"
+    },
+    {
+      "id": "ch31-uoep-method",
+      "chapter": 31,
+      "pages": [
+        56,
+        59
+      ],
+      "section": "31.3.4"
+    },
+    {
+      "id": "ch31-mooc-method",
+      "chapter": 31,
+      "pages": [
+        61,
+        65
+      ],
+      "section": "31.4.2"
+    },
+    {
+      "id": "ch31-mahrl-method",
+      "chapter": 31,
+      "pages": [
+        65,
+        69
+      ],
+      "section": "31.4.3"
+    },
+    {
+      "id": "ch31-hrlrec-method",
+      "chapter": 31,
+      "pages": [
+        69,
+        74
+      ],
+      "section": "31.4.4"
+    },
+    {
+      "id": "ch31-nsi-method",
+      "chapter": 31,
+      "pages": [
+        74,
+        78
+      ],
+      "section": "31.4.5"
+    },
+    {
+      "id": "ch31-prp-method",
+      "chapter": 31,
+      "pages": [
+        78,
+        82
+      ],
+      "section": "31.4.6"
+    },
+    {
+      "id": "ch31-hifi-method",
+      "chapter": 31,
+      "pages": [
+        82,
+        88
+      ],
+      "section": "31.4.7"
     },
     {
       "id": "ch33-two-stage-ips",

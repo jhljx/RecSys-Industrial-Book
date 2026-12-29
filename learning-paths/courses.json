@@ -518,6 +518,7 @@
             23,
             28,
             30,
+            31,
             33
           ],
           "concepts": [
@@ -585,9 +586,40 @@
             "ch33-bonus",
             "ch33-horizon",
             "ch33-budget",
-            "ch33-logging"
+            "ch33-logging",
+            "ch31-feedback",
+            "ch31-layout",
+            "ch31-support",
+            "ch31-horizon",
+            "ch31-explore",
+            "ch31-profile",
+            "ch31-intent",
+            "ch31-channel",
+            "ch31-episode",
+            "ch31-state",
+            "ch31-action",
+            "ch31-deers",
+            "ch31-lird",
+            "ch31-deeppage",
+            "ch31-slateq",
+            "ch31-bcd",
+            "ch31-gems",
+            "ch31-wolpertinger",
+            "ch31-recomind",
+            "ch31-shpi",
+            "ch31-hac",
+            "ch31-dt4ier",
+            "ch31-uoep",
+            "ch31-clock",
+            "ch31-mooc",
+            "ch31-mahrl",
+            "ch31-hrlrec",
+            "ch31-nsi",
+            "ch31-prp",
+            "ch31-hifi",
+            "ch31-serving"
           ],
-          "reading": "ch22 PDF 2-37；ch23 PDF 2-46；ch28 PDF 3-18；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）",
+          "reading": "ch22 PDF 2-37；ch23 PDF 2-46；ch28 PDF 3-18；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）；ch31 PDF 1-76（1-6 轨迹与动作，6-36 会话内决策，36-49 回访，49-71 分层策略，71-76 工业实践与总结）",
           "deliverable": "时长标签方案与安全探索决策表；第30章35张概念卡的作用位置与检查清单、10种方法的接口对照、固定融合/监督动态融合/RL的验证计划，以及伪终止与动作坍缩两条故障处理设计；探索日志表",
           "acceptance": [
             "处理长尾分布、校准和异常值",
@@ -598,7 +630,8 @@
             "解释GRADE的预训练、组内优势、Dirichlet浓度和复合奖励；验证近零组方差与先验奖励偏差。",
             "修改上游动作后检查UNEX-RL下游观测重建，区分CIC前向和SG反向控制。",
             "检查拼接完整率、final比例、Critic排序和分群动作；列出版本、超时、过载回退及回滚条件。",
-            "核对选择概率与成熟反馈"
+            "核对选择概率与成熟反馈",
+            "回放一条含跳过和退出的日志，标出状态更新、动作、奖励及缓存清理。"
           ],
           "questions": [
             "时长标签为何不能只做普通回归？",
@@ -608,7 +641,8 @@
             "xMTF低维外层与高维内层如何分工，软单调损失能保证什么？",
             "主辅约束、Pareto选解和GRADE组内比较分别适合什么问题？",
             "拼接故障怎样经Critic和Actor传导为动作偏移，UNEX-RL为什么不能沿用旧下游观测？",
-            "随机分支概率为何不同于曝光概率？"
+            "随机分支概率为何不同于曝光概率？",
+            "一次跳过会怎样改变下一刷，退出后又有哪些状态应保留？"
           ]
         },
         {
@@ -642,6 +676,7 @@
             25,
             28,
             30,
+            31,
             33
           ],
           "concepts": [
@@ -727,9 +762,40 @@
             "ch33-bonus",
             "ch33-horizon",
             "ch33-budget",
-            "ch33-logging"
+            "ch33-logging",
+            "ch31-feedback",
+            "ch31-layout",
+            "ch31-support",
+            "ch31-horizon",
+            "ch31-explore",
+            "ch31-profile",
+            "ch31-intent",
+            "ch31-channel",
+            "ch31-episode",
+            "ch31-state",
+            "ch31-action",
+            "ch31-deers",
+            "ch31-lird",
+            "ch31-deeppage",
+            "ch31-slateq",
+            "ch31-bcd",
+            "ch31-gems",
+            "ch31-wolpertinger",
+            "ch31-recomind",
+            "ch31-shpi",
+            "ch31-hac",
+            "ch31-dt4ier",
+            "ch31-uoep",
+            "ch31-clock",
+            "ch31-mooc",
+            "ch31-mahrl",
+            "ch31-hrlrec",
+            "ch31-nsi",
+            "ch31-prp",
+            "ch31-hifi",
+            "ch31-serving"
           ],
-          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）",
+          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）；ch31 PDF 1-76（1-6 轨迹与动作，6-36 会话内决策，36-49 回访，49-71 分层策略，71-76 工业实践与总结）",
           "deliverable": "可运行的端到端设计、两条故障路径和复盘；附第30章全部35张卡的选型证据与方法定位索引，至少覆盖一种融合策略及一种训练或级联扩展，纳入奖励成熟、伪终止、价值偏差和动作坍缩的迁移检查；预算回退演练",
           "acceptance": [
             "第三方可按文档复现",
@@ -738,14 +804,16 @@
             "完整纳入第30章宏观与机制概念，复用原毕业项目证据链并准确注明PDF阅读页。",
             "区分训练改进、融合决策、主辅约束、Pareto选解与级联协作；至少对选定方案建立非RL强基线及可证伪验收。",
             "把奖励窗口、行为支持、候选和参数版本、服务预算、故障回退与回滚写入迁移设计，不能以训练收敛替代真实业务收益。",
-            "展示从入池到实际扣账的轨迹"
+            "展示从入池到实际扣账的轨迹",
+            "提交含缓存失效、策略版本回退与留存观察窗的会话方案。"
           ],
           "questions": [
             "系统最危险的单点假设是什么？",
             "如果 QPS 翻倍，先失效的环节和证据是什么？",
             "换业务后，第30章哪一种动作接口或反馈窗口假设最先失效？",
             "若final比例异常或Critic价值排序失真，怎样保护服务并判断策略晋升是否可信？",
-            "曝光配额耗尽时怎样退回基线？"
+            "曝光配额耗尽时怎样退回基线？",
+            "如何验证跨请求目标不会串到下一次访问？"
           ]
         }
       ]
@@ -1284,6 +1352,7 @@
           "chapters": [
             28,
             30,
+            31,
             33
           ],
           "concepts": [
@@ -1339,9 +1408,40 @@
             "ch33-bonus",
             "ch33-horizon",
             "ch33-budget",
-            "ch33-logging"
+            "ch33-logging",
+            "ch31-feedback",
+            "ch31-layout",
+            "ch31-support",
+            "ch31-horizon",
+            "ch31-explore",
+            "ch31-profile",
+            "ch31-intent",
+            "ch31-channel",
+            "ch31-episode",
+            "ch31-state",
+            "ch31-action",
+            "ch31-deers",
+            "ch31-lird",
+            "ch31-deeppage",
+            "ch31-slateq",
+            "ch31-bcd",
+            "ch31-gems",
+            "ch31-wolpertinger",
+            "ch31-recomind",
+            "ch31-shpi",
+            "ch31-hac",
+            "ch31-dt4ier",
+            "ch31-uoep",
+            "ch31-clock",
+            "ch31-mooc",
+            "ch31-mahrl",
+            "ch31-hrlrec",
+            "ch31-nsi",
+            "ch31-prp",
+            "ch31-hifi",
+            "ch31-serving"
           ],
-          "reading": "ch28 PDF 3-18；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）",
+          "reading": "ch28 PDF 3-18；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）；ch31 PDF 1-76（1-6 轨迹与动作，6-36 会话内决策，36-49 回访，49-71 分层策略，71-76 工业实践与总结）",
           "deliverable": "MDP 定义、非 RL 基线和安全评估；第30章35张卡的可证伪假设矩阵与10种方法的同预算消融，覆盖奖励窗口、主辅约束、Pareto理论边界、组相对策略和级联回放；给出迁移与故障实验设计；离策略评估报告",
           "acceptance": [
             "定义状态、动作、奖励、终止和行为策略",
@@ -1355,7 +1455,8 @@
             "消融GRADE组相对优势、参考约束、浓度与三类奖励，报告近零组方差、密度比和真实指标偏差。",
             "分别消融UNEX-RL的CIC、SG和CQR，检验候选可恢复、前向一致及条件奖励变换的偏好边界。",
             "注入伪终止、价值排序误差和动作坍缩，报告分群置信区间、容量假设、停止条件与回滚。",
-            "对照 IPS 和自归一化的有效样本量与误差"
+            "对照 IPS 和自归一化的有效样本量与误差",
+            "对比单选与多选环境下的列表价值误差，并设计终止掩码消融。"
           ],
           "questions": [
             "问题为何必须是序列决策？",
@@ -1367,7 +1468,8 @@
             "PAPERec梯度驻点与Pantheon正权重局部最优为何都不能证明线上全目标改善？",
             "GRADE的同请求奖励比较是否足以支持Session长期回报结论？",
             "CIC前向重建与SG梯度截断解决的是什么不同问题，CQR会否改变跨群体价值取舍？",
-            "缺失支持时能否估计收益？"
+            "缺失支持时能否估计收益？",
+            "短视窗末端补偿与双回报条件化分别依赖哪些假设？"
           ]
         },
         {
@@ -1401,6 +1503,7 @@
             25,
             28,
             30,
+            31,
             33
           ],
           "concepts": [
@@ -1486,9 +1589,40 @@
             "ch33-bonus",
             "ch33-horizon",
             "ch33-budget",
-            "ch33-logging"
+            "ch33-logging",
+            "ch31-feedback",
+            "ch31-layout",
+            "ch31-support",
+            "ch31-horizon",
+            "ch31-explore",
+            "ch31-profile",
+            "ch31-intent",
+            "ch31-channel",
+            "ch31-episode",
+            "ch31-state",
+            "ch31-action",
+            "ch31-deers",
+            "ch31-lird",
+            "ch31-deeppage",
+            "ch31-slateq",
+            "ch31-bcd",
+            "ch31-gems",
+            "ch31-wolpertinger",
+            "ch31-recomind",
+            "ch31-shpi",
+            "ch31-hac",
+            "ch31-dt4ier",
+            "ch31-uoep",
+            "ch31-clock",
+            "ch31-mooc",
+            "ch31-mahrl",
+            "ch31-hrlrec",
+            "ch31-nsi",
+            "ch31-prp",
+            "ch31-hifi",
+            "ch31-serving"
           ],
-          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）",
+          "reading": "ch00 PDF 1-3；ch01 PDF 1-11；ch02 PDF 1-19；ch03 PDF 1-10；ch04 PDF 1-14；ch05 PDF 1-18；ch06 PDF 1-20；ch07 PDF 1-21；ch08 PDF 1-25；ch09 PDF 1-27；ch10 PDF 1-124；ch11 PDF 1-50；ch12 PDF 1-69；ch15 PDF 1-40；ch16 PDF 1-77；ch17 PDF 1-26；ch18 PDF 1-49；ch19 PDF 1-15；ch20 PDF 1-87；ch21 PDF 1-111；ch22 PDF 1-38；ch23 PDF 1-49；ch24 PDF 1-18；ch25 PDF 1-32；ch28 PDF 1-18（按证据缺口选读；第21章重点为任务关系、场景适配与梯度冲突）；ch30 PDF 1-46（1-7建模与奖励，7-25五种融合方法，25-33 Pareto，33-40 SMORL与GRADE，40-43级联协作，43-46工业实践、小结与参考文献）；ch33 PDF 1-12（1-4 探索算法，4-9 上下文与离策略学习，9-12 工业应用与总结）；ch31 PDF 1-76（1-6 轨迹与动作，6-36 会话内决策，36-49 回访，49-71 分层策略，71-76 工业实践与总结）",
           "deliverable": "论文式报告、复现实验包、失败案例与上线边界；附第30章全部35张卡的选型证据与方法定位索引，至少覆盖一种融合策略及一种训练或级联扩展，纳入奖励成熟、伪终止、价值偏差和动作坍缩的迁移检查；两阶段梯度消融",
           "acceptance": [
             "第三方可复现且结论有置信区间",
@@ -1497,14 +1631,16 @@
             "完整纳入第30章宏观与机制概念，复用原毕业项目证据链并准确注明PDF阅读页。",
             "区分训练改进、融合决策、主辅约束、Pareto选解与级联协作；至少对选定方案建立非RL强基线及可证伪验收。",
             "把奖励窗口、行为支持、候选和参数版本、服务预算、故障回退与回滚写入迁移设计，不能以训练收敛替代真实业务收益。",
-            "比较固定排序器下不同采样次数的梯度方差"
+            "比较固定排序器下不同采样次数的梯度方差",
+            "提交含缓存失效、策略版本回退与留存观察窗的会话方案。"
           ],
           "questions": [
             "哪项结论对数据分布变化最敏感？",
             "失败结果如何改变原假设？",
             "换业务后，第30章哪一种动作接口或反馈窗口假设最先失效？",
             "若final比例异常或Critic价值排序失真，怎样保护服务并判断策略晋升是否可信？",
-            "竞争项如何改变曝光概率？"
+            "竞争项如何改变曝光概率？",
+            "如何验证跨请求目标不会串到下一次访问？"
           ]
         }
       ]

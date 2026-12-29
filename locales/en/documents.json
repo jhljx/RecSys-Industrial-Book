@@ -1411,7 +1411,135 @@
     },
     "knowledge/chapters/ch33.md": {
       "path": "locales/en/knowledge/chapters/ch33.md",
-      "source_sha256": "deb7b4112f5d6419f0b323d07fef0fb318ab857ad4db8f29caa5f5bc503b1e3c"
+      "source_sha256": "80310738fa5b77c4a2d78570fce75685f1c46ba8128bf2e5a15543719ffd2972"
+    },
+    "knowledge/chapters/ch31.md": {
+      "path": "locales/en/knowledge/chapters/ch31.md",
+      "source_sha256": "d29c1a6b1c0095d245af84ffea3a7ffb26c794b0c02c463168d0c4d9bd9f20b6"
+    },
+    "knowledge/concepts/ch31-layout.md": {
+      "path": "locales/en/knowledge/concepts/ch31-layout.md",
+      "source_sha256": "1ebf5198fdbc6b8f7486dbdf1c6ec2a739e393bcb69bd89f34fb49ad3da893c7"
+    },
+    "knowledge/concepts/ch31-recomind.md": {
+      "path": "locales/en/knowledge/concepts/ch31-recomind.md",
+      "source_sha256": "7bec3b026405abe7d7e35834b3da8acf5480f536cc342b903ef5163c6cfab87a"
+    },
+    "knowledge/concepts/ch31-bcd.md": {
+      "path": "locales/en/knowledge/concepts/ch31-bcd.md",
+      "source_sha256": "f51d7fca7eb1923d6f6cf2921705b16d61fc0d5e4f125621d511c7247657b578"
+    },
+    "knowledge/concepts/ch31-clock.md": {
+      "path": "locales/en/knowledge/concepts/ch31-clock.md",
+      "source_sha256": "8d6dc88ab50e44d520f3388829f113f0c3861f50d2035d1bf5f7ecfe3dbb6ce4"
+    },
+    "knowledge/concepts/ch31-deers.md": {
+      "path": "locales/en/knowledge/concepts/ch31-deers.md",
+      "source_sha256": "50fba017bc87b1c6d12990036573d14321cadd6aac2917adb4a5442e3633b8ea"
+    },
+    "knowledge/concepts/ch31-hrlrec.md": {
+      "path": "locales/en/knowledge/concepts/ch31-hrlrec.md",
+      "source_sha256": "ce88b6ce8ff2526a2ccb5ffaec7d778331ce3d8393d177e2f20d3220b968a605"
+    },
+    "knowledge/concepts/ch31-mahrl.md": {
+      "path": "locales/en/knowledge/concepts/ch31-mahrl.md",
+      "source_sha256": "ec58a877b6878284c02393c63088e69af6f13eb56699ba5dde91b35665e85d64"
+    },
+    "knowledge/concepts/ch31-uoep.md": {
+      "path": "locales/en/knowledge/concepts/ch31-uoep.md",
+      "source_sha256": "f31b3706b34106b9743669e57c5253f0e4837a89efd72dca67b0423931a7f588"
+    },
+    "knowledge/concepts/ch31-action.md": {
+      "path": "locales/en/knowledge/concepts/ch31-action.md",
+      "source_sha256": "4b850172cdd9578653dd3a46184f51fb9c1ca42656392f92fb2d6c4cfc84841c"
+    },
+    "knowledge/concepts/ch31-slateq.md": {
+      "path": "locales/en/knowledge/concepts/ch31-slateq.md",
+      "source_sha256": "f569f7ac403d2fb3b9131557a53ad33362d6b8359110a7471fe84da1276b0700"
+    },
+    "knowledge/concepts/ch31-intent.md": {
+      "path": "locales/en/knowledge/concepts/ch31-intent.md",
+      "source_sha256": "ad9432f574b3fa3a08839bf7bdf62a7c5e8634e8a1a5eefb144a27917cd439d4"
+    },
+    "knowledge/concepts/ch31-explore.md": {
+      "path": "locales/en/knowledge/concepts/ch31-explore.md",
+      "source_sha256": "97ac234f7c473eeb5e65655fd1c0765361a1256231b008ad18e1a396ae1b2392"
+    },
+    "knowledge/concepts/ch31-shpi.md": {
+      "path": "locales/en/knowledge/concepts/ch31-shpi.md",
+      "source_sha256": "47cf341198cd8920e7120b84cee78a47eca691c1f746a800d1f8359c45eda683"
+    },
+    "knowledge/concepts/ch31-hifi.md": {
+      "path": "locales/en/knowledge/concepts/ch31-hifi.md",
+      "source_sha256": "b90e35575a434cdeb07ef180cca17c94c1146f52d277d4504be19cbd06e979be"
+    },
+    "knowledge/concepts/ch31-wolpertinger.md": {
+      "path": "locales/en/knowledge/concepts/ch31-wolpertinger.md",
+      "source_sha256": "5791ce5516168b64c5c3d7870c9d14fc72992aaf5486d726c953387bbb7fc423"
+    },
+    "knowledge/concepts/ch31-feedback.md": {
+      "path": "locales/en/knowledge/concepts/ch31-feedback.md",
+      "source_sha256": "1df0b406fcae0326bd36d227e3d94e4ddc23e24d42d2e0ec2cd6902555535b18"
+    },
+    "knowledge/concepts/ch31-dt4ier.md": {
+      "path": "locales/en/knowledge/concepts/ch31-dt4ier.md",
+      "source_sha256": "991ea1d0e9c4c919f9a22fe767b877010228f2e9b8ebd4d27509e6a2ed39f92b"
+    },
+    "knowledge/concepts/ch31-nsi.md": {
+      "path": "locales/en/knowledge/concepts/ch31-nsi.md",
+      "source_sha256": "c777cd68e4be39339de4091224da82bbd4d5f247f91b88de79e53e30e912e6a4"
+    },
+    "knowledge/concepts/ch31-profile.md": {
+      "path": "locales/en/knowledge/concepts/ch31-profile.md",
+      "source_sha256": "c811332dd4d9adf3a8ab4ae9287da1cbcacd0b886dae88dac4ac7ada2561b15b"
+    },
+    "knowledge/concepts/ch31-channel.md": {
+      "path": "locales/en/knowledge/concepts/ch31-channel.md",
+      "source_sha256": "f2cbae96d33014f3233470a542e2cafea396cdd964399b4fbb1fc823b4fd9415"
+    },
+    "knowledge/concepts/ch31-horizon.md": {
+      "path": "locales/en/knowledge/concepts/ch31-horizon.md",
+      "source_sha256": "f8008213cff709e6d466c797a90856694959be53cf533dbb60921a519bec3c71"
+    },
+    "knowledge/concepts/ch31-state.md": {
+      "path": "locales/en/knowledge/concepts/ch31-state.md",
+      "source_sha256": "78f79089f6c4cc44d163154ccea23a1f3211eab19194dc346106a55f41e15ae8"
+    },
+    "knowledge/concepts/ch31-hac.md": {
+      "path": "locales/en/knowledge/concepts/ch31-hac.md",
+      "source_sha256": "a8d320839e6925f8242fdf5d035b55073bb284c72fd9d663eac5e785e02252eb"
+    },
+    "knowledge/concepts/ch31-gems.md": {
+      "path": "locales/en/knowledge/concepts/ch31-gems.md",
+      "source_sha256": "7946d03a9ffe98c663853c56888492d90966f4199f1a0dd25d572b98aa54091f"
+    },
+    "knowledge/concepts/ch31-episode.md": {
+      "path": "locales/en/knowledge/concepts/ch31-episode.md",
+      "source_sha256": "7e3053074a91787716c35a85b64148b00b042a16fba825319d58e24e65146dcc"
+    },
+    "knowledge/concepts/ch31-serving.md": {
+      "path": "locales/en/knowledge/concepts/ch31-serving.md",
+      "source_sha256": "0ac7b4aa3e10a30a846d61427640f35d6afd7d39907cb7101933c8cc84fda634"
+    },
+    "knowledge/concepts/ch31-mooc.md": {
+      "path": "locales/en/knowledge/concepts/ch31-mooc.md",
+      "source_sha256": "4f252d7dce831dca8a0d9301e4d3b6eebbde6da4396918b9ca30a9803e6f3457"
+    },
+    "knowledge/concepts/ch31-support.md": {
+      "path": "locales/en/knowledge/concepts/ch31-support.md",
+      "source_sha256": "02cb082d4fd9a67943bd62544833f7f545758f5e335250682ae8e3835f487545"
+    },
+    "knowledge/concepts/ch31-prp.md": {
+      "path": "locales/en/knowledge/concepts/ch31-prp.md",
+      "source_sha256": "c86cca6cdcc87c68f865aceb4e6a3a1b6c269a1b503acc2cf42f09750b5c6fc2"
+    },
+    "knowledge/concepts/ch31-deeppage.md": {
+      "path": "locales/en/knowledge/concepts/ch31-deeppage.md",
+      "source_sha256": "9715a0c929beafc1d6b29490ba407c87c87c5bd5f77f17fbcb711ce58b642243"
+    },
+    "knowledge/concepts/ch31-lird.md": {
+      "path": "locales/en/knowledge/concepts/ch31-lird.md",
+      "source_sha256": "1b0f5a2beaff060f8ad057e3588bbb736685c2ec76c15b96227332b3b114e4fe"
     }
   }
 }
