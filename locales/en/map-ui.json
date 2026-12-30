@@ -146,7 +146,7 @@
       "code examples (${codeByChapter.get(c.number).length}) ↗"
     ],
     [
-      "查看Local关系图 →",
+      "查看本章关系图 →",
       "View this chapter’s dependencies →"
     ],
     [
@@ -154,7 +154,7 @@
       "Related concepts"
     ],
     [
-      "Local暂无独立概念卡，可从阅读地图进入。",
+      "本章暂无独立概念卡，可从阅读地图进入。",
       "No independent cards; open the chapter reading map."
     ],
     [
@@ -170,7 +170,7 @@
       "Definition"
     ],
     [
-      "暂无Definition",
+      "暂无定义",
       "No definition available"
     ],
     [
@@ -194,11 +194,11 @@
       "Related code explanations"
     ],
     [
-      "暂无确认的逐概念代码关联；可从Local代码目录按方法或文件名查找。",
+      "暂无确认的逐概念代码关联；可从本章代码目录按方法或文件名查找。",
       "No confirmed per-concept code links. Browse chapter code by method or filename."
     ],
     [
-      "浏览Local所有代码 →",
+      "浏览本章所有代码 →",
       "Browse chapter code →"
     ],
     [
@@ -206,7 +206,7 @@
       "Code explanations derive from chapter READMEs and source structure; book claims require the original PDF pages."
     ],
     [
-      "无Prerequisite要求",
+      "无前置要求",
       "No prerequisites"
     ],
     [
@@ -214,7 +214,7 @@
       "Continue from here"
     ],
     [
-      "暂无Subsequent依赖",
+      "暂无后续依赖",
       "No subsequent dependencies"
     ],
     [
@@ -282,7 +282,7 @@
       ")"
     ],
     [
-      "代表论文方法 / Book evidence",
+      "代表论文方法 / 本书依据",
       "Representative paper method / Book evidence"
     ],
     [
@@ -290,7 +290,7 @@
       "No curated representative paper methods yet."
     ],
     [
-      "图谱组件未加载；仍可通过chapters目录阅读 PDF。",
+      "图谱组件未加载；仍可通过章节目录阅读 PDF。",
       "The map component did not load. Chapter PDFs remain available in the catalog."
     ],
     [
@@ -302,59 +302,59 @@
       "Read cited English PDF pages ↗"
     ],
     [
-      "关联concepts：",
+      "关联概念：",
       "Related concepts: "
     ],
     [
-      "阅读concepts卡 ·",
+      "阅读概念卡 ·",
       "Open concept guide ·"
     ],
     [
-      "选型与复现：先固定Local所比较的目标、样本和线上预算，再查看关联concepts卡的Engineering checks与chapters代码；论文方法链接仅供延伸阅读。",
+      "选型与复现：先固定本章所比较的目标、样本和线上预算，再查看关联概念卡的工程检查与章节代码；论文方法链接仅供延伸阅读。",
       "For design and reproduction, fix objectives, samples, and serving budgets before checking concept guides and chapter code. Paper links provide extended reading."
     ],
     [
-      "论文原文 (扩展说明)↗",
+      "论文原文（扩展说明）↗",
       "Original paper (extended guidance) ↗"
     ],
     [
-      "汇总concepts / 方法归属",
+      "汇总概念 / 方法归属",
       "Overview concept / method grouping"
     ],
     [
-      "本分支包含 ${group.papers.length}  代表论文方法；点击圆点收起或重新展开。",
+      "本分支包含 ${group.papers.length} 个代表论文方法；点击圆点收起或重新展开。",
       "This branch contains ${group.papers.length} paper methods; click a circle to fold or expand."
     ],
     [
-      "类汇总concepts · ${rows.length}  代表论文方法",
-      "overview concepts · ${rows.length} paper methods"
+      "${groups.length} 类汇总概念 · ${rows.length} 个代表论文方法",
+      "${groups.length} overview concepts · ${rows.length} paper methods"
     ],
     [
       "图谱渲染失败：",
       "Map rendering failed: "
     ],
     [
-      "Local方法路线",
+      "本章方法路线",
       "Chapter method overview"
     ],
     [
-      "类汇总concepts",
-      "overview concepts"
+      "${groups.length} 类汇总概念",
+      "${groups.length} overview concepts"
     ],
     [
       "· ${group.papers.length} 篇",
       "· ${group.papers.length} papers"
     ],
     [
-      "方法默认全部展开；点击名称查看 PDF 页码与专属concepts卡。连线仅表示归属。",
+      "方法默认全部展开；点击名称查看 PDF 页码与专属概念卡。连线仅表示归属。",
       "Methods start expanded. Select a name for PDF pages and method-specific concept cards. Edges show grouping only."
     ],
     [
-      "《${chapters.get(paper.chapter).title}》, PDF 第 ${paper.pages[0]}–${paper.pages[1]} 页。",
+      "《${chapters.get(paper.chapter).title}》，PDF 第 ${paper.pages[0]}–${paper.pages[1]} 页。",
       "English preview, Chapter ${paper.chapter}: PDF pages ${paper.pages[0]}–${paper.pages[1]}."
     ],
     [
-      "选型与复现：先固定Local所比较的目标、样本和线上预算, 再查看关联concepts卡的Engineering checks与chapters代码；论文方法链接仅供延伸阅读。",
+      "选型与复现：先固定本章所比较的目标、样本和线上预算，再查看关联概念卡的工程检查与章节代码；论文方法链接仅供延伸阅读。",
       "For design and reproduction, fix objectives, samples, and serving budgets before checking concept guides and chapter code. Paper links provide extended reading."
     ],
     [
@@ -362,7 +362,7 @@
       "${local.length} local concepts · ${before.length + after.length} cross-chapter positions · ${graphEdges.length} prerequisite edges"
     ],
     [
-      "Local暂无独立concepts卡。请通过chapters目录阅读 PDF 与Chapter maps。",
+      "本章暂无独立概念卡，可从阅读地图进入。",
       "No independent concept cards for this chapter. Open its PDF or reading map."
     ]
   ]

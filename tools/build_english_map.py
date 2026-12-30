@@ -158,6 +158,10 @@ def main(root: Path = ROOT) -> None:
     (out / 'map-data.js').write_text('/* Generated English curated metadata. */\nwindow.KNOWLEDGE_MAP = '
                                   + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
     replacements = json.loads((root / 'locales/en/map-ui.json').read_text())['replacements']
+    # Replace complete phrases before their shorter fragments.  Otherwise a
+    # generic entry such as 「论文方法」 can partially rewrite a longer
+    # sentence and prevent its curated English translation from matching.
+    replacements = sorted(replacements, key=lambda pair: len(pair[0]), reverse=True)
     for name, target in [('app.js', 'map-app.js'), ('paper-map.js', 'map-papers.js')]:
         script = (root / 'knowledge-map' / name).read_text()
         for source, translated in replacements:
