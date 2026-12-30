@@ -48,7 +48,7 @@
   const groupOf = row => chapters.get(row.chapter)?.group || 'frontiers';
   const chapterLabel = n => chapters.get(n) ? `第 ${n} 章 · ${chapters.get(n).title}` : `第 ${n} 章 · 尚未发布`;
   const appendHeading = (parent, label, title) => add(parent, el('span', 'overline', label), el('h3', '', title));
-  const stats = [['章节地图', data.chapters.length], ['核心概念', data.concepts.length], ['前置关系', data.edges.length], ['课程路线', data.paths.length]];
+  const stats = [['章节地图', data.chapters.length], ['核心概念', data.concepts.length], ['前置关系', data.edges.length], ['论文方法', data.papers.length], ['课程路线', data.paths.length]];
   for (const [label, value] of stats) add($('stats'), add(el('div', 'stat'), el('strong', '', value), el('span', '', label)));
   data.groups.forEach((g, index) => {
     const button = el('button', 'group-card'); button.type = 'button';

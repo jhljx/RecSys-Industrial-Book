@@ -369,8 +369,37 @@ def named_method_pointers(root: Path, query: str) -> set[tuple[str, int]]:
             for page in range(method["pages"][0], method["pages"][1] + 1)}
 
 
+def explicit_pdf_page(query: str) -> tuple[int, int] | None:
+    """Extract an explicit released-chapter PDF page request.
+
+    Page navigation is deterministic when the reader names both a chapter and
+    a PDF page.  It must not compete with semantic ranking, which can otherwise
+    choose a thematically similar chapter (for example chapter 23 for a request
+    for chapter 21 page 1).
+    """
+    digits = {character: number for number, character in enumerate("零一二三四五六七八九")}
+
+    def number(value: str) -> int | None:
+        if value.isdecimal():
+            return int(value)
+        if "十" in value:
+            before, after = value.split("十", 1)
+            if (before and before not in digits) or (after and after not in digits):
+                return None
+            return (digits[before] if before else 1) * 10 + (digits[after] if after else 0)
+        return digits.get(value)
+
+    chapter = re.search(r"第\s*([零一二三四五六七八九十\d]+)\s*章", query)
+    page_number = re.search(r"第\s*([零一二三四五六七八九十\d]+)\s*页", query)
+    if not chapter or not page_number:
+        return None
+    parsed = number(chapter.group(1)), number(page_number.group(1))
+    return parsed if all(value is not None for value in parsed) else None
+
+
 def rank(root: Path, query: str, chapter: int | None = None) -> list[tuple[float, Chunk]]:
     chunks = [chunk for chunk in load(root) if chapter is None or chunk.chapter == chapter]
+    requested_page = explicit_pdf_page(query)
     # A bare concept title is a navigational query. Prefer its curated, released
     # PDF pointer while keeping longer contextual questions on the normal ranker.
     exact_pointers: set[tuple[str, int]] = named_method_pointers(root, query)
@@ -411,7 +440,8 @@ def rank(root: Path, query: str, chapter: int | None = None) -> list[tuple[float
         heading = 2.0 * sum(1 for token in set(query_tokens) if token in terms(chunk.section))
         chapter_prior = 12.0 if chunk.chapter in chapter_hints else 0.0
         pointer_prior = 20.0 if (Path(chunk.source).name, chunk.page_start) in exact_pointers else 0.0
-        score = bm25 + semantic * 3.0 + exact + heading + chapter_prior + pointer_prior
+        page_prior = 1000.0 if requested_page and (chunk.chapter, chunk.page_start) == requested_page else 0.0
+        score = bm25 + semantic * 3.0 + exact + heading + chapter_prior + pointer_prior + page_prior
         if score > 0:
             ranked.append((score, chunk))
     ranked.sort(key=lambda item: (-item[0], item[1].id))

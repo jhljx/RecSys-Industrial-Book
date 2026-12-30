@@ -50,7 +50,7 @@
   const groupOf = row => chapters.get(row.chapter)?.group || 'frontiers';
   const chapterLabel = n => chapters.get(n) ? `Chapter ${n} · ${chapters.get(n).title}` : `Chapter ${n} · Not released`;
   const appendHeading = (parent, label, title) => add(parent, el('span', 'overline', label), el('h3', '', title));
-  const stats = [['Chapter maps', data.chapters.length], ['Core concepts', data.concepts.length], ['Prerequisite relationships', data.edges.length], ['Learning paths', data.paths.length]];
+  const stats = [['Chapter maps', data.chapters.length], ['Core concepts', data.concepts.length], ['Prerequisite relationships', data.edges.length], ['Paper methods', data.papers.length], ['Learning paths', data.paths.length]];
   for (const [label, value] of stats) add($('stats'), add(el('div', 'stat'), el('strong', '', value), el('span', '', label)));
   data.groups.forEach((g, index) => {
     const button = el('button', 'group-card'); button.type = 'button';

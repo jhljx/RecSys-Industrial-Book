@@ -79,6 +79,15 @@ class RecSysAgentTest(unittest.TestCase):
         self.assertFalse(recsys_agent.requests_unreleased_pdf(root, "第二十一章已发布 PDF 的第 1 页"))
         self.assertFalse(recsys_agent.requests_unreleased_pdf(root, "第26章尚未发布，第5章如何解释链路一致性？"))
 
+    def test_explicit_chapter_pdf_page_beats_semantic_ranking(self) -> None:
+        chunks = [
+            recsys_agent.Chunk("ch21p1", "ch21/book.pdf", "PDF page 1", "chapter 21", "preface", 21, "chapter", 1, 1),
+            recsys_agent.Chunk("ch23p1", "ch23/book.pdf", "PDF page 1", "chapter 23", "similar topic", 23, "chapter", 1, 1),
+        ]
+        with patch.object(recsys_agent, "load", return_value=chunks):
+            ranked = recsys_agent.rank(self.root, "第二十一章已发布 PDF 的第 1 页")
+        self.assertEqual((21, 1), (ranked[0][1].chapter, ranked[0][1].page_start))
+
     def test_eval_allows_configured_top1_misses_but_not_recall_failures(self) -> None:
         from unittest.mock import patch
 
